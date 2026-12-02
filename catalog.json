@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796210235656,
+  "updatedAtMillis": 1796210237952,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -174,9 +174,9 @@
       "negativeMarks": 0,
       "negativeMarkingRatio": 0,
       "questionCount": 50,
-      "isActive": false,
+      "isActive": true,
       "packPath": "papers\/v9_paper_army_agniveer_2026_20260601_tier_1_shift_1.tgpack",
-      "versionTimestamp": 1796210235656
+      "versionTimestamp": 1796210237952
     },
     {
       "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
