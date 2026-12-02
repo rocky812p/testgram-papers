@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796201445439,
+  "updatedAtMillis": 1796209827791,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -202,12 +202,12 @@
     },
     {
       "testId": "v9_paper_mp_police_2025_20251030_tier_1_shift_1",
-      "titleEn": "MP Police 2025 - Tier 1 (30 Oct, Shift 1)",
-      "titleHi": "MP Police 2025 - Tier 1 (30 Oct, Shift 1)",
+      "titleEn": "MP Police Constable 2025 (30 Oct, Shift 1)",
+      "titleHi": "MP Police Constable 2025 (30 Oct, Shift 1)",
       "exam": "MP Police",
       "year": 2025,
       "shift": "Shift 1",
-      "tier": "Tier 1",
+      "tier": "Constable",
       "examDate": "2025-10-30",
       "formatMode": "FULL_LENGTH",
       "statusBadge": "LIVE",
@@ -220,7 +220,7 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_mp_police_2025_20251030_tier_1_shift_1.tgpack",
-      "versionTimestamp": 1795684004029
+      "versionTimestamp": 1796209824471
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
