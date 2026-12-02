@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796218269673,
+  "updatedAtMillis": 1796227765191,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -551,28 +551,6 @@
       "isActive": true,
       "packPath": "papers\/v9_paper_ssc_gd_2024_20240220_tier_1_shift_4.tgpack",
       "versionTimestamp": 1794916598804
-    },
-    {
-      "testId": "v9_paper_ssc_chsl_2020_20201016_tier_1_shift_3",
-      "titleEn": "SSC CHSL 2020 - Tier 1 (16 Oct, Shift 3)",
-      "titleHi": "SSC CHSL 2020 - Tier 1 (16 Oct, Shift 3)",
-      "exam": "SSC CHSL",
-      "year": 2020,
-      "shift": "Shift 3",
-      "tier": "Tier 1",
-      "examDate": "2020-10-16",
-      "formatMode": "FULL_LENGTH",
-      "statusBadge": "LIVE",
-      "examTargetDate": "12 Jan 2027",
-      "durationMinutes": 60,
-      "totalMarks": 76,
-      "positiveMarks": 2,
-      "negativeMarks": 0.5,
-      "negativeMarkingRatio": 0.25,
-      "questionCount": 38,
-      "isActive": true,
-      "packPath": "papers\/v9_paper_ssc_chsl_2020_20201016_tier_1_shift_3.tgpack",
-      "versionTimestamp": 1796218261004
     }
   ]
 }
