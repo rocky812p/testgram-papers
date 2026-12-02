@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796210064353,
+  "updatedAtMillis": 1796210087980,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -221,6 +221,28 @@
       "isActive": true,
       "packPath": "papers\/v9_paper_mp_police_2025_20251030_tier_1_shift_1.tgpack",
       "versionTimestamp": 1796209824471
+    },
+    {
+      "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_1",
+      "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 1)",
+      "titleHi": "SSC GD Constable 2025 (12 Feb, Shift 1)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-12",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 160,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.13,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_1.tgpack",
+      "versionTimestamp": 1796210018391
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
