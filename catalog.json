@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796201370687,
+  "updatedAtMillis": 1796201392296,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -245,6 +245,28 @@
       "versionTimestamp": 1796201196872
     },
     {
+      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3",
+      "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 3)",
+      "titleHi": "SSC GD Constable 2025 (04 Feb, Shift 3)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 3",
+      "tier": "Constable",
+      "examDate": "2025-02-04",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.13,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_3.tgpack",
+      "versionTimestamp": 1796201372703
+    },
+    {
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2",
       "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 2)",
       "titleHi": "SSC GD Constable 2025 (04 Feb, Shift 2)",
@@ -287,28 +309,6 @@
       "isActive": true,
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1.tgpack",
       "versionTimestamp": 1796201280151
-    },
-    {
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3",
-      "titleEn": "SSC GD 2025 - Tier 1 (04 Feb, Shift 3)",
-      "titleHi": "SSC GD 2025 - Tier 1 (04 Feb, Shift 3)",
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 3",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "formatMode": "FULL_LENGTH",
-      "statusBadge": "LIVE",
-      "examTargetDate": "18 Feb 2027",
-      "durationMinutes": 60,
-      "totalMarks": 200,
-      "positiveMarks": 2,
-      "negativeMarks": 0.25,
-      "negativeMarkingRatio": 0.13,
-      "questionCount": 100,
-      "isActive": true,
-      "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_3.tgpack",
-      "versionTimestamp": 1795715771202
     },
     {
       "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
