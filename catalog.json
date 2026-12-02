@@ -1,7 +1,29 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796201248756,
+  "updatedAtMillis": 1796201256782,
   "papers": [
+    {
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
+      "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 2)",
+      "titleHi": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 2)",
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 2",
+      "tier": "Tier 1",
+      "examDate": "2026-09-30",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "24 Dec 2026",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2.tgpack",
+      "versionTimestamp": 1796201250589
+    },
     {
       "testId": "v9_paper_army_agniveer_2026_20260604_tier_1_shift_1",
       "titleEn": "Army Agniveer GD 2026 (04 Jun, Shift 1)",
