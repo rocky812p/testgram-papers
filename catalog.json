@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796209919148,
+  "updatedAtMillis": 1796209951886,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -240,9 +240,9 @@
       "negativeMarks": 0.25,
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
-      "isActive": true,
+      "isActive": false,
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2.tgpack",
-      "versionTimestamp": 1796201196872
+      "versionTimestamp": 1796209951886
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250211_tier_1_shift_1",
