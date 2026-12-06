@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2024_20240220_tier_1_shift_4_q3_3f8981b0338d",
+      "questionId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4_q3",
+      "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
+      "questionOrder": 3,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #3 में Typo की समस्या",
+      "questionSnippet": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "status": "OPEN",
+      "createdAtMillis": 1796578812886
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_3_q3_246c32947f6d",
       "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3_q3",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3",
@@ -13,7 +28,7 @@
       "comment": "प्रश्न #3 में Typo की समस्या",
       "questionSnippet": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series.\np__uopqt___q_uopq_u_",
       "status": "OPEN",
-      "createdAtMillis": 1796578376069
+      "createdAtMillis": 1796578377742
     },
     {
       "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q1_812eed132aaf",
