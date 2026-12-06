@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAtMillis": 1796558960032,
+  "updatedAtMillis": 1796558964916,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -288,6 +288,28 @@
       "isActive": true,
       "packPath": "papers\/ssc_gd_2025_20250218_constable_shift_1.tgpack",
       "versionTimestamp": 1796558926286
+    },
+    {
+      "testId": "ssc_gd_2025_20250217_constable_shift_2",
+      "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 2)",
+      "titleHi": "SSC GD 2025 - Constable (17 Feb, Shift 2)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 2",
+      "tier": "Constable",
+      "examDate": "2025-02-17",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 160,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.13,
+      "questionCount": 80,
+      "isActive": true,
+      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_2.tgpack",
+      "versionTimestamp": 1796558960957
     },
     {
       "testId": "ssc_gd_2025_20250217_constable_shift_1",
