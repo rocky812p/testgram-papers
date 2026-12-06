@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "versionTimestamp": 1796540681881,
+  "versionTimestamp": 1796541458757,
   "test": {
     "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
     "titleEn": "SSC MTS 2026 - Tier 1 (04 Feb, Shift 3)",
@@ -44,7 +44,7 @@
         "93"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "77 - 41 + 34 + (39) × 2 - 55 = 36 + 34 + 78 - 55 = 148 - 55 = 93.",
+      "explanationEn": "77 - 41 + 34 + 39 × 2 - 55 = 36 + 34 + 78 - 55 = 148 - 55 = 93.",
       "explanationHi": "77 - 41 + 34 + (39) × 2 - 55 = 36 + 34 + 78 - 55 = 148 - 55 = 93.",
       "topperAvgTimeSec": 25,
       "exam": "SSC MTS",
