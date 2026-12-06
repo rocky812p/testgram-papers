@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 57,
-  "updatedAtMillis": 1796572194917,
+  "manifestVersion": 58,
+  "updatedAtMillis": 1796572206975,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -511,6 +511,29 @@
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250211_tier_1_shift_1.json"
     },
     {
+      "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1",
+      "version": 2,
+      "versionTimestamp": 1796572206974,
+      "titleEn": "SSC GD Constable 2025 (10 Feb, Shift 1)",
+      "titleHi": "SSC GD Constable 2025 (10 Feb, Shift 1)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-10",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.13,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250210_tier_1_shift_1.json"
+    },
+    {
       "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_3",
       "version": 2,
       "versionTimestamp": 1796572194916,
@@ -532,29 +555,6 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250210_tier_1_shift_3.json"
-    },
-    {
-      "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1",
-      "version": 1,
-      "versionTimestamp": 1796209996379,
-      "titleEn": "SSC GD Constable 2025 (10 Feb, Shift 1)",
-      "titleHi": "SSC GD Constable 2025 (10 Feb, Shift 1)",
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Constable",
-      "examDate": "2025-02-10",
-      "formatMode": "FULL_LENGTH",
-      "statusBadge": "LIVE",
-      "examTargetDate": "18 Feb 2027",
-      "durationMinutes": 60,
-      "totalMarks": 200,
-      "positiveMarks": 2,
-      "negativeMarks": 0.25,
-      "negativeMarkingRatio": 0.13,
-      "questionCount": 100,
-      "isActive": true,
-      "packPath": "papers\/v9_paper_ssc_gd_2025_20250210_tier_1_shift_1.tgpack"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_2",
