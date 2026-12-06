@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 47,
-  "updatedAtMillis": 1796572078284,
+  "manifestVersion": 48,
+  "updatedAtMillis": 1796572089107,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -305,8 +305,8 @@
     },
     {
       "testId": "ssc_gd_2025_20250217_constable_shift_3",
-      "version": 1,
-      "versionTimestamp": 1796562151138,
+      "version": 2,
+      "versionTimestamp": 1796572089106,
       "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 3)",
       "titleHi": "SSC GD 2025 - Constable (17 Feb, Shift 3)",
       "exam": "SSC GD",
@@ -324,7 +324,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 80,
       "isActive": true,
-      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_3.tgpack"
+      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_3.json"
     },
     {
       "testId": "ssc_gd_2025_20250217_constable_shift_1",
