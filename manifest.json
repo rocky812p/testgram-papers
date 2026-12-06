@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 101,
-  "updatedAtMillis": 1796572694049,
+  "manifestVersion": 102,
+  "updatedAtMillis": 1796572704292,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -765,8 +765,8 @@
     },
     {
       "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
-      "version": 2,
-      "versionTimestamp": 1796572322950,
+      "version": 3,
+      "versionTimestamp": 1796572704292,
       "titleEn": "SSC GD 2024 - Tier 1 (20 Feb, Shift 4)",
       "titleHi": "SSC GD 2024 - Tier 1 (20 Feb, Shift 4)",
       "exam": "SSC GD",
