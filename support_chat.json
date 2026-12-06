@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796574571025,
+  "updatedAtMillis": 1796574573774,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -16,8 +16,8 @@
       "status": "OPEN",
       "unreadForAdminCount": 0,
       "unreadForStudentCount": 1,
-      "createdAtMillis": 1796574569367,
-      "updatedAtMillis": 1796574569367
+      "createdAtMillis": 0,
+      "updatedAtMillis": 1796574569512
     },
     {
       "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
@@ -507,7 +507,7 @@
     }
   ],
   "lastReadByAdminAt": {
-    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796574567294,
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796574569512,
     "zF2ruZ4bm1Uaoy5EAURnFq7MEtw2": 1795868018422,
     "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796569253821,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
