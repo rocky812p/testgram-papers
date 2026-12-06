@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796579886981,
+  "version": 5,
+  "versionTimestamp": 1796579992406,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (18 Feb, Shift 2)",
@@ -460,18 +460,18 @@
       "questionEn": "A paper is folded and punched as shown below. How will it appear when unfolded?",
       "questionHi": "एक कागज को नीचे दर्शाए गए अनुसार मोड़कर पंच किया (पुनचेड) जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_snip_1796579958218_v5.png?t=v5_1796579992406",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optA_snip_1796579971235_v5.png?t=v5_1796579992406]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optB_snip_1796579976656_v5.png?t=v5_1796579992406]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optC_snip_1796579981912_v5.png?t=v5_1796579992406]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optD_snip_1796579987492_v5.png?t=v5_1796579992406]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optA_snip_1796579971235_v5.png?t=v5_1796579992406]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optB_snip_1796579976656_v5.png?t=v5_1796579992406]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optC_snip_1796579981912_v5.png?t=v5_1796579992406]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q14_optD_snip_1796579987492_v5.png?t=v5_1796579992406]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Unfold the top-right quarter to the left (horizontal reflection): the letter 'F' becomes laterally inverted (facing left) in the top-left quadrant, while the curved arcs remain symmetric. Step 2: Unfold the top half downwards (vertical reflection): both top-left and top-right figures flip upside down in the bottom half, keeping the top-right 'F' upright and top-left 'F' laterally inverted, matching Option 2. Shortcut: Check the orientation of 'F' in all four quadrants—top-right must be normal, top-left must be horizontally flipped, eliminating Options 1, 3, and 4 instantly. Note: Asymmetric letters like F, R, J, and P make elimination effortless in paper folding.",
