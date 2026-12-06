@@ -1,6 +1,21 @@
 {
   "users": [
     {
+      "userId": "9Oc37cjyaQW6u7tbnvuna2LslBk1",
+      "fullName": "Roy Hanson",
+      "email": "royhanson.65242@gmail.com",
+      "mobileNumber": "",
+      "joinedDate": "",
+      "accountStatus": "ACTIVE",
+      "role": "Student",
+      "targetExam": "Competitive Exam",
+      "studentClass": "",
+      "schoolOrCollege": "",
+      "city": "",
+      "state": "",
+      "lastActiveAtMillis": 1796539893964
+    },
+    {
       "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
       "fullName": "Ankit Singh",
       "email": "ankitsinghji848@gmail.com",
@@ -13,7 +28,7 @@
       "schoolOrCollege": "Gormi",
       "city": "Gwalior",
       "state": "M.P",
-      "lastActiveAtMillis": 1796538294208
+      "lastActiveAtMillis": 1796538402189
     }
   ]
 }
