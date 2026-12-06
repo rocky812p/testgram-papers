@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 211,
-  "updatedAtMillis": 1796574055720,
+  "manifestVersion": 212,
+  "updatedAtMillis": 1796574066222,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -120,6 +120,29 @@
       "packPath": "papers\/v9_paper_army_agniveer_2026_20260603_tier_1_shift_2.json"
     },
     {
+      "testId": "v9_paper_army_agniveer_2026_20260602_tier_1_shift_1",
+      "version": 7,
+      "versionTimestamp": 1796574066221,
+      "titleEn": "Army Agniveer GD 2026 (02 Jun, Shift 1)",
+      "titleHi": "Army Agniveer GD 2026 (02 Jun, Shift 1)",
+      "exam": "Army Agniveer",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "GD",
+      "examDate": "2026-06-02",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "10 Mar 2027",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "positiveMarks": 2,
+      "negativeMarks": 0,
+      "negativeMarkingRatio": 0,
+      "questionCount": 50,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260602_tier_1_shift_1.json"
+    },
+    {
       "testId": "v9_paper_army_agniveer_2026_20260602_tier_1_shift_2",
       "version": 7,
       "versionTimestamp": 1796574055719,
@@ -141,29 +164,6 @@
       "questionCount": 50,
       "isActive": true,
       "packPath": "papers\/v9_paper_army_agniveer_2026_20260602_tier_1_shift_2.json"
-    },
-    {
-      "testId": "v9_paper_army_agniveer_2026_20260602_tier_1_shift_1",
-      "version": 6,
-      "versionTimestamp": 1796573695102,
-      "titleEn": "Army Agniveer GD 2026 (02 Jun, Shift 1)",
-      "titleHi": "Army Agniveer GD 2026 (02 Jun, Shift 1)",
-      "exam": "Army Agniveer",
-      "year": 2026,
-      "shift": "Shift 1",
-      "tier": "GD",
-      "examDate": "2026-06-02",
-      "formatMode": "FULL_LENGTH",
-      "statusBadge": "LIVE",
-      "examTargetDate": "10 Mar 2027",
-      "durationMinutes": 60,
-      "totalMarks": 100,
-      "positiveMarks": 2,
-      "negativeMarks": 0,
-      "negativeMarkingRatio": 0,
-      "questionCount": 50,
-      "isActive": true,
-      "packPath": "papers\/v9_paper_army_agniveer_2026_20260602_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260601_tier_1_shift_1",
