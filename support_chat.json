@@ -1,0 +1,43 @@
+{
+  "updatedAtMillis": 1796538294663,
+  "threads": [
+    {
+      "threadId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "studentName": "Ankit Singh",
+      "studentEmail": "ankitsinghji848@gmail.com",
+      "studentClass": "Graduate",
+      "targetExam": "SSC CGL, SSC GD",
+      "city": "Gwalior",
+      "lastMessageText": "hu",
+      "lastSenderRole": "ADMIN",
+      "lastSenderName": "MockTest Do",
+      "issueCategory": "GENERAL",
+      "status": "OPEN",
+      "unreadForAdminCount": 0,
+      "unreadForStudentCount": 1,
+      "createdAtMillis": 1796538289840,
+      "updatedAtMillis": 1796538293858
+    }
+  ],
+  "messagesByThread": {
+    "vFDORCMkTzPLLTQRcHnomz5NiTx2": [
+      {
+        "messageId": "msg_1796538293858",
+        "threadId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+        "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+        "senderUid": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+        "senderName": "MockTest Do",
+        "senderRole": "ADMIN",
+        "text": "hu",
+        "issueCategory": "GENERAL",
+        "createdAtMillis": 1796538293858,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      }
+    ]
+  }
+}
