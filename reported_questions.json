@@ -12,8 +12,8 @@
       "issueType": "Typo",
       "comment": "प्रश्न #1 में Typo की समस्या",
       "questionSnippet": "77 - 41 + 34 + (21 + 18) × 2 - 55 = ?",
-      "status": "OPEN",
-      "createdAtMillis": 1796574500118
+      "status": "RESOLVED",
+      "createdAtMillis": 1796574500494
     },
     {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q20_812f37ef8c31",
