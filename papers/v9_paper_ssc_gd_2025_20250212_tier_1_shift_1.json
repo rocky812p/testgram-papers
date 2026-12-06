@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1796572140555,
+  "version": 3,
+  "versionTimestamp": 1796572521902,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 1)",
@@ -15,7 +15,7 @@
     "statusBadge": "LIVE",
     "examTargetDate": "18 Feb 2027",
     "durationMinutes": 60,
-    "totalMarks": 160,
+    "totalMarks": 200,
     "positiveMarks": 2,
     "negativeMarks": 0.25,
     "negativeMarkingRatio": 0.13,
