@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "fullName": "Ankit Singh",
+      "email": "ankitsinghji848@gmail.com",
+      "mobileNumber": "",
+      "joinedDate": "06 Dec 2026",
+      "accountStatus": "OFFLINE",
+      "role": "Admin",
+      "targetExam": "SSC CGL, SSC GD",
+      "studentClass": "Graduate",
+      "schoolOrCollege": "Gormi",
+      "city": "Gwalior",
+      "state": "M.P",
+      "lastActiveAtMillis": 1796533466390
+    }
+  ]
+}
