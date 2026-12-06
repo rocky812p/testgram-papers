@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 247,
-  "updatedAtMillis": 1796578901355,
+  "manifestVersion": 248,
+  "updatedAtMillis": 1796579451544,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -256,6 +256,29 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_mp_police_2025_20251030_tier_1_shift_1.json"
+    },
+    {
+      "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2",
+      "version": 1,
+      "versionTimestamp": 1796579451543,
+      "titleEn": "SSC GD Constable 2025 (18 Feb, Shift 2)",
+      "titleHi": "SSC GD Constable 2025 (18 Feb, Shift 2)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 2",
+      "tier": "Tier 1",
+      "examDate": "2025-02-18",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.125,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2.json"
     },
     {
       "testId": "ssc_gd_2025_20250218_constable_shift_1",
