@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796572802568,
+  "updatedAtMillis": 1796572892996,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -10,14 +10,14 @@
       "targetExam": "Competitive Exam",
       "city": "Gwalior",
       "lastMessageText": "hello",
-      "lastSenderRole": "STUDENT",
-      "lastSenderName": "Amrish Gurjar",
+      "lastSenderRole": "ADMIN",
+      "lastSenderName": "MockTest Do",
       "issueCategory": "QUESTION_DOUBT",
       "status": "OPEN",
-      "unreadForAdminCount": 3,
-      "unreadForStudentCount": 0,
+      "unreadForAdminCount": 0,
+      "unreadForStudentCount": 1,
       "createdAtMillis": 0,
-      "updatedAtMillis": 1796572793623
+      "updatedAtMillis": 1796572891061
     },
     {
       "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
@@ -507,7 +507,7 @@
     }
   ],
   "lastReadByAdminAt": {
-    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796569269544,
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796572891061,
     "zF2ruZ4bm1Uaoy5EAURnFq7MEtw2": 1795868018422,
     "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796569253821,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
@@ -814,6 +814,22 @@
         "text": "hello",
         "issueCategory": "QUESTION_DOUBT",
         "createdAtMillis": 1796572793623,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796572890878",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+        "senderName": "MockTest Do",
+        "senderRole": "ADMIN",
+        "text": "hello",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796572890878,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
