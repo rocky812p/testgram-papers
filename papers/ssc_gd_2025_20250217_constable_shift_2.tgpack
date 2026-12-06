@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796573016940,
+  "version": 5,
+  "versionTimestamp": 1796573375334,
   "test": {
     "testId": "ssc_gd_2025_20250217_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 2)",
@@ -622,8 +622,8 @@
       "testId": "ssc_gd_2025_20250217_constable_shift_2",
       "questionOrder": 19,
       "section": "Reasoning",
-      "questionEn": "AZ, BY, CX, DW, ?",
-      "questionHi": "AZ, BY, CX, DW, ?",
+      "questionEn": "Find the missing term in the series: AZ, BY, CX, DW, ?",
+      "questionHi": "श्रृंखला में लुप्त पद ज्ञात कीजिए: AZ, BY, CX, DW, ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
