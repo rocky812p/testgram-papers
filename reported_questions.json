@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q14_98e3da54db46",
+      "questionId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q14",
+      "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
+      "questionOrder": 14,
+      "exam": "SSC MTS",
+      "subject": "Maths",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "Amrish Gurjar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #14 में Typo की समस्या",
+      "questionSnippet": "Two jars, J1 and J2, contain 120 ml and 80 ml of a honey and water mixture, respectively.\nJ1 has honey and water in the ratio 3:1.\nJ2 has honey and water in the ratio 1:3.\nA quantity of the mixture is transferred from J1 to J2. After the tr",
+      "status": "OPEN",
+      "createdAtMillis": 1796558945142
+    },
+    {
       "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q4_3c121394c067",
       "questionId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q4",
       "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
@@ -43,7 +58,7 @@
       "comment": "प्रश्न #4 में Typo की समस्या",
       "questionSnippet": "The pie chart given below shows the number of hotels in 5 states. The data is presented in the terms of percent.\nNumber of hotels in S1 = 4400.\nIn which of the following states, average number of hotels are 4400?",
       "status": "OPEN",
-      "createdAtMillis": 1796538402312
+      "createdAtMillis": 1796538402189
     },
     {
       "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q14_7ebb08235e0e",
