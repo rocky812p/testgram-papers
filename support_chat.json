@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796573972622,
+  "updatedAtMillis": 1796573992087,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -11,13 +11,13 @@
       "city": "Gwalior",
       "lastMessageText": "nk the best to you 😂",
       "lastSenderRole": "STUDENT",
-      "lastSenderName": "Student",
+      "lastSenderName": "Amrish Gurjar",
       "issueCategory": "QUESTION_DOUBT",
       "status": "OPEN",
       "unreadForAdminCount": 2,
       "unreadForStudentCount": 0,
-      "createdAtMillis": 1796573971073,
-      "updatedAtMillis": 1796573971073
+      "createdAtMillis": 0,
+      "updatedAtMillis": 1796573972591
     },
     {
       "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
@@ -537,7 +537,7 @@
     "50HEci3VRJYrv85Y1m0CZ4qSslC2": 1796534438517
   },
   "lastReadByStudentAt": {
-    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796573965946,
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796573991183,
     "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796560570127,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
     "JQIgk4AjwjUybeaGyQmE5RDfWXB2": 1796452960597,
@@ -878,6 +878,22 @@
         "text": "nk the best to you 😂",
         "issueCategory": "QUESTION_DOUBT",
         "createdAtMillis": 1796573971073,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796573971081_18023b1b",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Amrish Gurjar",
+        "senderRole": "STUDENT",
+        "text": "nk the best to you 😂",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796573972591,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
