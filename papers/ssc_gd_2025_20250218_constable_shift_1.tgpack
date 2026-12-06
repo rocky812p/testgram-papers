@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "versionTimestamp": 1796558887029,
+  "versionTimestamp": 1796558921561,
   "test": {
     "testId": "ssc_gd_2025_20250218_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (18 Feb, Shift 1)",
@@ -192,8 +192,8 @@
       "testId": "ssc_gd_2025_20250218_constable_shift_1",
       "questionOrder": 6,
       "section": "Reasoning",
-      "questionEn": "11 : 121 :: 13 : ?",
-      "questionHi": "11 : 121 :: 13 : ?",
+      "questionEn": "Find the missing term: 11 : 121 :: 13 : ?",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: 11 : 121 :: 13 : ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -210,7 +210,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "13^2 = 169.",
-      "explanationHi": "13^2 = 169।",
+      "explanationHi": "तर्क n^2 है। अतः 13^2 = 169 है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -258,8 +258,8 @@
       "testId": "ssc_gd_2025_20250218_constable_shift_1",
       "questionOrder": 8,
       "section": "Reasoning",
-      "questionEn": "2, 5, 10, 17, 26, ?",
-      "questionHi": "2, 5, 10, 17, 26, ?",
+      "questionEn": "Find the missing number in the series: 2, 5, 10, 17, 26, ?",
+      "questionHi": "दी गई श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 2, 5, 10, 17, 26, ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -303,8 +303,8 @@
       ],
       "optionsHi": [
         "DNIW",
-        "ЯNIM",
-        "WNIꓷ",
+        "Яnim",
+        "Wniꓷ",
         "DMIW"
       ],
       "correctOptionIndex": 0,
@@ -621,8 +621,8 @@
       "testId": "ssc_gd_2025_20250218_constable_shift_1",
       "questionOrder": 19,
       "section": "Reasoning",
-      "questionEn": "AB, DE, GH, JK, ?",
-      "questionHi": "AB, DE, GH, JK, ?",
+      "questionEn": "Find the missing letters in the series: AB, DE, GH, JK, ?",
+      "questionHi": "दी गई श्रृंखला में लुप्त अक्षर ज्ञात कीजिए: AB, DE, GH, JK, ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -638,8 +638,8 @@
         "OP"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "MN.",
-      "explanationHi": "MN.",
+      "explanationEn": "Each term advances by skipping one letter in alphabetical order, giving MN.",
+      "explanationHi": "वर्णमाला क्रम में प्रत्येक पद एक अक्षर छोड़कर आगे बढ़ता है, जिससे MN प्राप्त होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1117,13 +1117,13 @@
       "questionOrder": 34,
       "section": "GK",
       "questionEn": "Silent Valley is located in?",
-      "questionHi": "शांत घाटी (Silent Valley) कहाँ स्थित है?",
+      "questionHi": "शांत घाटी (सिलेनट वाललेय) कहाँ स्थित है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
         "Kerala",
         "Uttarakhand",
-        "Himachal Pradesh",
+        "Himachal pradesh",
         "Sikkim"
       ],
       "optionsHi": [
@@ -1645,7 +1645,7 @@
       "questionOrder": 50,
       "section": "Maths",
       "questionEn": "MP 800, discount 15%.",
-      "questionHi": "MP 800, छूट 15%.",
+      "questionHi": "यदि अंकित मूल्य 800 है और छूट 15% है, तो विक्रय मूल्य ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1728,7 +1728,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "170.",
-      "explanationHi": "170।",
+      "explanationHi": "BODMAS नियम का प्रयोग करने पर: 180 - 60 + 50 = 120 + 50 = 170।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1909,7 +1909,7 @@
       "questionOrder": 58,
       "section": "Maths",
       "questionEn": "LCM of 8, 12, 16.",
-      "questionHi": "8, 12, 16 का LCM.",
+      "questionHi": "8, 12 और 16 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1926,7 +1926,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "48.",
-      "explanationHi": "48।",
+      "explanationHi": "8, 12 और 16 का लघुत्तम समापवर्त्य 48 है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
