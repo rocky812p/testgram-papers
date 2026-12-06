@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796569280667,
+  "updatedAtMillis": 1796572726913,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -15,7 +15,7 @@
       "issueCategory": "QUESTION_DOUBT",
       "status": "OPEN",
       "unreadForAdminCount": 0,
-      "unreadForStudentCount": 1,
+      "unreadForStudentCount": 0,
       "createdAtMillis": 1796533433183,
       "updatedAtMillis": 1796569269544
     },
@@ -508,8 +508,8 @@
   ],
   "lastReadByAdminAt": {
     "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796569269544,
-    "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796569253821,
     "zF2ruZ4bm1Uaoy5EAURnFq7MEtw2": 1795868018422,
+    "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796569253821,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
     "JQIgk4AjwjUybeaGyQmE5RDfWXB2": 1796452960597,
     "B2D9qwtEx0aQD2E0CQSYfc7wpy42": 1796416805988,
@@ -537,7 +537,7 @@
     "50HEci3VRJYrv85Y1m0CZ4qSslC2": 1796534438517
   },
   "lastReadByStudentAt": {
-    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796558954716,
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796572725468,
     "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796560570127,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
     "JQIgk4AjwjUybeaGyQmE5RDfWXB2": 1796452960597,
