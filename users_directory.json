@@ -1,34 +1,34 @@
 {
   "users": [
     {
-      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
-      "fullName": "Ankit Singh",
-      "email": "ankitsinghji848@gmail.com",
-      "mobileNumber": "",
-      "joinedDate": "06 Dec 2026",
-      "accountStatus": "OFFLINE",
-      "role": "Admin",
-      "targetExam": "SSC CGL, SSC GD",
-      "studentClass": "Graduate",
-      "schoolOrCollege": "Gormi",
-      "city": "Gwalior",
-      "state": "M.P",
-      "lastActiveAtMillis": 1796557017056
-    },
-    {
       "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
       "fullName": "Amrish Gurjar",
       "email": "amrishgurjar089@gmail.com",
       "mobileNumber": "",
       "joinedDate": "06 Dec 2026",
-      "accountStatus": "OFFLINE",
+      "accountStatus": "ACTIVE",
       "role": "Student",
       "targetExam": "SSC CGL, SSC GD, SSC MTS, MP Police, Army Agniveer",
       "studentClass": "Graduate",
       "schoolOrCollege": "gormi",
       "city": "Gwalior",
       "state": "M.P",
-      "lastActiveAtMillis": 1796541422212
+      "lastActiveAtMillis": 1796558954716
+    },
+    {
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "fullName": "Ankit Singh",
+      "email": "ankitsinghji848@gmail.com",
+      "mobileNumber": "",
+      "joinedDate": "06 Dec 2026",
+      "accountStatus": "ACTIVE",
+      "role": "Admin",
+      "targetExam": "SSC CGL, SSC GD, SSC MTS",
+      "studentClass": "Graduate",
+      "schoolOrCollege": "Gormi",
+      "city": "Gwalior",
+      "state": "M.P",
+      "lastActiveAtMillis": 1796558941300
     },
     {
       "userId": "9Oc37cjyaQW6u7tbnvuna2LslBk1",
