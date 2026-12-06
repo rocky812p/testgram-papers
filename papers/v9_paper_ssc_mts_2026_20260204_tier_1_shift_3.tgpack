@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "versionTimestamp": 1796538411684,
+  "versionTimestamp": 1796540681881,
   "test": {
     "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
     "titleEn": "SSC MTS 2026 - Tier 1 (04 Feb, Shift 3)",
@@ -28,7 +28,7 @@
       "questionOrder": 1,
       "section": "Maths",
       "questionEn": "77 - 41 + 34 + (21 + 18) × 2 - 55 = ?",
-      "questionHi": "77 - 41 + 34 + (21 + 18) × 2 - 55 =?",
+      "questionHi": "निम्नलिखित व्यंजक का मान ज्ञात कीजिए: 77 - 41 + 34 + (21 + 18) × 2 - 55 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -61,7 +61,7 @@
       "questionOrder": 2,
       "section": "Maths",
       "questionEn": "91 - 56 + 78 - (31 + 23) + 45 × 2 = ?",
-      "questionHi": "91 - 56 + 78 - (31 + 23) + 45 × 2 =?",
+      "questionHi": "निम्नलिखित व्यंजक का मान ज्ञात कीजिए: 91 - 56 + 78 - (31 + 23) + 45 × 2 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -94,7 +94,7 @@
       "questionOrder": 3,
       "section": "Maths",
       "questionEn": "92 - 31 + 22 of 2 + 38 ÷ 2 - (29) + 13 = ?",
-      "questionHi": "92 - 31 + 22 का 2 + 38 ÷ 2 - (29) + 13 = ?",
+      "questionHi": "निम्नलिखित व्यंजक का मान ज्ञात कीजिए: 92 - 31 + 22 का 2 + 38 ÷ 2 - (29) + 13 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
