@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q4_0f9eac8f24db",
+      "questionId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q4",
+      "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2",
+      "questionOrder": 4,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #4 में Typo की समस्या",
+      "questionSnippet": "Select the option in which the given figure (X) is embedded as its part (rotation is NOT allowed).",
+      "status": "OPEN",
+      "createdAtMillis": 1796579537045
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2024_20240220_tier_1_shift_4_q3_3f8981b0338d",
       "questionId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4_q3",
       "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
@@ -13,7 +28,7 @@
       "comment": "प्रश्न #3 में Typo की समस्या",
       "questionSnippet": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "status": "OPEN",
-      "createdAtMillis": 1796578812886
+      "createdAtMillis": 1796578814399
     },
     {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_3_q3_246c32947f6d",
