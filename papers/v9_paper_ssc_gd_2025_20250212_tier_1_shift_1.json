@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 5,
-  "versionTimestamp": 1796573440962,
+  "versionTimestamp": 1796573445617,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 1)",
@@ -1191,7 +1191,7 @@
         "Bahishkrit Hitakarini Sabha",
         "Depressed Classes Mission",
         "Social Service League",
-        "Harijan Sevak Sangh"
+        "Harijan servant union"
       ],
       "optionsHi": [
         "बहिष्कृत हितकारिणी सभा",
@@ -1843,7 +1843,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_1",
       "questionOrder": 56,
       "section": "Maths",
-      "questionEn": "The average weight of Amit, Gopal and Akshay is 45 kg. If the average weight of Amit and Gopal is 43 kg and the average weight of Gopal and Akshay is 47 kg, then the weight of Gopal (in kg) is:",
+      "questionEn": "Amit, Gopal and Akshay's average weight is 45 kg. If Amit and Gopal's average weight is 43 kg and Gopal and Akshay's average weight is 47 kg, then the weight of Gopal is:",
       "questionHi": "अमित, गोपाल और अक्षय का औसत वजन 45 kg है। यदि अमित और गोपाल का औसत वजन 43 kg है और गोपाल और अक्षय का औसत वजन 47 kg है, तो गोपाल का वजन (kg में) है:",
       "latexFormula": "",
       "imageUrl": "",
