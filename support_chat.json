@@ -1,6 +1,24 @@
 {
-  "updatedAtMillis": 1796539900634,
+  "updatedAtMillis": 1796540414540,
   "threads": [
+    {
+      "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "studentName": "Amrish Gurjar",
+      "studentEmail": "amrishgurjar089@gmail.com",
+      "studentClass": "",
+      "targetExam": "Competitive Exam",
+      "city": "",
+      "lastMessageText": "hello sir I am in",
+      "lastSenderRole": "STUDENT",
+      "lastSenderName": "Student",
+      "issueCategory": "QUESTION_DOUBT",
+      "status": "OPEN",
+      "unreadForAdminCount": 3,
+      "unreadForStudentCount": 0,
+      "createdAtMillis": 1796533433183,
+      "updatedAtMillis": 1796540413368
+    },
     {
       "threadId": "9Oc37cjyaQW6u7tbnvuna2LslBk1",
       "userId": "9Oc37cjyaQW6u7tbnvuna2LslBk1",
@@ -39,6 +57,72 @@
     }
   ],
   "messagesByThread": {
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": [
+      {
+        "messageId": "msg_1796533431622_dad5cccb",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Amrish Gurjar",
+        "senderRole": "STUDENT",
+        "text": "hello",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796533433183,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796538273637",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Student",
+        "senderRole": "STUDENT",
+        "text": "hi",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796538273637,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796538273674_766166c2",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Amrish Gurjar",
+        "senderRole": "STUDENT",
+        "text": "hi",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796538275199,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796540413368",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Student",
+        "senderRole": "STUDENT",
+        "text": "hello sir I am in",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796540413368,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      }
+    ],
     "vFDORCMkTzPLLTQRcHnomz5NiTx2": [
       {
         "messageId": "msg_1796538293858",
