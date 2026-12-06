@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 111,
-  "updatedAtMillis": 1796572948582,
+  "manifestVersion": 112,
+  "updatedAtMillis": 1796572960720,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -213,8 +213,8 @@
     },
     {
       "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
-      "version": 3,
-      "versionTimestamp": 1796572429115,
+      "version": 4,
+      "versionTimestamp": 1796572960719,
       "titleEn": "SSC MTS 2026 - Tier 1 (04 Feb, Shift 3)",
       "titleHi": "SSC MTS 2026 - Tier 1 (04 Feb, Shift 3)",
       "exam": "SSC MTS",
