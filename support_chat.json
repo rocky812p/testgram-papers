@@ -1,6 +1,24 @@
 {
-  "updatedAtMillis": 1796560551039,
+  "updatedAtMillis": 1796560563430,
   "threads": [
+    {
+      "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
+      "userId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
+      "studentName": "MockTest Do Aspirant",
+      "studentEmail": "miguelcannon.43253@gmail.com",
+      "studentClass": "Graduate",
+      "targetExam": "SSC CGL",
+      "city": "New Delhi",
+      "lastMessageText": "I have a doubt in a question's answer key.",
+      "lastSenderRole": "STUDENT",
+      "lastSenderName": "MockTest Do Aspirant",
+      "issueCategory": "QUESTION_DOUBT",
+      "status": "OPEN",
+      "unreadForAdminCount": 1,
+      "unreadForStudentCount": 0,
+      "createdAtMillis": 0,
+      "updatedAtMillis": 1796560563972
+    },
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
       "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -486,24 +504,6 @@
       "unreadForStudentCount": 1,
       "createdAtMillis": 1795785280369,
       "updatedAtMillis": 1795787113091
-    },
-    {
-      "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
-      "userId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
-      "studentName": "MockTest Do Aspirant",
-      "studentEmail": "",
-      "studentClass": "",
-      "targetExam": "",
-      "city": "",
-      "lastMessageText": "",
-      "lastSenderRole": "STUDENT",
-      "lastSenderName": "Student",
-      "issueCategory": "GENERAL",
-      "status": "OPEN",
-      "unreadForAdminCount": 0,
-      "unreadForStudentCount": 0,
-      "createdAtMillis": 0,
-      "updatedAtMillis": 0
     }
   ],
   "lastReadByAdminAt": {
@@ -537,7 +537,7 @@
   },
   "lastReadByStudentAt": {
     "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796558954716,
-    "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796560544485,
+    "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796560563972,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
     "JQIgk4AjwjUybeaGyQmE5RDfWXB2": 1796452960597,
     "B2D9qwtEx0aQD2E0CQSYfc7wpy42": 1796416805988,
@@ -703,6 +703,24 @@
         "text": "I need help with my test attempt \/ scorecard.",
         "issueCategory": "APP_ISSUE",
         "createdAtMillis": 1796526641731,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      }
+    ],
+    "gKt2qO52aMVsiS3aNLNGwBh5JXE2": [
+      {
+        "messageId": "msg_1796560562729",
+        "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
+        "userId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
+        "senderUid": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
+        "senderName": "Miguel Cannon",
+        "senderRole": "STUDENT",
+        "text": "I have a doubt in a question's answer key.",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796560562729,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
