@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 173,
-  "updatedAtMillis": 1796573615856,
+  "manifestVersion": 174,
+  "updatedAtMillis": 1796573625532,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -765,14 +765,14 @@
     },
     {
       "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
-      "version": 5,
-      "versionTimestamp": 1796573253378,
-      "titleEn": "SSC GD 2024 - Tier 1 (20 Feb, Shift 4)",
-      "titleHi": "SSC GD 2024 - Tier 1 (20 Feb, Shift 4)",
+      "version": 6,
+      "versionTimestamp": 1796573625531,
+      "titleEn": "SSC GD Constable 2024 (20 Feb, Shift 4)",
+      "titleHi": "SSC GD Constable 2024 (20 Feb, Shift 4)",
       "exam": "SSC GD",
       "year": 2024,
       "shift": "Shift 4",
-      "tier": "Tier 1",
+      "tier": "Constable",
       "examDate": "2024-02-20",
       "formatMode": "FULL_LENGTH",
       "statusBadge": "LIVE",
