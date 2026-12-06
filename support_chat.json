@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796574042462,
+  "updatedAtMillis": 1796574064463,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -14,7 +14,7 @@
       "lastSenderName": "Amrish Gurjar",
       "issueCategory": "QUESTION_DOUBT",
       "status": "OPEN",
-      "unreadForAdminCount": 2,
+      "unreadForAdminCount": 0,
       "unreadForStudentCount": 0,
       "createdAtMillis": 0,
       "updatedAtMillis": 1796573972591
@@ -507,7 +507,7 @@
     }
   ],
   "lastReadByAdminAt": {
-    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796572891061,
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796574063262,
     "zF2ruZ4bm1Uaoy5EAURnFq7MEtw2": 1795868018422,
     "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796569253821,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
@@ -830,6 +830,22 @@
         "text": "hello",
         "issueCategory": "QUESTION_DOUBT",
         "createdAtMillis": 1796572890878,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796572890906_a85636ff",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+        "senderName": "MockTest Do",
+        "senderRole": "ADMIN",
+        "text": "hello",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796572891061,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
