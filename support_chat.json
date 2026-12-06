@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796573945594,
+  "updatedAtMillis": 1796573961375,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -9,15 +9,15 @@
       "studentClass": "Graduate",
       "targetExam": "Competitive Exam",
       "city": "Gwalior",
-      "lastMessageText": "hello",
-      "lastSenderRole": "ADMIN",
-      "lastSenderName": "MockTest Do",
+      "lastMessageText": "NCC ka matalab hindi me janiye the same time as well as the same time as the",
+      "lastSenderRole": "STUDENT",
+      "lastSenderName": "Student",
       "issueCategory": "QUESTION_DOUBT",
       "status": "OPEN",
-      "unreadForAdminCount": 0,
+      "unreadForAdminCount": 1,
       "unreadForStudentCount": 0,
-      "createdAtMillis": 0,
-      "updatedAtMillis": 1796572891061
+      "createdAtMillis": 1796573960427,
+      "updatedAtMillis": 1796573960427
     },
     {
       "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
@@ -830,6 +830,22 @@
         "text": "hello",
         "issueCategory": "QUESTION_DOUBT",
         "createdAtMillis": 1796572890878,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796573960427",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Student",
+        "senderRole": "STUDENT",
+        "text": "NCC ka matalab hindi me janiye the same time as well as the same time as the",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796573960427,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
