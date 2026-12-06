@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q18_cb4d2690bc18",
+      "questionId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q18",
+      "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
+      "questionOrder": 18,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #18 में Typo की समस्या",
+      "questionSnippet": "Two different positions of the same dice are shown below. Which number will be on the face opposite to face 6?",
+      "status": "OPEN",
+      "createdAtMillis": 1796564728673
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q2_34958ed86c3d",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q2",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_reattempt_mistake_drill",
@@ -133,7 +148,7 @@
       "comment": "प्रश्न #4 में Typo की समस्या",
       "questionSnippet": "The pie chart given below shows the number of hotels in 5 states. The data is presented in the terms of percent.\nNumber of hotels in S1 = 4400.\nIn which of the following states, average number of hotels are 4400?",
       "status": "OPEN",
-      "createdAtMillis": 1796538402312
+      "createdAtMillis": 1796538402189
     },
     {
       "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q14_7ebb08235e0e",
