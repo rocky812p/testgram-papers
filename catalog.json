@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 245,
-  "updatedAtMillis": 1796575186301,
+  "manifestVersion": 246,
+  "updatedAtMillis": 1796575197359,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -236,8 +236,8 @@
     },
     {
       "testId": "v9_paper_mp_police_2025_20251030_tier_1_shift_1",
-      "version": 7,
-      "versionTimestamp": 1796574120878,
+      "version": 8,
+      "versionTimestamp": 1796575197358,
       "titleEn": "MP Police Constable 2025 (30 Oct, Shift 1)",
       "titleHi": "MP Police Constable 2025 (30 Oct, Shift 1)",
       "exam": "MP Police",
