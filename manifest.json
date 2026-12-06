@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 64,
-  "updatedAtMillis": 1796572274617,
+  "manifestVersion": 65,
+  "updatedAtMillis": 1796572287522,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -696,8 +696,8 @@
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3",
-      "version": 1,
-      "versionTimestamp": 1796560294520,
+      "version": 2,
+      "versionTimestamp": 1796572287522,
       "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 3)",
       "titleHi": "SSC GD Constable 2025 (04 Feb, Shift 3)",
       "exam": "SSC GD",
@@ -715,7 +715,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_3.tgpack"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2",
