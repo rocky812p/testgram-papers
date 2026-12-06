@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q20_812f37ef8c31",
+      "questionId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q20",
+      "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
+      "questionOrder": 20,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #20 में Typo की समस्या",
+      "questionSnippet": "Select the option figure in which the given figure (X) is embedded as its part (rotation is NOT allowed).",
+      "status": "OPEN",
+      "createdAtMillis": 1796573456909
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q18_cb4d2690bc18",
       "questionId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q18",
       "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
