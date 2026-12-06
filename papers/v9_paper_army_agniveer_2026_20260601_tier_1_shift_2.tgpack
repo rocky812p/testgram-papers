@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1796572016204,
+  "version": 3,
+  "versionTimestamp": 1796572400707,
   "test": {
     "testId": "v9_paper_army_agniveer_2026_20260601_tier_1_shift_2",
     "titleEn": "Army Agniveer GD 2026 (01 Jun, Shift 2)",
@@ -15,7 +15,7 @@
     "statusBadge": "LIVE",
     "examTargetDate": "10 Mar 2027",
     "durationMinutes": 60,
-    "totalMarks": 100,
+    "totalMarks": 70,
     "positiveMarks": 2,
     "negativeMarks": 0,
     "negativeMarkingRatio": 0,
