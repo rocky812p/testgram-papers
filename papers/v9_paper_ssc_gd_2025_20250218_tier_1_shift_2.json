@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1796579992406,
+  "version": 6,
+  "versionTimestamp": 1796580100207,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (18 Feb, Shift 2)",
@@ -526,18 +526,18 @@
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes. Asia, Bangalore, India",
       "questionHi": "उस वेन-आरेख का चयन कीजिए, जो निम्नलिखित वर्गों के बीच संबंध को सर्वोत्तम रूप से दर्शाता हो। एशिया, बैंगलोर, भारत।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optA_snip_1796580067312_v6.png?t=v6_1796580100207]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optB_snip_1796580078779_v6.png?t=v6_1796580100207]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optC_snip_1796580085964_v6.png?t=v6_1796580100207]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optD_snip_1796580094528_v6.png?t=v6_1796580100207]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optA_snip_1796580067312_v6.png?t=v6_1796580100207]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optB_snip_1796580078779_v6.png?t=v6_1796580100207]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optC_snip_1796580085964_v6.png?t=v6_1796580100207]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q16_optD_snip_1796580094528_v6.png?t=v6_1796580100207]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Determine the geographical hierarchy: Bangalore is a city located inside India, and India is a country located inside the continent of Asia. Step 2: Therefore, the circle for Bangalore lies completely inside the circle for India, which in turn lies completely inside the circle for Asia (three concentric circles), represented by Option 4. Shortcut: Identify the 'All A is B, All B is C' subset chain (Bangalore ⊂ India ⊂ Asia) and pick the concentric circles diagram. Note: Geographical containment (City -> State -> Country -> Continent) always forms concentric circles.",
