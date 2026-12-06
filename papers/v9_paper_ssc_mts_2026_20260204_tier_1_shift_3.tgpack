@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1796572036226,
+  "version": 3,
+  "versionTimestamp": 1796572421392,
   "test": {
     "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
     "titleEn": "SSC MTS 2026 - Tier 1 (04 Feb, Shift 3)",
