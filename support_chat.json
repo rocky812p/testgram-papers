@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796558851940,
+  "updatedAtMillis": 1796558950928,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -518,7 +518,7 @@
     "50HEci3VRJYrv85Y1m0CZ4qSslC2": 1796534438517
   },
   "lastReadByStudentAt": {
-    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796541422212,
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796558950058,
     "LtKgbyRf5ef9Cq3AsU1g5kKztum1": 1795799918047,
     "nrHsNe4RwtceG0StGjIdbvnP9Ea2": 1796449474333,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
@@ -634,6 +634,22 @@
         "text": "bhi ka 😂😂",
         "issueCategory": "QUESTION_DOUBT",
         "createdAtMillis": 1796541420669,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796541420702_deefb24b",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Amrish Gurjar",
+        "senderRole": "STUDENT",
+        "text": "bhi ka 😂😂",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796541422212,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
