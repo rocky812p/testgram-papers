@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796560151731,
+  "updatedAtMillis": 1796560551039,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -486,6 +486,24 @@
       "unreadForStudentCount": 1,
       "createdAtMillis": 1795785280369,
       "updatedAtMillis": 1795787113091
+    },
+    {
+      "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
+      "userId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
+      "studentName": "MockTest Do Aspirant",
+      "studentEmail": "",
+      "studentClass": "",
+      "targetExam": "",
+      "city": "",
+      "lastMessageText": "",
+      "lastSenderRole": "STUDENT",
+      "lastSenderName": "Student",
+      "issueCategory": "GENERAL",
+      "status": "OPEN",
+      "unreadForAdminCount": 0,
+      "unreadForStudentCount": 0,
+      "createdAtMillis": 0,
+      "updatedAtMillis": 0
     }
   ],
   "lastReadByAdminAt": {
@@ -519,28 +537,29 @@
   },
   "lastReadByStudentAt": {
     "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796558954716,
-    "LtKgbyRf5ef9Cq3AsU1g5kKztum1": 1795799918047,
-    "nrHsNe4RwtceG0StGjIdbvnP9Ea2": 1796449474333,
+    "gKt2qO52aMVsiS3aNLNGwBh5JXE2": 1796560544485,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
-    "3pkregx2lqRuKahEPtgmzC2d3xk2": 1795893282198,
     "JQIgk4AjwjUybeaGyQmE5RDfWXB2": 1796452960597,
-    "pOFCFjEcJFWdrbzax2ezo5m2MCw1": 1796450937516,
     "B2D9qwtEx0aQD2E0CQSYfc7wpy42": 1796416805988,
     "wnEu4siVEucZ4RLCOmlKxXbo0e52": 1796228132224,
     "gp10JoEq2zchK8OnLLG0ris1lRR2": 1796207496378,
     "10ipbabAwQR5eA9Y8Fnzn5WuQmE2": 1796397923663,
-    "9Oc37cjyaQW6u7tbnvuna2LslBk1": 1796539900861,
-    "8BcxAlgKbWZsXWknhDIKmy8Iifq2": 1795862673676,
     "taaSDSgG2FbtsAFzKcPCD2HWsEt2": 1796439900552,
-    "LsgMjBD6oId3dccYemMNStdKYT72": 1796526641731,
     "BgtEVwhPmlUbLqc5KWKOj9u1tZi1": 1796226366645,
     "WRXusmNxJPNZ52IyDGpSutFcbxB2": 1796426629272,
-    "pJBBPzxeVqYkgFllvDgkKUwGJmk1": 1795807579137,
     "vFDORCMkTzPLLTQRcHnomz5NiTx2": 1796538294208,
     "fJcu5Qo8EMO5ytoQc4Q3q2YecJ43": 1796376074560,
     "ewblG18oJAhXUAGpyM0i68Gc1FU2": 1796073242135,
-    "50HEci3VRJYrv85Y1m0CZ4qSslC2": 1796534438517,
-    "UGysTxW8IATPLj8x8IJzO5Xi0gK2": 1796210853675
+    "UGysTxW8IATPLj8x8IJzO5Xi0gK2": 1796210853675,
+    "LtKgbyRf5ef9Cq3AsU1g5kKztum1": 1795799918047,
+    "nrHsNe4RwtceG0StGjIdbvnP9Ea2": 1796449474333,
+    "3pkregx2lqRuKahEPtgmzC2d3xk2": 1795893282198,
+    "pOFCFjEcJFWdrbzax2ezo5m2MCw1": 1796450937516,
+    "9Oc37cjyaQW6u7tbnvuna2LslBk1": 1796539900861,
+    "8BcxAlgKbWZsXWknhDIKmy8Iifq2": 1795862673676,
+    "LsgMjBD6oId3dccYemMNStdKYT72": 1796526641731,
+    "pJBBPzxeVqYkgFllvDgkKUwGJmk1": 1795807579137,
+    "50HEci3VRJYrv85Y1m0CZ4qSslC2": 1796534438517
   },
   "messagesByThread": {
     "0gsZbtDAT8YGbNhbc7te3K08Keh1": [
