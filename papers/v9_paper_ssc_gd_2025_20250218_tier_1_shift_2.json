@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796579783782,
+  "version": 4,
+  "versionTimestamp": 1796579886981,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (18 Feb, Shift 2)",
@@ -427,18 +427,18 @@
       "questionEn": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "questionHi": "दिए गए विकल्पों में से उस आकृति का चयन कीजिए जो नीचे दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आ सकती है।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_snip_1796579857738_v4.png?t=v4_1796579886981",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optA_snip_1796579867548_v4.png?t=v4_1796579886981]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optB_snip_1796579872943_v4.png?t=v4_1796579886981]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optC_snip_1796579879541_v4.png?t=v4_1796579886981]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optD_snip_1796579884196_v4.png?t=v4_1796579886981]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optA_snip_1796579867548_v4.png?t=v4_1796579886981]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optB_snip_1796579872943_v4.png?t=v4_1796579886981]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optC_snip_1796579879541_v4.png?t=v4_1796579886981]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q13_optD_snip_1796579884196_v4.png?t=v4_1796579886981]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Compare Figure 1 and Figure 3: they are completely identical. Compare Figure 2 and Figure 4: they are also completely identical. Step 2: Since this is an alternating series (Fig 1 = Fig 3 = Fig 5), Figure 5 must match Figure 1 and Figure 3, which is Option 3. Shortcut: Spot that alternate boxes repeat identically (1st = 3rd = 5th) and pick the exact copy of the 1st box in 3 seconds. Note: Always check for alternating (1-3-5 and 2-4) patterns before calculating complex rotations.",
