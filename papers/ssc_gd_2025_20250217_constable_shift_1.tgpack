@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "versionTimestamp": 1796558907020,
+  "versionTimestamp": 1796558941082,
   "test": {
     "testId": "ssc_gd_2025_20250217_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 1)",
@@ -523,7 +523,7 @@
       "questionOrder": 16,
       "section": "Reasoning",
       "questionEn": "If 'plant more trees' = 'uf gk ro' and 'trees give oxygen' = 'lm xs gk', code for 'trees':",
-      "questionHi": "यदि 'plant more trees' = 'uf gk ro' और 'trees give oxygen' = 'lm xs gk', तो 'trees' के लिए कूट क्या है?",
+      "questionHi": "यदि 'पौधा मोरे वृक्ष' = 'उफ गक रो' और 'वृक्ष गिवे ओक्सयगेन' = 'लम क्सस गक', तो 'वृक्ष' के लिए कूट क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -533,14 +533,14 @@
         "gk"
       ],
       "optionsHi": [
-        "ro",
-        "uf",
-        "xs",
-        "gk"
+        "रो",
+        "उफ",
+        "क्सस",
+        "गक"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "'gk' is common in both codes.",
-      "explanationHi": "'gk' दोनों कूटों में उभयनिष्ठ है।",
+      "explanationHi": "'गक' दोनों कोडों में आम है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -770,7 +770,7 @@
         "महात्मा गांधी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Jyotiba Phule authored Sarvajanik Satyadharma.",
+      "explanationEn": "Public Satya Jyotiba Phule wrote.",
       "explanationHi": "सार्वजनिक सत्यधर्म ज्योतिबा फुले ने लिखी थी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -1018,7 +1018,7 @@
       "questionOrder": 31,
       "section": "GK",
       "questionEn": "In what reference was 'Growth' the goal of all five-year plans?",
-      "questionHi": "किस संदर्भ में 'विकास' (Growth) सभी पंचवर्षीय योजनाओं का लक्ष्य था?",
+      "questionHi": "किस संदर्भ में 'विकास' (गरोवथ) सभी पंचवर्षीय योजनाओं का लक्ष्य था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1391,10 +1391,10 @@
         "190 kg"
       ],
       "optionsHi": [
-        "160 kg",
-        "180 kg",
-        "170 kg",
-        "190 kg"
+        "160 किलो",
+        "180 किलो",
+        "170 किलो",
+        "190 किलो"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "180 kg of sugar is needed.",
@@ -1644,7 +1644,7 @@
       "testId": "ssc_gd_2025_20250217_constable_shift_1",
       "questionOrder": 50,
       "section": "Maths",
-      "questionEn": "Average weight of Chetan, Vipul, Mohan is 46 kg. Chetan & Vipul 40 kg, Vipul & Mohan 44 kg. Weight of Vipul:",
+      "questionEn": "The average weight of Chetan, Vipul and Mohan is 46 kg. Chetan and Vipul's 40kg and Vipul and Mohan are 44 kg. Weight of Vipul:",
       "questionHi": "चेतन, विपुल और मोहन का औसत वजन 46 किग्रा है। चेतन और विपुल का 40 किग्रा तथा विपुल और मोहन का 44 किग्रा है। विपुल का वजन:",
       "latexFormula": "",
       "imageUrl": "",
