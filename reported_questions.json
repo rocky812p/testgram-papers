@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q1_812eed132aaf",
+      "questionId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q1",
+      "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
+      "questionOrder": 1,
+      "exam": "SSC MTS",
+      "subject": "Maths",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #1 में Typo की समस्या",
+      "questionSnippet": "77 - 41 + 34 + (21 + 18) × 2 - 55 = ?",
+      "status": "OPEN",
+      "createdAtMillis": 1796574500118
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q20_812f37ef8c31",
       "questionId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q20",
       "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
