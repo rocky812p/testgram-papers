@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1796579613961,
+  "version": 3,
+  "versionTimestamp": 1796579783782,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (18 Feb, Shift 2)",
@@ -394,18 +394,18 @@
       "questionEn": "A paper is folded and punched as shown below. How will it appear when unfolded?",
       "questionHi": "एक कागज को नीचे दर्शाए गए अनुसार मोड़कर पंच किया (पुनचेड) जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_snip_1796579747177_v3.png?t=v3_1796579783782",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optA_snip_1796579760194_v3.png?t=v3_1796579783782]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optB_snip_1796579765656_v3.png?t=v3_1796579783782]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optC_snip_1796579770323_v3.png?t=v3_1796579783782]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optD_snip_1796579776827_v3.png?t=v3_1796579783782]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optA_snip_1796579760194_v3.png?t=v3_1796579783782]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optB_snip_1796579765656_v3.png?t=v3_1796579783782]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optC_snip_1796579770323_v3.png?t=v3_1796579783782]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2_q12_optD_snip_1796579776827_v3.png?t=v3_1796579783782]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Trace the folds in reverse order—unfold across the last vertical\/diagonal crease first, creating a mirror image of the punched holes. Step 2: Unfold across the primary horizontal\/vertical fold to double the symmetry. Option 3 accurately preserves the symmetric mirror reflections of all cuts. Shortcut: Check the mirror reflection across the final fold line first to eliminate asymmetric options immediately. Note: Every unfold acts strictly as a mirror reflection along the crease line.",
