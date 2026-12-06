@@ -1,23 +1,23 @@
 {
-  "updatedAtMillis": 1796558953012,
+  "updatedAtMillis": 1796558955359,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
       "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
       "studentName": "Amrish Gurjar",
       "studentEmail": "amrishgurjar089@gmail.com",
-      "studentClass": "",
+      "studentClass": "Graduate",
       "targetExam": "Competitive Exam",
-      "city": "",
-      "lastMessageText": "bhi ka 😂😂",
+      "city": "Gwalior",
+      "lastMessageText": "hello",
       "lastSenderRole": "STUDENT",
       "lastSenderName": "Amrish Gurjar",
       "issueCategory": "QUESTION_DOUBT",
       "status": "OPEN",
-      "unreadForAdminCount": 0,
+      "unreadForAdminCount": 1,
       "unreadForStudentCount": 0,
       "createdAtMillis": 1796533433183,
-      "updatedAtMillis": 1796541422212
+      "updatedAtMillis": 1796558954716
     },
     {
       "threadId": "9Oc37cjyaQW6u7tbnvuna2LslBk1",
@@ -518,7 +518,7 @@
     "50HEci3VRJYrv85Y1m0CZ4qSslC2": 1796534438517
   },
   "lastReadByStudentAt": {
-    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796558950058,
+    "0gsZbtDAT8YGbNhbc7te3K08Keh1": 1796558954716,
     "LtKgbyRf5ef9Cq3AsU1g5kKztum1": 1795799918047,
     "nrHsNe4RwtceG0StGjIdbvnP9Ea2": 1796449474333,
     "O50KWJFpUUeAWHhpcVlH9y9JWjg2": 1795958236718,
@@ -650,6 +650,22 @@
         "text": "bhi ka 😂😂",
         "issueCategory": "QUESTION_DOUBT",
         "createdAtMillis": 1796541422212,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796558953169",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Amrish Gurjar",
+        "senderRole": "STUDENT",
+        "text": "hello",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796558953169,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
