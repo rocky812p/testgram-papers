@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 36,
-  "updatedAtMillis": 1796571953436,
+  "manifestVersion": 37,
+  "updatedAtMillis": 1796571964225,
   "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
   "papers": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260604_tier_1_shift_1",
-      "version": 1,
-      "versionTimestamp": 1796201245935,
+      "version": 2,
+      "versionTimestamp": 1796571964224,
       "titleEn": "Army Agniveer GD 2026 (04 Jun, Shift 1)",
       "titleHi": "Army Agniveer GD 2026 (04 Jun, Shift 1)",
       "exam": "Army Agniveer",
@@ -71,7 +71,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers\/v9_paper_army_agniveer_2026_20260604_tier_1_shift_1.tgpack"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260604_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260603_tier_1_shift_2",
