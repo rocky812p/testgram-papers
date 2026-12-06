@@ -1,5 +1,5 @@
 {
-  "updatedAtMillis": 1796572788420,
+  "updatedAtMillis": 1796572792990,
   "threads": [
     {
       "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
@@ -9,15 +9,15 @@
       "studentClass": "Graduate",
       "targetExam": "Competitive Exam",
       "city": "Gwalior",
-      "lastMessageText": "bi",
+      "lastMessageText": "hello",
       "lastSenderRole": "STUDENT",
-      "lastSenderName": "Amrish Gurjar",
+      "lastSenderName": "Student",
       "issueCategory": "QUESTION_DOUBT",
       "status": "OPEN",
-      "unreadForAdminCount": 2,
+      "unreadForAdminCount": 3,
       "unreadForStudentCount": 0,
-      "createdAtMillis": 0,
-      "updatedAtMillis": 1796572752909
+      "createdAtMillis": 1796572792073,
+      "updatedAtMillis": 1796572792073
     },
     {
       "threadId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
@@ -782,6 +782,22 @@
         "text": "bi",
         "issueCategory": "QUESTION_DOUBT",
         "createdAtMillis": 1796572752909,
+        "replyToMessageId": "",
+        "replyToText": "",
+        "replyToSenderName": "",
+        "attachmentDataUri": "",
+        "reaction": ""
+      },
+      {
+        "messageId": "msg_1796572792073",
+        "threadId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderUid": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+        "senderName": "Student",
+        "senderRole": "STUDENT",
+        "text": "hello",
+        "issueCategory": "QUESTION_DOUBT",
+        "createdAtMillis": 1796572792073,
         "replyToMessageId": "",
         "replyToText": "",
         "replyToSenderName": "",
