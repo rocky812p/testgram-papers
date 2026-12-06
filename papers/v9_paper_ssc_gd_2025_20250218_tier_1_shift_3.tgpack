@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "versionTimestamp": 1796558999586,
+  "versionTimestamp": 1796560352966,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (18 Feb, Shift 3)",
@@ -164,16 +164,16 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Option A\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt1_8448_269875719_2059292014.webp?v=1796560352966]]",
+        "Option B\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt2_4984_1463298638_546482606.webp?v=1796560352966]]",
+        "Option C\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt3_6584_1246785810_1839771593.webp?v=1796560352966]]",
+        "Option D\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt4_6652_2096225206_599682338.webp?v=1796560352966]]"
       ],
       "optionsHi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "विकल्प A\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt1_8448_269875719_2059292014.webp?v=1796560352966]]",
+        "विकल्प B\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt2_4984_1463298638_546482606.webp?v=1796560352966]]",
+        "विकल्प C\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt3_6584_1246785810_1839771593.webp?v=1796560352966]]",
+        "विकल्प D\n[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3\/cloud_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_opt4_6652_2096225206_599682338.webp?v=1796560352966]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Both 'Hand' and 'Eye' are completely parts of the human 'Body', so both circles lie completely inside the larger 'Body' circle. Step 2: 'Hand' and 'Eye' are two distinct body organs with no overlap between them, so their two inner circles are completely separate from each other. Shortcut: Identify the superset ('Body') containing two disjoint subsets ('Hand' and 'Eye'). Note: Check whether the two inner elements have any overlap before picking concentric or intersecting circles.",
