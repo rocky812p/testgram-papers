@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796659028490,
+  "version": 11,
+  "versionTimestamp": 1796670302860,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (01 Oct, Shift 1)",
@@ -392,7 +392,7 @@
       "questionOrder": 12,
       "section": "Reasoning",
       "questionEn": "Choose the option that perfectly matches the given address.\nOriginal address:\nFlat No 27CImperial Heights Residency Phase 12Lincoln Boulevard Central AreaChicago Illinois 60611United States of America",
-      "questionHi": "[[ADDRESS_MODE]] उस विकल्प का चयन करें जो दिए गए पते से पूरी तरह मेल खाता है।\nमूल पता:\nFlat No 27CImperial Heights Residency Phase 12Lincoln Boulevard Central AreaChicago Illinois 60611United States of America",
+      "questionHi": "उस विकल्प का चयन करें जो दिए गए पते से पूरी तरह मेल खाता है।\nमूल पता:\nFlat No 27CImperial Heights Residency Phase 12Lincoln Boulevard Central AreaChicago Illinois 60611United States of America",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
