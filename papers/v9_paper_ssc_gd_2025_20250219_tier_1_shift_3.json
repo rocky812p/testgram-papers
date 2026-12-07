@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796638844020,
+  "version": 5,
+  "versionTimestamp": 1796639050967,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 3)",
@@ -460,18 +460,18 @@
       "questionEn": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
       "questionHi": "दी गई आकृति के सही दर्पण प्रतिबिंब का चयन करें जब दर्पण को नीचे दिखाए अनुसार MN पर रखा जाता है।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_snip_1796639039283_v5.png?t=v5_1796639050967",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optA_snip_1796638937588_v5.png?t=v5_1796639050967]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optB_snip_1796638951300_v5.png?t=v5_1796639050967]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optC_snip_1796638976188_v5.png?t=v5_1796639050967]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optD_snip_1796638983225_v5.png?t=v5_1796639050967]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optA_snip_1796638937588_v5.png?t=v5_1796639050967]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optB_snip_1796638951300_v5.png?t=v5_1796639050967]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optC_snip_1796638976188_v5.png?t=v5_1796639050967]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q14_optD_snip_1796638983225_v5.png?t=v5_1796639050967]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: When a vertical mirror is placed to the right at MN, the left and right sides of the figure invert laterally while the top and bottom remain unchanged. Step 2: Elements closest to the mirror line MN on the right appear closest to MN on the left in the reflection, matching Option 3. Shortcut: Check the asymmetric element closest to the mirror line MN first to eliminate inverted or water-image options immediately. Note: Vertical mirrors never flip top-to-bottom.",
