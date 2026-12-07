@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1796582112630,
+  "version": 8,
+  "versionTimestamp": 1796619746110,
   "test": {
     "testId": "ssc_gd_2025_20250217_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 2)",
@@ -306,7 +306,7 @@
         "THGIRB",
         "मैं I ⱭHT",
         "अहती B",
-        "HGIЯ B"
+        "Hgiя B"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Mirror reflection reverses order and letters.",
