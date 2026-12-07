@@ -16,36 +16,6 @@
       "createdAtMillis": 1796579689746
     },
     {
-      "reportId": "rep_v9_paper_ssc_gd_2024_20240220_tier_1_shift_4_q3_3f8981b0338d",
-      "questionId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4_q3",
-      "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
-      "questionOrder": 3,
-      "exam": "SSC GD",
-      "subject": "Reasoning",
-      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
-      "reporterName": "MockTest Do Aspirant",
-      "issueType": "Typo",
-      "comment": "प्रश्न #3 में Typo की समस्या",
-      "questionSnippet": "A paper is folded and cut as shown below. How will it appear when unfolded?",
-      "status": "OPEN",
-      "createdAtMillis": 1796578814399
-    },
-    {
-      "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_3_q3_246c32947f6d",
-      "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3_q3",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3",
-      "questionOrder": 3,
-      "exam": "SSC GD",
-      "subject": "Reasoning",
-      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
-      "reporterName": "MockTest Do Aspirant",
-      "issueType": "Typo",
-      "comment": "प्रश्न #3 में Typo की समस्या",
-      "questionSnippet": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series.\np__uopqt___q_uopq_u_",
-      "status": "OPEN",
-      "createdAtMillis": 1796578377742
-    },
-    {
       "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q1_812eed132aaf",
       "questionId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q1",
       "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
@@ -61,21 +31,6 @@
       "createdAtMillis": 1796574500494
     },
     {
-      "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q20_812f37ef8c31",
-      "questionId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q20",
-      "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
-      "questionOrder": 20,
-      "exam": "SSC GD",
-      "subject": "Reasoning",
-      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
-      "reporterName": "MockTest Do Aspirant",
-      "issueType": "Typo",
-      "comment": "प्रश्न #20 में Typo की समस्या",
-      "questionSnippet": "Select the option figure in which the given figure (X) is embedded as its part (rotation is NOT allowed).",
-      "status": "OPEN",
-      "createdAtMillis": 1796573458610
-    },
-    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q18_cb4d2690bc18",
       "questionId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3_q18",
       "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
@@ -89,21 +44,6 @@
       "questionSnippet": "Two different positions of the same dice are shown below. Which number will be on the face opposite to face 6?",
       "status": "RESOLVED",
       "createdAtMillis": 1796564730181
-    },
-    {
-      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q2_34958ed86c3d",
-      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q2",
-      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_reattempt_mistake_drill",
-      "questionOrder": 1,
-      "exam": "SSC CGL",
-      "subject": "Reasoning",
-      "userId": "gKt2qO52aMVsiS3aNLNGwBh5JXE2",
-      "reporterName": "Miguel Cannon",
-      "issueType": "Typo",
-      "comment": "प्रश्न #1 में Typo की समस्या",
-      "questionSnippet": "If 19 → 91, 82 → 28, then 75 → ?",
-      "status": "OPEN",
-      "createdAtMillis": 1796560736852
     },
     {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_1796560729613",
