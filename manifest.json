@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 292,
-  "updatedAtMillis": 1796633735285,
+  "manifestVersion": 293,
+  "updatedAtMillis": 1796633776437,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -189,8 +189,8 @@
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260601_tier_1_shift_2",
-      "version": 8,
-      "versionTimestamp": 1796574639725,
+      "version": 9,
+      "versionTimestamp": 1796633776399,
       "titleEn": "Army Agniveer GD 2026 (01 Jun, Shift 2)",
       "titleHi": "Army Agniveer GD 2026 (01 Jun, Shift 2)",
       "exam": "Army Agniveer",
@@ -207,7 +207,7 @@
       "negativeMarks": 0,
       "negativeMarkingRatio": 0,
       "questionCount": 35,
-      "isActive": true,
+      "isActive": false,
       "packPath": "papers\/v9_paper_army_agniveer_2026_20260601_tier_1_shift_2.json"
     },
     {
