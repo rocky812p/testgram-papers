@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1796625451886,
+  "version": 13,
+  "versionTimestamp": 1796638585967,
   "test": {
     "testId": "v9_paper_army_agniveer_2026_20260603_tier_1_shift_1",
     "titleEn": "Army Agniveer GD 2026 (03 Jun, Shift 1)",
@@ -178,7 +178,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "\"My Life\" is the 2004 autobiography written by former U.S. President Bill Clinton.",
-      "explanationHi": "\"माई लाईफ\" पूर्व अमेरिकी राष्ट्रपति बिल क्लिंटन द्वारा 2004 में लिखी गई आत्मकथा है।",
+      "explanationHi": "\"My Life\" पूर्व अमेरिकी राष्ट्रपति बिल क्लिंटन द्वारा 2004 में लिखी गई आत्मकथा है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2026,
@@ -211,7 +211,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Dadabhai Naoroji, a prominent nationalist leader and economist who formulated the Drain of Wealth theory, is known as the 'Grand Old Man of India'.",
-      "explanationHi": "धन के निष्कासन का सिद्धांत देने वाले प्रमुख राष्ट्रवादी नेता और अर्थशास्त्री दादाभाई नौरोजी को 'ग्रैंड ओल्ड मैन ऑफ इंडिया' के नाम से जाना जाता है।",
+      "explanationHi": "धन के निष्कासन का सिद्धांत देने वाले प्रमुख राष्ट्रवादी नेता और अर्थशास्त्री दादाभाई नौरोजी को 'Grand Old Man of India' के नाम से जाना जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2026,
