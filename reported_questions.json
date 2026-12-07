@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_40686d6e02ab",
+      "questionId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4",
+      "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
+      "questionOrder": 4,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "Amrish Gurjar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #4 में Typo की समस्या",
+      "questionSnippet": "A paper is folded and punched as shown below. How will it appear when unfolded?",
+      "status": "OPEN",
+      "createdAtMillis": 1796633489801
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_87ed78bd4d2a",
       "questionId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4",
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
@@ -13,7 +28,7 @@
       "comment": "प्रश्न #4 में Typo की समस्या",
       "questionSnippet": "A paper is folded and punched as shown below. How will it appear when unfolded?",
       "status": "OPEN",
-      "createdAtMillis": 1796633473092
+      "createdAtMillis": 1796633474813
     },
     {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_99f66467d10b",
