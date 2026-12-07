@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796619776696,
+  "version": 11,
+  "versionTimestamp": 1796647098742,
   "test": {
     "testId": "ssc_gd_2025_20250212_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (12 Feb, Shift 3)",
@@ -894,7 +894,7 @@
         "Mizoram",
         "Goa",
         "Kerala",
-        "Himachal pradesh"
+        "Himachal Pradesh"
       ],
       "optionsHi": [
         "मिजोरम",
@@ -1920,10 +1920,10 @@
         "2² × 9³ × 13 × 19²"
       ],
       "optionsHi": [
-        "2² × 9² × 13² × 1 19³",
+        "2² × 9² × 13² × 19³",
         "2³ × 9² × 13² × 19",
-        "2³ × 9³ × 13² × 1 19²",
-        "2² × 9³ × 13 × 1 19²"
+        "2³ × 9³ × 13² × 19²",
+        "2² × 9³ × 13 × 19²"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "To find the LCM of factorized expressions, take the highest power of each base factor present across the numbers:\n• Highest power of 2 = 2³\n• Highest power of 9 = 9³\n• Highest power of 13 = 13²\n• Highest power of 19 = 19²\nTherefore, LCM = 2³ × 9³ × 13² × 19².\nShortcut: Pick maximum exponent for each base: max(2³,2²)=2³, max(9²,9³)=9³, max(13,13²)=13², max(19,19²)=19².\nNote: Verified directly from official Page 27 Q18 screenshot (Ans: 3).",
