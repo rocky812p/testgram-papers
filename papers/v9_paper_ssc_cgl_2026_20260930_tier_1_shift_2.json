@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796625066784,
+  "version": 11,
+  "versionTimestamp": 1796625685849,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 2)",
@@ -3262,8 +3262,8 @@
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
       "questionOrder": 99,
       "section": "English",
-      "questionEn": "Find the part of the sentence that contains an error:\nIt is high time the minister (1)\/ clarifies his stance on the matter (2)\/ rather than leaving it (3)\/ open to public speculation. (4)",
-      "questionHi": "Find the part of the sentence that contains an error:\nIt is high time the minister (1)\/ clarifies his stance on the matter (2)\/ rather than leaving it (3)\/ open to public speculation. (4)",
+      "questionEn": "Find the part of the sentence that contains an error:\nIt is high time the minister (1)'\/ clarifies his stance on the matter (2) '\/ rather than leaving it (3) '\/ open to public speculation. (4)",
+      "questionHi": "Find the part of the sentence that contains an error:\nIt is high time the minister (1)'\/ clarifies his stance on the matter (2) '\/ rather than leaving it (3) '\/ open to public speculation. (4)",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
