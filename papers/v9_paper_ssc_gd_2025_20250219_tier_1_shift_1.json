@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796634112519,
+  "version": 5,
+  "versionTimestamp": 1796658479502,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 1)",
@@ -891,7 +891,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Pradeep kumar",
+        "Pradeep Kumar",
         "Ajit Kumar Seth",
         "TV Somanathan",
         "Rajiv Gauba"
@@ -1002,7 +1002,7 @@
         "अमित कुमार सरोहा"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Pramod Bhagat is a famous Indian paragraph badminton player who won gold medal in the male single SL3 category in Tokyo 2020 Paralition. Step 2: Devendra Jazhadi and Sumit Anti Para-spear throw (Geelin Throw) and Amit Kumar Sarowah Para-clubs are related to Throw. Shore: Remember 'Pramod Bhagat = Para Badminton'. Notes: Devendra Jazhadia is also the President of the Indian Parallymity Committee.",
+      "explanationEn": "Stage 1: Pramod Bhagat is a famous Indian para-badminton player who won the gold medal in the men's singles SL3 category at the Tokyo 2020 Paralympics. Stage 2: Devendra Jhajharia and Sumit Antil belong to para-javelin throw and Amit Kumar Saroha belongs to para-club throw. Shortcut: Remember 'Pramod Bhagat = Para-Badminton'. Note: Devendra Jhajharia is also the President of the Indian Paralympic Committee.",
       "explanationHi": "चरण 1: प्रमोद भगत एक प्रसिद्ध भारतीय पैरा-बैडमिंटन खिलाड़ी हैं जिन्होंने टोक्यो 2020 पैरालिंपिक में पुरुष एकल SL3 वर्ग में स्वर्ण पदक जीता था। चरण 2: देवेंद्र झाझड़िया और सुमित अंतिल पैरा-भाला फेंक (जेवलिन थ्रो) से तथा अमित कुमार सरोहा पैरा-क्लब थ्रो से संबंधित हैं। शोरटकुट: 'प्रमोद भगत = पैरा-बैडमिंटन' याद रखें। नोटे: देवेंद्र झाझड़िया भारतीय पैरालिंपिक समिति के अध्यक्ष भी हैं।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1183,7 +1183,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
       "questionOrder": 36,
       "section": "GK",
-      "questionEn": "In 2021, Dr. Padmaja Suresh was awarded the title of 'Karnataka Kalashree' for his best performance in which dance style?",
+      "questionEn": "In 2021, Dr. Padmaja Suresh was awarded the title of 'Karnataka Kalashree' for her best performance in which dance form?",
       "questionHi": "2021 में, डॉ. पद्मजा सुरेश को किस नृत्य शैली में उनके सर्वश्रेष्ठ प्रदर्शन के लिए 'कर्नाटक कलाश्री' की उपाधि से सम्मानित किया गया था?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1200,7 +1200,7 @@
         "सत्रिया"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Dr. Padmaja Suresh Bangalore is a famous Bharatanatyam dancer, choreographer and scholar. Step 2: He was awarded the 'Karnataka Kalshree' award for his contribution to Bharatnatyam. Shore: 'Dr. Remember by adding Padmaja Suresh 'Bharatnatyam'. Notes: Karnataka Kalashree is a state award given by Karnataka Music Dance Academy.",
+      "explanationEn": "Step 1: Dr. Padmaja Suresh is a renowned Bharatnatyam dancer, choreographer and scholar from Bengaluru. Stage 2: She was awarded the 'Karnataka Kalashree' award of the Karnataka Sangeet Nritya Academy for her contribution to Bharatanatyam. Shortcut: 'Dr. Remember 'Padmaja Suresh' by associating it with 'Bharatanatyam'. Note: Karnataka Kalashree is a state award given by the Karnataka Sangeet Nritya Academy.",
       "explanationHi": "चरण 1: डॉ. पद्मजा सुरेश बेंगलुरु की एक प्रसिद्ध भरतनाट्यम नृत्यांगना, कोरियोग्राफर और विद्वान हैं। चरण 2: उन्हें भरतनाट्यम में उनके योगदान के लिए कर्नाटक संगीत नृत्य अकादमी के 'कर्नाटक कलाश्री' पुरस्कार से सम्मानित किया गया। शोरटकुट: 'डॉ. पद्मजा सुरेश' को 'भरतनाट्यम' से जोड़कर याद रखें। नोटे: कर्नाटक कलाश्री कर्नाटक संगीत नृत्य अकादमी द्वारा दिया जाने वाला राज्य पुरस्कार है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1491,9 +1491,9 @@
         "xy = k"
       ],
       "optionsHi": [
-        "x \/ y = k",
+        "एक्स \/ वाई = के",
         "क्सय = 1",
-        "x \/ y = 1",
+        "एक्स \/ वाई = 1",
         "क्सय = k"
       ],
       "correctOptionIndex": 3,
