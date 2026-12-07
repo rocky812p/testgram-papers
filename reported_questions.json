@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q79_ea65ac3c4d17",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q79",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
+      "questionOrder": 79,
+      "exam": "SSC CGL",
+      "subject": "English",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Formatting",
+      "comment": "प्रश्न #79 में Formatting की समस्या",
+      "questionSnippet": "The Indian government has appointed a new diplomat to head the official residence and office representing India in France. What is the correct one-word substitute for \"the official residence and office representing India in France\"?",
+      "status": "OPEN",
+      "createdAtMillis": 1796624849864
+    },
+    {
       "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q2_c2e3726ca144",
       "questionId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q2",
       "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
