@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796658567231,
+  "version": 9,
+  "versionTimestamp": 1796658643321,
   "test": {
     "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
     "titleEn": "SSC GD Constable 2024 (20 Feb, Shift 4)",
@@ -259,7 +259,7 @@
       "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
       "questionOrder": 8,
       "section": "Reasoning",
-      "questionEn": "Five friends Pooja, Bhavana, Charu, Geeta and Hema are sitting around a circular table facing the centre. Charu is not the neighbor of Bhavna. Bhavana is second to the left of Hema. Geeta is the neighbor of Bhavana and Hema. Who is sitting to the immediate right of Bhavana?",
+      "questionEn": "Five friends are sitting in the center of pooja, spirit, Charu, Geeta and Hema towards the center around a circular table. Charu is not a neighbor of spirit. The emotion is in the second place on the left side of Hema. Geeta, sense and neighbor of Hema. Who is sitting on the right right?",
       "questionHi": "पाँच मित्र पूजा, भावना, चारु, गीता और हेमा एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठी हैं। चारु, भावना की पड़ोसी नहीं है। भावना, हेमा के बाईं ओर दूसरे स्थान पर है। गीता, भावना और हेमा की पड़ोसी है। भावना के ठीक दाईं ओर कौन बैठी है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -276,7 +276,7 @@
         "हेमा"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Clockwise order facing the centre: Hema, Geeta, Bhavana, Pooja, Charu. Hence, Geeta is sitting to the immediate right of Bhavana.",
+      "explanationEn": "Clockwise order towards the center: Hema, Geeta, Emotion, Pooja, Churu So the Gita is sitting on the right right side of the spirit.",
       "explanationHi": "केंद्र की ओर मुख करके दक्षिणावर्त क्रम: हेमा, गीता, भावना, पूजा, चारु। अतः गीता, भावना के ठीक दाईं ओर बैठी है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -655,7 +655,7 @@
       "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
       "questionOrder": 20,
       "section": "Reasoning",
-      "questionEn": "Eight athletes Sunil, Abhishek, Mohit, Chinu, Rahul, Tanu, Koyal and Ankit are sitting around a circular table facing away from the center (not necessarily in the same order). Koel is third to the left of Rahul. Tanu is third to the right of Chinu. Mohit is second to the right of Sunil. Abhishek is second to the left of Chinu. Tanu is second to the left of Sunil. Who is sitting second to the left of Cuckoo?",
+      "questionEn": "Eight athlete Sunil, Abhishek, Mohit, Chinu, Rahul, Tanu, Koyal and Ankit are sitting in the opposite direction of the center around a circular table (not necessarily in the same order). Cuckoo is at the third place on the left side of Rahul. Tanu is at the third place on the right side of China. Mohit, Sunil's right to the right. Abhishek is second place on the left side of China. Tanu, Sunil's left is second place. Who is sitting in the second place on the left side of the cuckoo?",
       "questionHi": "आठ एथलीट सुनील, अभिषेक, मोहित, चीनू, राहुल, तनु, कोयल और अंकित एक वृत्ताकार मेज के चारों ओर केंद्र के विपरीत दिशा में मुख करके बैठे हैं (जरूरी नहीं कि इसी क्रम में हों)। कोयल, राहुल के बाईं ओर तीसरे स्थान पर है। तनु, चीनू के दाईं ओर तीसरे स्थान पर है। मोहित, सुनील के दाईं ओर दूसरे स्थान पर है। अभिषेक, चीनू के बाईं ओर दूसरे स्थान पर है। तनु, सुनील के बाईं ओर दूसरे स्थान पर है। कोयल के बाईं ओर दूसरे स्थान पर कौन बैठा है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -672,7 +672,7 @@
         "सुनील"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "The clockwise order facing outside is: Chinu, Rahul, Abhishek, Tanu, Koyal, Sunil, Ankit, Mohit. Mohit is sitting second to the left of Koyal.",
+      "explanationEn": "The clockwise order is towards the outside: Chinu, Rahul, Abhishek, Tanu, Koyal, Sunil, Face, Mohit. Cuckoo is sitting in the second place on the left.",
       "explanationHi": "बाहर की ओर मुख करके दक्षिणावर्त क्रम है: चीनू, राहुल, अभिषेक, तनु, कोयल, सुनील, अंकित, मोहित। कोयल के बाईं ओर दूसरे स्थान पर मोहित बैठा है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
