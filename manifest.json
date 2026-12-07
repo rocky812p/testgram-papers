@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "manifestVersion": 282,
-  "updatedAtMillis": 1796624985287,
+  "manifestVersion": 283,
+  "updatedAtMillis": 1796625069880,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
-      "version": 9,
-      "versionTimestamp": 1796624985257,
+      "version": 10,
+      "versionTimestamp": 1796625069850,
       "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 2)",
       "titleHi": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 2)",
       "exam": "SSC CGL",
