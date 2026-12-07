@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1796575200898,
+  "version": 10,
+  "versionTimestamp": 1796638412247,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (18 Feb, Shift 3)",
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: 'Breathless' is a famous 1998 album and title track composed and sung by Shankar Mahadevan. Shortcut: 'Breathless' = Shankar Mahadevan.",
-      "explanationHi": "चरण 1: 1998 में रिलीज़ हुआ प्रसिद्ध गीत 'ब्रेथलेस' (बरेाथलेसस) संगीतकार और गायक शंकर महादेवन द्वारा रचित और गाया गया है, जिसके बोल जावेद अख्तर ने लिखे थे। शोरटकुट: 'ब्रेथलेस' (1998) = शंकर महादेवन। नोटे: शंकर महादेवन प्रसिद्ध संगीतकार तिकड़ी शंकर-एहसान-लॉय के सदस्य हैं।",
+      "explanationHi": "चरण 1: 1998 में रिलीज़ हुआ प्रसिद्ध गीत 'Breathless' (बरेाथलेसस) संगीतकार और गायक शंकर महादेवन द्वारा रचित और गाया गया है, जिसके बोल जावेद अख्तर ने लिखे थे। शोरटकुट: 'Breathless' (1998) = शंकर महादेवन। नोटे: शंकर महादेवन प्रसिद्ध संगीतकार तिकड़ी शंकर-एहसान-लॉय के सदस्य हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
