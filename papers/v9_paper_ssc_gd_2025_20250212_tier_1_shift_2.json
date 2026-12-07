@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796576465704,
+  "version": 9,
+  "versionTimestamp": 1796613254191,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 2)",
@@ -1755,10 +1755,10 @@
         "4138 cm³"
       ],
       "optionsHi": [
-        "4188 cm³",
-        "4288 cm³",
-        "4238 cm³",
-        "4138 cm³"
+        "4188 सेमी³",
+        "4288 सेमी³",
+        "4238 सेमी³",
+        "4138 सेमी³"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Recall the formula for the volume of a sphere:\n- Volume = (4 \/ 3) × π × r³\nStep 2: Substitute r = 10 cm and π = 3.141:\n- Volume = (4 \/ 3) × 3.141 × 10³\n- Volume = (4 \/ 3) × 3141 = 4 × 1047 = 4188 cm³.\nShortcut: 3141 \/ 3 = 1047; 1047 × 4 = 4188 cm³.\nNote: Notice 3141 is cleanly divisible by 3 (sum of digits 3+1+4+1 = 9), making the calculation exact.",
