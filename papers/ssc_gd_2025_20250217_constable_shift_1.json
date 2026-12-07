@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796575234520,
+  "version": 9,
+  "versionTimestamp": 1796613211962,
   "test": {
     "testId": "ssc_gd_2025_20250217_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 1)",
@@ -771,7 +771,7 @@
         "महात्मा गांधी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Public Satya Jyotiba Phule wrote.",
+      "explanationEn": "Sarvajanik Satyadharma was written by Jyotiba Phule.",
       "explanationHi": "सार्वजनिक सत्यधर्म ज्योतिबा फुले ने लिखी थी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
