@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q82_7387b6e5c3e9",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q82",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
+      "questionOrder": 82,
+      "exam": "SSC CGL",
+      "subject": "English",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Formatting",
+      "comment": "प्रश्न #82 में Formatting की समस्या",
+      "questionSnippet": "Rearrange the parts of the sentence in the correct order.\nAs the 2024 Paris Olympics approached, P. raising concerns\/diplomatic boycotts and the potential exclusion of certain nations, Q. global geopolitical tensions, including conflicts in",
+      "status": "OPEN",
+      "createdAtMillis": 1796624911873
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q79_ea65ac3c4d17",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q79",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
