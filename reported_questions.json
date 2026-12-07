@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q83_bd553676b861",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q83",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
+      "questionOrder": 83,
+      "exam": "SSC CGL",
+      "subject": "English",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #83 में Typo की समस्या",
+      "questionSnippet": "Rearrange the parts of the sentence in the correct order.\nIn response to persistent inflationary pressures, P. against the risk of prolonged stagnation Q. restrictive monetary policies were implemented, R. by raising interest rates and redu",
+      "status": "OPEN",
+      "createdAtMillis": 1796625030076
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q82_7387b6e5c3e9",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q82",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
