@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796638549699,
+  "version": 4,
+  "versionTimestamp": 1796638844020,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 3)",
@@ -295,18 +295,18 @@
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes.\nShoe, Jacket, Bow",
       "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच के संबंध को सर्वोत्तम रूप से दर्शाता है।\nजूता, जैकेट, धनुष",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optA_snip_1796638703348_v4.png?t=v4_1796638844020]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optB_snip_1796638745232_v4.png?t=v4_1796638844020]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optC_snip_1796638830320_v4.png?t=v4_1796638844020]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optD_snip_1796638813935_v4.png?t=v4_1796638844020]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optA_snip_1796638703348_v4.png?t=v4_1796638844020]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optB_snip_1796638745232_v4.png?t=v4_1796638844020]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optC_snip_1796638830320_v4.png?t=v4_1796638844020]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q9_optD_snip_1796638813935_v4.png?t=v4_1796638844020]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Analyze the three items: Shoe (footwear), Jacket (outerwear clothing), and Bow (an accessory\/weapon\/archery tool). Step 2: None of these three categories overlap with each other; a shoe is neither a jacket nor a bow, and a jacket is not a bow. Step 3: Therefore, they are represented by three completely separate, non-intersecting circles (Option 4). Shortcut: Check if any item can ever be a subset or partial overlap of another—since all three are completely distinct objects, pick the diagram with three disjoint circles. Note: Do not confuse distinct items sharing a broad category (like 'accessories') unless that broad category itself is one of the three words.",
