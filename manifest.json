@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 274,
-  "updatedAtMillis": 1796619780986,
+  "manifestVersion": 278,
+  "updatedAtMillis": 1796619881315,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -718,8 +718,8 @@
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "version": 9,
-      "versionTimestamp": 1796613836528,
+      "version": 7,
+      "versionTimestamp": 1796574366047,
       "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 1)",
       "titleHi": "SSC GD Constable 2025 (04 Feb, Shift 1)",
       "exam": "SSC GD",
@@ -731,11 +731,11 @@
       "statusBadge": "LIVE",
       "examTargetDate": "18 Feb 2027",
       "durationMinutes": 60,
-      "totalMarks": 160,
+      "totalMarks": 200,
       "positiveMarks": 2,
       "negativeMarks": 0.25,
       "negativeMarkingRatio": 0.13,
-      "questionCount": 80,
+      "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1.json"
     },
@@ -784,6 +784,29 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_3.json"
+    },
+    {
+      "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
+      "version": 6,
+      "versionTimestamp": 1796573625531,
+      "titleEn": "SSC GD Constable 2024 (20 Feb, Shift 4)",
+      "titleHi": "SSC GD Constable 2024 (20 Feb, Shift 4)",
+      "exam": "SSC GD",
+      "year": 2024,
+      "shift": "Shift 4",
+      "tier": "Constable",
+      "examDate": "2024-02-20",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 160,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.13,
+      "questionCount": 80,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_gd_2024_20240220_tier_1_shift_4.json"
     }
   ]
 }
