@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796633961949,
+  "version": 4,
+  "versionTimestamp": 1796634174671,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 2)",
@@ -198,16 +198,16 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optA_snip_1796634082273_v4.png?t=v4_1796634174671]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optB_snip_1796634101400_v4.png?t=v4_1796634174671]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optC_snip_1796634114109_v4.png?t=v4_1796634174671]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optD_snip_1796634152230_v4.png?t=v4_1796634174671]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optA_snip_1796634082273_v4.png?t=v4_1796634174671]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optB_snip_1796634101400_v4.png?t=v4_1796634174671]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optC_snip_1796634114109_v4.png?t=v4_1796634174671]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q6_optD_snip_1796634152230_v4.png?t=v4_1796634174671]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Some doctors are men, and some men are doctors, so 'Doctors' and 'Men' are represented by two intersecting circles. Step 2: 'Tables' is a non-living object completely unrelated to either Doctors or Men, so it is represented by a separate, disjoint circle. Step 3: Two intersecting circles plus one separate circle corresponds to Option 4. Shortcut: Identify the completely unrelated class ('Tables') first; look for a diagram with one isolated circle and two overlapping circles. Note: Never put all doctors inside men, as doctors can be women too.",
