@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1796582131239,
+  "version": 10,
+  "versionTimestamp": 1796625548506,
   "test": {
     "testId": "v9_paper_army_agniveer_2026_20260602_tier_1_shift_2",
     "titleEn": "Army Agniveer GD 2026 (02 Jun, Shift 2)",
@@ -33,7 +33,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Himachal Pradesh",
+        "Himachal pradesh",
         "Madhya Pradesh",
         "Punjab",
         "Jharkhand"
