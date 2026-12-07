@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1796658884272,
+  "version": 8,
+  "versionTimestamp": 1796658904044,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (01 Oct, Shift 1)",
@@ -171,10 +171,10 @@
         "4 Only"
       ],
       "optionsHi": [
-        "केवल 2",
-        "केवल 3",
-        "केवल 1",
-        "केवल 4"
+        "2 Only",
+        "3 Only",
+        "1 Only",
+        "4 Only"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Compare each candidate address character-by-character with the original. Entry 1 matches every word, punctuation mark, and PIN code (494661) identically. Entry 2 changes 'PO' to 'Post' and PIN to 494662. Entry 3 changes PO, PS, and PIN. Entry 4 changes 'Vill' to 'Village' and removes the colon after PS. Shortcut: Check the PIN code first (494661 eliminates 2 and 3), then check 'Vill:' vs 'Village:' (eliminates 4). Note: Even a missing colon or changed abbreviation invalidates an exact address match.",
