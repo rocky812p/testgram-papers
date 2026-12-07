@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796628230241,
+  "version": 4,
+  "versionTimestamp": 1796634112519,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 1)",
@@ -262,20 +262,20 @@
       "questionEn": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "questionHi": "दिए गए विकल्पों में से उस आकृति का चयन करें जो निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित कर सकती है।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_snip_1796634029631_v4.png?t=v4_1796634112519",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optA_snip_1796634059840_v4.png?t=v4_1796634112519]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optB_snip_1796634068331_v4.png?t=v4_1796634112519]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optC_snip_1796634074565_v4.png?t=v4_1796634112519]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optD_snip_1796634080446_v4.png?t=v4_1796634112519]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optA_snip_1796634059840_v4.png?t=v4_1796634112519]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optB_snip_1796634068331_v4.png?t=v4_1796634112519]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optC_snip_1796634074565_v4.png?t=v4_1796634112519]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_optD_snip_1796634080446_v4.png?t=v4_1796634112519]]"
       ],
-      "correctOptionIndex": 1,
+      "correctOptionIndex": 3,
       "explanationEn": "Step 1: Track the movement of the symbols 'ψ' and 'θ' across the four corners\/positions in each step. Step 2: 'ψ' shifts one step clockwise in each subsequent frame, landing at the bottom-left in the 5th frame, while 'θ' shifts anti-clockwise\/alternates position to the top-right. Step 3: Option 2 matches the exact orientation and positions. Shortcut: Track just one symbol ('ψ') across corners to eliminate wrong options quickly. Note: Always verify both position shift and internal rotation of symbols.",
       "explanationHi": "चरण 1: प्रत्येक चरण में चारों कोनों\/स्थानों पर 'ψ' और 'θ' चिह्नों की गति को ट्रैक करें। चरण 2: 'ψ' प्रत्येक अगले फ्रेम में एक कदम दक्षिणावर्त खिसकता है और 5वें फ्रेम में नीचे-बाएं आता है, जबकि 'θ' ऊपर-दाएं स्थान पर आता है। चरण 3: विकल्प 2 सटीक स्थिति से मेल खाता है। शोरटकुट: गलत विकल्पों को जल्दी हटाने के लिए केवल एक चिह्न ('ψ') की स्थिति ट्रैक करें। नोटे: हमेशा चिह्नों के स्थान परिवर्तन और आंतरिक घूर्णन दोनों की जांच करें।",
       "topperAvgTimeSec": 22,
