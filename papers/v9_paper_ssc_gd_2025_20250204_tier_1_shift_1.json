@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796611974680,
+  "version": 9,
+  "versionTimestamp": 1796613832752,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 1)",
@@ -15,11 +15,11 @@
     "statusBadge": "LIVE",
     "examTargetDate": "18 Feb 2027",
     "durationMinutes": 60,
-    "totalMarks": 200,
+    "totalMarks": 160,
     "positiveMarks": 2,
     "negativeMarks": 0.25,
     "negativeMarkingRatio": 0.13,
-    "questionCount": 100,
+    "questionCount": 80,
     "isActive": true
   },
   "questions": [
@@ -57,72 +57,6 @@
       "difficulty": "Easy"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q41",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 1,
-      "section": "Maths",
-      "questionEn": "How much is the difference between 16 and 48?",
-      "questionHi": "16 और 48 का तृतीयानुपाती कितना है?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "135",
-        "169",
-        "121",
-        "144"
-      ],
-      "optionsHi": [
-        "135",
-        "169",
-        "121",
-        "144"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "Third proportional = b² \/ a = (48 × 48) \/ 16 = 3 × 48 = 144.",
-      "explanationHi": "तृतीयानुपाती = b² \/ a = (48 × 48) \/ 16 = 144।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Ratio and Proportion",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q42",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 2,
-      "section": "Maths",
-      "questionEn": "If at the same interest rate, in 2 years, ordinary interest ₹ 42 and compound interest ₹ 51, then know the principal (₹).",
-      "questionHi": "यदि समान ब्याज दर पर, 2 वर्ष में, साधारण ब्याज ₹42 तथा चक्रवृद्धि ब्याज ₹51 है, तो मूलधन (₹ में) ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "42",
-        "44",
-        "49",
-        "53"
-      ],
-      "optionsHi": [
-        "42",
-        "44",
-        "49",
-        "53"
-      ],
-      "correctOptionIndex": 2,
-      "explanationEn": "SI for 1 year = ₹21. Difference (CI - SI) = ₹9, which is interest on ₹21. Rate = (9\/21)×100 = 300\/7%. Principal = (21 × 100) \/ (300\/7) = ₹49.",
-      "explanationHi": "1 वर्ष का साधारण ब्याज = ₹21। अंतर = ₹9, जो ₹21 पर ब्याज है। दर = (9\/21)×100 = 300\/7%। मूलधन = (21 × 100) \/ (300\/7) = ₹49।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Simple and Compound Interest",
-      "difficulty": "Moderate"
-    },
-    {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q42",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
       "questionOrder": 2,
@@ -189,44 +123,11 @@
       "difficulty": "Easy"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q43",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 3,
-      "section": "Maths",
-      "questionEn": "Find out the largest number of four digits which are completely divisible from 15, 25, 40 and 75.",
-      "questionHi": "चार अंकों की सबसे बड़ी संख्या ज्ञात कीजिए जो 15, 25, 40 और 75 से पूर्णतः विभाज्य हो।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "9600",
-        "9960",
-        "9975",
-        "9999"
-      ],
-      "optionsHi": [
-        "9600",
-        "9960",
-        "9975",
-        "9999"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "LCM(15, 25, 40, 75) = 600. Largest 4-digit multiple of 600 is 600 × 16 = 9600.",
-      "explanationHi": "15, 25, 40 और 75 का LCM = 600 है। 600 का सबसे बड़ा 4-अंकीय गुणज 9600 है।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "LCM and HCF",
-      "difficulty": "Easy"
-    },
-    {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q44",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
       "questionOrder": 4,
       "section": "Maths",
-      "questionEn": "The average weight of Gopal, Akshay and Atul is 46 kg. If the average weight of Gopal and Akshay is 40 kg and the average weight of Akshay and Atul is 45 kg, then find the weight of Akshay (in kg).",
+      "questionEn": "Gopal, Akshay and Atul's average weight is 46 kg. If Gopal and Akshay's average weight is 40 kg and the average weight of Akshay and Atul is 45 kg, then know the weight of Akshay (in KG).",
       "questionHi": "गोपाल, अक्षय और अतुल का औसत भार 46 kg है। यदि गोपाल और अक्षय का औसत भार 40 kg है तथा अक्षय और अतुल का औसत भार 45 kg है, तो अक्षय का भार (kg में) ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
@@ -252,72 +153,6 @@
       "tier": "Tier 1",
       "examDate": "2025-02-04",
       "topic": "Average",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q44",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 4,
-      "section": "Maths",
-      "questionEn": "The average weight of Gopal, Akshay and Atul is 46 kg. If the average weight of Gopal and Akshay is 40 kg and the average weight of Akshay and Atul is 45 kg, then find the weight of Akshay (in kg).",
-      "questionHi": "गोपाल, अक्षय और अतुल का औसत भार 46 kg है। यदि गोपाल और अक्षय का औसत भार 40 kg है तथा अक्षय और अतुल का औसत भार 45 kg है, तो अक्षय का भार (kg में) ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "47",
-        "32",
-        "52",
-        "42"
-      ],
-      "optionsHi": [
-        "47",
-        "32",
-        "52",
-        "42"
-      ],
-      "correctOptionIndex": 1,
-      "explanationEn": "G+A+At = 138, G+A = 80, A+At = 90. Weight of Akshay = (80 + 90) - 138 = 32 kg.",
-      "explanationHi": "गोपाल+अक्षय+अतुल = 138, गोपाल+अक्षय = 80, अक्षय+अतुल = 90। अक्षय का भार = (80 + 90) - 138 = 32 kg।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Average",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q45",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 5,
-      "section": "Maths",
-      "questionEn": "In an examination, there were three papers of Mathematics, two papers of English and one paper of Science. All papers were of 100 marks. S got 60% in Mathematics, 70% in English and 50% in Science. What was his percentage of marks in all papers?",
-      "questionHi": "एक परीक्षा में, गणित के तीन पेपर, अंग्रेजी के दो पेपर और विज्ञान का एक पेपर था। सभी पेपर 100 अंकों के थे। S को गणित में 60%, अंग्रेजी में 70% और विज्ञान में 50% अंक मिले। सभी पेपर में उसके अंकों का प्रतिशत कितना था?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "60%",
-        "61.67%",
-        "60.67%",
-        "61.33%"
-      ],
-      "optionsHi": [
-        "60%",
-        "61.67%",
-        "60.67%",
-        "61.33%"
-      ],
-      "correctOptionIndex": 1,
-      "explanationEn": "Total marks = 600. Marks obtained = 3(60) + 2(70) + 1(50) = 180 + 140 + 50 = 370. Percentage = (370\/600)×100 = 61.67%.",
-      "explanationHi": "कुल अंक = 600। प्राप्तांक = 180 + 140 + 50 = 370। प्रतिशत = (370\/600)×100 = 61.67%।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Percentage",
       "difficulty": "Easy"
     },
     {
@@ -387,72 +222,6 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q46",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 6,
-      "section": "Maths",
-      "questionEn": "A can complete any work in 32 days and B can complete the same task in 48 days. They work together for 8 days and then quit working A. 60% of the remaining work will be completed in B how long (in the day)?",
-      "questionHi": "A किसी कार्य को 32 दिनों में और B उसी कार्य को 48 दिनों में पूरा कर सकता है। वे 8 दिनों तक एक साथ कार्य करते हैं और फिर A कार्य करना छोड़ देता है। शेष कार्य का 60% भाग B कितने समय (दिन में) में पूरा करेगा?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "19 3\/4",
-        "16 4\/5",
-        "17 3\/7",
-        "18 2\/5"
-      ],
-      "optionsHi": [
-        "19 3\/4",
-        "16 4\/5",
-        "17 3\/7",
-        "18 2\/5"
-      ],
-      "correctOptionIndex": 1,
-      "explanationEn": "Total work = 96 units (A=3\/day, B=2\/day). In 8 days, work done = 8×5 = 40. Remaining = 56. 60% of 56 = 33.6. Time for B = 33.6\/2 = 16.8 = 16 4\/5 days.",
-      "explanationHi": "कुल कार्य = 96 इकाई (A=3, B=2)। 8 दिन में कार्य = 40। शेष = 56। इसका 60% = 33.6। B द्वारा लिया गया समय = 33.6\/2 = 16 4\/5 दिन।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Time and Work",
-      "difficulty": "Moderate"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q47",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 7,
-      "section": "Maths",
-      "questionEn": "Know the 28, 60, 120 and the shortest thumb of 135 ( LCM ).",
-      "questionHi": "28, 60, 120 और 135 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "7626",
-        "7560",
-        "7569",
-        "7608"
-      ],
-      "optionsHi": [
-        "7626",
-        "7560",
-        "7569",
-        "7608"
-      ],
-      "correctOptionIndex": 1,
-      "explanationEn": "Prime factors: 28=2²×7, 60=2²×3×5, 120=2³×3×5, 135=3³×5. LCM = 2³×3³×5×7 = 7560.",
-      "explanationHi": "अभाज्य गुणनखंड से LCM = 2³ × 3³ × 5 × 7 = 7560।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "LCM and HCF",
-      "difficulty": "Easy"
-    },
-    {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q47",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
       "questionOrder": 7,
@@ -519,39 +288,6 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q48",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 8,
-      "section": "Maths",
-      "questionEn": "A dishonest shopkeeper promises to sell his goods at cost price. However, he uses a weight that actually weighs 46% less than what is written on it. Find his profit percentage.",
-      "questionHi": "एक बेईमान दुकानदार अपने सामान को क्रय मूल्य पर बेचने का दावा करता है। हालाँकि, वह एक ऐसे बाट का उपयोग करता है जिसका वजन वास्तव में उस पर लिखे वजन से 46% कम है। उसका लाभ प्रतिशत ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "86 6\/27%",
-        "84 5\/27%",
-        "85 5\/27%",
-        "87 10\/27%"
-      ],
-      "optionsHi": [
-        "86 6\/27%",
-        "84 5\/27%",
-        "85 5\/27%",
-        "87 10\/27%"
-      ],
-      "correctOptionIndex": 2,
-      "explanationEn": "Profit % = (46 \/ 54) × 100 = 2300 \/ 27 = 85 5\/27%.",
-      "explanationHi": "लाभ प्रतिशत = (46 \/ 54) × 100 = 2300 \/ 27 = 85 5\/27%।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Profit and Loss",
-      "difficulty": "Moderate"
-    },
-    {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q49",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
       "questionOrder": 9,
@@ -582,72 +318,6 @@
       "tier": "Tier 1",
       "examDate": "2025-02-04",
       "topic": "Ratio and Proportion",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q49",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 9,
-      "section": "Maths",
-      "questionEn": "Two numbers are in the ratio 4: 9. If they are 24, then know the positive difference between the two numbers.",
-      "questionHi": "दो संख्याएँ 4 : 9 के अनुपात में हैं। यदि उनका माध्यानुपाती 24 है, तो दोनों संख्याओं के बीच धनात्मक अंतर ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "20",
-        "25",
-        "15",
-        "30"
-      ],
-      "optionsHi": [
-        "20",
-        "25",
-        "15",
-        "30"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Let numbers be 4x and 9x. Mean proportional = √(36x²) = 6x = 24 => x = 4. Difference = 5x = 20.",
-      "explanationHi": "माना संख्याएँ 4x और 9x हैं। माध्यानुपाती = 6x = 24 => x = 4। अंतर = 5x = 20।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Ratio and Proportion",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q50",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 10,
-      "section": "Maths",
-      "questionEn": "The ratio of the heights of two cones is 4: 3 and the ratio of radiates of their base is 1: 2. Find out the ratio of their rectangles.",
-      "questionHi": "दो शंकुओं की ऊँचाइयों का अनुपात 4 : 3 है तथा उनके आधारों की त्रिज्याओं का अनुपात 1 : 2 है। उनके आयतनों का अनुपात ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "1 : 3",
-        "2 : 9",
-        "4 : 9",
-        "2 : 5"
-      ],
-      "optionsHi": [
-        "1 : 3",
-        "2 : 9",
-        "4 : 9",
-        "2 : 5"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Ratio of volumes = (r1² h1) : (r2² h2) = (1² × 4) : (2² × 3) = 4 : 12 = 1 : 3.",
-      "explanationHi": "आयतनों का अनुपात = (1² × 4) : (2² × 3) = 4 : 12 = 1 : 3।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Mensuration",
       "difficulty": "Easy"
     },
     {
@@ -717,39 +387,6 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q51",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 11,
-      "section": "Maths",
-      "questionEn": "Mandar has two grandchildren Ketan and Tushar. 11-year-old Ketan gets some money from the property of Mandar and 12-year-old Tusshar gets the rest. But Ketan and Tushar will get the money only when they will be 22 years old. Till then the money will be deposited in the bank and it will get interest at 8% annual rate annually. When both are 22 years old, they get the same funds. If the total money was 24700, then how did Mandar gave Tusshar in the beginning (₹)?",
-      "questionHi": "मंदार के दो पोते केतन और तुषार हैं। 11 वर्षीय केतन को मंदार की संपत्ति से कुछ धनराशि मिलती है और 12 वर्षीय तुषार को बाकी धनराशि मिलती है। लेकिन केतन और तुषार को धनराशि तभी मिलेगी जब वे 22 वर्ष के हो जाएंगे। तब तक धनराशि बैंक में जमा रहेगी और उस पर वार्षिक रूप से चक्रवृद्धित 8% वार्षिक दर पर ब्याज मिलेगा। जब दोनों 22 वर्ष के हो जाते हैं, तो उन्हें समान धनराशि मिलती है। यदि मंदार के पास कुल धनराशि ₹24700 थी, तो मंदार ने तुषार को शुरुआत में कितनी धनराशि (₹ में) दी थी?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "12825",
-        "11625",
-        "11875",
-        "13175"
-      ],
-      "optionsHi": [
-        "12825",
-        "11625",
-        "11875",
-        "13175"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Ratio of shares K : T = 1 : (1.08) = 25 : 27. Tushar's share = (27 \/ 52) × 24700 = ₹12825.",
-      "explanationHi": "हिस्सों का अनुपात K : T = 25 : 27। तुषार का हिस्सा = (27 \/ 52) × 24700 = ₹12825।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Compound Interest",
-      "difficulty": "Moderate"
-    },
-    {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q52",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
       "questionOrder": 12,
@@ -780,72 +417,6 @@
       "tier": "Tier 1",
       "examDate": "2025-02-04",
       "topic": "Time, Speed and Distance",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q52",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 12,
-      "section": "Maths",
-      "questionEn": "A person goes to Ahmedabad from Kolkata from the trick of 9 km \/ hr and Kolkata comes back from the move of 18 km \/ hr. During the entire visit, know its average move (in KM \/ HR).",
-      "questionHi": "एक व्यक्ति 9 km\/hr की चाल से कोलकाता से अहमदाबाद जाता है तथा उसी मार्ग से 18 km\/hr की चाल से कोलकाता वापस आता है। पूरी यात्रा के दौरान उसकी औसत चाल (km\/hr में) ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "17",
-        "15",
-        "8",
-        "12"
-      ],
-      "optionsHi": [
-        "17",
-        "15",
-        "8",
-        "12"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "Average speed = 2xy \/ (x + y) = (2 × 9 × 18) \/ (9 + 18) = 324 \/ 27 = 12 km\/hr.",
-      "explanationHi": "औसत चाल = (2 × 9 × 18) \/ (9 + 18) = 12 km\/hr।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Time, Speed and Distance",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q53",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 13,
-      "section": "Maths",
-      "questionEn": "A student was getting the following four offers on the purchase of a book: I - two gradual discounts of 20% and 20% II - two gradual discounts of 25% and 15% III - 30% and 10% two gradual Discount IV - 5% and 35% Two gradual discounts which offer the most discount to the student?",
-      "questionHi": "एक विद्यार्थी को एक पुस्तक की खरीद पर निम्नलिखित चार ऑफर मिल रहे थे:\nI - 20% और 20% की दो क्रमिक छूट\nII - 25% और 15% की दो क्रमिक छूट\nIII - 30% और 10% की दो क्रमिक छूट\nIV - 5% और 35% की दो क्रमिक छूट\nकौन-सा ऑफर विद्यार्थी को सबसे अधिक छूट प्रदान करता है?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "III",
-        "II",
-        "I",
-        "IV"
-      ],
-      "optionsHi": [
-        "III",
-        "II",
-        "I",
-        "IV"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "The sum of all exemption is 40%, so the lowest product option will give IV (5% and 35%) maximum discount (38.25%).",
-      "explanationHi": "सभी में छूट का योग 40% है, अतः सबसे कम गुणनफल वाला विकल्प IV (5% और 35%) अधिकतम छूट (38.25%) देगा।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Discount",
       "difficulty": "Easy"
     },
     {
@@ -915,72 +486,6 @@
       "difficulty": "Easy"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q54",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 14,
-      "section": "Maths",
-      "questionEn": "Find the value of the following. [(48 ÷ 8) × {49\/7 + 40\/4 × (7 - 3)}]",
-      "questionHi": "निम्नलिखित का मान ज्ञात कीजिए।\n[(48 ÷ 8) × {49\/7 + 40\/4 × (7 - 3)}]",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "286",
-        "273",
-        "284",
-        "282"
-      ],
-      "optionsHi": [
-        "286",
-        "273",
-        "284",
-        "282"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "[6 × {7 + 10 × 4}] = 6 × {7 + 40} = 6 × 47 = 282.",
-      "explanationHi": "[6 × {7 + 10 × 4}] = 6 × 47 = 282।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Simplification",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q55",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 15,
-      "section": "Maths",
-      "questionEn": "Two trains with 210 m and 140 m length are moving from the trick of 80 km \/ h and 150 km \/ h respectively in the same direction. How long will it take to cross the second train completely by the fast moved trains coming from behind?",
-      "questionHi": "210 m और 140 m लंबाई वाली दो रेलगाड़ियाँ एक ही दिशा में क्रमशः 80 km\/h और 150 km\/h की चाल से गतिमान हैं। पीछे से आ रही तेज चाल वाली रेलगाड़ी द्वारा दूसरी रेलगाड़ी को पूरी तरह से पार करने में कितना समय (मिनटों में) लगेगा?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "2",
-        "1",
-        "0.3",
-        "0.5"
-      ],
-      "optionsHi": [
-        "2",
-        "1",
-        "0.3",
-        "0.5"
-      ],
-      "correctOptionIndex": 2,
-      "explanationEn": "Total distance = 350 m. Relative speed = 70 km\/h = 70 × (5\/18) m\/s. Time = 350 \/ (350\/18) = 18 sec = 0.3 minutes.",
-      "explanationHi": "कुल दूरी = 350 m। सापेक्ष चाल = 70 km\/h = 350\/18 m\/s। समय = 18 सेकंड = 0.3 मिनट।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Time, Speed and Distance",
-      "difficulty": "Moderate"
-    },
-    {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q55",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
       "questionOrder": 15,
@@ -1044,72 +549,6 @@
       "tier": "Tier 1",
       "examDate": "2025-02-04",
       "topic": "Profit and Loss",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q56",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 16,
-      "section": "Maths",
-      "questionEn": "What is the purchase price of that object which is sold in ₹ 1,566 with 8% profit?",
-      "questionHi": "उस वस्तु का क्रय मूल्य क्या है जो 8% लाभ के साथ ₹1,566 में बेची जाती है?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "₹1,420",
-        "₹1,390",
-        "₹1,400",
-        "₹1,450"
-      ],
-      "optionsHi": [
-        "₹1,420",
-        "₹1,390",
-        "₹1,400",
-        "₹1,450"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "CP = 1566 \/ 1.08 = ₹1,450.",
-      "explanationHi": "क्रय मूल्य = 1566 \/ 1.08 = ₹1,450।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Profit and Loss",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q57",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 17,
-      "section": "Maths",
-      "questionEn": "At the same rate of annual ordinary interest invests the amount of 5400 and invests the amount of Victory ₹ 9400. If at the end of 5 years, Vijay gets 840 more interest from Vipul, then know the rate of annual interest (in percentage).",
-      "questionHi": "वार्षिक साधारण ब्याज की समान दर पर विपुल ₹5400 की राशि का निवेश करता है और विजय ₹9400 की राशि का निवेश करता है। यदि 5 वर्ष के अंत में, विजय को विपुल से ₹840 अधिक ब्याज प्राप्त होता है, तो वार्षिक ब्याज की दर (प्रतिशत में) ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "4.2",
-        "2.2",
-        "3.2",
-        "6.2"
-      ],
-      "optionsHi": [
-        "4.2",
-        "2.2",
-        "3.2",
-        "6.2"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Difference in principal = ₹4000. 840 = (4000 × R × 5) \/ 100 => R = 840 \/ 200 = 4.2%.",
-      "explanationHi": "मूलधन का अंतर = ₹4000। 840 = (4000 × R × 5) \/ 100 => R = 4.2%।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Simple Interest",
       "difficulty": "Easy"
     },
     {
@@ -1179,39 +618,6 @@
       "difficulty": "Easy"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q58",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 18,
-      "section": "Maths",
-      "questionEn": "In the value of petrol (per liter) an increase of 85%. How many percentage should be done in its consumption that only 48% increase in expenditure?",
-      "questionHi": "पेट्रोल के मूल्य में (प्रति लीटर) 85% की वृद्धि होती है। इसकी खपत में कितने प्रतिशत की कमी कर दी जाए कि इस पर होने वाले व्यय में केवल 48% की वृद्धि हो?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "80%",
-        "82%",
-        "18%",
-        "20%"
-      ],
-      "optionsHi": [
-        "80%",
-        "82%",
-        "18%",
-        "20%"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "Required reduction = ((185 - 148) \/ 185) × 100 = (37 \/ 185) × 100 = 20%.",
-      "explanationHi": "खपत में कमी = ((185 - 148) \/ 185) × 100 = 20%।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Percentage",
-      "difficulty": "Easy"
-    },
-    {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q59",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
       "questionOrder": 19,
@@ -1243,72 +649,6 @@
       "examDate": "2025-02-04",
       "topic": "Percentage",
       "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q59",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 19,
-      "section": "Maths",
-      "questionEn": "A number is reduced to 15% first and then 20% are increased. Thus received number, 78 more than the original number. Find the original number.",
-      "questionHi": "एक संख्या को पहले 15% घटाया जाता है और फिर 20% बढ़ाया जाता है। इस प्रकार प्राप्त संख्या, मूल संख्या से 78 अधिक है। मूल संख्या ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "5200",
-        "4500",
-        "2600",
-        "3900"
-      ],
-      "optionsHi": [
-        "5200",
-        "4500",
-        "2600",
-        "3900"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "Net change = -15 + 20 - (15×20)\/100 = +2%. Since 2% = 78, 100% = 3900.",
-      "explanationHi": "कुल परिवर्तन = -15 + 20 - 3 = +2%। 2% = 78, अतः 100% = 3900।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "Percentage",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q60",
-      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
-      "questionOrder": 20,
-      "section": "Maths",
-      "questionEn": "HCF of two numbers is 11 and their sum is 132. If both numbers are bigger than 42, then find the difference between the two numbers.",
-      "questionHi": "दो संख्याओं का HCF, 11 है और उनका योग 132 है। यदि दोनों संख्याएँ 42 से बड़ी हैं, तो दोनों संख्याओं के बीच का अंतर ज्ञात कीजिए।",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "18",
-        "26",
-        "11",
-        "22"
-      ],
-      "optionsHi": [
-        "18",
-        "26",
-        "11",
-        "22"
-      ],
-      "correctOptionIndex": 3,
-      "explanationEn": "Numbers are 11a and 11b with a + b = 12 (co-prime). Only pair > 42 is (55, 77). Difference = 77 - 55 = 22.",
-      "explanationHi": "संख्याएँ 11a और 11b हैं जहाँ a + b = 12 (सह-अभाज्य)। 42 से बड़ी संख्याएँ 55 और 77 हैं। अंतर = 22।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2025-02-04",
-      "topic": "LCM and HCF",
-      "difficulty": "Moderate"
     },
     {
       "id": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q60",
