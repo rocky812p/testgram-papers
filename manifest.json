@@ -1,8 +1,7 @@
 {
   "schema": 2,
-  "manifestVersion": 271,
-  "updatedAtMillis": 1796615761952,
-  "relayTokenMasked": "Mw44BxYDMz0ABzQSA3JhdGcBUjFfMB57IA03OS4UMRxibUZUD1E4KhE1Fx8UORUPB3gIIDNVBVZIemBjITQLFwQ\/OQwNVTVSQhx3RgJwZWphPyZdAzYWBVAiOQwD",
+  "manifestVersion": 272,
+  "updatedAtMillis": 1796619739154,
   "papers": [
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -328,8 +327,8 @@
     },
     {
       "testId": "ssc_gd_2025_20250217_constable_shift_1",
-      "version": 9,
-      "versionTimestamp": 1796613214916,
+      "version": 10,
+      "versionTimestamp": 1796619739126,
       "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 1)",
       "titleHi": "SSC GD 2025 - Constable (17 Feb, Shift 1)",
       "exam": "SSC GD",
