@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_1796658500482",
+      "questionId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1_q12",
+      "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
+      "questionOrder": 12,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "Amrish Gurjar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #12 में Typo की समस्या",
+      "questionSnippet": "Choose the option that perfectly matches the given address.\nOriginal Address:\nFlat No 27CImperial Heights Residency Phase 12Lincoln Boulevard Central AreaChicago Illinois 60611United States of America",
+      "status": "OPEN",
+      "createdAtMillis": 1796658500482
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8_a0682ae7f240",
       "questionId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q8",
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
