@@ -1,6 +1,36 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q3_3cdee4f15274",
+      "questionId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q3",
+      "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
+      "questionOrder": 3,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #3 में Typo की समस्या",
+      "questionSnippet": "A dice has its faces marked by letters L, E, A, T, F and U. Two positions of the same dice are shown in the given figures. Which face is opposite to face E?",
+      "status": "RESOLVED",
+      "createdAtMillis": 1796628108940
+    },
+    {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q1_0d273901113c",
+      "questionId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1_q1",
+      "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
+      "questionOrder": 1,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #1 में Typo की समस्या",
+      "questionSnippet": "In a certain code language, 'drink clean water' is coded as 'rd tm kg' and 'clean your house' is coded as 'db fo tm'. How is 'clean' coded in the given language?",
+      "status": "OPEN",
+      "createdAtMillis": 1796627975028
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q83_bd553676b861",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q83",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
