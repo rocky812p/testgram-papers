@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1796633376387,
+  "version": 2,
+  "versionTimestamp": 1796633721233,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 2)",
@@ -130,18 +130,18 @@
       "questionEn": "A paper is folded and punched as shown below. How will it appear when unfolded?",
       "questionHi": "एक कागज को नीचे दर्शाए गए अनुसार मोड़कर पंच किया (पुनचेड) जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_snip_1796633563897_v2.png?t=v2_1796633721233",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optA_snip_1796633625081_v2.png?t=v2_1796633721233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optB_snip_1796633646207_v2.png?t=v2_1796633721233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optC_snip_1796633679319_v2.png?t=v2_1796633721233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optD_snip_1796633686603_v2.png?t=v2_1796633721233]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optA_snip_1796633625081_v2.png?t=v2_1796633721233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optB_snip_1796633646207_v2.png?t=v2_1796633721233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optC_snip_1796633679319_v2.png?t=v2_1796633721233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2_q4_optD_snip_1796633686603_v2.png?t=v2_1796633721233]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: The square sheet is folded diagonally twice into a quarter triangle and punched with cuts along the folded edges. Step 2: Unfolding across the first diagonal mirrors the punched shapes symmetrically. Step 3: Unfolding across the second diagonal creates a 4-fold symmetric pattern matching Option 4. Shortcut: Count the number of punched cutouts in the final fold and multiply by 4; only Option 4 preserves exact mirror symmetry across both diagonals. Note: Pay close attention to whether cuts touch the folded crease (which merge into larger shapes) or stay inside.",
