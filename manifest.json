@@ -1,8 +1,31 @@
 {
   "schema": 2,
-  "manifestVersion": 307,
-  "updatedAtMillis": 1796647525347,
+  "manifestVersion": 308,
+  "updatedAtMillis": 1796648197285,
   "papers": [
+    {
+      "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
+      "version": 1,
+      "versionTimestamp": 1796648197245,
+      "titleEn": "SSC CGL 2026 - Tier 1 (01 Oct, Shift 1)",
+      "titleHi": "SSC CGL 2026 - Tier 1 (01 Oct, Shift 1)",
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2026-10-01",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "24 Dec 2026",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1.json"
+    },
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
       "version": 9,
