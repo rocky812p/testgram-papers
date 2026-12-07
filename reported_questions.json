@@ -89,21 +89,6 @@
       "questionSnippet": "Rearrange the parts of the sentence in the correct order.\nAs the 2024 Paris Olympics approached, P. raising concerns\/diplomatic boycotts and the potential exclusion of certain nations, Q. global geopolitical tensions, including conflicts in",
       "status": "RESOLVED",
       "createdAtMillis": 1796624911873
-    },
-    {
-      "reportId": "rep_v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q1_f813d8da2869",
-      "questionId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3_q1",
-      "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
-      "questionOrder": 1,
-      "exam": "SSC MTS",
-      "subject": "Maths",
-      "userId": "0gsZbtDAT8YGbNhbc7te3K08Keh1",
-      "reporterName": "MockTest Do Aspirant",
-      "issueType": "Typo",
-      "comment": "प्रश्न #1 में Typo की समस्या",
-      "questionSnippet": "77 - 41 + 34 + (21 + 18) × 2 - 55 = ?",
-      "status": "OPEN",
-      "createdAtMillis": 1796615726646
     }
   ]
 }
