@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796658647087,
+  "version": 5,
+  "versionTimestamp": 1796658704756,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (01 Oct, Shift 1)",
@@ -391,21 +391,21 @@
       "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
       "questionOrder": 12,
       "section": "Reasoning",
-      "questionEn": "Choose the option that perfectly matches the given {{address}}.\n{{Original}} {{Address}}:\n{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611{{United}} {{States}} of {{America}}",
-      "questionHi": "उस विकल्प का चयन करें जो दिए गए पते से पूरी तरह मेल खाता है।\nमूल पता:\n{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611{{United}} {{States}} का {{America}}",
+      "questionEn": "Choose the option that perfectly matches the given address.\nOriginal address:\nFlat No 27CImperial Heights Residency Phase 12Lincoln Boulevard Central AreaChicago Illinois 60611United States of America",
+      "questionHi": "उस विकल्प का चयन करें जो दिए गए पते से पूरी तरह मेल खाता है।\nमूल पता:\nफलाट कोई नहीं 27CImperial ऊँचाई रेसिडेनकय फासे 12लिनकोलन बाउलेवारड केनटराल अरेाचिकागो इललिनोिस 60611मात्रक राज्यों का अमेरिका",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 21 {{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611{{United}} {{States}} of {{America}}",
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulvard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611 {{United}} {{States}} of {{America}}",
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60111{{United}} {{States}} of {{America}}",
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611{{United}} {{States}} of {{America}}"
+        "Flat No 27CImperial Heights Residency Phase 21 Lincoln Boulevard Central AreaChicago Illinois 60611United States of America",
+        "Flat No 27CImperial Heights Residency Phase 12Lincoln Boulvard Central AreaChicago Illinois 60611 United States of America",
+        "Flat No 27CImperial Heights Residency Phase 12Lincoln Boulevard Central AreaChicago Illinois 60111United States of America",
+        "Flat No 27CImperial Heights Residency Phase 12Lincoln Boulevard Central AreaChicago Illinois 60611United States of America"
       ],
       "optionsHi": [
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 21 {{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611{{United}} {{States}} का {{America}}",
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulvard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611 {{United}} {{States}} का {{America}}",
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60111{{United}} {{States}} का {{America}}",
-        "{{Flat}} {{No}} 27CImperial {{Heights}} {{Residency}} {{Phase}} 12{{Lincoln}} {{Boulevard}} {{Central}} {{AreaChicago}} {{Illinois}} 60611{{United}} {{States}} का {{America}}"
+        "फलाट कोई नहीं 27CImperial ऊँचाई रेसिडेनकय फासे 21 लिनकोलन बाउलेवारड केनटराल अरेाचिकागो इललिनोिस 60611मात्रक राज्यों का अमेरिका",
+        "फलाट कोई नहीं 27CImperial ऊँचाई रेसिडेनकय फासे 12लिनकोलन बाउलवारड केनटराल अरेाचिकागो इललिनोिस 60611 मात्रक राज्यों का अमेरिका",
+        "फलाट कोई नहीं 27CImperial ऊँचाई रेसिडेनकय फासे 12लिनकोलन बाउलेवारड केनटराल अरेाचिकागो इललिनोिस 60111मात्रक राज्यों का अमेरिका",
+        "फलाट कोई नहीं 27CImperial ऊँचाई रेसिडेनकय फासे 12लिनकोलन बाउलेवारड केनटराल अरेाचिकागो इललिनोिस 60611मात्रक राज्यों का अमेरिका"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Option 1 has 'Phase 21' instead of 'Phase 12'. Step 2: Option 2 misspells 'Boulvard' (missing 'e'). Step 3: Option 3 changes zip code '60611' to '60111'. Step 4: Option 4 is an exact character-for-character match. Shortcut: Scan numbers first (27, 12, 60611) to eliminate Options 1 and 3, then check spelling ('Boulevard') to eliminate Option 2. Note: Always scan digits and proper nouns separately in dense text blocks.",
