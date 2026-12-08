@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796625532023,
+  "version": 11,
+  "versionTimestamp": 1796697149696,
   "test": {
     "testId": "v9_paper_army_agniveer_2026_20260603_tier_1_shift_2",
     "titleEn": "Army Agniveer GD 2026 (03 Jun, Shift 2)",
@@ -1293,9 +1293,9 @@
         "92°E - 94°E"
       ],
       "optionsHi": [
-        "76 ° E - 78 ° E",
-        "80 ° E - 82 ° E",
-        "71 ° E - 74 ° E",
+        "76° E - 78° E",
+        "80° E - 82° E",
+        "71° E - 74° E",
         "92 ° E - 94 डिग्री E"
       ],
       "correctOptionIndex": 3,
