@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796735399490,
+  "version": 5,
+  "versionTimestamp": 1796735514320,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 1)",
@@ -526,18 +526,18 @@
       "questionEn": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "questionHi": "एक कागज़ को नीचे दर्शाए गए अनुसार मोड़कर काटा जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_snip_1796735468844_v5.png?t=v5_1796735514320",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optA_snip_1796735482174_v5.png?t=v5_1796735514320]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optB_snip_1796735491030_v5.png?t=v5_1796735514320]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optC_snip_1796735495870_v5.png?t=v5_1796735514320]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optD_snip_1796735508218_v5.png?t=v5_1796735514320]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optA_snip_1796735482174_v5.png?t=v5_1796735514320]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optB_snip_1796735491030_v5.png?t=v5_1796735514320]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optC_snip_1796735495870_v5.png?t=v5_1796735514320]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q16_optD_snip_1796735508218_v5.png?t=v5_1796735514320]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: The square paper is folded bottom-to-top into half, and then right-to-left into a top-left quarter. Step 2: In the top-left quarter, there are two circles along the diagonal (top-left corner and bottom-right corner near the centre) and two triangles. Step 3: Unfolding rightwards mirrors the inner circle to the top-right quarter's bottom-left, and unfolding downwards mirrors both top circles to the bottom half, creating 4 central circles and 4 corner circles (total 8 circles), which matches Option 4. Shortcut: Count the 2 punched circles in the quarter-fold: 2 × 4 layers = 8 circles total; only Option 4 has 8 circles. Note: Unfolding acts like taking successive mirror images across each fold line.",
