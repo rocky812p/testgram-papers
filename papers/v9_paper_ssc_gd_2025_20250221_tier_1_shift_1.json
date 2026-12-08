@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1796735763734,
+  "version": 8,
+  "versionTimestamp": 1796735941431,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 1)",
@@ -1810,8 +1810,8 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
       "questionOrder": 55,
       "section": "Maths",
-      "questionEn": "Find the value of 79 - 2 × [10 + 8 × \\{16 - 8(6 - 5) × 2\\} + 37].",
-      "questionHi": "79 - 2 × [10 + 8 × \\{16 - 8(6 - 5) × 2\\} + 37] का मान ज्ञात कीजिए।",
+      "questionEn": "Find the value of 79 - 2 × [10 + 8 × {16 - 8(6 - 5) × 2} + 37].",
+      "questionHi": "79 - 2 × [10 + 8 × {16 - 8(6 - 5) × 2} + 37] का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
