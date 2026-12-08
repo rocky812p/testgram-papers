@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_c9977d296348",
+      "questionId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10",
+      "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
+      "questionOrder": 10,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #10 में Typo की समस्या",
+      "questionSnippet": "Select the Venn diagram that best represents the relationship between the following classes.\nMango, Fruit, Table",
+      "status": "OPEN",
+      "createdAtMillis": 1796728944350
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q8_a460a45351a1",
       "questionId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q8",
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
