@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1796728610670,
+  "version": 2,
+  "versionTimestamp": 1796728633795,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -264,20 +264,20 @@
       "latexFormula": "",
       "imageUrl": "pdf_auto_crop",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "Option 1",
+        "Option 2",
+        "Option 3",
+        "Option 4"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "विकल्प 1",
+        "विकल्प 2",
+        "विकल्प 3",
+        "विकल्प 4"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Trace the folding sequence in reverse—first unfold across the vertical crease, creating a horizontal mirror image of the punched cutouts on the opposite half. Step 2: Next, unfold across the horizontal crease, creating a vertical mirror image of both halves so the top and bottom halves are symmetrical. Step 3: Only Option 1 preserves the exact orientation and symmetry of every cutout across both fold lines. Shortcut: Check the reflection across the last fold line first; any option where adjacent mirrored cutouts point in the same direction instead of facing\/mirroring each other is immediately eliminated. Note: Treat every fold line strictly as a plane mirror during unfolding.",
-      "explanationHi": "चरण 1: कागज को मोड़ने के विपरीत क्रम में खोलें—पहले ऊर्ध्वाधर मोड़ के सापेक्ष खोलने पर दूसरी तरफ क्षैतिज दर्पण प्रतिबिंब बनेगा। चरण 2: इसके बाद क्षैतिज मोड़ के सापेक्ष खोलने पर ऊपर और नीचे के भागों में ऊर्ध्वाधर सममिति बनेगी। चरण 3: केवल विकल्प 1 में ही सभी कटआउट्स की सही दिशा और दर्पण सममिति बनी हुई है। Shortcut: सबसे पहले अंतिम मोड़ रेखा के आर-पार दर्पण प्रतिबिंब की जांच करें; गलत दिशा वाले विकल्प तुरंत हट जाएंगे। Note: कागज खोलते समय प्रत्येक मोड़ रेखा को एक समतल दर्पण मानें।",
+      "explanationHi": "चरण 1: रिवर्स-फर्स्ट में फोल्डिंग अनुक्रम का पता लगाएं, ऊर्ध्वाधर क्रीज में सामने आने के बाद, विपरीत आधे पर छिद्रित कटआउट की क्षैतिज दर्पण छवि बनाएँ। चरण 2: अगला, क्षैतिज क्रीज में सामने आया, दोनों हिस्सों की लंबवत दर्पण छवि बनाकर शीर्ष और नीचे हिस्सों सममित हैं। चरण 3: केवल विकल्प 1 दोनों फोल्ड लाइनों में हर कटआउट की सटीक अभिविन्यास और समरूपता को संरक्षित करता है। शॉर्टकट: पहले अंतिम फोल्ड लाइन में प्रतिबिंब की जांच करें; कोई भी विकल्प जहां एक ही दिशा में एक ही दिशा में आसन्न प्रतिबिंबित कटआउट बिंदु तुरंत समाप्त हो जाता है तुरंत समाप्त हो जाता है। नोट: प्रकट होने के दौरान एक विमान दर्पण के रूप में सख्ती से हर गुना रेखा का इलाज करें।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -772,7 +772,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Identify Anil Srinivasan, a renowned classical pianist and music educator from Chennai. Step 2: He is famous for pioneering Western classical piano collaborations with Carnatic vocalists such as Sikkil Gurucharan. Shortcut: Link Anil Srinivasan -> Western Classical Piano in Carnatic fusion (just like U. Srinivas is famous for Mandolin). Note: Do not confuse Anil Srinivasan (Piano) with U. Srinivas (Mandolin) or L. Subramaniam (Violin).",
-      "explanationHi": "चरण 1: चेन्नई के प्रसिद्ध शास्त्रीय संगीतकार और संगीत शिक्षक अनिल श्रीनिवासन की पहचान करें। चरण 2: वे कर्नाटक शास्त्रीय संगीत के साथ पश्चिमी शास्त्रीय पियानो की जुगलबंदी के लिए जाने जाते हैं। Shortcut: अनिल श्रीनिवासन -> पियानो, जबकि यू. श्रीनिवास मैंडोलिन के लिए प्रसिद्ध हैं। Note: अनिल श्रीनिवासन और यू. श्रीनिवास के नामों में भ्रमित न हों।",
+      "explanationHi": "चरण 1: चेन्नई से एक प्रसिद्ध शास्त्रीय पियानोवादक और संगीत शिक्षक अनिल श्रीनिवासन की पहचान करें। चरण 2: वह सिक्किल गुरुचरण जैसे कार्नाटिक गायक के साथ पश्चिमी शास्त्रीय पियानो सहयोग के लिए प्रसिद्ध है। शॉर्टकट: लिंक अनिल श्रीनिवासन -> कर्नाटक संलयन में पश्चिमी शास्त्रीय पियानो (बस U की तरह। श्रीनिवास मंडोलिन के लिए प्रसिद्ध है)। नोट: U के साथ अनिल श्रीनिवासन (पियानो) को भ्रमित न करें। श्रीनिवास (मंडोलिन) या L। सुब्रमण्यम (वायलिन)।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -887,7 +887,7 @@
       "questionOrder": 27,
       "section": "GK",
       "questionEn": "Who was the prominent leader of the Deoband Movement started with the objective of preserving Islamic culture?",
-      "questionHi": "इस्लामी संस्कृति को संरक्षित करने के उद्देश्य से चलाए गए देवबंद आंदोलन का प्रमुख नेता कौन था?",
+      "questionHi": "इस्लामी संस्कृति को संरक्षित करने के उद्देश्य से चलाए गए देवबंद आंदोलन के प्रमुख नेता कौन थे?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -903,8 +903,8 @@
         "सैयद अहमद खान"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Deoband Movement was started in 1866 for the protection of Islamic culture against Western influence in Darul Uloom Deoband. Step 2: Its major founder and leader Mohammed Kasim Nanotvi and Rashid Ahmed were Gangohi. Shortcut: Deoband Movement = Mohammed Kasim Nanotvi; Aligarh Movement = Sir Syed Ahmed Khan Note: Unlike Aligarh movement, Deoband Movement was opposed to the British rule and he supported the Indian National Congress.",
-      "explanationHi": "चरण 1: देवबंद आंदोलन की शुरुआत 1866 में दारुल उलूम देवबंद में पश्चिमी प्रभाव के विरुद्ध इस्लामी संस्कृति के संरक्षण हेतु हुई थी। चरण 2: इसके प्रमुख संस्थापक और नेता मोहम्मद कासिम नानोतवी तथा रशीद अहमद गंगोही थे। Shortcut: देवबंद आंदोलन = मोहम्मद कासिम नानोतवी; अलीगढ़ आंदोलन = सर सैयद अहमद खान। Note: अलीगढ़ आंदोलन के विपरीत, देवबंद आंदोलन ब्रिटिश शासन का विरोधी था और उसने भारतीय राष्ट्रीय कांग्रेस का समर्थन किया था।",
+      "explanationEn": "Step 1: Deobal movement was started in 1866 to protect Islamic culture against the Western influence in Darul Uloom Deoband (Saharanpur, Uttar Pradesh). Step 2: Its major founder and leader Mohammed Kasim Nanotvi and Rashid Ahmed were Gangohi. Shortcut: Deoband Movement = Mohammed Qasim Nanotvi; Aligarh Movement = Sir Syed Ahmed Khan Note: Unlike Aligarh movement, the British rule was opposed to the Deoband movement and they supported the Indian National Congress.",
+      "explanationHi": "चरण 1: डारुल उलूम देवबंद (सहारनपुर, उत्तर प्रदेश) में पश्चिमी प्रभाव के खिलाफ इस्लामी संस्कृति की सुरक्षा के लिए 1866 में देवबंद आंदोलन शुरू किया गया था। चरण 2: इसके प्रमुख संस्थापक और नेता मोहम्मद कासिम नैनोतवी और रशीद अहमद गंगोही थे। शॉर्टकट: देवबंद आंदोलन = मोहम्मद कासिम नैनोटवी; अलीगढ़ आंदोलन = सर सैयद अहमद खान नोट: अलीगढ़ आंदोलन के विपरीत, देवबंद आंदोलन का विरोध ब्रिटिश शासन का विरोध किया गया और उन्होंने भारतीय राष्ट्रीय कांग्रेस का समर्थन किया।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -953,7 +953,7 @@
       "questionOrder": 29,
       "section": "GK",
       "questionEn": "Select the correct option regarding typhoid fever in humans.\nStatement A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
-      "questionHi": "मनुष्यों में टाइफाइड ज्वर के बारे में सही विकल्प का चयन कीजिए। कथन A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
+      "questionHi": "मनुष्यों में टाइफाइड ज्वर के बारे में सही विकल्प का चयन कीजिए।\nकथन A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -970,7 +970,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Evaluate Statement A: Typhoid fever is caused by the bacterium Salmonella typhi, NOT Streptococcus pneumoniae (which causes pneumonia). So Statement A is false. Step 2: Evaluate Statement B: The Widal test is the standard diagnostic serological test used to confirm typhoid fever. So Statement B is true. Step 3: Evaluate Statement C: Severe untreated typhoid fever damages the small intestine and can lead to intestinal perforation and death. So Statement C is true. Shortcut: Eliminate Statement A immediately because 'pneumoniae' clearly causes pneumonia, leaving only 'Statements B and C are correct'. Note: Salmonella typhi enters the small intestine through contaminated food and water.",
-      "explanationHi": "चरण 1: कथन A की जांच करें: टाइफाइड ज्वर Salmonella typhi जीवाणु से होता है, न कि Streptococcus pneumoniae से। अतः कथन A गलत है। चरण 2: कथन B की जांच करें: टाइफाइड की पुष्टि Widal test द्वारा की जाती है, अतः कथन B सही है। चरण 3: कथन C की जांच करें: गंभीर स्थिति में टाइफाइड छोटी आंत में छिद्रण उत्पन्न कर सकता है, अतः कथन C भी सही है। Shortcut: pneumoniae शब्द निमोनिया से जुड़ा है, इसलिए कथन A को हटाते ही सही विकल्प मिल जाता है। Note: टाइफाइड दूषित भोजन और पानी के माध्यम से फैलता है।",
+      "explanationHi": "चरण 1: कथन A का मूल्यांकन करें: टाइफाइड ज्वर साल्मोनेला टाइफी जीवाणु के कारण होता है, न कि Streptococcus pneumoniae के कारण (जो निमोनिया का कारण बनता है)। अतः कथन A असत्य है। चरण 2: कथन B का मूल्यांकन करें: विडाल परीक्षण टाइफाइड ज्वर की पुष्टि के लिए उपयोग किया जाने वाला मानक नैदानिक सीरोलॉजिकल परीक्षण है। अतः कथन B सत्य है। चरण 3: कथन C का मूल्यांकन करें: गंभीर अनुपचारित टाइफाइड ज्वर छोटी आंत को नुकसान पहुँचाता है और आंत में छिद्र (intenstinal perforation) का कारण बन सकता है। अतः कथन C सत्य है। शॉर्टकट: कथन A को तुरंत हटा दें क्योंकि 'pneumoniae' स्पष्ट रूप से निमोनिया का कारण बनता है, जिससे केवल 'Statements B and C are correct' विकल्प बचता है। नोट: साल्मोनेला टाइफी दूषित भोजन और पानी के माध्यम से छोटी आंत में प्रवेश करता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1036,7 +1036,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: In Indian archaeology, South India (such as Hallur in Karnataka, Paiyampalli in Tamil Nadu, and Brahmagiri) exhibits a distinct Neolithic-Megalithic overlap phase around 1200–1000 BCE. Step 2: During this transition in South India, the earliest iron tools and weapons appear alongside black-and-red ware pottery and megalithic burials. Shortcut: Megalithic culture + Neolithic overlap in India = South India (Deccan & Peninsular India). Note: In North India, the Chalcolithic\/Painted Grey Ware (PGW) phase preceded the Iron Age rather than a direct Neolithic-Megalithic overlap.",
-      "explanationHi": "चरण 1: भारतीय पुरातत्व के अनुसार, दक्षिण भारत में लगभग 1200–1000 ईसा पूर्व नवपाषाण और महापाषाण चरणों का स्पष्ट अतिव्यापन देखा जाता है। चरण 2: इसी संक्रमण काल के दौरान दक्षिण भारत में प्रारंभिक लौह वस्तुएं और उपकरण प्राप्त हुए हैं। Shortcut: भारत में महापाषाण संस्कृति और नवपाषाण अतिव्यापन = दक्षिण भारत। Note: उत्तर भारत में लौह युग से पहले ताम्रपाषाण और चित्रित धूसर मृदभांड संस्कृति पाई जाती है।",
+      "explanationHi": "चरण 1: भारतीय पुरातत्व, दक्षिण भारत में (जैसे कर्नाटक में हॉलूर, तमिलनाडु में पायाम्पल्ली, ब्रह्मागिरी) 1200-1000 BCE के आसपास एक अलग नियोलिथिक-मेगालिथिक ओवरलैप चरण प्रदर्शित करता है। चरण 2: दक्षिण भारत में इस संक्रमण के दौरान, सबसे शुरुआती लौह उपकरण और हथियार काले और लाल बर्तन मिट्टी के बर्तनों और मेगालिथिक दफन के साथ दिखाई देते हैं। शॉर्टकट: मेगालिथिक संस्कृति + भारत में नियोलिथिक ओवरलैप = दक्षिण भारत (डेक्कन और प्रायद्वीपीय भारत)। नोट: उत्तर भारत में, चाल्कोलिथिक \/ चित्रित ग्रे वेयर ( PGW ) चरण प्रत्यक्ष नियोलिथिक-मेगालिथिक ओवरलैप के बजाय लौह युग से पहले था।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1068,8 +1068,8 @@
         "अमृत मोहन प्रसाद"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Nitin Agarwal was sent back to his original cadre in August 2024, 1990 batch IPS officer Daljit Singh Chaudhary was appointed Director General of Border Security Force ( BSF ). Step 2: BSF protects the boundaries from India and Bangladesh. Shortcut: DG in August 2024: Daljit Singh Chaudhary at the location of Nitin Agarwal. NOTE: BSF was established on 1 December 1965 and it acts under the Home Ministry.",
-      "explanationHi": "चरण 1: अगस्त 2024 में नितिन अग्रवाल को उनके मूल कैडर में वापस भेजे जाने के बाद, 1990 बैच के आईपीएस अधिकारी दलजीत सिंह चौधरी को सीमा सुरक्षा बल (BSF) का महानिदेशक नियुक्त किया गया। चरण 2: बीएसएफ भारत की पाकिस्तान और बांग्लादेश से लगने वाली सीमाओं की रक्षा करता है। Shortcut: अगस्त 2024 में BSF महानिदेशक: नितिन अग्रवाल के स्थान पर दलजीत सिंह चौधरी। Note: बीएसएफ की स्थापना 1 दिसंबर 1965 को हुई थी और यह गृह मंत्रालय के अधीन कार्य करता है।",
+      "explanationEn": "Step 1: After being sent back to Nitin Agarwal in his original cadre in August 2024, the Director General of Border Security Force ( BSF ) to the IPS officer Daljit Singh Chaudhary (then SSB Director General) Was appointed Step 2: BSF protects the boundaries from India and Bangladesh. Shortcut: DG in August 2024: Daljit Singh Chaudhary at the location of Nitin Agarwal. NOTE: BSF was established on 1 December 1965 and it acts under the Home Ministry.",
+      "explanationHi": "चरण 1: अगस्त 2024 में नितिन अग्रवाल को उनके मूल कैडर में वापस भेजे जाने के बाद, आईपीएस अधिकारी दलजीत सिंह चौधरी (तत्कालीन एसएसबी महानिदेशक) को सीमा सुरक्षा बल (BSF) का महानिदेशक नियुक्त किया गया। चरण 2: बीएसएफ पाकिस्तान और बांग्लादेश के साथ भारत की सीमाओं की रक्षा करता है। शॉर्टकट: अगस्त 2024 में महानिदेशक: दलजीत सिंह चौधरी ने नितिन अग्रवाल का स्थान लिया। नोट: बीएसएफ की स्थापना 1 दिसंबर 1965 को हुई थी और यह गृह मंत्रालय के अधीन कार्य करता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1101,8 +1101,8 @@
         "नितिन जयराम गडकरी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Former Chief Minister of Karnataka in the Union Council of Central Council of Karnataka formed in June 2024. Kumaraswamy was appointed the Cabinet Minister of Central Heavy Industries and the Ministry of Steel. Step 2: Confirm other options: Manohar Lal Khattar, Amit Shah, Nitin Gadkari. Shortcut: HD Kumaraswamy = Heavy Industries and Steel Minister Note: Keep double departments of major cabinet ministers in mind.",
-      "explanationHi": "चरण 1: जून 2024 में गठित केंद्रीय मंत्रिपरिषद में कर्नाटक के पूर्व मुख्यमंत्री एच.डी. कुमारस्वामी को केंद्रीय भारी उद्योग तथा इस्पात मंत्रालय का कैबिनेट मंत्री नियुक्त किया गया। चरण 2: अन्य विकल्पों की पुष्टि करें: मनोहर लाल खट्टर, अमित शाह, नितिन गडकरी। Shortcut: एच.डी. कुमारस्वामी = भारी उद्योग और इस्पात मंत्री। Note: प्रमुख कैबिनेट मंत्रियों के दोहरे विभागों को भी ध्यान में रखें।",
+      "explanationEn": "Step 1: Former Chief Minister of Karnataka in the Union Council of Central Council of Karnataka formed in June 2024. Kumaraswamy was appointed the Cabinet Minister of Central Heavy Industries and the Ministry of Steel. Step 2: Confirm other options: Manohar Lal Khattar (Energy and Housing and Urban Work), Amit Shah (Home and Cooperative), Nitin Gadkari (Road Transport and Highway). Shortcut: HD Kumaraswamy = Heavy Industries and Steel Minister Note: Keep double departments of major cabinet ministers in mind.",
+      "explanationHi": "चरण 1: जून 2024 में गठित केंद्रीय मंत्रिपरिषद में कर्नाटक के पूर्व मुख्यमंत्री एच.डी. कुमारस्वामी को केंद्रीय भारी उद्योग तथा इस्पात मंत्रालय का कैबिनेट मंत्री नियुक्त किया गया। चरण 2: अन्य विकल्पों की पुष्टि करें: मनोहर लाल खट्टर (ऊर्जा एवं आवास व शहरी कार्य), अमित शाह (गृह एवं सहकारिता), नितिन गडकरी (सड़क परिवहन एवं राजमार्ग)। Shortcut: एच.डी. कुमारस्वामी = भारी उद्योग और इस्पात मंत्री। Note: प्रमुख कैबिनेट मंत्रियों के दोहरे विभागों को भी ध्यान में रखें।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1118,7 +1118,7 @@
       "questionOrder": 34,
       "section": "GK",
       "questionEn": "In which year did Henry Moseley use X-rays to measure the wavelengths of elements and correlate these measurements with their atomic numbers?",
-      "questionHi": "हेनरी मोसले ने किस वर्ष तत्वों की तरंग दैर्ध्य को मापने के लिए X-rays का उपयोग किया और इन मापों को उनके atomic numbers के साथ सहसंबंधित किया?",
+      "questionHi": "हेनरी मोसले ने किस वर्ष तत्वों की तरंगदैर्ध्य को मापने के लिए X-rays का उपयोग किया और इन मापों को उनके परमाणु क्रमांक के साथ सहसंबंधित किया?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1184,7 +1184,7 @@
       "questionOrder": 36,
       "section": "GK",
       "questionEn": "According to the Union Budget 2023-24 of the Government of India, under which scheme will 500 new 'waste to wealth' plants be established?",
-      "questionHi": "भारत सरकार के 2023-24 केंद्रीय बजट के अनुसार, किस योजना के तहत 500 नए 'waste to wealth' संयंत्र स्थापित किए जाएंगे?",
+      "questionHi": "भारत सरकार के केंद्रीय बजट 2023-24 के अनुसार, किस योजना के तहत 500 नए 'waste to wealth' संयंत्र स्थापित किए जाएंगे?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1195,13 +1195,13 @@
       ],
       "optionsHi": [
         "PM KUSUM",
-        "उजजवाला योजाना",
-        "SWACHH भारत",
+        "उज्ज्वला योजना",
+        "स्वच्छ भारत",
         "गोबारधान"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: In the Union Budget 2023-24, the Government announced the establishment of 500 new 'waste to wealth' plants to promote a circular economy. Step 2: These plants (including 200 compressed biogas plants and 300 community\/cluster-based plants) are being set up under the GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan) scheme. Shortcut: 500 'Waste to Wealth' plants = GOBARdhan scheme. Note: GOBARdhan was launched in 2018 under the Swachh Bharat Mission (Grameen) to convert cattle dung and organic waste into biogas and bio-slurry.",
-      "explanationHi": "चरण 1: केंद्रीय बजट 2023-24 में चक्रीय अर्थव्यवस्था को बढ़ावा देने के लिए 500 नए 'waste to wealth' संयंत्र स्थापित करने की घोषणा की गई थी। चरण 2: ये संयंत्र GOBARdhan योजना के तहत स्थापित किए जा रहे हैं। Shortcut: 500 'Waste to Wealth' संयंत्र = GOBARdhan योजना। Note: GOBARdhan योजना 2018 में शुरू की गई थी।",
+      "explanationHi": "चरण 1: केंद्रीय बजट में 2023-24 में, सरकार ने एक परिपत्र अर्थव्यवस्था को बढ़ावा देने के लिए 500 नए 'waste to wealth' पौधों की स्थापना की घोषणा की। चरण 2: इन पौधों (200 संपीड़ित बायोगैस संयंत्रों और 300 समुदाय \/ क्लस्टर-आधारित पौधों सहित) गोबरभान (गैल्वेनाइजिंग कार्बनिक जैव-कृषि संसाधन धन) योजना के तहत स्थापित किए जा रहे हैं। शॉर्टकट: 500 'Waste to Wealth' संयंत्र = गोबरदन योजना। नोट: गोबरभान को स्वच्छ भारत मिशन (ग्रामीण) के तहत स्वच्छ भारत मिशन (ग्रामीण) के तहत बायोगैस और जैव-स्लरी में मवेशी गोबर और जैविक अपशिष्ट को बदलने के लिए लॉन्च किया गया था।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1217,7 +1217,7 @@
       "questionOrder": 37,
       "section": "GK",
       "questionEn": "According to the Economic Survey 2022-23, how many students were enrolled in higher education in India during the year 2020-21?",
-      "questionHi": "आर्थिक सर्वेक्षण 2022-23 के अनुसार, वर्ष 2020-21 के दौरान भारत में higher education में कितने विद्यार्थियों का नामांकन हुआ था?",
+      "questionHi": "आर्थिक सर्वेक्षण 2022-23 के अनुसार, वर्ष 2020-21 के दौरान भारत में उच्च शिक्षा में कितने विद्यार्थियों का नामांकन हुआ था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
