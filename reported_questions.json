@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q2_cbe15bc67c3b",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q2",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_reattempt_mistake_drill",
+      "questionOrder": 1,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "8xXTNFIVRxMV74NY0H9dhF2Re2i2",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Wrong Answer",
+      "comment": "प्रश्न #1 में Wrong Answer की समस्या",
+      "questionSnippet": "If 19 → 91, 82 → 28, then 75 → ?",
+      "status": "OPEN",
+      "createdAtMillis": 1796734341552
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_e0f21271f6fb",
       "questionId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13",
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
