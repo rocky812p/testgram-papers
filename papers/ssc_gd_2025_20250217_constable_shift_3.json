@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796575222930,
+  "version": 9,
+  "versionTimestamp": 1796697065164,
   "test": {
     "testId": "ssc_gd_2025_20250217_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 3)",
@@ -304,7 +304,7 @@
       ],
       "optionsHi": [
         "REPAP",
-        "Я A ԥ A ԥ",
+        "मैं A Ԥ A ԥ",
         "PAEPR",
         "REPAQ"
       ],
