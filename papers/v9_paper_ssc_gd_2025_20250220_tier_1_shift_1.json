@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796727803809,
+  "version": 5,
+  "versionTimestamp": 1796727928472,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -328,18 +328,18 @@
       "questionEn": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "questionHi": "एक कागज को नीचे दिखाए अनुसार मोड़ा और काटा गया है। खोलने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_snip_1796727884893_v5.png?t=v5_1796727928472",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optA_snip_1796727895884_v5.png?t=v5_1796727928472]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optB_snip_1796727908493_v5.png?t=v5_1796727928472]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optC_snip_1796727914100_v5.png?t=v5_1796727928472]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optD_snip_1796727920266_v5.png?t=v5_1796727928472]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optA_snip_1796727895884_v5.png?t=v5_1796727928472]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optB_snip_1796727908493_v5.png?t=v5_1796727928472]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optC_snip_1796727914100_v5.png?t=v5_1796727928472]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q10_optD_snip_1796727920266_v5.png?t=v5_1796727928472]]"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Unfold the cut paper step-by-step in reverse order of folding across symmetry lines. Step 2: Option 1 matches the symmetric unfolded pattern in the official key. Shortcut: Count symmetry reflections along each fold line. Note: Every cut near a fold line creates a mirror pair across that line.",
