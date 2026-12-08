@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796728675579,
+  "version": 5,
+  "versionTimestamp": 1796728748043,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -130,18 +130,18 @@
       "questionEn": "Select the option figure in which the given figure (X) is embedded as its part (rotation is not allowed).",
       "questionHi": "उस विकल्प आकृति का चयन कीजिए जिसमें दी गई आकृति (X) उसके भाग के रूप में निहित है (घूर्णन की अनुमति नहीं है)।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_snip_1796728689772_v5.png?t=v5_1796728748043",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optA_snip_1796728706562_v5.png?t=v5_1796728748043]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optB_snip_1796728719678_v5.png?t=v5_1796728748043]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optC_snip_1796728726199_v5.png?t=v5_1796728748043]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optD_snip_1796728737296_v5.png?t=v5_1796728748043]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optA_snip_1796728706562_v5.png?t=v5_1796728748043]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optB_snip_1796728719678_v5.png?t=v5_1796728748043]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optC_snip_1796728726199_v5.png?t=v5_1796728748043]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q4_optD_snip_1796728737296_v5.png?t=v5_1796728748043]]"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Carefully observe the exact orientation, angles, and line intersections of figure (X). Step 2: Scan Option 1 without rotating figure (X); all line segments of (X) match cleanly within Option 1, whereas Options 2, 3, and 4 either lack a connecting line or alter the orientation. Shortcut: Focus on the most distinctive corner or slant line of (X) and eliminate options that do not contain that exact angle. Note: Pay strict attention to 'rotation is not allowed'—never tilt your head or mentally rotate the target shape.",
