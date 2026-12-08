@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796727615325,
+  "version": 4,
+  "versionTimestamp": 1796727803809,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -262,18 +262,18 @@
       "questionEn": "Select the option in which the given figure (X) is embedded (rotation is NOT allowed).",
       "questionHi": "उस विकल्प का चयन करें जिसमें दी गई आकृति (X) अंतर्निहित है (घुमाने की अनुमति नहीं है)।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_snip_1796727698441_v4.png?t=v4_1796727803809",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optA_snip_1796727759716_v4.png?t=v4_1796727803809]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optB_snip_1796727776278_v4.png?t=v4_1796727803809]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optC_snip_1796727782723_v4.png?t=v4_1796727803809]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optD_snip_1796727792768_v4.png?t=v4_1796727803809]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optA_snip_1796727759716_v4.png?t=v4_1796727803809]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optB_snip_1796727776278_v4.png?t=v4_1796727803809]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optC_snip_1796727782723_v4.png?t=v4_1796727803809]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q8_optD_snip_1796727792768_v4.png?t=v4_1796727803809]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Trace the exact line segments and angles of figure (X) without rotating it. Step 2: Option 2 contains the matching embedded shape as indicated by the official answer key. Shortcut: Match a distinctive corner or line length first. Note: Do not rotate figure (X) when matching options.",
