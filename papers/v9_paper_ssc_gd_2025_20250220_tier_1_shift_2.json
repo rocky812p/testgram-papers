@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796728176056,
+  "version": 4,
+  "versionTimestamp": 1796728345677,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 2)",
@@ -262,18 +262,18 @@
       "questionEn": "Select the option figure in which the given figure (X) is embedded as its part (rotation NOT allowed).",
       "questionHi": "उस विकल्प आकृति का चयन करें जिसमें दी गई आकृति (X) उसके भाग के रूप में अंतर्निहित है (घुमाने की अनुमति नहीं है)।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_snip_1796728276342_v4.png?t=v4_1796728345677",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optA_snip_1796728301575_v4.png?t=v4_1796728345677]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optB_snip_1796728311896_v4.png?t=v4_1796728345677]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optC_snip_1796728323255_v4.png?t=v4_1796728345677]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optD_snip_1796728332777_v4.png?t=v4_1796728345677]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optA_snip_1796728301575_v4.png?t=v4_1796728345677]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optB_snip_1796728311896_v4.png?t=v4_1796728345677]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optC_snip_1796728323255_v4.png?t=v4_1796728345677]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q8_optD_snip_1796728332777_v4.png?t=v4_1796728345677]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Examine figure (X): it consists of a square in the bottom-left quadrant touching a right-angled triangle in the top-right quadrant at their common central vertex. Step 2: Check Option 4: the bottom-left quadrant of the inner 2×2 grid forms the exact square, and the upper half of the right-pointing triangle in the top-right quadrant forms the exact triangle without any rotation. Shortcut: Look for a grid with a vertical and horizontal midline dividing a square (bottom-left) and a triangle (top-right)—only Option 4 has both horizontal and vertical central lines! Note: Always respect the 'rotation NOT allowed' condition.",
