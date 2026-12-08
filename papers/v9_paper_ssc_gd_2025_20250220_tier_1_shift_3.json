@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1796728748043,
+  "version": 6,
+  "versionTimestamp": 1796728813695,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -229,7 +229,7 @@
       "questionEn": "The letters N, R, P, I, T and E are written on the faces of a dice. Two positions of the same dice are shown in the given figures. Which face is opposite to face E?",
       "questionHi": "एक पासे के फलकों पर अक्षर N, R, P, I, T और E अंकित हैं। दी गई आकृतियों में एक ही पासे की दो स्थितियाँ दर्शाई गई हैं। कौन-सा फलक, फलक E के विपरीत है?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q7_snip_1796728806987_v6.png?t=v6_1796728813695",
       "optionsEn": [
         "I",
         "T",
