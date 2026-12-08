@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q11_4fc7577f1616",
+      "questionId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q11",
+      "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
+      "questionOrder": 11,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #11 में Typo की समस्या",
+      "questionSnippet": "In a certain code language, 'I @ Z' means 'I is the husband of Z', 'I * Z' means 'I is the mother of Z', 'I $ Z' means 'I is the daughter of Z' and 'I # Z' means 'I is the father of Z'.\nIf 'L * A @ Q * M', then how is L related to Q based o",
+      "status": "OPEN",
+      "createdAtMillis": 1796729133016
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_c9977d296348",
       "questionId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10",
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
