@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1796703868638,
+  "version": 2,
+  "versionTimestamp": 1796727356429,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -64,18 +64,18 @@
       "questionEn": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series.",
       "questionHi": "दिए गए विकल्पों में से उस आकृति को पहचानें जिसे प्रश्न चिह्न (?) के स्थान पर रखने से श्रृंखला तार्किक रूप से पूरी होगी।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_snip_1796727296115_v2.png?t=v2_1796727356429",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optA_snip_1796727323787_v2.png?t=v2_1796727356429]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optB_snip_1796727332926_v2.png?t=v2_1796727356429]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optC_snip_1796727338513_v2.png?t=v2_1796727356429]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optD_snip_1796727343336_v2.png?t=v2_1796727356429]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optA_snip_1796727323787_v2.png?t=v2_1796727356429]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optB_snip_1796727332926_v2.png?t=v2_1796727356429]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optC_snip_1796727338513_v2.png?t=v2_1796727356429]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q2_optD_snip_1796727343336_v2.png?t=v2_1796727356429]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Observe the rotational\/incremental progression across the sequence of figures. Step 2: Option 4 continues the exact pattern shown in the official answer key. Shortcut: Track one distinctive feature across steps to eliminate wrong figures quickly. Note: Check orientation changes carefully in visual series.",
