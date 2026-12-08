@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1796653335736,
+  "version": 12,
+  "versionTimestamp": 1796697217610,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250207_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (07 Feb, Shift 1)",
@@ -1122,7 +1122,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "Uttar Pradesh",
         "Madhya Pradesh",
         "Arunachal Pradesh"
@@ -1134,7 +1134,7 @@
         "अरुणाचल प्रदेश"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "The Halda Festival is a major festival celebrated in the Lahaul Valley of Himachal Pradesh.",
+      "explanationEn": "Halda Festival is a major festival celebrated in Lahaul Valley of Himachal Pradesh.",
       "explanationHi": "हाल्दा महोत्सव हिमाचल प्रदेश की लाहौल घाटी में मनाया जाने वाला एक प्रमुख त्योहार है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -1190,7 +1190,7 @@
       "optionsEn": [
         "West Bengal",
         "Gujarat",
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "Punjab"
       ],
       "optionsHi": [
