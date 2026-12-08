@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796728345677,
+  "version": 5,
+  "versionTimestamp": 1796728474233,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 2)",
@@ -361,18 +361,18 @@
       "questionEn": "The sequence of folding a piece of paper and the manner in which the folded paper is cut is shown in the following figures. How would this paper look when unfolded?",
       "questionHi": "कागज के एक टुकड़े को मोड़ने का क्रम और मुड़े हुए कागज को काटने का तरीका निम्नलिखित आकृतियों में दिखाया गया है। खोलने पर यह कागज कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_snip_1796728411305_v5.png?t=v5_1796728474233",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optA_snip_1796728431240_v5.png?t=v5_1796728474233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optB_snip_1796728439248_v5.png?t=v5_1796728474233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optC_snip_1796728456092_v5.png?t=v5_1796728474233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optD_snip_1796728465485_v5.png?t=v5_1796728474233]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optA_snip_1796728431240_v5.png?t=v5_1796728474233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optB_snip_1796728439248_v5.png?t=v5_1796728474233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optC_snip_1796728456092_v5.png?t=v5_1796728474233]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q11_optD_snip_1796728465485_v5.png?t=v5_1796728474233]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Unfold the paper step-by-step in reverse order of folding (first horizontally across the vertical crease, then vertically across the horizontal crease). Step 2: The circle and star cuts made on the folded quarter mirror across both fold axes into all four quadrants, matching the exact symmetric layout in Option 4. Shortcut: Count the total number of circles and stars after mirroring across the two perpendicular folds and match their relative positions to Option 4. Note: Unfolding across a crease always creates a mirror image of the punched shapes.",
