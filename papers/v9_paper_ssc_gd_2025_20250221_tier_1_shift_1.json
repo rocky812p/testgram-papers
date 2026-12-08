@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796735280250,
+  "version": 4,
+  "versionTimestamp": 1796735399490,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 1)",
@@ -427,18 +427,18 @@
       "questionEn": "Select the Venn diagram that best represents the relationship between the following classes.\nTiger, Monkey, Animal",
       "questionHi": "निम्नलिखित वर्गों के बीच संबंधों को सटीक रूप से निरूपित करने वाले वेन आरेख का चयन कीजिए।\nबाघ, बंदर, पशु",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optA_snip_1796735358250_v4.png?t=v4_1796735399490]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optB_snip_1796735373148_v4.png?t=v4_1796735399490]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optC_snip_1796735385992_v4.png?t=v4_1796735399490]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optD_snip_1796735393088_v4.png?t=v4_1796735399490]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optA_snip_1796735358250_v4.png?t=v4_1796735399490]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optB_snip_1796735373148_v4.png?t=v4_1796735399490]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optC_snip_1796735385992_v4.png?t=v4_1796735399490]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_optD_snip_1796735393088_v4.png?t=v4_1796735399490]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Both Tiger and Monkey are distinct species belonging to the broader category of Animals. Step 2: Therefore, two separate non-overlapping circles (Tiger and Monkey) lie completely inside one larger circle (Animal), which matches Option 4. Shortcut: Since all tigers and all monkeys are animals, look for two disjoint circles inside one outer circle. Note: Tigers and monkeys have zero overlap as species.",
