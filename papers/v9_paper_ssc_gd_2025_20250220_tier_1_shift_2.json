@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 6,
-  "versionTimestamp": 1796728623177,
+  "versionTimestamp": 1796728627040,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 2)",
@@ -427,18 +427,18 @@
       "questionEn": "The sequence of folding a piece of paper and the manner in which the folded paper is cut is shown in the following figures. How would this paper look when unfolded?",
       "questionHi": "कागज के एक टुकड़े को मोड़ने का क्रम और मुड़े हुए कागज को काटने का तरीका निम्नलिखित आकृतियों में दिखाया गया है। खोलने पर यह कागज कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_snip_1796728552150_v6.png?t=v6_1796728627040",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optA_snip_1796728584452_v6.png?t=v6_1796728627040]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optB_snip_1796728597572_v6.png?t=v6_1796728627040]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optC_snip_1796728607800_v6.png?t=v6_1796728627040]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optD_snip_1796728617218_v6.png?t=v6_1796728627040]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optA_snip_1796728584452_v6.png?t=v6_1796728627040]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optB_snip_1796728597572_v6.png?t=v6_1796728627040]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optC_snip_1796728607800_v6.png?t=v6_1796728627040]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q13_optD_snip_1796728617218_v6.png?t=v6_1796728627040]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Trace the folds backward—first unfold along the diagonal\/secondary crease and then unfold along the main fold line. Step 2: Each punched shape reflects symmetrically across the fold lines, resulting in the exact pattern shown in Option 3. Shortcut: Look at the shapes punched near the center versus the outer edges and mirror them across the crease lines to eliminate options 1, 2, and 4 immediately. Note: Symmetrical folds always preserve equal distance of cuts from the fold axis.",
@@ -871,7 +871,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: The Telugu song 'Naatu Naatu' from S.S. Rajamouli's film 'RRR' (2022) won both the 80th Golden Globe Award and the 95th Academy Award (Oscar) for Best Original Song in 2023. Step 2: It was composed by M.M. Keeravani, written by Chandrabose, and sung by Rahul Sipligunj and Kaala Bhairava. Shortcut: Link 'Naatu Naatu' (RRR) with composer M.M. Keeravani and singers Rahul Sipligunj & Kaala Bhairava. Note: 'Naatu Naatu' became the first song from an Indian film to win an Oscar.",
-      "explanationHi": "चरण 1: एस.एस. राजामौली की फिल्म 'RRR' (2022) के तेलुगु गीत 'Naatu Naatu' ने 2023 में सर्वश्रेष्ठ मूल गीत के लिए 80वां गोल्डन ग्लोब पुरस्कार और 95वां अकादमी पुरस्कार (ऑस्कर) दोनों जीते। चरण 2: इसके संगीतकार M.M. Keeravani, गीतकार Chandrabose तथा गायक Rahul Sipligunj और Kalabhairava हैं। Shortcut: 'Naatu Naatu' के गायक Rahul Sipligunj और Kalabhairava का नाम याद रखें। Note: 'Naatu Naatu' ऑस्कर जीतने वाला पहला भारतीय फिल्म गीत बना।",
+      "explanationHi": "चरण 1: एस.एस. राजामौली की फिल्म 'RRR' (2022) के तेलुगु गीत 'नाटू नाटू' ने 2023 में सर्वश्रेष्ठ मूल गीत के लिए 80वां गोल्डन ग्लोब पुरस्कार और 95वां अकादमी पुरस्कार (ऑस्कर) दोनों जीते। चरण 2: इसके संगीतकार एम.एम. कीरावनी, गीतकार चंद्रबोस तथा गायक राहुल सिप्लीगुंज और कालभैरव हैं। Shortcut: 'नाटू नाटू' के गायक राहुल सिप्लीगुंज और कालभैरव का नाम याद रखें। Note: 'नाटू नाटू' ऑस्कर जीतने वाला पहला भारतीय फिल्म गीत बना।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
