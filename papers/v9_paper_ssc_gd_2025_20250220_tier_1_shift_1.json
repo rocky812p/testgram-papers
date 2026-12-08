@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1796727928472,
+  "version": 6,
+  "versionTimestamp": 1796728056446,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -427,18 +427,18 @@
       "questionEn": "A square sheet of paper is folded along the dotted line successively along the directions shown and is then punched after the last fold. How would the paper look when unfolded?",
       "questionHi": "एक वर्गाकार कागज को दिखाई गई दिशाओं में बिंदुकित रेखा के अनुदिश क्रमिक रूप से मोड़ा जाता है और अंतिम मोड़ के बाद छेद किया जाता है। खोलने पर कागज कैसा दिखेगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_snip_1796728049247_v6.png?t=v6_1796728056446",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optA_snip_1796728010892_v6.png?t=v6_1796728056446]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optB_snip_1796728016639_v6.png?t=v6_1796728056446]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optC_snip_1796728020860_v6.png?t=v6_1796728056446]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optD_snip_1796728026658_v6.png?t=v6_1796728056446]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optA_snip_1796728010892_v6.png?t=v6_1796728056446]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optB_snip_1796728016639_v6.png?t=v6_1796728056446]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optC_snip_1796728020860_v6.png?t=v6_1796728056446]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q13_optD_snip_1796728026658_v6.png?t=v6_1796728056446]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Unfold the square sheet sequentially across each fold axis in reverse order. Step 2: Option 2 shows the exact symmetric arrangement of punched holes per the official answer key. Shortcut: Trace each punch outward across the final two fold lines. Note: Check both horizontal and vertical reflections.",
