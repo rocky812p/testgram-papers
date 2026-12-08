@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13_c0a7579ec6a9",
+      "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q13",
+      "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
+      "questionOrder": 13,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #13 में Typo की समस्या",
+      "questionSnippet": "Select the Venn diagram that best represents the relationship between the following classes.\nTiger, Monkey, Animal",
+      "status": "OPEN",
+      "createdAtMillis": 1796735321134
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q4_73c3e92fe365",
       "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q4",
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
