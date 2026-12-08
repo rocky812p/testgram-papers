@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1796573413258,
+  "version": 7,
+  "versionTimestamp": 1796697113554,
   "test": {
     "testId": "ssc_gd_2025_20250213_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (13 Feb, Shift 1)",
@@ -1348,7 +1348,7 @@
       "testId": "ssc_gd_2025_20250213_constable_shift_1",
       "questionOrder": 41,
       "section": "Maths",
-      "questionEn": "Gopal, Akshay and Atul's average weight is 45 kg. If the average weight of Gopal and Akshay is 43 kg and the average weight of Akshay and Atul is 43 kg, what is the weight of renewable (kg)?",
+      "questionEn": "The average weight of Gopal, Akshay and Atul is 45 kg. If the average weight of Gopal and Akshay is 43 kg and the average weight of Akshay and Atul is 43 kg, then what is the weight (in kg) of Akshay?",
       "questionHi": "गोपाल, अक्षय और अतुल का औसत वजन 45 किग्रा है। यदि गोपाल और अक्षय का औसत वजन 43 किग्रा है तथा अक्षय और अतुल का औसत वजन 43 किग्रा है, तो अक्षय का वजन (किग्रा में) क्या है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1365,7 +1365,7 @@
         "37"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Gopal + Akshay + Atul's total weight = 45 x 3 = 135 kg. Gopal + Akshay = 43 x 2 = 86 kg. Akshay + Atul = 43 x 2 = 86 kg. Weight of renewable = (86 + 86) - 135 = 37 kg.",
+      "explanationEn": "Total weight of Gopal + Akshay + Atul = 45 x 3 = 135 kg. Gopal + Akshay = 43 x 2 = 86 kg. Akshay + Atul = 43 x 2 = 86 kg. Akshay's weight = (86 + 86) - 135 = 37 kg.",
       "explanationHi": "गोपाल + अक्षय + अतुल का कुल वजन = 45 x 3 = 135 किग्रा। गोपाल + अक्षय = 43 x 2 = 86 किग्रा। अक्षय + अतुल = 43 x 2 = 86 किग्रा। अक्षय का वजन = (86 + 86) - 135 = 37 किग्रा।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -1887,9 +1887,9 @@
         "a = 2b"
       ],
       "optionsHi": [
-        "A = b²",
+        "ए = बी²",
         "2 ए = बी",
-        "a² = B",
+        "ए² = बी",
         "ए = 2 बी"
       ],
       "correctOptionIndex": 2,
