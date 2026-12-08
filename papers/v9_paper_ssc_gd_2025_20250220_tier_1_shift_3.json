@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1796728918877,
+  "version": 8,
+  "versionTimestamp": 1796729069985,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -330,16 +330,16 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optA_snip_1796728987986_v8.png?t=v8_1796729069985]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optB_snip_1796729000668_v8.png?t=v8_1796729069985]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optC_snip_1796729012773_v8.png?t=v8_1796729069985]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optD_snip_1796729052228_v8.png?t=v8_1796729069985]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optA_snip_1796728987986_v8.png?t=v8_1796729069985]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optB_snip_1796729000668_v8.png?t=v8_1796729069985]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optC_snip_1796729012773_v8.png?t=v8_1796729069985]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q10_optD_snip_1796729052228_v8.png?t=v8_1796729069985]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Identify the logical relationship among the three entities: Every Mango is a type of Fruit, so the circle for 'Mango' lies completely inside the circle for 'Fruit'. Step 2: A 'Table' is a piece of furniture and has no relation to either Mango or Fruit, so its circle stays completely separate from both. Step 3: Option 2 depicts one circle completely inside another, with a third disjoint circle outside. Shortcut: Look for 'All A are B, and C is completely unrelated'—that always translates to two concentric circles plus one separate circle. Note: Never confuse botanical or everyday categories; check each pair (Mango-Fruit, Fruit-Table, Mango-Table) independently.",
