@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 13,
-  "versionTimestamp": 1796653318654,
+  "version": 14,
+  "versionTimestamp": 1796697209513,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (10 Feb, Shift 2)",
@@ -1579,7 +1579,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_2",
       "questionOrder": 48,
       "section": "Maths",
-      "questionEn": "Sachin's two grandchildren are animate and profitable. 13-year-old Chetan gets some funds from Sachin's property and 14-year-old Vipul gets the rest of the money. But the Chetan and Vipul will get the money only when they will be 23 years old. Till then the money will be deposited in the bank and it will get interest at 8% annual rate annually. When both are 23 years old, they get the same amount. If Sachin had a total money ₹ 23400, so how much money did Sachin (in the beginning) in the beginning?",
+      "questionEn": "Sachin has two grandsons, Chetan and Vipul. 13 year old Chetan gets some of the money from Sachin's estate and 14 year old Vipul gets the rest. But Chetan and Vipul will get the amount only when they turn 23 years old. Till then the money will remain deposited in the bank and it will get interest at the rate of 8% compounded annually. When both turn 23, they get the same amount. If the total amount of money with Sachin was ₹ 23400, then how much money (in ₹) did Sachin give to Vipul initially?",
       "questionHi": "सचिन के दो पोते चेतन और विपुल हैं। 13 वर्षीय चेतन को सचिन की संपत्ति से कुछ धनराशि मिलती है और 14 वर्षीय विपुल को बाकी धनराशि मिलती है। लेकिन चेतन और विपुल को धनराशि तभी मिलेगी जब वे 23 वर्ष के हो जाएंगे। तब तक धनराशि बैंक में जमा रहेगी और उस पर वार्षिक रूप से चक्रवृद्धित 8% वार्षिक दर पर ब्याज मिलेगा। जब दोनों 23 वर्ष के हो जाते हैं, तो उन्हें समान राशि मिलती है। यदि सचिन के पास कुल धनराशि ₹23400 थी, तो सचिन ने विपुल को शुरुआत में कितनी धनराशि (₹ में) दी थी?",
       "latexFormula": "",
       "imageUrl": "",
