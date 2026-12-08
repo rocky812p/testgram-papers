@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1796697257800,
+  "version": 13,
+  "versionTimestamp": 1796700429330,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 3)",
@@ -1183,7 +1183,7 @@
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
       "questionOrder": 36,
       "section": "GK",
-      "questionEn": "Consider the following pairs of great musicians and their associated gharanas: 1. Ustad Ali Akbar Khan – Maihar Gharana 2. Pandit Bhimsen Joshi – Kirana Gharana Which of the pairs given above is\/are correctly matched?",
+      "questionEn": "Consider the following pairs of great musicians and the houses related to them: 1. Ustad Ali Akbar Khan - Maihar Handra 2. Pandit Bhimsen Joshi - Kirana Handhana is the right of the coupling \/ right?",
       "questionHi": "महान संगीतकारों और उनसे जुड़े घरानों के निम्नलिखित युग्मों पर विचार करें: 1. उस्ताद अली अकबर खान - मैहर घराना 2. पंडित भीमसेन जोशी - किराना घराना ऊपर दिए गए युग्मों में से कौन-सा\/से सही सुमेलित है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
