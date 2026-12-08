@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1796574241771,
+  "version": 8,
+  "versionTimestamp": 1796700466630,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (10 Feb, Shift 1)",
@@ -1113,12 +1113,12 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1_q_34",
+      "id": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1_q34",
       "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1",
       "questionOrder": 34,
       "section": "Reasoning",
-      "questionEn": "[SSC GD 2025 • Tier 1 (Shift 1) Q14] Select the option that is related to the third number in the same way as the second number is related to the first: 7 : 343 :: 9 : ?",
-      "questionHi": "[SSC GD 2025 • टिेर 1 (शिफट 1) प्र.14] वह विकल्प चुनें जो तीसरी संख्या से उसी प्रकार संबंधित है जैसे दूसरी संख्या पहली संख्या से संबंधित है: 7 : 343 :: 9 : ?",
+      "questionEn": "Select the option that is related to the third number in the same way as the second number is related to the first: 7 : 343 :: 9 : ?",
+      "questionHi": "वह विकल्प चुनें जो तीसरी संख्या से उसी प्रकार संबंधित है जैसे दूसरी संख्या पहली संख्या से संबंधित है: 7 : 343 :: 9 : ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
