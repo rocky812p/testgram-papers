@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1796700455944,
+  "version": 13,
+  "versionTimestamp": 1796752499245,
   "test": {
     "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
     "titleEn": "SSC GD Constable 2024 (20 Feb, Shift 4)",
@@ -20,7 +20,7 @@
     "negativeMarks": 0.25,
     "negativeMarkingRatio": 0.13,
     "questionCount": 80,
-    "isActive": true
+    "isActive": false
   },
   "questions": [
     {
@@ -672,7 +672,7 @@
         "सुनील"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "The clockwise order is towards the outside: Chinu, Rahul, Abhishek, Tanu, Koyal, Sunil, Face, Mohit. Cuckoo is sitting in the second place on the left.",
+      "explanationEn": "The clockwise order facing outside is: Chinu, Rahul, Abhishek, Tanu, Koyal, Sunil, Ankit, Mohit. Mohit is sitting second to the left of Koyal.",
       "explanationHi": "बाहर की ओर मुख करके दक्षिणावर्त क्रम है: चीनू, राहुल, अभिषेक, तनु, कोयल, सुनील, अंकित, मोहित। कोयल के बाईं ओर दूसरे स्थान पर मोहित बैठा है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
