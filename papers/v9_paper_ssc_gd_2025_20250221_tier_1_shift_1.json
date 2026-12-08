@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1796735595742,
+  "version": 7,
+  "versionTimestamp": 1796735763734,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 1)",
@@ -1645,10 +1645,10 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
       "questionOrder": 50,
       "section": "Maths",
-      "questionEn": "Find the value of the following:\n[(16 ÷ 8) × \\{40\/2 + 11\/6 × (8 - 2)\\}]",
-      "questionHi": "निम्नलिखित का मान ज्ञात कीजिए।\n[(16 ÷ 8) × \\{40\/2 + 11\/6 × (8 - 2)\\}]",
+      "questionEn": "Find the value of the following expression.",
+      "questionHi": "निम्नलिखित का मान ज्ञात कीजिए।",
       "latexFormula": "",
-      "imageUrl": "",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q50_snip_1796735727827_v7.png?t=v7_1796735763734",
       "optionsEn": [
         "76",
         "78",
