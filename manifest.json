@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 340,
-  "updatedAtMillis": 1796696992907,
+  "manifestVersion": 341,
+  "updatedAtMillis": 1796697069008,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -400,6 +400,29 @@
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2.json"
     },
     {
+      "testId": "ssc_gd_2025_20250217_constable_shift_3",
+      "version": 9,
+      "versionTimestamp": 1796697068882,
+      "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 3)",
+      "titleHi": "SSC GD 2025 - Constable (17 Feb, Shift 3)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 3",
+      "tier": "Constable",
+      "examDate": "2025-02-17",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 160,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.13,
+      "questionCount": 80,
+      "isActive": true,
+      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_3.json"
+    },
+    {
       "testId": "ssc_gd_2025_20250217_constable_shift_2",
       "version": 12,
       "versionTimestamp": 1796658683973,
@@ -444,29 +467,6 @@
       "questionCount": 80,
       "isActive": true,
       "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_1.json"
-    },
-    {
-      "testId": "ssc_gd_2025_20250217_constable_shift_3",
-      "version": 8,
-      "versionTimestamp": 1796575230306,
-      "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 3)",
-      "titleHi": "SSC GD 2025 - Constable (17 Feb, Shift 3)",
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 3",
-      "tier": "Constable",
-      "examDate": "2025-02-17",
-      "formatMode": "PYQ",
-      "statusBadge": "LIVE",
-      "examTargetDate": "18 Feb 2027",
-      "durationMinutes": 60,
-      "totalMarks": 160,
-      "positiveMarks": 2,
-      "negativeMarks": 0.25,
-      "negativeMarkingRatio": 0.13,
-      "questionCount": 80,
-      "isActive": true,
-      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_3.json"
     },
     {
       "testId": "ssc_gd_2025_20250213_constable_shift_1",
