@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1796727356429,
+  "version": 3,
+  "versionTimestamp": 1796727615325,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -161,20 +161,20 @@
       "questionOrder": 5,
       "section": "Reasoning",
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes. Kings, Queens, Fathers",
-      "questionHi": "निम्नलिखित वर्गों के बीच संबंध को सबसे अच्छा दर्शाने वाला वेन आरेख चुनें। Kings, Queens, Fathers।",
+      "questionHi": "निम्नलिखित वर्गों के बीच संबंध को सबसे अच्छा दर्शाने वाला वेन आरेख चुनें: Kings, Queens, Fathers।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "Option A\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optA_snip_1796727543274_v3.png?t=v3_1796727615325]]",
+        "Option B\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optB_snip_1796727554724_v3.png?t=v3_1796727615325]]",
+        "Option C\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optC_snip_1796727563058_v3.png?t=v3_1796727615325]]",
+        "Option D\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optD_snip_1796727571403_v3.png?t=v3_1796727615325]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "विकल्प A\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optA_snip_1796727543274_v3.png?t=v3_1796727615325]]",
+        "विकल्प B\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optB_snip_1796727554724_v3.png?t=v3_1796727615325]]",
+        "विकल्प C\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optC_snip_1796727563058_v3.png?t=v3_1796727615325]]",
+        "विकल्प D\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1_q5_optD_snip_1796727571403_v3.png?t=v3_1796727615325]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Queens are female, while Kings and Fathers are male, so Queens is disjoint from both Kings and Fathers. Step 2: Some Kings can be Fathers and some Fathers can be Kings, creating an overlapping region between Kings and Fathers. Shortcut: Disjoint female group + overlapping male groups. Note: Never overlap female and male categories in standard logic diagrams.",
