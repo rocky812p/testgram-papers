@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1796729177911,
+  "version": 10,
+  "versionTimestamp": 1796729283717,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -427,18 +427,18 @@
       "questionEn": "Identify the figure given in the options that when placed in place of the question mark (?) will logically complete the series.",
       "questionHi": "विकल्पों में दी गई उस आकृति की पहचान कीजिए जिसे प्रश्न चिह्न (?) के स्थान पर रखने पर श्रृंखला तार्किक रूप से पूर्ण हो जाएगी।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_snip_1796729231359_v10.png?t=v10_1796729283717",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optA_snip_1796729254492_v10.png?t=v10_1796729283717]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optB_snip_1796729263266_v10.png?t=v10_1796729283717]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optC_snip_1796729272738_v10.png?t=v10_1796729283717]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optD_snip_1796729279092_v10.png?t=v10_1796729283717]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optA_snip_1796729254492_v10.png?t=v10_1796729283717]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optB_snip_1796729263266_v10.png?t=v10_1796729283717]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optC_snip_1796729272738_v10.png?t=v10_1796729283717]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q13_optD_snip_1796729279092_v10.png?t=v10_1796729283717]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Track the central arrow: it points North (1st), North-East (2nd, 45° clockwise), South-East (3rd, 90° clockwise), and South (4th, 45° clockwise). Following the alternating +45°, +90°, +45°, +90° clockwise rotation, the 5th arrow rotates 90° clockwise from South to point West (left). Step 2: Track the small circle: it moves clockwise from top-right (1st) -> top-right becomes circle with horizontal bar, while a new circle appears at bottom-right (3rd) -> bottom-left in the 5th step. Only Option 2 has the arrow pointing West and the plain circle at the bottom-left. Shortcut: Check the central arrow's direction first—pointing strictly left (West) eliminates Options 1, 3, and 4 in 2 seconds! Note: Always decompose multi-element figure series into one element at a time.",
