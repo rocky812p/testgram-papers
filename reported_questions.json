@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q8_a460a45351a1",
+      "questionId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q8",
+      "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
+      "questionOrder": 8,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #8 में Typo की समस्या",
+      "questionSnippet": "A paper is folded and punched as shown below. How will it appear when unfolded?",
+      "status": "OPEN",
+      "createdAtMillis": 1796728827173
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q7_280e881c7f34",
       "questionId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3_q7",
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
