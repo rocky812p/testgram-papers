@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1796652951855,
+  "version": 13,
+  "versionTimestamp": 1796697175438,
   "test": {
     "testId": "ssc_gd_2025_20250217_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (17 Feb, Shift 1)",
@@ -771,7 +771,7 @@
         "महात्मा गांधी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Public Satya Jyotiba Phule wrote.",
+      "explanationEn": "Sarvajanik Satyadharma was written by Jyotiba Phule.",
       "explanationHi": "सार्वजनिक सत्यधर्म ज्योतिबा फुले ने लिखी थी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -1645,7 +1645,7 @@
       "testId": "ssc_gd_2025_20250217_constable_shift_1",
       "questionOrder": 50,
       "section": "Maths",
-      "questionEn": "The average weight of Chetan, Vipul and Mohan is 46 kg. Chetan and Vipul's 40kg and Vipul and Mohan are 44 kg. Weight of Vipul:",
+      "questionEn": "The average weight of Chetan, Vipul and Mohan is 46 kg. The weight of Chetan and Vipul is 40 kg and that of Vipul and Mohan is 44 kg. Weight of Vipul:",
       "questionHi": "चेतन, विपुल और मोहन का औसत वजन 46 किग्रा है। चेतन और विपुल का 40 किग्रा तथा विपुल और मोहन का 44 किग्रा है। विपुल का वजन:",
       "latexFormula": "",
       "imageUrl": "",
