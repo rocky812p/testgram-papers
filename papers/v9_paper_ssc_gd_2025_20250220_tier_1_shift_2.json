@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1796728627040,
+  "version": 8,
+  "versionTimestamp": 1796728761470,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 2)",
@@ -625,18 +625,18 @@
       "questionEn": "Which of the following Venn diagrams indicates the best relation between Food, Bread and Wool?",
       "questionHi": "निम्नलिखित में से कौन-सा वेन आरेख भोजन, ब्रेड और ऊन के बीच के सर्वोत्तम संबंध को दर्शाता है?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optA_snip_1796728680501_v8.png?t=v8_1796728761470]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optB_snip_1796728722539_v8.png?t=v8_1796728761470]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optC_snip_1796728730662_v8.png?t=v8_1796728761470]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optD_snip_1796728742326_v8.png?t=v8_1796728761470]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optA_snip_1796728680501_v8.png?t=v8_1796728761470]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optB_snip_1796728722539_v8.png?t=v8_1796728761470]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optC_snip_1796728730662_v8.png?t=v8_1796728761470]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2_q19_optD_snip_1796728742326_v8.png?t=v8_1796728761470]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Analyze the three classes: Food, Bread, and Wool. Step 2: All Bread belongs to the category of Food (so the 'Bread' circle lies completely inside the 'Food' circle). Step 3: Wool is a textile fiber, completely unrelated to either Bread or Food (so 'Wool' is a separate, non-intersecting circle). Step 4: This matches Option 4 (one circle inside a larger circle, plus one separate circle). Shortcut: Bread is a type of Food (subset), while Wool is completely unrelated (disjoint circle) → Option 4! Note: Always identify subset relationships ('All X are Y') first.",
