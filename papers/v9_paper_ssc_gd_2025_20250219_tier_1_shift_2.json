@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796658562204,
+  "version": 9,
+  "versionTimestamp": 1796697235833,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 2)",
@@ -820,7 +820,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
       "questionOrder": 25,
       "section": "GK",
-      "questionEn": "Rattan Mohan Sharma is associated with the following music house?",
+      "questionEn": "Rattan Mohan Sharma is associated with which of the following musical families?",
       "questionHi": "रत्तन मोहन शर्मा निम्नलिखित में से किस संगीत घराने से जुड़े हैं?",
       "latexFormula": "",
       "imageUrl": "",
@@ -837,7 +837,7 @@
         "बनारस घराना"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Rattan Mohan Sharma is a famous Hindustani classical singer, who is a great singer Pandit Jasraj's nephew and disciples. Step 2: Like Pandit Jasraj, they are also associated with the Mewati house. Shore: Pandit Jasraj + Rattan Mohan Sharma + Sanjeev Abhyankar = Mewati House. Notes: Mewati Houses are famous for singing and hymn singing.",
+      "explanationEn": "Step 1: Rattan Mohan Sharma is a famous Hindustani classical singer, who is the nephew and disciple of the great singer Pandit Jasraj. Step 2: Like Pandit Jasraj, he also belongs to the Mewati Gharana. Shortcut: Pandit Jasraj + Rattan Mohan Sharma + Sanjeev Abhyankar = Mewati Gharana. Note: Mewati Gharana is famous for emotional khayal and bhajan singing.",
       "explanationHi": "चरण 1: रत्तन मोहन शर्मा एक प्रसिद्ध हिंदुस्तानी शास्त्रीय गायक हैं, जो महान गायक पंडित जसराज के भतीजे और शिष्य हैं। चरण 2: पंडित जसराज की तरह वे भी मेवाती घराने से जुड़े हैं। शोरटकुट: पंडित जसराज + रत्तन मोहन शर्मा + संजीव अभ्यंकर = मेवाती घराना। नोटे: मेवाती घराना भावप्रधान ख्याल और भजन गायन के लिए प्रसिद्ध है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
