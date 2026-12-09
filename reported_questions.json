@@ -1,21 +1,6 @@
 {
   "reports": [
     {
-      "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q55_eaa28f4ffc80",
-      "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q55",
-      "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
-      "questionOrder": 55,
-      "exam": "SSC GD",
-      "subject": "Maths",
-      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
-      "reporterName": "Ankit Singh",
-      "issueType": "Typo",
-      "comment": "प्रश्न #55 में Typo की समस्या",
-      "questionSnippet": "Find the value of 79 - 2 × [10 + 8 × \\{16 - 8(6 - 5) × 2\\} + 37].",
-      "status": "RESOLVED",
-      "createdAtMillis": 1796735913635
-    },
-    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q50_3d279f7ffe03",
       "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1_q50",
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
