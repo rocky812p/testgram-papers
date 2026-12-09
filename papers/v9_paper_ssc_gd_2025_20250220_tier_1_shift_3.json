@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796729283717,
+  "version": 11,
+  "versionTimestamp": 1796809029479,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -893,7 +893,7 @@
       "optionsEn": [
         "Shah Waliullah",
         "Muhammad Qasim Nanotavi",
-        "Maulana Abul Kalam Azad (Maulana Abul Kalam Azad)",
+        "Maulana Abul Kalam Azad",
         "Syed Ahmed Khan"
       ],
       "optionsHi": [
@@ -903,7 +903,7 @@
         "सैयद अहमद खान (Syed Ahmed Khan)"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Deobal movement was started in 1866 to protect Islamic culture against the Western influence in Darul Uloom Deoband (Saharanpur, Uttar Pradesh). Step 2: Its major founder and leader Mohammed Kasim Nanotvi and Rashid Ahmed were Gangohi. Shortcut: Deoband Movement = Mohammed Qasim Nanotvi; Aligarh Movement = Sir Syed Ahmed Khan Note: Unlike Aligarh movement, the British rule was opposed to the Deoband movement and they supported the Indian National Congress.",
+      "explanationEn": "Phase 1: Darul Uloom Deoband Movement was started in 1866 for the protection of Islamic culture against Western influence in Deoband (Saharanpur, Uttar Pradesh). Phase 2: Its main founders and leaders were Mohammad Qasim Nanotawi and Rashid Ahmed Gangohi. Shortcut: Deoband Movement = Mohammad Qasim Nanotvi; Aligarh Movement = Sir Syed Ahmed Khan Note: Unlike the Aligarh Movement, the Deoband Movement opposed British rule and supported the Indian National Congress.",
       "explanationHi": "चरण 1: डारुल उलूम देवबंद (सहारनपुर, उत्तर प्रदेश) में पश्चिमी प्रभाव के खिलाफ इस्लामी संस्कृति की सुरक्षा के लिए 1866 में देवबंद आंदोलन शुरू किया गया था। चरण 2: इसके प्रमुख संस्थापक और नेता मोहम्मद कासिम नैनोतवी और रशीद अहमद गंगोही थे। शॉर्टकट: देवबंद आंदोलन = मोहम्मद कासिम नैनोटवी; अलीगढ़ आंदोलन = सर सैयद अहमद खान नोट: अलीगढ़ आंदोलन के विपरीत, देवबंद आंदोलन का विरोध ब्रिटिश शासन का विरोध किया गया और उन्होंने भारतीय राष्ट्रीय कांग्रेस का समर्थन किया।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -970,7 +970,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Evaluate Statement A: Typhoid fever is caused by the bacterium Salmonella typhi, NOT Streptococcus pneumoniae (which causes pneumonia). So Statement A is false. Step 2: Evaluate Statement B: The Widal test is the standard diagnostic serological test used to confirm typhoid fever. So Statement B is true. Step 3: Evaluate Statement C: Severe untreated typhoid fever damages the small intestine and can lead to intestinal perforation and death. So Statement C is true. Shortcut: Eliminate Statement A immediately because 'pneumoniae' clearly causes pneumonia, leaving only 'Statements B and C are correct'. Note: Salmonella typhi enters the small intestine through contaminated food and water.",
-      "explanationHi": "चरण 1: कथन A की जांच करें: टाइफाइड ज्वर Salmonella typhi जीवाणु के कारण होता है, न कि Streptococcus pneumoniae के कारण (जो निमोनिया करता है)। अतः कथन A गलत है। चरण 2: कथन B की जांच करें: टाइफाइड की पुष्टि Widal test द्वारा की जाती है, अतः कथन B सही है। चरण 3: कथन C की जांच करें: गंभीर स्थिति में टाइफाइड छोटी आंत में छिद्रण (Intestinal perforation) उत्पन्न कर सकता है, अतः कथन C सही है। शॉर्टकट: Streptococcus pneumoniae निमोनिया करता है, इसलिए कथन A को हटाते ही सही विकल्प 'Statements B and C are correct' मिल जाता है। नोट: Salmonella typhi दूषित भोजन और पानी के माध्यम से छोटी आंत में प्रवेश करता है।",
+      "explanationHi": "चरण 1: कथन A की जाँच करें: टाइफाइड ज्वर Salmonella typhi जीवाणु के कारण होता है, न कि Streptococcus pneumoniae के कारण (जो निमोनिया करता है)। अतः कथन A गलत है। चरण 2: कथन B की जाँच करें: टाइफाइड की पुष्टि Widal test द्वारा की जाती है, अतः कथन B सही है। चरण 3: कथन C की जाँच करें: गंभीर स्थिति में टाइफाइड छोटी आंत में छिद्र (intestinal perforation) उत्पन्न कर सकता है, अतः कथन C सही है। शॉर्टकट: Streptococcus pneumoniae निमोनिया करता है, इसलिए कथन A को हटाते ही सही विकल्प 'कथन B और C सही हैं' मिल जाता है। नोट: Salmonella typhi दूषित भोजन और पानी के माध्यम से छोटी आंत में प्रवेश करता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1019,7 +1019,7 @@
       "questionOrder": 31,
       "section": "GK",
       "questionEn": "In which part of India were the earliest iron objects observed in the overlap between the Neolithic and Megalithic phases?",
-      "questionHi": "भारत के किस भाग में नवपाषाण और महापाषाण चरणों के अतिव्यापन (overlap) में प्रारंभिक लौह वस्तुएं देखी गईं?",
+      "questionHi": "भारत के किस भाग में नवपाषाण और महापाषाण चरणों के अतिव्यापन (overlap) में प्रारंभिक लौह वस्तुएँ देखी गईं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1118,7 +1118,7 @@
       "questionOrder": 34,
       "section": "GK",
       "questionEn": "In which year did Henry Moseley use X-rays to measure the wavelengths of elements and correlate these measurements with their atomic numbers?",
-      "questionHi": "हेनरी मोसले (Henry Moseley) ने किस वर्ष तत्वों की तरंग दैर्ध्य मापने के लिए X-rays का उपयोग किया और इन मापों को उनके atomic numbers के साथ सहसंबंधित किया?",
+      "questionHi": "हेनरी मोसले (Henry Moseley) ने किस वर्ष तत्वों की तरंगदैर्ध्य मापने के लिए X-rays का उपयोग किया और इन मापों को उनके atomic numbers के साथ सहसंबंधित किया?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1623,10 +1623,10 @@
         "115.64π cm²"
       ],
       "optionsHi": [
-        "117.64π cm²",
-        "118.64π cm²",
-        "116.64π cm²",
-        "115.64π cm²"
+        "117.64π सेमी²",
+        "118.64π सेमी²",
+        "116.64π सेमी²",
+        "115.64π सेमी²"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Recall the formula for the total surface area of a sphere: Surface Area = 4πr². Step 2: Substitute r = 5.4 cm: Surface Area = 4 × π × (5.4)² = 4 × 29.16 × π. Step 3: Multiply 4 × 29.16 = 116.64, giving 116.64π cm². Shortcut: (5.4)² = 29.16; multiplying 29 × 4 = 116 and 0.16 × 4 = 0.64 gives 116.64π cm² mentally! Note: For a solid sphere, curved surface area and total surface area are identical (4πr²), unlike a hemisphere (2πr² vs 3πr²).",
