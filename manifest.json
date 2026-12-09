@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 423,
-  "updatedAtMillis": 1796782046617,
+  "manifestVersion": 424,
+  "updatedAtMillis": 1796782058386,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -354,6 +354,29 @@
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2.json"
     },
     {
+      "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
+      "version": 11,
+      "versionTimestamp": 1796782058347,
+      "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 2)",
+      "titleHi": "SSC GD Constable 2025 (19 Feb, Shift 2)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 2",
+      "tier": "Tier 1",
+      "examDate": "2025-02-19",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.125,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2.json"
+    },
+    {
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
       "version": 8,
       "versionTimestamp": 1796700422958,
@@ -375,29 +398,6 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1.json"
-    },
-    {
-      "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
-      "version": 10,
-      "versionTimestamp": 1796700408117,
-      "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 2)",
-      "titleHi": "SSC GD Constable 2025 (19 Feb, Shift 2)",
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 2",
-      "tier": "Tier 1",
-      "examDate": "2025-02-19",
-      "formatMode": "FULL_LENGTH",
-      "statusBadge": "LIVE",
-      "examTargetDate": "18 Feb 2027",
-      "durationMinutes": 60,
-      "totalMarks": 200,
-      "positiveMarks": 2,
-      "negativeMarks": 0.25,
-      "negativeMarkingRatio": 0.125,
-      "questionCount": 100,
-      "isActive": true,
-      "packPath": "papers\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_3",
