@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796699973575,
+  "version": 11,
+  "versionTimestamp": 1796808936736,
   "test": {
     "testId": "ssc_gd_2025_20250218_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (18 Feb, Shift 1)",
@@ -305,7 +305,7 @@
       "optionsHi": [
         "DNIW",
         "INIM",
-        "Wniꓷ",
+        "WNIꓷ",
         "DMIW"
       ],
       "correctOptionIndex": 0,
@@ -1124,7 +1124,7 @@
       "optionsEn": [
         "Kerala",
         "Uttarakhand",
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "Sikkim"
       ],
       "optionsHi": [
