@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796700415774,
+  "version": 9,
+  "versionTimestamp": 1796782063560,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (19 Feb, Shift 1)",
@@ -891,7 +891,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Pradeep kumar",
+        "Pradeep Kumar",
         "Ajit Kumar Seth",
         "TV Somanathan",
         "Rajiv Gauba"
@@ -1183,7 +1183,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
       "questionOrder": 36,
       "section": "GK",
-      "questionEn": "In 2021, Dr. Padmaja Suresh was awarded the title of 'Karnataka Kalashree' for his best performance in which dance style?",
+      "questionEn": "In 2021, Dr. Padmaja Suresh was awarded the title of 'Karnataka Kalashree' for her best performance in which dance form?",
       "questionHi": "2021 में, डॉ. पद्मजा सुरेश को किस नृत्य शैली में उनके सर्वश्रेष्ठ प्रदर्शन के लिए 'कर्नाटक कलाश्री' की उपाधि से सम्मानित किया गया था?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1200,7 +1200,7 @@
         "सत्रिया"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Dr. Padmaja Suresh Bangalore is a famous Bharatanatyam dancer, choreographer and scholar. Step 2: He was awarded the 'Karnataka Kalshree' award for his contribution to Bharatnatyam. Shore: 'Dr. Remember by adding Padmaja Suresh 'Bharatnatyam'. Notes: Karnataka Kalashree is a state award given by Karnataka Music Dance Academy.",
+      "explanationEn": "Step 1: Dr. Padmaja Suresh is a renowned Bharatnatyam dancer, choreographer and scholar from Bengaluru. Stage 2: She was awarded the 'Karnataka Kalashree' award of the Karnataka Sangeet Nritya Academy for her contribution to Bharatanatyam. Shortcut: 'Dr. Remember 'Padmaja Suresh' by associating it with 'Bharatanatyam'. Note: Karnataka Kalashree is a state award given by the Karnataka Sangeet Nritya Academy.",
       "explanationHi": "चरण 1: डॉ. पद्मजा सुरेश बेंगलुरु की एक प्रसिद्ध भरतनाट्यम नृत्यांगना, कोरियोग्राफर और विद्वान हैं। चरण 2: उन्हें भरतनाट्यम में उनके योगदान के लिए कर्नाटक संगीत नृत्य अकादमी के 'कर्नाटक कलाश्री' पुरस्कार से सम्मानित किया गया। शोरटकुट: 'डॉ. पद्मजा सुरेश' को 'भरतनाट्यम' से जोड़कर याद रखें। नोटे: कर्नाटक कलाश्री कर्नाटक संगीत नृत्य अकादमी द्वारा दिया जाने वाला राज्य पुरस्कार है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
