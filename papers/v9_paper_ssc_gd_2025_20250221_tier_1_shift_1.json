@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796735941431,
+  "version": 9,
+  "versionTimestamp": 1796808965440,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 1)",
@@ -1222,7 +1222,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Arunachal Pradesh",
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "Madhya Pradesh",
         "Uttar Pradesh"
       ],
@@ -1233,7 +1233,7 @@
         "उत्तर प्रदेश"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Kinnaur is a Himalayan district located in the north-eastern part of Himachal Pradesh. Step 2: 'Losar Shona Chuksam' is a traditional folk dance to be done by the Kinauri tribe of Himachal Pradesh and the crop festival. Shortcut: Kinnaur \/ Kinnauri Dance = Himachal Pradesh. Note: Nati, Chham and Kayang Mala are other major folk dances of Himachal Pradesh.",
+      "explanationEn": "Step 1: Kinnaur is a Himalayan district located in the north-eastern part of Himachal Pradesh. Step 2: 'Losar Shona Chuksam' is a traditional folk dance performed by the Kinnauri tribe of Himachal Pradesh on New Year (Losar) and harvest festivals. Shortcut: Kinnaur \/ Kinnauri Dance = Himachal Pradesh. Note: Nati, Chham and Kayang Mala are other major folk dances of Himachal Pradesh.",
       "explanationHi": "चरण 1: किन्नौर हिमाचल प्रदेश के उत्तर-पूर्वी भाग में स्थित एक हिमालयी जिला है। चरण 2: 'Losar Shona Chuksam' हिमाचल प्रदेश की किन्नौरी जनजाति द्वारा नए साल (लोसर) और फसल उत्सव पर किया जाने वाला एक पारंपरिक लोक नृत्य है। शॉर्टकट: किन्नौर \/ किन्नौरी नृत्य = हिमाचल प्रदेश। नोट: नाटी, छम और कयांग माला हिमाचल प्रदेश के अन्य प्रमुख लोक नृत्य हैं।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1320,7 +1320,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "Goa",
         "Haryana",
         "Gujarat"
@@ -1332,7 +1332,7 @@
         "गुजरात"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Shigmo (or Shigmotsav) is a major spring celebration celebrated in Falgun Month (March) by the Hindu community of Goa. Step 2: In it, colorful beauty and traditional folk dance (such as horse modi and flare) are organized. Shortcut: Shigmo Festival = Goa Note: Sao Joo and Bonderam are other famous festivals.",
+      "explanationEn": "Step 1: Shigmo (or Shigmotsav) is a major spring festival celebrated by the Hindu community of Goa in the month of Phalgun (March). Phase 2: Colorful processions and traditional folk dances (like Ghode Modani and Phugdi) are organised. Shortcut: Shigmo Utsav = Goa. Note: Sao Joao and Bonderam are other famous festivals of Goa.",
       "explanationHi": "चरण 1: शिग्मो (या शिग्मोत्सव) गोवा के हिंदू समुदाय द्वारा फाल्गुन माह (मार्च) में मनाया जाने वाला एक प्रमुख वसंत उत्सव है। चरण 2: इसमें रंगारंग शोभायात्राएं और पारंपरिक लोक नृत्य (जैसे घोड़े मोदनी और फुगड़ी) आयोजित किए जाते हैं। शॉर्टकट: शिग्मो उत्सव = गोवा। नोट: साओ जोआओ और बोंडेरम गोवा के अन्य प्रसिद्ध त्योहार हैं।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1744,7 +1744,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
       "questionOrder": 53,
       "section": "Maths",
-      "questionEn": "Atul has two grandchildren Babban and Rakesh. 11-year-old Babban gets some funds from Atul's property and 12 years of Rakesh gets the rest. But Bubban and Rakesh will get the money only when they will be 24 years old. By then, the money will be deposited in the bank and it will be annually on the cyclone 5% annual rate. When both are 24 years old, they get the same money. If the total amount was 24600, Atul had given Rakesh in the beginning of how much money (in ₹)?",
+      "questionEn": "Atul has two grandsons Babban and Rakesh. 11 year old Babban gets some amount from Atul's property and 12 year old Rakesh gets the remaining amount. But Babban and Rakesh will get the money only when they turn 24 years old. Till then the money will remain deposited in the bank and interest will be given on it at 5% per annum compounded annually. When both turn 24, they get the same amount of money. If the total amount of money Atul had was ₹ 24600, then how much money (in ₹) did Atul give to Rakesh initially?",
       "questionHi": "अतुल के दो पोते बब्बन और राकेश हैं। 11 वर्ष के बब्बन को अतुल की संपत्ति से कुछ धनराशि मिलती है और 12 वर्ष के राकेश को बाकी धनराशि मिलती है। लेकिन बब्बन और राकेश को धनराशि तभी मिलेगी जब वे 24 वर्ष के हो जायेंगे। तब तक धनराशि बैंक में जमा रहेगी और उस पर वार्षिक रूप से चक्रवृद्धित 5% वार्षिक दर पर ब्याज मिलेगा। जब दोनों 24 वर्ष के हो जाते हैं, तो उन्हें समान धनराशि मिलती है। यदि अतुल के पास कुल धनराशि ₹24600 थी, तो अतुल ने शुरुआत में राकेश को कितनी धनराशि (₹ में) दी थी?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1876,7 +1876,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
       "questionOrder": 57,
       "section": "Maths",
-      "questionEn": "Tushar, Salil and Mukund's average weight is 45 kg. If Tusshar and Salil's average weight is 43 kg and the average weight of Salil and Mukund is 44 kg, then find Salil's weight (in KG).",
+      "questionEn": "The average weight of Tushar, Salil and Mukund is 45 kg. If the average weight of Tushar and Salil is 43 kg and the average weight of Salil and Mukund is 44 kg, then find the weight of Salil (in kg).",
       "questionHi": "तुषार, सलिल और मुकुंद का औसत वज़न 45 kg है। यदि तुषार और सलिल का औसत वज़न 43 kg है और सलिल और मुकुंद का औसत वज़न 44 kg है, तो सलिल का वज़न (kg में) ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
@@ -1893,7 +1893,7 @@
         "39"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Total weight of Tushar, Salil and Mukund ( T + S + M ) = 45 × 3 = 135 kg. Step 2: Tushar and Salil's total weight ( T + S ) = 43 × 2 = 86 kg. Step 3: Total weight of Salil and Mukund ( S + M ) = 44 × 2 = 88 kg. Step 4: Salil weight S = (86 + 88) - 135 = 174 - 135 = 39 kg. Shortcuts: Salil = 2 (43 + 44) - 3 (45) = 174 - 135 = 39 kg. Note: Salil joins two times on connecting both the pairs, so the weight of Salil is received on reducing the total total of the three.",
+      "explanationEn": "Step 1: Total weight of Tushar, Salil and Mukund ( T + S + M ) = 45 × 3 = 135 kg. Step 2: Total weight of Tushar and Salil ( T + S ) = 43 × 2 = 86 kg. Step 3: Total weight of Salil and Mukund ( S + M ) = 44 × 2 = 88 kg. Step 4: Weight of Salil S = (86 + 88) – 135 = 174 – 135 = 39 kg. Shortcut: Salil = 2(43 + 44) – 3(45) = 174 – 135 = 39 kg. Note: When both the pairs are added, Salil is added twice, hence the weight of Salil is obtained by subtracting the total of all three.",
       "explanationHi": "चरण 1: तुषार, सलिल और मुकुंद का कुल वजन (T + S + M) = 45 × 3 = 135 kg। चरण 2: तुषार और सलिल का कुल वजन (T + S) = 43 × 2 = 86 kg। चरण 3: सलिल और मुकुंद का कुल वजन (S + M) = 44 × 2 = 88 kg। चरण 4: सलिल का वजन S = (86 + 88) - 135 = 174 - 135 = 39 kg। शॉर्टकट: सलिल = 2(43 + 44) - 3(45) = 174 - 135 = 39 kg। नोट: दोनों युग्मों को जोड़ने पर सलिल दो बार जुड़ता है, इसलिए तीनों के कुल योग को घटाने पर सलिल का वजन प्राप्त होता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
