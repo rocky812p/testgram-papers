@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 18,
-  "versionTimestamp": 1796782085745,
+  "version": 19,
+  "versionTimestamp": 1796823703067,
   "test": {
     "testId": "v9_paper_army_agniveer_2026_20260603_tier_1_shift_1",
     "titleEn": "Army Agniveer GD 2026 (03 Jun, Shift 1)",
@@ -168,7 +168,7 @@
         "Dr. Rajendra Prasad",
         "Bill Clinton",
         "Hillary Clinton",
-        "Dr. A.P.J. abdul kalam"
+        "Dr. A.P.J. Abdul Kalam"
       ],
       "optionsHi": [
         "डॉ. राजेंद्र प्रसाद",
