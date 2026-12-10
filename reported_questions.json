@@ -1,7 +1,7 @@
 {
   "reports": [
     {
-      "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_d143fcfd5bc9",
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_6d57cd376684",
       "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7",
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
       "questionOrder": 7,
@@ -13,6 +13,21 @@
       "comment": "प्रश्न #7 में Typo की समस्या",
       "questionSnippet": "Select the option in which the given figure (X) is embedded (rotation is NOT allowed).",
       "status": "OPEN",
+      "createdAtMillis": 1796899414315
+    },
+    {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_d143fcfd5bc9",
+      "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7",
+      "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
+      "questionOrder": 7,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #7 में Typo की समस्या",
+      "questionSnippet": "Select the option in which the given figure (X) is embedded (rotation is NOT allowed).",
+      "status": "RESOLVED",
       "createdAtMillis": 1796899334185
     },
     {
