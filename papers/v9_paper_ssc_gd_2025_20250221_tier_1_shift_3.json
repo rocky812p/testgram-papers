@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1796901170881,
+  "version": 8,
+  "versionTimestamp": 1796921648460,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -1315,7 +1315,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
       "questionOrder": 40,
       "section": "GK",
-      "questionEn": "Handstand, Cast, Splits, Handpushing On Walt, Back Handsping, Split Leap and Tap Swing On Bars, ________ are the words used.",
+      "questionEn": "Handstand, cast, splits, handspring on vault, back handspring, split leap and tap swing on bars are terms used in ________.",
       "questionHi": "हैंडस्टैंड, कास्ट, स्प्लिट्स, हैंडस्प्रिंग ऑन वॉल्ट, बैक हैंडस्प्रिंग, स्प्लिट लीप और टैप स्विंग ऑन बार्स, ________ में प्रयुक्त होने वाले शब्द हैं।",
       "latexFormula": "",
       "imageUrl": "",
@@ -1909,7 +1909,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
       "questionOrder": 58,
       "section": "Maths",
-      "questionEn": "Tushar, Salil and Mukund's average weight is 46 kg. If the average weight of Tusshar and Salil is 40 kg and the average weight of Salil and Mukund is 46 kg, then know the load of Salil (in KG).",
+      "questionEn": "The average weight of Tushar, Salil and Mukund is 46 kg. If the average weight of Tushar and Salil is 40 kg and the average weight of Salil and Mukund is 46 kg, then find the weight of Salil (in kg).",
       "questionHi": "तुषार, सलिल और मुकुंद का औसत भार 46 kg है। यदि तुषार और सलिल का औसत भार 40 kg है तथा सलिल और मुकुंद का औसत भार 46 kg है, तो सलिल का भार (kg में) ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
