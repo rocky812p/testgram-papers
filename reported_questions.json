@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q10_ddd0a8c5b797",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q10",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
+      "questionOrder": 10,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #10 में Typo की समस्या",
+      "questionSnippet": "Direction: Study the following information carefully and answer the questions given below.\nIn a soft toy shop, eight boxes are kept in the form of a stack. The boxes are numbered in ascending order from 1 to 8 such that the topmost box is n",
+      "status": "OPEN",
+      "createdAtMillis": 1796903243476
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_8915f02a6e2e",
       "questionId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16",
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_1",
