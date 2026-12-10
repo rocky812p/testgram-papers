@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 13,
-  "versionTimestamp": 1796899143984,
+  "version": 14,
+  "versionTimestamp": 1796899310274,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -196,18 +196,18 @@
       "questionEn": "Select the Venn diagram that best represents the relationship between the following classes. Rose, Flower, Bear",
       "questionHi": "उस वेन-आरेख का चयन कीजिए, जो निम्नलिखित वर्गों के बीच संबंध को सर्वोत्तम रूप से दर्शाता है। गुलाब, फूल, भालू।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optA_snip_1796899257726_v14.png?t=v14_1796899310274]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optB_snip_1796899267520_v14.png?t=v14_1796899310274]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optC_snip_1796899278620_v14.png?t=v14_1796899310274]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optD_snip_1796899297362_v14.png?t=v14_1796899310274]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optA_snip_1796899257726_v14.png?t=v14_1796899310274]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optB_snip_1796899267520_v14.png?t=v14_1796899310274]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optC_snip_1796899278620_v14.png?t=v14_1796899310274]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q6_optD_snip_1796899297362_v14.png?t=v14_1796899310274]]"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: All roses belong to the category of flowers, so the circle for 'Rose' lies completely inside the circle for 'Flower'. Step 2: 'Bear' is an animal and has no relation to roses or flowers, so its circle is completely separate. Shortcut: Look for one circle inside another and a third completely separate circle. Note: Always establish 'All', 'Some', and 'No' relationships between pairs before selecting the diagram.",
