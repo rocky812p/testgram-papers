@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796888497262,
+  "version": 9,
+  "versionTimestamp": 1796888587683,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 3)",
@@ -394,18 +394,18 @@
       "questionEn": "Identify the figure given in the options which when placed in place of the question mark (?) will logically complete the series.",
       "questionHi": "विकल्पों में दी गई उस आकृति की पहचान कीजिए जिसे प्रश्न चिह्न (?) के स्थान पर रखने पर श्रृंखला तार्किक रूप से पूर्ण हो जाएगी।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_snip_1796888541211_v9.png?t=v9_1796888587683",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optA_snip_1796888561605_v9.png?t=v9_1796888587683]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optB_snip_1796888568142_v9.png?t=v9_1796888587683]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optC_snip_1796888576644_v9.png?t=v9_1796888587683]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optD_snip_1796888581588_v9.png?t=v9_1796888587683]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optA_snip_1796888561605_v9.png?t=v9_1796888587683]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optB_snip_1796888568142_v9.png?t=v9_1796888587683]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optC_snip_1796888576644_v9.png?t=v9_1796888587683]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q12_optD_snip_1796888581588_v9.png?t=v9_1796888587683]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Observe the movement of the star (*) and line segment across the corners\/edges in each step of the series. Step 2: From figure 1 to 2, the element shifts clockwise along the grid\/vertices; continuing the alternating rotation and position shift leads to the exact arrangement in Option 3. Shortcut: Track the star's corner position step-by-step to eliminate options with wrong placements. Note: Always check both position shift and orientation change of inner symbols.",
