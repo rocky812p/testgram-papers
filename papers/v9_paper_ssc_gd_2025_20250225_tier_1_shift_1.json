@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1796901928038,
+  "version": 2,
+  "versionTimestamp": 1796901940953,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 1)",
@@ -62,7 +62,7 @@
       "questionOrder": 2,
       "section": "Reasoning",
       "questionEn": "A paper is folded and punched as shown below. How will it appear when unfolded?",
-      "questionHi": "एक कागज को नीचे दर्शाए गए अनुसार मोड़कर पंच किया जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
+      "questionHi": "एक कागज को नीचे दर्शाए गए अनुसार मोड़कर पंच किया (punched) जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
       "imageUrl": "pdf_auto_crop",
       "optionsEn": [
@@ -79,7 +79,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Unfold the paper in reverse order of folding, mirroring the punched marks across each fold line symmetrically. Step 2: Matching the symmetrical arrangement of holes across the vertical and horizontal axes leads to option 4. Shortcut: Trace symmetry along the last fold first to eliminate mismatched options quickly. Note: Always reverse the exact sequence of folds from last to first.",
-      "explanationHi": "चरण 1: कागज को मोड़ने के विपरीत क्रम में खोलें और प्रत्येक मोड़ रेखा के पार छिद्रों का सममित प्रतिबिंब बनाएं। चरण 2: क्षैतिज और ऊर्ध्वाधर सममिति के अनुसार छिद्रों की व्यवस्था मिलाने पर विकल्प 4 प्राप्त होता है। Shortcut: अंतिम मोड़ की सममिति से शुरुआत करके असंगत विकल्प तुरंत हटाएं। Note: मोड़ने के क्रम को हमेशा अंतिम से प्रथम की ओर उल्टा खोलें।",
+      "explanationHi": "चरण 1: फोल्डिंग के विपरीत क्रम में पेपर को अनदेखा करें, प्रत्येक गुना रेखा में सममित रूप से पेंच किए गए अंकों को प्रतिबिंबित करें। चरण 2: ऊर्ध्वाधर और क्षैतिज अक्षों में छेद की सममित व्यवस्था का मिलान करना विकल्प 4 की ओर जाता है 4. शॉर्टकट: बेमेल विकल्पों को जल्दी से खत्म करने के लिए पहले अंतिम गुना के साथ समरूपता का पता लगाएं। नोट: हमेशा अंतिम से पहले फोल्ड के सटीक अनुक्रम को उलट दें।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -376,7 +376,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: In a 6-person circle facing the centre (clockwise = right, anti-clockwise = left), place D at seat 1. Counting left (anti-clockwise) from D(1): seat 6 is 1st left, seat 5 is 2nd left; 1 person between X and D from left of D puts X at seat 5 (seat 6 is between them). Step 2: Z is immediate neighbour of both E and D, so Z is at seat 6 and E is at seat 5? Wait: X is at seat 5, so Z is at seat 6 and E is at seat 4? Let's re-check: Z immediate neighbour of E and D(1) -> Z is at seat 6, E is at seat 2. Step 3: Z(6) is 2nd to the left of C -> counting anti-clockwise from C: 1st left is 6(Z), so C must be at seat 2? No, anti-clockwise from seat 2 is seat 1(D), then seat 6(Z), which is 2nd left of seat 2(C)! Thus C is at seat 2, E is at seat 3, X is at seat 5, and Y is at seat 4. Step 4: Clockwise (right) from Y(4): seat 5 is X, seat 6 is Z -> 1 person (X) sits between Y and Z. Shortcut: Fix D and Z first using the immediate neighbour clue. Note: In a 6-seat circle, '2nd to the left' means skipping 1 seat anti-clockwise.",
-      "explanationHi": "चरण 1: केंद्र की ओर मुख करके बैठे 6 व्यक्तियों के वृत्त में D को स्थान 1 पर रखें। D के बाईं ओर गिनने पर स्थान 5 पर X बैठता है। चरण 2: Z, E और D का निकटतम पड़ोसी है; अतः Z स्थान 6 पर और E स्थान 2 पर है। चरण 3: Z, C के बाईं ओर दूसरे स्थान पर है, जिससे C स्थान 3 पर और शेष स्थान 4 पर Y आता है। चरण 4: Y के दाईं ओर गिनने पर स्थान 5 के बाद स्थान 6 पर Z है, अतः Y और Z के बीच केवल 1 व्यक्ति है। Shortcut: निकटतम पड़ोसी वाले संकेत से पहले D और Z का स्थान तय करें। Note: केंद्र की ओर मुख होने पर बायाँ हमेशा घड़ी की विपरीत दिशा में होता है।",
+      "explanationHi": "चरण 1: केंद्र की ओर मुख करके बैठे 6 व्यक्तियों के वृत्त में D को स्थान 1 पर रखें। D(1) के बाईं ओर (वामावर्त) गिनने पर स्थान 6 छोड़कर स्थान 5 पर X बैठता है (उनके बीच 1 व्यक्ति है)। चरण 2: Z, E और D का निकटतम पड़ोसी है; अतः Z स्थान 6 पर और E स्थान 2 पर है। चरण 3: Z(6), C के बाईं ओर दूसरे स्थान पर है, जिससे C स्थान 3 पर और शेष स्थान 4 पर Y आता है। चरण 4: Y(4) के दाईं ओर (दक्षिणावर्त) गिनने पर स्थान 5(X) के बाद स्थान 6 पर Z है, अतः Y और Z के बीच केवल 1 व्यक्ति है। Shortcut: निकटतम पड़ोसी वाले संकेत से पहले D और Z का स्थान तय करें। Note: केंद्र की ओर मुख होने पर बायाँ हमेशा घड़ी की विपरीत दिशा में होता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -458,7 +458,7 @@
       "questionOrder": 14,
       "section": "Reasoning",
       "questionEn": "A square sheet of paper is folded successively along the dotted line in the directions shown and then punched after the final fold. How will the paper appear when unfolded?",
-      "questionHi": "कागज की एक वर्गाकार शीट को दर्शाई गई दिशाओं में बिंदुदार रेखा के अनुदिश क्रमशः मोड़ा जाता है और अंतिम बार मोड़ने के बाद फिर इसमें छेद किया जाता है। खोले जाने पर यह कागज़ कैसा दिखाई देगा?",
+      "questionHi": "कागज की एक वर्गाकार शीट को दर्शाई गई दिशाओं में बिंदुदार रेखा के अनुदिश क्रमशः मोड़ा जाता है और अंतिम बार मोड़ने के बाद फिर इसमें छेद (punch) किया जाता है। खोले जाने पर यह कागज़ कैसा दिखाई देगा?",
       "latexFormula": "",
       "imageUrl": "pdf_auto_crop",
       "optionsEn": [
@@ -475,7 +475,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Trace the folds in reverse order and reflect the punched shapes symmetrically across each fold axis. Step 2: The resulting symmetrical pattern matches option 3. Shortcut: Check the position of the punch relative to the corner\/fold edge first to eliminate wrong figures. Note: Each fold multiplies the number of identical cut-outs along the fold line.",
-      "explanationHi": "चरण 1: मोड़ों को उल्टे क्रम में खोलते हुए प्रत्येक मोड़ रेखा के सापेक्ष छिद्रों का सममित प्रतिबिंब बनाएं। चरण 2: बनने वाली सममित आकृति विकल्प 3 के समान है। Shortcut: पहले मोड़ रेखा से छिद्र की दूरी देखकर गलत आकृतियाँ हटाएं। Note: प्रत्येक मोड़ के साथ आकृतियाँ मोड़ रेखा के दोनों ओर सममित रूप से दोहराती हैं।",
+      "explanationHi": "चरण 1: फोल्ड को रिवर्स ऑर्डर में ट्रेस करें और प्रत्येक फोल्ड अक्ष में सममित रूप से पेंच आकारों को प्रतिबिंबित करें। चरण 2: परिणामी सममित पैटर्न मैच विकल्प 3. शॉर्टकट: गलत आंकड़ों को खत्म करने के लिए पहले कोने \/ गुना किनारे के सापेक्ष पंच की स्थिति की जांच करें। नोट: प्रत्येक गुना फोल्ड लाइन के साथ समान कट-आउट की संख्या को गुणा करता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -755,7 +755,7 @@
       "questionOrder": 23,
       "section": "GK",
       "questionEn": "The three-age system for classifying prehistoric periods was introduced by",
-      "questionHi": "प्रागैतिहासिक कालों के वर्गीकरण के लिए तीन-काल प्रणाली (Three-age system) की शुरुआत किसके द्वारा की गई थी?",
+      "questionHi": "प्रागैतिहासिक कालों के वर्गीकरण के लिए तीन-काल प्रणाली (three-age system) की शुरुआत किसके द्वारा की गई थी?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -765,10 +765,10 @@
         "Robert Thomson"
       ],
       "optionsHi": [
-        "चरिसटिान जुरगेनसेन थोमसेन",
-        "वाररेन हेससलेर",
-        "जोहन मोरे",
-        "रोबेरट थोमसोन"
+        "क्रिश्चियन जर्गेन्सन थॉमसन (Christian Jurgensen Thomsen)",
+        "वॉरेन हेस्लर (Warren Hessler)",
+        "जॉन मोरे (John More)",
+        "रॉबर्ट थॉमसन (Robert Thomson)"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Danish archaeologist Christian Jurgensen Thomsen introduced the three-age system in the early 19th century. Step 2: It divides prehistoric human history into the Stone Age, Bronze Age, and Iron Age based on tool materials. Shortcut: Thomsen = Three-age system (Stone, Bronze, Iron). Note: Thomsen organized collections at the National Museum of Denmark using this classification.",
@@ -837,8 +837,8 @@
         "पद्म विभूषण"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Padma Subrahmanyam is the famous Bharatnatyam dancer. Step 2: They were awarded Padma Vibhushan in the field of art in the year 2024 (option 4). Shortcut: Padma Subrahmanyam (2024) = Padma Vibhushan. Note: Padma is not confused in different levels of awards.",
-      "explanationHi": "चरण 1: पद्मा सुब्रह्मण्यम प्रसिद्ध भरतनाट्यम नृत्यांगना हैं। चरण 2: उन्हें वर्ष 2024 में कला के क्षेत्र में पद्म विभूषण से सम्मानित किया गया था (विकल्प 4)। शॉर्टकट: पद्मा सुब्रह्मण्यम (2024) = पद्म विभूषण। नोट: पद्म पुरस्कारों के विभिन्न स्तरों में भ्रमित न हों।",
+      "explanationEn": "Step 1: Padma Subrahmanyam is the famous Bharatnatyam dancer. Step 2: He was awarded 'Padma Vibhushan' in the field of art in the year 2024 (option 4). Shortcut: Padma Subrahmanyam (2024) = Padma Vibhushan. Note: Padma is not confused in different levels of awards (Padma Shri, Padma Bhushan, Padma Vibhushan).",
+      "explanationHi": "चरण 1: पद्मा सुब्रह्मण्यम प्रसिद्ध भरतनाट्यम नृत्यांगना हैं। चरण 2: उन्हें वर्ष 2024 में कला के क्षेत्र में 'Padma Vibhushan' से सम्मानित किया गया था (विकल्प 4)। Shortcut: पद्मा सुब्रह्मण्यम (2024) = पद्म विभूषण। Note: पद्म पुरस्कारों के विभिन्न स्तरों (पद्म श्री, पद्म भूषण, पद्म विभूषण) में भ्रमित न हों।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -854,7 +854,7 @@
       "questionOrder": 26,
       "section": "GK",
       "questionEn": "The maximum membership of the legislative council of the state is fixed at __________ of the total membership of the state legislative assembly.",
-      "questionHi": "राज्य की विधान परिषद (Legislative council of the state) की अधिकतम सदस्य संख्या, राज्य विधानसभा की कुल सदस्य संख्या का कितना भाग निर्धारित की गई है?",
+      "questionHi": "राज्य की विधान परिषद (legislative council of the state) की अधिकतम सदस्य संख्या, राज्य विधान सभा की कुल सदस्य संख्या की __________ निर्धारित की गई है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -986,7 +986,7 @@
       "questionOrder": 30,
       "section": "GK",
       "questionEn": "The bacteria conducting an anoxygenic photosynthesis use which of the following compounds as an electron donor?",
-      "questionHi": "अनॉक्सीजनिक प्रकाश संश्लेषण (Anoxygenic photosynthesis) करने वाले जीवाणु इलेक्ट्रॉन दाता के रूप में निम्नलिखित में से किस यौगिक का उपयोग करते हैं?",
+      "questionHi": "अनॉक्सीजनिक प्रकाश संश्लेषण (anoxygenic photosynthesis) करने वाले जीवाणु इलेक्ट्रॉन दाता के रूप में निम्नलिखित में से किस यौगिक का उपयोग करते हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1316,7 +1316,7 @@
       "questionOrder": 40,
       "section": "GK",
       "questionEn": "Tura is located on which hill, which falls under the Mild Tropical Humid agro-climatic zone?",
-      "questionHi": "तुरा (Tura) किस पहाड़ी पर स्थित है, जो हल्के अत्यंत आर्द्र कृषि जलवायु क्षेत्र के अंतर्गत आती है?",
+      "questionHi": "तुरा (Tura) किस पहाड़ी पर स्थित है, जो हल्के अत्यंत आर्द्र कृषि जलवायु क्षेत्र के अंतर्गत आता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
