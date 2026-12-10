@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 16,
-  "versionTimestamp": 1796899588655,
+  "version": 17,
+  "versionTimestamp": 1796899712712,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -526,18 +526,18 @@
       "questionEn": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "questionHi": "एक कागज़ को नीचे दर्शाए गए अनुसार मोड़कर काटा जाता है। खोलने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_snip_1796899662424_v17.png?t=v17_1796899712712",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optA_snip_1796899674943_v17.png?t=v17_1796899712712]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optB_snip_1796899685549_v17.png?t=v17_1796899712712]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optC_snip_1796899698953_v17.png?t=v17_1796899712712]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optD_snip_1796899703471_v17.png?t=v17_1796899712712]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optA_snip_1796899674943_v17.png?t=v17_1796899712712]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optB_snip_1796899685549_v17.png?t=v17_1796899712712]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optC_snip_1796899698953_v17.png?t=v17_1796899712712]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q16_optD_snip_1796899703471_v17.png?t=v17_1796899712712]]"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: The square paper is first folded upwards in half, then folded to the left in half, forming a top-left quadrant where the top row has 4 cutouts: [▽ O ▽ O]. Step 2: Unfolding to the right mirrors the top row horizontally (still [▽ O ▽ O] across the top). Step 3: Unfolding downwards creates a vertical mirror image of the top half in the bottom half: the downward triangles (▽) flip into upward triangles (△) in the second row, and the pattern repeats in the bottom two rows, matching Option 1. Shortcut: When unfolded vertically downwards, downward triangles (▽) in row 1 must become upward triangles (△) in row 2—only Option 1 shows this mirror inversion! Note: Horizontal folds invert shapes vertically (top-to-bottom), while vertical folds invert shapes horizontally (left-to-right).",
