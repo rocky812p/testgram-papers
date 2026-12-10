@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 14,
-  "versionTimestamp": 1796899310274,
+  "version": 15,
+  "versionTimestamp": 1796899403856,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -229,18 +229,18 @@
       "questionEn": "Select the option in which the given figure (X) is embedded (rotation is NOT allowed).",
       "questionHi": "उस विकल्प का चयन कीजिए जिसमें दी गई आकृति (X) निहित है (घूर्णन की अनुमति नहीं है)।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_snip_1796899362754_v15.png?t=v15_1796899403856",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optA_snip_1796899374769_v15.png?t=v15_1796899403856]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optB_snip_1796899384095_v15.png?t=v15_1796899403856]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optC_snip_1796899390371_v15.png?t=v15_1796899403856]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optD_snip_1796899395462_v15.png?t=v15_1796899403856]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optA_snip_1796899374769_v15.png?t=v15_1796899403856]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optB_snip_1796899384095_v15.png?t=v15_1796899403856]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optC_snip_1796899390371_v15.png?t=v15_1796899403856]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q7_optD_snip_1796899395462_v15.png?t=v15_1796899403856]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Observe the target figure (X), which consists of a horizontal straight line with a small downward-facing semicircle attached below its center. Step 2: In Option 2, the central horizontal arrow line passes right across the middle of the inner circle, forming the exact horizontal line with a downward semicircle beneath it without any rotation. Shortcut: Check the orientation of the semicircle—only Option 2 has a downward-opening semicircle below a horizontal line. Note: Strictly respect the 'rotation is NOT allowed' condition.",
