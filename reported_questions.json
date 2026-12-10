@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q16_c6395571823c",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q16",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
+      "questionOrder": 16,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #16 में Typo की समस्या",
+      "questionSnippet": "Establish a similar relationship between the third and fourth figures by selecting a suitable figure to replace the question mark (?).",
+      "status": "OPEN",
+      "createdAtMillis": 1796904218156
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_22ffc22bcaf2",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
