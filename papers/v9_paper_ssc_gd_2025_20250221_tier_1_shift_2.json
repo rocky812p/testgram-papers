@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 17,
-  "versionTimestamp": 1796899712712,
+  "version": 18,
+  "versionTimestamp": 1796899782916,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -295,7 +295,7 @@
       "questionEn": "Two different positions of the same dice are shown below. Which number is on the face opposite to the face having number 10?",
       "questionHi": "नीचे एक ही पासे की दो अलग-अलग स्थितियाँ दी गई हैं। संख्या 10 वाले फलक के विपरीत फलक पर कौन-सी संख्या है?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q9_snip_1796899775591_v18.png?t=v18_1796899782916",
       "optionsEn": [
         "12",
         "11",
