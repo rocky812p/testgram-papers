@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796902180470,
+  "version": 5,
+  "versionTimestamp": 1796902272109,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 1)",
@@ -295,18 +295,18 @@
       "questionEn": "Select the Venn diagram that best represents the relationship between the following classes. Car, Horse, Chocolate",
       "questionHi": "उस वेन आरेख का चयन कीजिए, जो निम्नलिखित वर्गों के बीच के संबंध को सर्वोत्तम रूप से दर्शाता है। कार, घोड़ा, चॉकलेट।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optA_snip_1796902239556_v5.png?t=v5_1796902272109]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optB_snip_1796902246945_v5.png?t=v5_1796902272109]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optC_snip_1796902257444_v5.png?t=v5_1796902272109]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optD_snip_1796902269138_v5.png?t=v5_1796902272109]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optA_snip_1796902239556_v5.png?t=v5_1796902272109]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optB_snip_1796902246945_v5.png?t=v5_1796902272109]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optC_snip_1796902257444_v5.png?t=v5_1796902272109]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q9_optD_snip_1796902269138_v5.png?t=v5_1796902272109]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Car is a vehicle, Horse is an animal, and Chocolate is an edible food item. Step 2: All three categories are completely distinct and have no overlap with each other, represented by three separate circles (option 4). Shortcut: Check if any two classes share members; none do here. Note: Disjoint classes are always shown as non-overlapping circles.",
