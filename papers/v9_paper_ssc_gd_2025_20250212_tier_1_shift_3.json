@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796888684855,
+  "version": 11,
+  "versionTimestamp": 1796888749408,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 3)",
@@ -625,16 +625,16 @@
       "questionEn": "The letters M, I, T, A, P and D are written on the faces of a dice. Two positions of the same dice are given below. Which face is opposite to face I?",
       "questionHi": "एक पासे के फलकों पर M, I, T, A, P और D अक्षर अंकित हैं। नीचे एक ही पासे की दो स्थितियाँ दी गई हैं। फलक I के विपरीत कौन-सा फलक है?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q19_snip_1796888738236_v11.png?t=v11_1796888749408",
       "optionsEn": [
         "T",
-        "",
+        "A",
         "P",
         "M"
       ],
       "optionsHi": [
         "T",
-        "",
+        "A",
         "P",
         "M"
       ],
