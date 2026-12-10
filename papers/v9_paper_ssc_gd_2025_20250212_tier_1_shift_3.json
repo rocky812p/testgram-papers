@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796888316237,
+  "version": 4,
+  "versionTimestamp": 1796888332862,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 3)",
@@ -495,16 +495,16 @@
       "latexFormula": "",
       "imageUrl": "pdf_auto_crop",
       "optionsEn": [
-        "Option 1",
-        "Option 2",
-        "Option 3",
-        "Option 4"
+        "",
+        "",
+        "",
+        ""
       ],
       "optionsHi": [
-        "विकल्प 1",
-        "विकल्प 2",
-        "विकल्प 3",
-        "विकल्प 4"
+        "",
+        "",
+        "",
+        ""
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Unfolding reverses each fold symmetrically across the crease lines. Step 2: Unfolding the bottom-right quadrant upward mirrors the punches vertically across the horizontal midline, and unfolding to the left mirrors them horizontally across the vertical midline, producing the symmetric pattern in Option 1. Shortcut: Check symmetry along both horizontal and vertical center axes; only Option 1 maintains exact mirror symmetry across all four quadrants. Note: Every fold doubles the number of punched cutouts symmetrically.",
@@ -1118,7 +1118,7 @@
       "questionOrder": 34,
       "section": "GK",
       "questionEn": "The Thanjavur Quartet is best remembered for the revival and codification of which ancient classical dance form?",
-      "questionHi": "तंजावुर चतुष्क (Thanjavur Quartet) को किस प्राचीन शास्त्रीय नृत्य शैली के पुनरुत्थान और संहिताकरण के लिए सर्वाधिक स्मरण किया जाता है?",
+      "questionHi": "तंजावुर चतुष्क (Thanjavur Quartet) को किस प्राचीन शास्त्रीय नृत्य शैली के पुनर्रुत्थान और संहिताकरण के लिए सर्वाधिक स्मरण किया जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1168,7 +1168,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: In September 2023, the Government of India constituted a High-Level Committee under the chairmanship of former President Ram Nath Kovind to examine simultaneous elections ('One Nation, One Election'). Step 2: In September 2024, the Union Cabinet officially approved the recommendations submitted by the Ram Nath Kovind panel. Shortcut: 'One Nation, One Election' committee head = Former President Ram Nath Kovind. Note: The committee recommended synchronizing Lok Sabha and State Assembly elections first, followed by local body polls within 100 days.",
-      "explanationHi": "चरण 1: सितंबर 2023 में, भारत सरकार ने एक साथ चुनाव ('One Nation, One Election') की जांच के लिए पूर्व राष्ट्रपति राम नाथ कोविंद की अध्यक्षता में एक उच्च-स्तरीय समिति का गठन किया था। चरण 2: सितंबर 2024 में, केंद्रीय मंत्रिमंडल ने राम नाथ कोविंद पैनल द्वारा प्रस्तुत सिफारिशों को आधिकारिक रूप से मंजूरी दे दी। शॉर्टकट: 'One Nation, One Election' समिति के प्रमुख = पूर्व राष्ट्रपति राम नाथ कोविंद। नोट: समिति ने पहले लोकसभा और राज्य विधानसभा चुनावों को समकालिक करने की सिफारिश की, जिसके बाद 100 दिनों के भीतर स्थानीय निकाय चुनाव होने चाहिए।",
+      "explanationHi": "चरण 1: भारत सरकार ने 'One Nation, One Election' की संभावनाओं की जांच के लिए पूर्व राष्ट्रपति राम नाथ कोविंद की अध्यक्षता में एक उच्च-स्तरीय समिति का गठन किया था। चरण 2: सितंबर 2024 में केंद्रीय मंत्रिमंडल ने राम नाथ कोविंद समिति की सिफारिशों को मंजूरी प्रदान की। Shortcut: 'One Nation, One Election' समिति के अध्यक्ष = पूर्व राष्ट्रपति राम नाथ कोविंद। Note: इस समिति ने पहले लोकसभा और विधानसभा चुनाव एक साथ कराने और उसके 100 दिनों के भीतर स्थानीय निकाय चुनाव कराने की सिफारिश की।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1200,8 +1200,8 @@
         "अरुणाचल प्रदेश"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Stage 1: Tokhu Emong (Lotha tribe), Yamshe (Pochuri tribe) and Bushu (Kachari community) are major cultural and harvest festivals of Nagaland state. Step 2: Nagaland is also called Land of Festivals. Shortcut: Tokhu Among and Yamshe = Nagaland. Note: Hornbill, Sekareni, Moatsu and Tuluni are also major festivals of Nagaland.",
-      "explanationHi": "चरण 1: तोखू एमोंग (लोथा जनजाति), यमशे (पोचुरी जनजाति) और बुशु (कछारी समुदाय) नगालैंड राज्य के प्रमुख सांस्कृतिक और फसल कटाई के त्योहार हैं। चरण 2: नगालैंड को Land of Festivals भी कहा जाता है। शॉर्टकट: तोखू एमोंग और यमशे = नगालैंड। नोट: हॉर्नबिल, सेकरेनी, मोआत्सु और तुलुनी भी नगालैंड के प्रमुख त्योहार हैं।",
+      "explanationEn": "Stage 1: Tokhu Emong (Lotha tribe), Yamshe (Pochuri tribe) and Bushu (Kachari community) are major cultural and harvest festivals of Nagaland state. Step 2: Nagaland is also known as 'Land of Festivals' . Shortcut: Tokhu Among and Yamshe = Nagaland. Note: Hornbill, Sekareni, Moatsu and Tuluni are also major festivals of Nagaland.",
+      "explanationHi": "चरण 1: तोखू एमोंग (लोथा जनजाति), यमशे (पोचुरी जनजाति) और बुशु (कछारी समुदाय) नगालैंड राज्य के प्रमुख सांस्कृतिक और फसल कटाई के त्योहार हैं। चरण 2: नगालैंड को 'Land of Festivals' भी कहा जाता है। Shortcut: तोखू एमोंग और यमशे = नगालैंड। Note: हॉर्नबिल, सेकरेनी, मोआत्सु और तुलुनी भी नगालैंड के प्रमुख त्योहार हैं।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
