@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q16_1979f5e61efc",
+      "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q16",
+      "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
+      "questionOrder": 16,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #16 में Typo की समस्या",
+      "questionSnippet": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series.",
+      "status": "OPEN",
+      "createdAtMillis": 1796887130541
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q5_dfa27c78fb38",
       "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q5",
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
