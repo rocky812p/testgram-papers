@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796889461951,
+  "version": 9,
+  "versionTimestamp": 1796898812277,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -94,21 +94,21 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
       "questionOrder": 3,
       "section": "Reasoning",
-      "questionEn": "In a certain code language, 'A < B' means 'A is the son of B', 'A '\/ B' means 'A is the father of B', 'A : B' means 'A is the wife of B' and 'A ! B' means 'A is the brother of B'. If 'F ! L : A < S' \/ H', then how is F related to H?",
-      "questionHi": "एक निश्चित कूट भाषा में, 'A < B' का अर्थ है कि 'A, B का पुत्र है', 'A' \/ B' का अर्थ है कि 'A, B का पिता है', 'A : B' का अर्थ है कि 'A, B की पत्नी है' और 'A ! B' का अर्थ है कि 'A, B का भाई है'। यदि 'F ! L : A < S' \/ H' है, तो F का H से क्या संबंध है?",
+      "questionEn": "In a {{certain}} {{code}} {{language}}, 'A < B' {{means}} 'A is the {{son}} of B', 'A '\/ B' {{means}} 'A is the {{father}} of B', 'A : B' {{means}} 'A is the {{wife}} of B' and 'A ! B' {{means}} 'A is the {{brother}} of B'. {{If}} 'F ! L : A < S' \/ H', {{then}} how is F {{related}} to H?",
+      "questionHi": "एक निश्चित code language में, 'A < B' का अर्थ है कि 'A, B का son है', 'A \/ B' का अर्थ है कि 'A, B का father है', 'A : B' means 'A is the wife of B' and 'A ! B' means 'A is the brother of B'. If 'F ! L : A < S' \/ H', then how is F related to H?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Brother's wife's brother",
-        "Brother's wife's father",
-        "Brother's wife's mother",
-        "Brother's wife's sister"
+        "{{Brother}}'s {{wife}}'s {{brother}}",
+        "{{Brother}}'s {{wife}}'s {{father}}",
+        "{{Brother}}'s {{wife}}'s {{mother}}",
+        "{{Brother}}'s {{wife}}'s {{sister}}"
       ],
       "optionsHi": [
-        "भाई की पत्नी का भाई",
-        "भाई की पत्नी का पिता",
-        "भाई की पत्नी की माता",
-        "भाई की पत्नी की बहन"
+        "{{Brother}}'s {{wife}}'s {{brother}}",
+        "{{Brother}}'s {{wife}}'s {{father}}",
+        "{{Brother}}'s {{wife}}'s {{mother}}",
+        "{{Brother}}'s {{wife}}'s {{sister}}"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Decode the expression 'F ! L : A < S \/ H' from left to right. Step 2: 'F ! L' means F is the brother of L; 'L : A' means L is the wife of A; 'A < S' means A is the son of S; 'S \/ H' means S is the father of H. Step 3: Since A is the son of S and S is the father of H, A is the brother of H. Since L is A's wife and F is L's brother, F is H's brother's wife's brother. Shortcut: F is male ('F ! L' = brother), so immediately eliminate female relations (Options 3 and 4). Note: Always verify the gender of the target person first to eliminate wrong options quickly.",
