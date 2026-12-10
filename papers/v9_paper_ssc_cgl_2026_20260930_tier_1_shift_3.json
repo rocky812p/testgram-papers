@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 17,
-  "versionTimestamp": 1796903658727,
+  "version": 18,
+  "versionTimestamp": 1796903913373,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 3)",
@@ -493,22 +493,22 @@
       "questionEn": "Establish a similar relationship between the third and fourth figures by selecting a suitable figure to replace the question mark (?).",
       "questionHi": "प्रश्न चिह्न (?) के स्थान पर उपयुक्त आकृति चुनकर तीसरी और चौथी आकृतियों के बीच समान संबंध स्थापित करें।",
       "latexFormula": "",
-      "imageUrl": "",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_snip_1796903758240_v18.png?t=v18_1796903913373",
       "optionsEn": [
-        "1",
+        "1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_optA_snip_1796903781228_v18.png?t=v18_1796903913373]]",
         "2",
         "3",
         "4"
       ],
       "optionsHi": [
-        "1",
+        "1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_optA_snip_1796903781228_v18.png?t=v18_1796903913373]]",
         "2",
         "3",
         "4"
       ],
-      "correctOptionIndex": 3,
-      "explanationEn": "Option 4 follows the same transformation rule observed between the first and second figures.",
-      "explanationHi": "विकल्प 4 पहली और दूसरी आकृतियों के बीच देखे गए समान रूपांतरण नियम का पालन करता है।",
+      "correctOptionIndex": 1,
+      "explanationEn": "Option 2 follows the same transformation rule observed between the first and second figures.",
+      "explanationHi": "विकल्प 2 पहली और दूसरी आकृतियों के बीच देखे गए समान रूपांतरण नियम का पालन करता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
