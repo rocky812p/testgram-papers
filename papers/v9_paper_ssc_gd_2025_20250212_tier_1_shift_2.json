@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1796613254191,
+  "version": 10,
+  "versionTimestamp": 1796886200397,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 2)",
@@ -493,18 +493,18 @@
       "questionEn": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
       "questionHi": "उस विकल्प का चयन कीजिए जिसमें दी गई आकृति निहित है (घूर्णन की अनुमति नहीं है)।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_snip_1796886149377_v10.png?t=v10_1796886200397",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optA_snip_1796886159852_v10.png?t=v10_1796886200397]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optB_snip_1796886164865_v10.png?t=v10_1796886200397]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optC_snip_1796886170081_v10.png?t=v10_1796886200397]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optD_snip_1796886193621_v10.png?t=v10_1796886200397]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optA_snip_1796886159852_v10.png?t=v10_1796886200397]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optB_snip_1796886164865_v10.png?t=v10_1796886200397]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optC_snip_1796886170081_v10.png?t=v10_1796886200397]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q15_optD_snip_1796886193621_v10.png?t=v10_1796886200397]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Break down the target shape: it has a vertical line on the right, a horizontal base extending left with an upward-right diagonal tick at the left tip, and a stepped diagonal hook at the top right.\nStep 2: Inspect the grid lines in Option 3: the bottom horizontal line with the bottom-left diagonal segment, the right vertical edge, and the top-right zig-zag diagonal segment match exact proportions without rotation.\nShortcut: Look for the distinctive bottom-left acute angle hook combined with the top-right stepped peak; only Option 3 contains both without rotation.\nNote: When rotation is disallowed, trace unique vertices and angles rather than general shapes.",
