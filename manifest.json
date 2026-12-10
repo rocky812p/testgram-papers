@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 495,
-  "updatedAtMillis": 1796904766747,
+  "manifestVersion": 496,
+  "updatedAtMillis": 1796907697712,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -996,6 +996,29 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_ssc_gd_2025_20250205_tier_1_shift_1.json"
+    },
+    {
+      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
+      "version": 1,
+      "versionTimestamp": 1796907697633,
+      "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 1)",
+      "titleHi": "SSC GD Constable 2025 (04 Feb, Shift 1)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-04",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "18 Feb 2027",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.13,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2",
