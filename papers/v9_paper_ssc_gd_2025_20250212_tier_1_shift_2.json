@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1796887193098,
+  "version": 13,
+  "versionTimestamp": 1796887284030,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 2)",
@@ -625,18 +625,18 @@
       "questionEn": "A dice has its faces marked by letters V, H, A, N, B and J. Two positions of the same dice are given below. Which face is opposite to face N?",
       "questionHi": "एक पासे के फलकों पर V, H, A, N, B और J अक्षर अंकित हैं। नीचे एक ही पासे की दो स्थितियाँ दी गई हैं। फलक N के विपरीत कौन-सा फलक है?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q19_snip_1796887252298_v13.png?t=v13_1796887284030",
       "optionsEn": [
-        "",
+        "B",
         "H",
         "J",
-        ""
+        "A"
       ],
       "optionsHi": [
-        "",
+        "B",
         "H",
         "J",
-        ""
+        "A"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: List the 6 faces: {V, H, A, N, B, J}.\nStep 2: In the two given positions of the dice, face J is common to both views (Position 1 shows B, H, J; Position 2 shows A, V, J). The letter N is the only face not visible in either view.\nStep 3: Since J is the single common face in both positions, the hidden face N must be opposite to J.\nShortcut: Common letter = J; missing letter = N -> N is opposite to J.\nNote: One common face + one hidden face = opposite pair.",
