@@ -12,7 +12,7 @@
       "issueType": "Typo",
       "comment": "प्रश्न #3 में Typo की समस्या",
       "questionSnippet": "In a {{certain}} {{code}} {{language}}, 'A < B' {{means}} 'A is the {{son}} of B', 'A' \/ B' {{means}} 'A is the father of B', 'A : B' {{means}} 'A is the wife of B' and 'A ! B' {{means}} 'A is the brother of B'. {{If}} 'F ! L : A < S '\/ H',",
-      "status": "OPEN",
+      "status": "RESOLVED",
       "createdAtMillis": 1796899109142
     },
     {
