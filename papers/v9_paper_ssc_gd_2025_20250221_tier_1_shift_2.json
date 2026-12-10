@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796889252198,
+  "version": 4,
+  "versionTimestamp": 1796889271964,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -738,7 +738,7 @@
         "कशेरुकी (vertebrates)"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Viviparous animals are those in which internal fertilization occurs and the embryo develops inside the mother's womb, giving birth to live young (e.g., humans, dogs, cows). Step 2: Oviparous animals lay eggs outside the body (e.g., birds, frogs, most reptiles). Shortcut: 'Vivi' = live birth (inside mother); 'Ovi' = ova\/egg-laying (outside). Note: Do not confuse vertebrates\/invertebrates (presence\/absence of backbone) with reproductive modes.",
+      "explanationEn": "Step 1: Viviparous animals (जरायुज) are those in which internal fertilization occurs and the embryo develops inside the mother's womb, giving birth to live young (e.g., humans, dogs, cows). Step 2: Oviparous animals (अंडप्रजक) lay eggs outside the body (e.g., birds, frogs, most reptiles). Shortcut: 'Vivi' = live birth (inside mother); 'Ovi' = ova\/egg-laying (outside). Note: Do not confuse vertebrates\/invertebrates (presence\/absence of backbone) with reproductive modes.",
       "explanationHi": "चरण 1: विविपरस जानवर (जरायुज) वे हैं जिनमें आंतरिक निषेचन होता है और भ्रूण मां के गर्भ के अंदर विकसित होता है, जिससे युवाओं को जीना (उदा।, मनुष्य, कुत्तों, गायों) को जन्म मिलता है। चरण 2: ओविपरस पशु (अंडाप्रजक) शरीर के बाहर अंडे रखना (जैसे, पक्षियों, मेंढक, अधिकांश सरीसृप)। शॉर्टकट: 'Vivi' = लाइव जन्म (मां के अंदर); 'Ovi' = ओवा \/ अंडा-बिछाने (बाहर)। नोट: प्रजनन मोड के साथ कशेरुक \/ अपरिवर्तक (बैकबोन की उपस्थिति \/ अनुपस्थिति) को भ्रमित न करें।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1151,7 +1151,7 @@
       "questionOrder": 35,
       "section": "GK",
       "questionEn": "Mudiyettu, inscribed in the Representative List of the Intangible Cultural Heritage of Humanity in 2010, is a ritual dance drama of which state?",
-      "questionHi": "2010 में मानवता की अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में शामिल मुडियेट्टू (Mudiyettu), किस राज्य का एक अनुष्ठान नृत्य नाटक है?",
+      "questionHi": "2010 में मानवता की अमूर्त सांस्कृतिक धरोहर की प्रतिनिधि सूची में शामिल मुडियेट्टू (Mudiyettu), किस राज्य का एक अनुष्ठान नृत्य नाटक है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
