@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1796900673460,
+  "version": 4,
+  "versionTimestamp": 1796900819260,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -229,18 +229,18 @@
       "questionEn": "When a mirror is placed on MN as shown below, select the correct mirror image of the given figure.",
       "questionHi": "जब दर्पण को नीचे दर्शाए गए अनुसार MN पर रखा जाता है, तो दी गई आकृति के सही दर्पण प्रतिबिंब का चयन कीजिए।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_snip_1796900783453_v4.png?t=v4_1796900819260",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optA_snip_1796900792380_v4.png?t=v4_1796900819260]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optB_snip_1796900798020_v4.png?t=v4_1796900819260]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optC_snip_1796900803645_v4.png?t=v4_1796900819260]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optD_snip_1796900809678_v4.png?t=v4_1796900819260]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optA_snip_1796900792380_v4.png?t=v4_1796900819260]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optB_snip_1796900798020_v4.png?t=v4_1796900819260]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optC_snip_1796900803645_v4.png?t=v4_1796900819260]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_optD_snip_1796900809678_v4.png?t=v4_1796900819260]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: With mirror MN placed vertically on the right, left and right sides swap while top and bottom remain unchanged. Step 2: The central Y-like\/vertical inner lines and outer square frame match option 3. Shortcut: Check symmetry and left-right reversal of inner segments against the mirror line. Note: A vertical mirror only flips left-right, never top-bottom.",
