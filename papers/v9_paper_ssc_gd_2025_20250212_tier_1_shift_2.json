@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796886200397,
+  "version": 11,
+  "versionTimestamp": 1796886250745,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 2)",
@@ -163,7 +163,7 @@
       "questionEn": "A dice has its faces marked by letters N, K, G, H, L and E. Two positions of the same dice are given below. Which face is opposite to face H?",
       "questionHi": "एक पासे के फलकों पर N, K, G, H, L और E अक्षर अंकित हैं। नीचे एक ही पासे की दो स्थितियाँ दी गई हैं। फलक H के विपरीत कौन सा फलक है?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q5_snip_1796886247201_v11.png?t=v11_1796886250745",
       "optionsEn": [
         "N",
         "G",
