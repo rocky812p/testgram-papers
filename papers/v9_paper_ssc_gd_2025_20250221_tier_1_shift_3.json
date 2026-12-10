@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1796901085069,
+  "version": 7,
+  "versionTimestamp": 1796901170881,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -658,18 +658,18 @@
       "questionEn": "A piece of paper is folded and cut as shown below. How will it appear when unfolded?",
       "questionHi": "एक कागज़ को नीचे दर्शाए गए अनुसार मोड़कर काटा जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_snip_1796901137040_v7.png?t=v7_1796901170881",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optA_snip_1796901154632_v7.png?t=v7_1796901170881]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optB_snip_1796901158753_v7.png?t=v7_1796901170881]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optC_snip_1796901164385_v7.png?t=v7_1796901170881]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optD_snip_1796901168209_v7.png?t=v7_1796901170881]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optA_snip_1796901154632_v7.png?t=v7_1796901170881]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optB_snip_1796901158753_v7.png?t=v7_1796901170881]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optC_snip_1796901164385_v7.png?t=v7_1796901170881]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_optD_snip_1796901168209_v7.png?t=v7_1796901170881]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Unfold the cut paper step-by-step along each fold axis in reverse. Step 2: Each cut replicates symmetrically across the fold lines. Step 3: Option 4 shows the accurate unfolded figure. Shortcut: Unfold along the last fold first and check symmetry. Note: Small cuts near corners or centers multiply across all folds.",
