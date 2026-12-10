@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1796889235894,
+  "version": 2,
+  "versionTimestamp": 1796889244457,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -1151,7 +1151,7 @@
       "questionOrder": 35,
       "section": "GK",
       "questionEn": "Mudiyettu, inscribed in the Representative List of the Intangible Cultural Heritage of Humanity in 2010, is a ritual dance drama of which state?",
-      "questionHi": "2010 में मानवता की अमूर्त सांस्कृतिक धरोहर की प्रतिनिधि सूची में शामिल मुडियेट्टू (Mudiyettu), किस राज्य का एक अनुष्ठान नृत्य नाटक है?",
+      "questionHi": "2010 में मानवता की अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में शामिल मुडियेट्टू (Mudiyettu), किस राज्य का एक अनुष्ठान नृत्य नाटक है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
