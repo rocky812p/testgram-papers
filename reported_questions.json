@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20_64527f719b17",
+      "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q20",
+      "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
+      "questionOrder": 20,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #20 में Typo की समस्या",
+      "questionSnippet": "A piece of paper is folded and cut as shown below. How will it appear when unfolded?",
+      "status": "OPEN",
+      "createdAtMillis": 1796901111638
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q18_fbb07fef7c4a",
       "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q18",
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
