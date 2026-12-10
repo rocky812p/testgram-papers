@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1796902375780,
+  "version": 7,
+  "versionTimestamp": 1796902456139,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 1)",
@@ -526,18 +526,18 @@
       "questionEn": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "questionHi": "दिए गए विकल्पों में से उस आकृति का चयन कीजिए जो नीचे दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आ सकती है।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_snip_1796902424126_v7.png?t=v7_1796902456139",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optA_snip_1796902437755_v7.png?t=v7_1796902456139]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optB_snip_1796902443354_v7.png?t=v7_1796902456139]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optC_snip_1796902448707_v7.png?t=v7_1796902456139]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optD_snip_1796902452981_v7.png?t=v7_1796902456139]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optA_snip_1796902437755_v7.png?t=v7_1796902456139]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optB_snip_1796902443354_v7.png?t=v7_1796902456139]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optC_snip_1796902448707_v7.png?t=v7_1796902456139]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q16_optD_snip_1796902452981_v7.png?t=v7_1796902456139]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Observe the four symbols around the perimeter (D, star, triangle, G) shifting one position clockwise in each step. Step 2: In step 4, D is at left, star at bottom, G at top, triangle at right. Shifting one step clockwise puts D at top, star at left, G at right, triangle at bottom, which is option 3. Shortcut: Track D's position across each frame (top -> right -> bottom -> left -> top) to pick option 3 immediately. Note: Keep clockwise direction consistent for all elements in the figure.",
