@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1796900819260,
+  "version": 5,
+  "versionTimestamp": 1796900976642,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -458,20 +458,20 @@
       "questionOrder": 14,
       "section": "Reasoning",
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes. Cow, Cheetah, Wild animals",
-      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच संबंध को सबसे अच्छी तरह दर्शाता है। गाय (Cow), चीता (Cheetah), जंगली जानवर (Wild animals)",
+      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच संबंध को सबसे अच्छी तरह दर्शाता है: Cow, Cheetah, Wild animals",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "Option 1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optA_snip_1796900944360_v5.png?t=v5_1796900976642]]",
+        "Option 2\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optB_snip_1796900950413_v5.png?t=v5_1796900976642]]",
+        "Option 3\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optC_snip_1796900957362_v5.png?t=v5_1796900976642]]",
+        "Option 4\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optD_snip_1796900963895_v5.png?t=v5_1796900976642]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "विकल्प 1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optA_snip_1796900944360_v5.png?t=v5_1796900976642]]",
+        "विकल्प 2\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optB_snip_1796900950413_v5.png?t=v5_1796900976642]]",
+        "विकल्प 3\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optC_snip_1796900957362_v5.png?t=v5_1796900976642]]",
+        "विकल्प 4\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q14_optD_snip_1796900963895_v5.png?t=v5_1796900976642]]"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Cheetah belongs to the class of Wild animals (circle inside circle). Step 2: Cow is a domestic animal, separate from Wild animals and Cheetah. Step 3: Option 1 shows one circle inside a larger circle and a separate disjoint circle. Shortcut: Cheetah ⊂ Wild animals, Cow ∩ Wild animals = ∅. Note: Distinguish domestic vs. wild classification clearly.",
