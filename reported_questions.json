@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q13_d4c14c07cf48",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q13",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
+      "questionOrder": 13,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #13 में Typo की समस्या",
+      "questionSnippet": "If a mirror is placed on the line PQ, which figure will be the mirror image of the question figure?",
+      "status": "OPEN",
+      "createdAtMillis": 1796903514449
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q10_ddd0a8c5b797",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q10",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
