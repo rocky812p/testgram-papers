@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 13,
-  "versionTimestamp": 1796887284030,
+  "version": 14,
+  "versionTimestamp": 1796887385381,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 2)",
@@ -658,18 +658,18 @@
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes.\nTable, Wood, Steel",
       "questionHi": "उस वेन आरेख का चयन कीजिए, जो निम्नलिखित वर्गों के बीच के संबंध को सर्वोत्तम रूप से दर्शाता है।\nमेज़, लकड़ी, स्टील",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optA_snip_1796887332530_v14.png?t=v14_1796887385381]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optB_snip_1796887340690_v14.png?t=v14_1796887385381]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optC_snip_1796887349185_v14.png?t=v14_1796887385381]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optD_snip_1796887367153_v14.png?t=v14_1796887385381]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optA_snip_1796887332530_v14.png?t=v14_1796887385381]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optB_snip_1796887340690_v14.png?t=v14_1796887385381]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optC_snip_1796887349185_v14.png?t=v14_1796887385381]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_optD_snip_1796887367153_v14.png?t=v14_1796887385381]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Analyze the relationship among Table, Wood, and Steel:\n- Some tables are made of wood, and some tables are made of steel (and some of other materials like plastic\/glass).\n- Wood and steel are two completely distinct materials (no overlap between wood and steel).\nStep 2: Therefore, the middle circle ('Table') partially intersects two separate outer circles ('Wood' and 'Steel') that do not touch each other.\nShortcut: Wood and Steel are disjoint; Table overlaps both partially -> linear chain of 3 circles.\nNote: Material-object Venn diagrams always have disjoint materials overlapping the object.",
