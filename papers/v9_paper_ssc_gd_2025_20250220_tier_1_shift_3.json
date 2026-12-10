@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1796809029479,
+  "version": 12,
+  "versionTimestamp": 1796874178682,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -953,7 +953,7 @@
       "questionOrder": 29,
       "section": "GK",
       "questionEn": "Select the correct option regarding typhoid fever in humans.\nStatement A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
-      "questionHi": "मनुष्यों में टाइफाइड ज्वर के संबंध में सही विकल्प का चयन कीजिए।\nकथन A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
+      "questionHi": "मनुष्यों में टाइफाइड ज्वर के संबंध में सही विकल्प का चयन कीजिए। कथन A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
