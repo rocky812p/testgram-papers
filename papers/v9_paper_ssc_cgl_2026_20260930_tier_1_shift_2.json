@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1796625685849,
+  "version": 12,
+  "versionTimestamp": 1796903258719,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 2)",
@@ -336,10 +336,10 @@
         "Monkey"
       ],
       "optionsHi": [
-        "वहाले",
-        "राबबिट",
-        "बाघ",
-        "मोनकेय"
+        "[[EN_OPT]] Whale",
+        "[[EN_OPT]] Rabbit",
+        "[[EN_OPT]] Tiger",
+        "[[EN_OPT]] Monkey"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Box 1 = Teddy Bear, Box 6 = Duck (4 boxes between). Monkey is between Rabbit (Box 4) and Box 6 (Duck), so Monkey = Box 5. Whale > Tiger > Rabbit puts Whale = Box 2, Tiger = Box 3. Box 7 = Dog, Box 8 = Mickey Mouse.",
