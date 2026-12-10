@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_192cf9a3a150",
+      "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8",
+      "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
+      "questionOrder": 8,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #8 में Typo की समस्या",
+      "questionSnippet": "Select the Venn diagram that best illustrates the relationship between the following classes: Pizza, Pasta, Noodles",
+      "status": "OPEN",
+      "createdAtMillis": 1796888437672
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q1_1a28df07d629",
       "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q1",
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
