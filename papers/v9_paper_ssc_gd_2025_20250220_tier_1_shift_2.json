@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796809008778,
+  "version": 11,
+  "versionTimestamp": 1796889193715,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 2)",
@@ -859,7 +859,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Rahul Sipligunj and Kalabhairava",
-        "Rajesh Krishnan and Silambarasan TR",
+        "Rajesh Krishnan and Silmanson TR",
         "Vineeth Sreenivasan and Anirudh Ravichander",
         "TM Soundararajan and Vijay"
       ],
