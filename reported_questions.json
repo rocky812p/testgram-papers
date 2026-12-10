@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20_97aa4f7e1d79",
+      "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q20",
+      "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
+      "questionOrder": 20,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #20 में Typo की समस्या",
+      "questionSnippet": "Select the Venn diagram that best illustrates the relationship between the following classes.\nTable, Wood, Steel",
+      "status": "OPEN",
+      "createdAtMillis": 1796887298441
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q19_9e02a113b0fb",
       "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q19",
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
