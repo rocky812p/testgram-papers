@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7_6c3a4387b8f1",
+      "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q7",
+      "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
+      "questionOrder": 7,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #7 में Typo की समस्या",
+      "questionSnippet": "When a mirror is placed on MN as shown below, select the correct mirror image of the given figure.",
+      "status": "OPEN",
+      "createdAtMillis": 1796900762554
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q4_49c546f04af1",
       "questionId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3_q4",
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
