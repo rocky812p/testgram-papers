@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q19_a418edcca5d7",
+      "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q19",
+      "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
+      "questionOrder": 19,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #19 में Typo की समस्या",
+      "questionSnippet": "The letters M, I, T, A, P and D are written on the faces of a dice. Two positions of the same dice are given below. Which face is opposite to face I?",
+      "status": "OPEN",
+      "createdAtMillis": 1796888719237
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q15_902e04c0c911",
       "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q15",
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
