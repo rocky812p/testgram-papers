@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1796888398392,
+  "version": 8,
+  "versionTimestamp": 1796888497262,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 3)",
@@ -262,18 +262,18 @@
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes: Pizza, Pasta, Noodles",
       "questionHi": "निम्नलिखित वर्गों के बीच संबंधों को सबसे उचित ढंग से निरूपित करने वाले वेन आरेख का चयन कीजिए। पिज़्ज़ा, पास्ता, नूडल्स।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optA_snip_1796888464520_v8.png?t=v8_1796888497262]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optB_snip_1796888470701_v8.png?t=v8_1796888497262]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optC_snip_1796888478009_v8.png?t=v8_1796888497262]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optD_snip_1796888488669_v8.png?t=v8_1796888497262]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optA_snip_1796888464520_v8.png?t=v8_1796888497262]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optB_snip_1796888470701_v8.png?t=v8_1796888497262]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optC_snip_1796888478009_v8.png?t=v8_1796888497262]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3_q8_optD_snip_1796888488669_v8.png?t=v8_1796888497262]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Pizza, Pasta, and Noodles are three distinct food items with no overlapping category among them (a pizza is neither pasta nor noodles, and pasta is not noodles). Step 2: Therefore, they are represented by three completely separate, non-intersecting circles. Shortcut: Three mutually exclusive items always form three separate circles (Option 2). Note: Do not group distinct food dishes into overlapping sets unless a broader category like 'Food' is also given.",
