@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1796898947621,
+  "version": 12,
+  "versionTimestamp": 1796899042792,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -94,8 +94,8 @@
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
       "questionOrder": 3,
       "section": "Reasoning",
-      "questionEn": "In a certain code language, 'A < B' means 'A is the son of B', 'A' \/ B' means 'A is the father of B', 'A : B' means 'A is the wife of B' and 'A ! B' means 'A is the brother of B'. If 'F ! L : A < S '\/ H', then how is F related to H?",
-      "questionHi": "एक निश्चित कूट भाषा में, 'A < B' का अर्थ है कि 'A, B का पुत्र है', 'A '\/ B' का अर्थ है कि 'A, B का पिता है', 'A : B' means 'A is the wife of B' and 'A ! B' means 'A is the brother of B'. If 'F ! L : A < S '\/ H', then how is F related to H?",
+      "questionEn": "In a {{certain}} {{code}} {{language}}, 'A < B' {{means}} 'A is the {{son}} of B', 'A' \/ B' {{means}} 'A is the father of B', 'A : B' {{means}} 'A is the wife of B' and 'A ! B' {{means}} 'A is the brother of B'. {{If}} 'F ! L : A < S '\/ H', {{then}} how is F {{related}} to H?",
+      "questionHi": "In a certain code language, 'A < B' means 'A is the son of B', 'A' \/ B' means 'A is the father of B', 'A : B' means 'A is the wife of B' and 'A ! B' means 'A is the brother of B'. If 'F ! L : A < S '\/ H', then how is F related to H?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
