@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 18,
-  "versionTimestamp": 1796903913373,
+  "version": 19,
+  "versionTimestamp": 1796904182635,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 3)",
@@ -495,13 +495,13 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_snip_1796903758240_v18.png?t=v18_1796903913373",
       "optionsEn": [
-        "1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_optA_snip_1796903781228_v18.png?t=v18_1796903913373]]",
+        "1",
         "2",
         "3",
         "4"
       ],
       "optionsHi": [
-        "1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_optA_snip_1796903781228_v18.png?t=v18_1796903913373]]",
+        "1",
         "2",
         "3",
         "4"
