@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 10,
-  "versionTimestamp": 1796808998764,
+  "version": 11,
+  "versionTimestamp": 1796874199930,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -161,7 +161,7 @@
       "questionOrder": 5,
       "section": "Reasoning",
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes. Kings, Queens, Fathers",
-      "questionHi": "निम्नलिखित वर्गों के बीच संबंध को सबसे अच्छा दर्शाने वाला वेन आरेख चुनें: Kings, Queens, Fathers।",
+      "questionHi": "निम्नलिखित वर्गों के बीच संबंध को सबसे अच्छा दर्शाने वाला वेन आरेख चुनें: Kings, Queens, Fathers",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -623,7 +623,7 @@
       "questionOrder": 19,
       "section": "Reasoning",
       "questionEn": "Statements: All bins are tins. Some pins are fins. All fins are tins. Conclusions:\n(I) All pins are tins.\n(II) Some bins are fins.",
-      "questionHi": "कथन: सभी bins, tins हैं। कुछ pins, fins हैं। सभी fins, tins हैं। निष्कर्ष:\n(I) सभी pins, tins हैं।\n(II) कुछ bins, fins हैं।",
+      "questionHi": "कथन: All bins are tins. Some pins are fins. All fins are tins. निष्कर्ष:\n(I) All pins are tins.\n(II) Some bins are fins.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1101,7 +1101,7 @@
         "शिवशंकर मेनन"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Phase 1: Till September 2024, Dr. PK Mishra (Pramod Kumar Mishra) was the Principal Secretary to the Prime Minister. Shortcut: Principal Secretary = PK Mishra.",
+      "explanationEn": "Step 1: Till September 2024, Dr. PK Mishra was the Principal Secretary to the Prime Minister. Shortcut: Principal Secretary = PK Mishra.",
       "explanationHi": "चरण 1: सितंबर 2024 तक डॉ. PK मिश्रा (प्रमोद कुमार मिश्रा) प्रधानमंत्री के प्रधान सचिव थे। शॉर्टकट: प्रधान सचिव = PK मिश्रा।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1250,7 +1250,7 @@
       "questionOrder": 38,
       "section": "GK",
       "questionEn": "What does the ecological concept of a 'niche' represent?",
-      "questionHi": "ecological concept के रूप में 'niche' क्या दर्शाता है?",
+      "questionHi": "पारिस्थितिक अवधारणा के रूप में 'niche' क्या दर्शाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1696,7 +1696,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: M + S + C = 46 × 3 = 138. Step 2: (M + S) + (S + C) = 39×2 + 45×2 = 78 + 90 = 168. Step 3: Sachin = (M + S + C) - sum... wait: (M + S + C) + S = 168 => 138 + S = 168 => S = 30 kg. Shortcut: S = 78 + 90 - 138 = 30 kg. Note: Adding the two pairs double-counts Sachin.",
-      "explanationHi": "चरण 1: Mukund + Sachin + Chetan का कुल वजन = 46 × 3 = 138 kg। चरण 2: (Mukund + Sachin) और (Sachin + Chetan) का योग = 78 + 90 = 168 kg। चरण 3: Sachin का वजन = 168 - 138 = 30 kg। शॉर्टकट: Sachin = 78 + 90 - 138 = 30 kg।",
+      "explanationHi": "चरण 1: Mukund + Sachin + Chetan = 46 × 3 = 138। चरण 2: (Mukund + Sachin) + (Sachin + Chetan) = 39 × 2 + 45 × 2 = 78 + 90 = 168। चरण 3: Sachin = 168 - 138 = 30 kg। शॉर्टकट: Sachin = 78 + 90 - 138 = 30 kg।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
