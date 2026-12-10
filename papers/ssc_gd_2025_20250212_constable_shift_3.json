@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 17,
-  "versionTimestamp": 1796869265678,
+  "version": 18,
+  "versionTimestamp": 1796887640693,
   "test": {
     "testId": "ssc_gd_2025_20250212_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (12 Feb, Shift 3)",
@@ -31,20 +31,20 @@
       "questionEn": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
       "questionHi": "दी गई आकृति के उस सही दर्पण प्रतिबिंब का चयन करें जो दर्पण को नीचे दर्शाए अनुसार MN पर रखने पर बनेगा।",
       "latexFormula": "",
-      "imageUrl": "https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_qEn_319549000.webp?v=1796279873172",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_snip_1796887527042_v18.png?t=v18_1796887640693",
       "optionsEn": [
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt1_2032377882.webp?v=1796279873172]]",
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt2_189412413.webp?v=1796279873172]]",
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt3_1227658945.webp?v=1796279873172]]",
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt4_2125249843.webp?v=1796279873172]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optA_snip_1796887546476_v18.png?t=v18_1796887640693]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optB_snip_1796887552006_v18.png?t=v18_1796887640693]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optC_snip_1796887564382_v18.png?t=v18_1796887640693]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optD_snip_1796887569105_v18.png?t=v18_1796887640693]]"
       ],
       "optionsHi": [
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt1_2032377882.webp?v=1796279873172]]",
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt2_189412413.webp?v=1796279873172]]",
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt3_1227658945.webp?v=1796279873172]]",
-        "[[IMG:https:\/\/cdn.jsdelivr.net\/gh\/rocky812p\/testgram-papers@main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/cloud_ssc_gd_2025_20250212_constable_shift_3_q1_opt4_2125249843.webp?v=1796279873172]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optA_snip_1796887546476_v18.png?t=v18_1796887640693]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optB_snip_1796887552006_v18.png?t=v18_1796887640693]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optC_snip_1796887564382_v18.png?t=v18_1796887640693]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250212_constable_shift_3\/ssc_gd_2025_20250212_constable_shift_3_q1_optD_snip_1796887569105_v18.png?t=v18_1796887640693]]"
       ],
-      "correctOptionIndex": 2,
+      "correctOptionIndex": 3,
       "explanationEn": "When the vertical mirror MN is placed on the right side of 'K F d N 2', the sequence reverses from right to left as '2 N d F K' with every character laterally inverted: '2'→'S', 'N'→'И', 'd'→'b', 'F'→'ㅋ', 'K'→'⋊' (Figure 3).\nShortcut: Check the 4th character 'F'—in Option 2 it is unflipped 'F', whereas in Option 3 it is properly flipped 'ㅋ'.\nNote: Every asymmetric letter must be horizontally mirrored.",
       "explanationHi": "दर्पण MN को दाईं ओर रखने पर 'K F d N 2' का क्रम उलटकर बाएं से दाएं '2 N d F K' का दर्पण प्रतिबिंब बन जाता है जिसमें 'd' का 'b' और 'F' का उल्टा रूप बनता है (आकृति 3)।\nShortcut: आकृति 2 में 'F' सीधा है जबकि आकृति 3 में सभी अक्षर सही दर्पण रूप में हैं।\nNote: आकृति 3 सही दर्पण प्रतिबिंब है।",
       "topperAvgTimeSec": 28,
@@ -894,7 +894,7 @@
         "Mizoram",
         "Goa",
         "Kerala",
-        "Himachal Pradesh"
+        "Himachal pradesh"
       ],
       "optionsHi": [
         "मिजोरम",
@@ -1920,10 +1920,10 @@
         "2² × 9³ × 13 × 19²"
       ],
       "optionsHi": [
-        "2² × 9² × 13² × 19³",
+        "2² × 9² × 13² × 1 19³",
         "2³ × 9² × 13² × 19",
-        "2³ × 9³ × 13² × 19²",
-        "2² × 9³ × 13 × 19²"
+        "2³ × 9³ × 13² × 1 19²",
+        "2² × 9³ × 13 × 1 19²"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "To find the LCM of factorized expressions, take the highest power of each base factor present across the numbers:\n• Highest power of 2 = 2³\n• Highest power of 9 = 9³\n• Highest power of 13 = 13²\n• Highest power of 19 = 19²\nTherefore, LCM = 2³ × 9³ × 13² × 19².\nShortcut: Pick maximum exponent for each base: max(2³,2²)=2³, max(9²,9³)=9³, max(13,13²)=13², max(19,19²)=19².\nNote: Verified directly from official Page 27 Q18 screenshot (Ans: 3).",
