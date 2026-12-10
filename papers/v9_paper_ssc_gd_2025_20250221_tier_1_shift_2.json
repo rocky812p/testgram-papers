@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 15,
-  "versionTimestamp": 1796899403856,
+  "version": 16,
+  "versionTimestamp": 1796899588655,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -427,18 +427,18 @@
       "questionEn": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "questionHi": "दिए गए विकल्पों में से उस आकृति का चयन कीजिए जो नीचे दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आ सकती है।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_snip_1796899549441_v16.png?t=v16_1796899588655",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optA_snip_1796899561345_v16.png?t=v16_1796899588655]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optB_snip_1796899566626_v16.png?t=v16_1796899588655]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optC_snip_1796899572835_v16.png?t=v16_1796899588655]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optD_snip_1796899578670_v16.png?t=v16_1796899588655]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optA_snip_1796899561345_v16.png?t=v16_1796899588655]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optB_snip_1796899566626_v16.png?t=v16_1796899588655]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optC_snip_1796899572835_v16.png?t=v16_1796899588655]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2_q13_optD_snip_1796899578670_v16.png?t=v16_1796899588655]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Track the movement of the four symbols (Q, m, η, ↑) across the four corners\/positions of the square in each step. Step 2: From Fig 1 to Fig 2, the top-left symbol (Q) moves to the center, and all outer corner symbols shift clockwise by one corner. Step 3: Continuing this cyclic positional shift from Fig 3 to Fig 4 places Q at the top-left, m at the top-right, η at the bottom-left, and ↑ at the bottom-right, which matches Option 4. Shortcut: Track just one symbol ('Q') across the boxes to eliminate 3 options instantly. Note: In grid-based figure series, always trace one distinct symbol's path first.",
