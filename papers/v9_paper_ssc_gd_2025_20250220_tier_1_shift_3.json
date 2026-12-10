@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1796874178682,
+  "version": 13,
+  "versionTimestamp": 1796875562143,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -953,7 +953,7 @@
       "questionOrder": 29,
       "section": "GK",
       "questionEn": "Select the correct option regarding typhoid fever in humans.\nStatement A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
-      "questionHi": "मनुष्यों में टाइफाइड ज्वर के संबंध में सही विकल्प का चयन कीजिए। कथन A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
+      "questionHi": "मनुष्यों में टाइफाइड ज्वर के संबंध में सही विकल्प का चयन कीजिए।\nकथन A: Streptococcus pneumoniae is a pathogenic bacterium that causes typhoid.\nStatement B: Typhoid fever can be confirmed by the Widal test.\nStatement C: Typhoid causes intestinal perforation.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -970,7 +970,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Evaluate Statement A: Typhoid fever is caused by the bacterium Salmonella typhi, NOT Streptococcus pneumoniae (which causes pneumonia). So Statement A is false. Step 2: Evaluate Statement B: The Widal test is the standard diagnostic serological test used to confirm typhoid fever. So Statement B is true. Step 3: Evaluate Statement C: Severe untreated typhoid fever damages the small intestine and can lead to intestinal perforation and death. So Statement C is true. Shortcut: Eliminate Statement A immediately because 'pneumoniae' clearly causes pneumonia, leaving only 'Statements B and C are correct'. Note: Salmonella typhi enters the small intestine through contaminated food and water.",
-      "explanationHi": "चरण 1: कथन A की जाँच करें: टाइफाइड ज्वर Salmonella typhi जीवाणु के कारण होता है, न कि Streptococcus pneumoniae के कारण (जो निमोनिया करता है)। अतः कथन A गलत है। चरण 2: कथन B की जाँच करें: टाइफाइड की पुष्टि Widal test द्वारा की जाती है, अतः कथन B सही है। चरण 3: कथन C की जाँच करें: गंभीर स्थिति में टाइफाइड छोटी आंत में छिद्र (intestinal perforation) उत्पन्न कर सकता है, अतः कथन C सही है। शॉर्टकट: Streptococcus pneumoniae निमोनिया करता है, इसलिए कथन A को हटाते ही सही विकल्प 'कथन B और C सही हैं' मिल जाता है। नोट: Salmonella typhi दूषित भोजन और पानी के माध्यम से छोटी आंत में प्रवेश करता है।",
+      "explanationHi": "चरण 1: कथन A की जाँच करें: टाइफाइड ज्वर Salmonella typhi जीवाणु के कारण होता है, न कि Streptococcus pneumoniae के कारण (जो निमोनिया करता है)। अतः कथन A गलत है। चरण 2: कथन B की जाँच करें: टाइफाइड की पुष्टि Widal test द्वारा की जाती है, अतः कथन B सही है। चरण 3: कथन C की जाँच करें: गंभीर स्थिति में टाइफाइड छोटी आंत में छिद्र (intestinal perforation) उत्पन्न कर सकता है, अतः कथन C सही है। शॉर्टकट: Streptococcus pneumoniae निमोनिया करता है, इसलिए कथन A को हटाते ही सही विकल्प 'Statements B and C are correct' मिल जाता है। नोट: Salmonella typhi दूषित भोजन और पानी के माध्यम से छोटी आंत में प्रवेश करता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
