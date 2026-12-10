@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1796901940953,
+  "version": 3,
+  "versionTimestamp": 1796902072792,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 1)",
@@ -62,20 +62,20 @@
       "questionOrder": 2,
       "section": "Reasoning",
       "questionEn": "A paper is folded and punched as shown below. How will it appear when unfolded?",
-      "questionHi": "एक कागज को नीचे दर्शाए गए अनुसार मोड़कर पंच किया (punched) जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
+      "questionHi": "एक कागज को नीचे दर्शाए गए अनुसार मोड़कर पंच किया जाता है। खोले जाने पर यह कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_snip_1796902024574_v3.png?t=v3_1796902072792",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "Option A\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optA_snip_1796902041274_v3.png?t=v3_1796902072792]]",
+        "Option B\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optB_snip_1796902046310_v3.png?t=v3_1796902072792]]",
+        "Option C\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optC_snip_1796902056963_v3.png?t=v3_1796902072792]]",
+        "Option D\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optD_snip_1796902063409_v3.png?t=v3_1796902072792]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "विकल्प A\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optA_snip_1796902041274_v3.png?t=v3_1796902072792]]",
+        "विकल्प B\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optB_snip_1796902046310_v3.png?t=v3_1796902072792]]",
+        "विकल्प C\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optC_snip_1796902056963_v3.png?t=v3_1796902072792]]",
+        "विकल्प D\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1_q2_optD_snip_1796902063409_v3.png?t=v3_1796902072792]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Unfold the paper in reverse order of folding, mirroring the punched marks across each fold line symmetrically. Step 2: Matching the symmetrical arrangement of holes across the vertical and horizontal axes leads to option 4. Shortcut: Trace symmetry along the last fold first to eliminate mismatched options quickly. Note: Always reverse the exact sequence of folds from last to first.",
