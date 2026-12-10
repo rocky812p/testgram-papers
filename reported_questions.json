@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q19_9e02a113b0fb",
+      "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q19",
+      "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
+      "questionOrder": 19,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "vFDORCMkTzPLLTQRcHnomz5NiTx2",
+      "reporterName": "Ankit Singh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #19 में Typo की समस्या",
+      "questionSnippet": "A dice has its faces marked by letters V, H, A, N, B and J. Two positions of the same dice are given below. Which face is opposite to face N?",
+      "status": "OPEN",
+      "createdAtMillis": 1796887226542
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q16_1979f5e61efc",
       "questionId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2_q16",
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
