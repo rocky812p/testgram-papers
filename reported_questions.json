@@ -12,7 +12,7 @@
       "issueType": "Typo",
       "comment": "प्रश्न #3 में Typo की समस्या",
       "questionSnippet": "एक निश्चित कूट भाषा में, 'A < B' का अर्थ है कि 'A, B का पुत्र है', 'A \/ B' का अर्थ है कि 'A, B का पिता है', 'A : B' का अर्थ है कि 'A, B की पत्नी है' और 'A ! B' का अर्थ है कि 'A, B का भाई है'। यदि 'F ! L : A < S \/ H' है, तो F का H से क्या सं",
-      "status": "OPEN",
+      "status": "RESOLVED",
       "createdAtMillis": 1796898887378
     },
     {
