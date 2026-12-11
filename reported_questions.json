@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q26_a9b3f46c4b44",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q26",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_reattempt_mistake_drill",
+      "questionOrder": 25,
+      "exam": "SSC CGL",
+      "subject": "GK",
+      "userId": "6GcPBelMORWrcZydgutFmePghqv1",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Wrong Answer",
+      "comment": "प्रश्न #25 में Wrong Answer की समस्या",
+      "questionSnippet": "Which high-level global metric predominantly derives its evaluation of subjective well-being from data collected through the Gallup World Poll?",
+      "status": "OPEN",
+      "createdAtMillis": 1797014497724
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_2_q14_e89ddb0b401b",
       "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2_q14",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2",
