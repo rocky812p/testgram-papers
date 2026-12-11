@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 8,
-  "versionTimestamp": 1796921648460,
+  "version": 9,
+  "versionTimestamp": 1796999620680,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -359,7 +359,7 @@
       "questionOrder": 11,
       "section": "Reasoning",
       "questionEn": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All sacks are rugs. All mugs are rugs. All pugs are rugs. Conclusions: (I): Some pugs are sacks. (II): Some mugs are pugs.",
-      "questionHi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़ें। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, यह निर्णय लें कि दिए गए निष्कर्षों में से कौन-सा\/से निष्कर्ष कथनों का तार्किक रूप से अनुसरण करता है\/करते हैं। कथन: सभी बोरे (sacks) गलीचे (rugs) हैं। सभी मग (mugs) गलीचे (rugs) हैं। सभी पग (pugs) गलीचे (rugs) हैं। निष्कर्ष: (I): कुछ पग बोरे हैं। (II): कुछ मग पग हैं।",
+      "questionHi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़ें। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, यह निर्णय लें कि दिए गए निष्कर्षों में से कौन-सा\/से निष्कर्ष कथनों का तार्किक रूप से अनुसरण करता है\/करते हैं। कथन: सभी sacks rugs हैं। सभी mugs rugs हैं। सभी pugs rugs हैं। निष्कर्ष: (I): कुछ pugs sacks हैं। (II): कुछ mugs pugs हैं।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -458,7 +458,7 @@
       "questionOrder": 14,
       "section": "Reasoning",
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes. Cow, Cheetah, Wild animals",
-      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच संबंध को सबसे अच्छी तरह दर्शाता है: Cow, Cheetah, Wild animals",
+      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच के संबंध को सर्वोत्तम रूप से दर्शाता है: Cow, Cheetah, Wild animals",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -821,7 +821,7 @@
       "questionOrder": 25,
       "section": "GK",
       "questionEn": "Which compound is widely found in coffee and tea that has antioxidant and anti-inflammatory activity?",
-      "questionHi": "कॉफी और चाय में कौन-सा यौगिक व्यापक रूप से पाया जाता है जिसमें एंटीऑक्सीडेंट (antioxidant) और एंटी-इंफ्लेमेटरी (anti-inflammatory) सक्रियता होती है?",
+      "questionHi": "कॉफी और चाय में ऐसा कौन-सा यौगिक प्रचुर मात्रा में पाया जाता है जिसमें एंटीऑक्सीडेंट (antioxidant) और एंटी-इंफ्लेमेटरी (anti-inflammatory) गुण होते हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -831,10 +831,10 @@
         "Chlorogenic Acid"
       ],
       "optionsHi": [
-        "लाइकोपीन (Lycopene)",
-        "एंथोसायनिन (Anthocyanins)",
-        "कर्फ्यूमिन (Curcumin)",
-        "क्लोरोजेनिक एसिड (Chlorogenic Acid)"
+        "लयकोपेने",
+        "अनथोकयानिनस",
+        "कुरकुमिन",
+        "चलोरोगेनिक अम्ल"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Chlorogenic acid is a polyphenolic compound abundantly present in coffee beans and also found in tea\/certain plants, known for antioxidant and anti-inflammatory properties. Step 2: Curcumin is found in turmeric; lycopene in tomatoes. Step 3: Option 4 is correct. Shortcut: Chlorogenic acid links strongly with coffee\/tea polyphenols. Note: Lycopene gives red color to tomatoes; curcumin is associated with haldi (turmeric).",
@@ -904,7 +904,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Air Chief Marshal Amar Preet Singh (AP Singh) took charge as Chief of the Air Staff in September 2024 succeeding Air Chief Marshal VR Chaudhari. Step 2: Option 1 is correct. Shortcut: September 2024 CAS appointment = Air Chief Marshal AP Singh. Note: Keep track of top defense leadership appointments for SSC exams.",
-      "explanationHi": "चरण 1: सितंबर 2024 में एयर चीफ मार्शल अमर प्रीत सिंह (एपी सिंह) ने भारतीय वायु सेना के प्रमुख का पदभार संभाला। चरण 2: विकल्प 1 सही है। Shortcut: सितंबर 2024 वायु सेना प्रमुख = एयर चीफ मार्शल एपी सिंह। Note: रक्षा बलों के प्रमुखों की नियुक्तियां परीक्षा के लिए महत्वपूर्ण हैं।",
+      "explanationHi": "चरण 1: एयर चीफ मार्शल अमर प्रीत सिंह (AP Singh) ने सितंबर 2024 में वायु सेना प्रमुख (CAS) के रूप में पदभार संभाला। चरण 2: विकल्प 1 सही है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -953,7 +953,7 @@
       "questionOrder": 29,
       "section": "GK",
       "questionEn": "What is the primary objective of the Atmanirbhar Clean Plant Programme launched in the Union Budget 2023-24 of the Government of India?",
-      "questionHi": "भारत सरकार के 2023-24 के केंद्रीय बजट में लांच किए गए आत्मनिर्भर स्वच्छ पौध कार्यक्रम (Atmanirbhar Clean Plant Programme) का प्राथमिक उद्देश्य क्या है?",
+      "questionHi": "भारत सरकार के केंद्रीय बजट 2023-24 में शुरू किए गए Atmanirbhar Clean Plant Programme का प्राथमिक उद्देश्य क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -986,7 +986,7 @@
       "questionOrder": 30,
       "section": "GK",
       "questionEn": "In astronomy, Cassiopeia is a constellation in the northern sky that is easily identified by its cluster of how many bright stars?",
-      "questionHi": "खगोल विज्ञान में, कैसिओपिया (Cassiopeia) उत्तरी आकाश का एक तारामंडल है जिसे कितने चमकीले तारों के समूह द्वारा आसानी से पहचाना जा सकता है?",
+      "questionHi": "खगोल विज्ञान में, Cassiopeia उत्तरी आकाश का एक तारामंडल है जिसे कितने चमकीले तारों के समूह द्वारा आसानी से पहचाना जा सकता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1293,13 +1293,13 @@
         "CAG"
       ],
       "optionsHi": [
-        "एडिशनल एनएसए (Additional NSA)",
+        "अडडिशनाल NSA",
         "NSA",
-        "रिजर्व्ह एनएसए (Reserved NSA)",
+        "रेसेरवेड NSA",
         "CAG"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: In July 2024, Rajinder Khanna was appointed as Additional National Security Advisor (Additional NSA). Step 2: Option 1 is correct. Shortcut: Rajinder Khanna (July 2024) = Additional NSA. Note: Ajit Doval continued as National Security Advisor (NSA).",
+      "explanationEn": "Step 1: In July 2024, Rajinder Khanna was appointed as Additional National Security Advisor (Additional NSA). Step 2: Option 1 is correct.",
       "explanationHi": "चरण 1: जुलाई 2024 में, राजिंदर खन्ना को अतिरिक्त राष्ट्रीय सुरक्षा सलाहकार (अतिरिक्त NSA ) के रूप में नियुक्त किया गया था। चरण 2: विकल्प 1 सही है। शॉर्टकट: राजिंदर खन्ना (जुलाई 2024) = अतिरिक्त NSA। नोट: अजित डोवाल राष्ट्रीय सुरक्षा सलाहकार ( NSA ) के रूप में जारी रहे।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Terms like handstand, vault, bars, handspring, and split leap belong to artistic gymnastics. Step 2: Option 2 (Gymnastics) is correct. Shortcut: 'Vault' and 'bars' immediately point to Gymnastics. Note: Sports terminology questions frequently test apparatus and movement names.",
-      "explanationHi": "चरण 1: हैंडस्टैंड, वॉल्ट, बार्स और स्प्लिट लीप जैसी शब्दावली जिम्नास्टिक (Gymnastics) से संबंधित है। चरण 2: विकल्प 2 (जिम्नास्टिक) सही है। Shortcut: 'Vault' और 'bars' जिम्नास्टिक के उपकरणों से जुड़े हैं। Note: खेल शब्दावली से संबंधित प्रश्न सामान्य जागरूकता में अक्सर पूछे जाते हैं।",
+      "explanationHi": "चरण 1: हैंडस्टैंड, वॉल्ट, बार्स, हैंडस्प्रिंग और स्प्लिट लीप जैसी शब्दावली gymnastics से संबंधित है। चरण 2: विकल्प 2 सही है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1927,7 +1927,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: T + S + M = 46 × 3 = 138 kg. Step 2: T + S = 40 × 2 = 80 kg; S + M = 46 × 2 = 92 kg. Step 3: Salil's weight S = (T + S) + (S + M) - (T + S + M) = 80 + 92 - 138 = 172 - 138 = 34 kg. Shortcut: S = 80 + 92 - 138 = 34 kg. Note: Adding the two pair-sums counts Salil twice.",
-      "explanationHi": "चरण 1: T + S + M = 46 × 3 = 138 kg। चरण 2: T + S = 80 kg और S + M = 92 kg। चरण 3: सलिल का भार S = (80 + 92) - 138 = 34 kg। Shortcut: 172 - 138 = 34 kg। Note: दो युग्मों का योग लेने पर सलिल का भार दो बार जुड़ जाता है।",
+      "explanationHi": "चरण 1: T + S + M = 46 × 3 = 138 kg। चरण 2: T + S = 80 kg और S + M = 92 kg। चरण 3: सलिल का भार S = (T + S) + (S + M) - (T + S + M) = 80 + 92 - 138 = 34 kg।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
