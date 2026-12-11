@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_2_q14_e89ddb0b401b",
+      "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2_q14",
+      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2",
+      "questionOrder": 14,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "Zo4yF0A94bNgQI9uW2HGMkhKVpu1",
+      "reporterName": "Ankit Singh",
+      "issueType": "Formatting",
+      "comment": "प्रश्न #14 में Formatting की समस्या",
+      "questionSnippet": "What will come in the place of the question mark (?) in the following equation, if '+' and '-' are interchanged and '×' and '÷' are interchanged?\n18 ÷ 5 + 26 - 45 × 5 = ?",
+      "status": "OPEN",
+      "createdAtMillis": 1796965896795
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q16_c6395571823c",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q16",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
