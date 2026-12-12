@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1796870644438,
+  "version": 12,
+  "versionTimestamp": 1797060085468,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 1)",
@@ -1250,7 +1250,7 @@
       "questionOrder": 38,
       "section": "GK",
       "questionEn": "Domar Singh Kunwar was awarded the prestigious Padma Shri-2023 for his significant contribution to Natya dance; which state does he belong to?",
-      "questionHi": "डोमार सिंह कुँवर (Domar Singh Kunwar) को नाट्य नृत्य में उनके महत्वपूर्ण योगदान के लिए प्रतिष्ठित पद्मश्री-2023 से सम्मानित किया गया, वे किस राज्य से हैं?",
+      "questionHi": "डोमार सिंह कुँवर (Domar Singh Kunwar) को नाट्य नृत्य में उनके महत्वपूर्ण योगदान के लिए प्रतिष्ठित पद्म श्री 2023 से सम्मानित किया गया, वे किस राज्य से हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
