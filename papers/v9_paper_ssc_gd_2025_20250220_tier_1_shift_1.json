@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 13,
-  "versionTimestamp": 1796881024560,
+  "versionTimestamp": 1797094756953,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -870,7 +870,7 @@
         "अरबिंदो घोष और दादाभाई नौरोजी"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Ganesh Damodar Savarkar and Vinayak Damodar Savarkar founded Abhinav Bharat Sanstha. Shortcut: Abhinav Bharat = Savarkar Bandhu.",
+      "explanationEn": "Step 1: Ganesh Damodar Savarkar and Vinayak Damodar Savarkar had established innovative India institution. Shortcut: Abhinav India = Savarkar brother.",
       "explanationHi": "चरण 1: गणेश दामोदर सावरकर और विनायक दामोदर सावरकर ने अभिनव भारत संस्था की स्थापना की थी। शॉर्टकट: अभिनव भारत = सावरकर बंधु।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1678,7 +1678,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
       "questionOrder": 51,
       "section": "Maths",
-      "questionEn": "The average weight of Mukund, Sachin and Chetan is 46 kg. If the average of Mukund and Sachin is 39 kg and the average of Sachin and Chetan is 45 kg, then find the weight of Sachin (in kg).",
+      "questionEn": "Mukund, the average weight of Sachin and Chetan is 46 kg. If Mukund and Sachin's average is 45 kg of 39 kg and Sachin and Chetan, then know Sachin's weight (in kg).",
       "questionHi": "मुकुंद, सचिन और चेतन का औसत वजन 46 किग्रा है। यदि मुकुंद और सचिन का औसत 39 किग्रा तथा सचिन और चेतन का औसत 45 किग्रा है, तो सचिन का वजन (किग्रा में) ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
