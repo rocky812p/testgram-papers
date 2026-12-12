@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1797060807387,
+  "version": 4,
+  "versionTimestamp": 1797060977345,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 2)",
@@ -64,18 +64,18 @@
       "questionEn": "A square sheet of paper is folded along the dotted line successively along the directions shown and is then punched in the end. How would the paper look when unfolded?",
       "questionHi": "कागज की एक वर्गाकार शीट को दिखाई गई दिशाओं के अनुसार बिंदीदार रेखा पर क्रमिक रूप से मोड़ा जाता है और अंत में पंच किया जाता है। खोलने पर कागज कैसा दिखाई देगा?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_snip_1797060885419_v4.png?t=v4_1797060977345",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optA_snip_1797060913858_v4.png?t=v4_1797060977345]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optB_snip_1797060935796_v4.png?t=v4_1797060977345]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optC_snip_1797060946885_v4.png?t=v4_1797060977345]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optD_snip_1797060957135_v4.png?t=v4_1797060977345]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optA_snip_1797060913858_v4.png?t=v4_1797060977345]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optB_snip_1797060935796_v4.png?t=v4_1797060977345]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optC_snip_1797060946885_v4.png?t=v4_1797060977345]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2_q2_optD_snip_1797060957135_v4.png?t=v4_1797060977345]]"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Unfolding the paper reverses the last fold first, creating mirror images across each fold line. Step 2: The top-right quadrant punch reflects horizontally to the top-left quadrant and then vertically to the bottom half, matching Option 4. Shortcut: Check the orientation of the punched cut in the original top-right corner; only Option 4 preserves the exact corner cut orientation. Note: Every fold line acts strictly as a mirror axis.",
