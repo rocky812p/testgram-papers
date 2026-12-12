@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1797060792406,
+  "version": 3,
+  "versionTimestamp": 1797060807387,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 2)",
@@ -970,7 +970,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Stage 1: Ustad Bismillah Khan (1916–2006) was born in Dumraon, located in the Buxar district of Bihar, before moving to Varanasi. Shortcut: Dumraon (Buxar district) -> Bihar. Note: Ustad Bismillah Khan was awarded the Bharat Ratna in 2001.",
-      "explanationHi": "चरण 1: उस्ताद बिस्मिल्लाह खान (1916–2006) का जन्म वाराणसी जाने से पहले बिहार के बक्सर जिले में स्थित डुमरांव में हुआ था। Shortcut: डुमरांव (बक्सर जिला) -> बिहार। Note: उस्ताद बिस्मिल्लाह खान को 2001 में भारत रत्न से सम्मानित किया गया था।",
+      "explanationHi": "चरण 1: उस्ताद बिस्मिल्लाह खान (1916–2006) का जन्म वाराणसी जाने से पहले बिहार के बक्सर जिले में स्थित डुमरांव में हुआ था। शॉर्टकट: डुमरांव (बक्सर जिला) -> बिहार। नोट: उस्ताद बिस्मिल्लाह खान को 2001 में भारत रत्न से सम्मानित किया गया था।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1399,7 +1399,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Sachin's money compounds for 23 - 13 = 10 years; Chetan's money compounds for 23 - 14 = 9 years. Step 2: Since final amounts at age 23 are equal: P_S (1 + 0.10)¹⁰ = P_C (1 + 0.10)⁹ ⇒ (P_C)\/(P_S) = (1.10)\/(1) = 11\/10. Step 3: Divide ₹25,200 in the ratio 10 : 11 (Total = 21 parts): Chetan's share P_C = 11\/21 × 25200 = 11 × 1200 = ₹13,200. Shortcut: Age difference is 1 year and rate is 10% = 1\/10, so ratio of shares is directly 10 : 11 (older gets more); 11\/21 × 25200 = 13200. Note: The person closer to the target age always receives a larger initial principal.",
-      "explanationHi": "चरण 1: सचिन का धन 23 - 13 = 10 वर्षों के लिए और चेतन का धन 23 - 14 = 9 वर्षों के लिए चक्रवृद्धि होता है। चरण 2: चूंकि 23 वर्ष की आयु में अंतिम राशि समान है: P_S (1.10)¹⁰ = P_C (1.10)⁹ ⇒ (P_C)\/(P_S) = 11\/10। चरण 3: ₹25,200 को 10 : 11 (कुल 21 भाग) में बांटें: चेतन का हिस्सा P_C = 11\/21 × 25200 = ₹13,200। Shortcut: आयु का अंतर 1 वर्ष है और दर 10% = 1\/10 है, अतः हिस्सों का अनुपात सीधे 10 : 11 होगा; 11\/21 × 25200 = 13200। Note: जो व्यक्ति लक्ष्य आयु के अधिक निकट होता है, उसे प्रारंभ में अधिक मूलधन मिलता है।",
+      "explanationHi": "चरण 1: सचिन का धन 23 - 13 = 10 वर्षों के लिए और चेतन का धन 23 - 14 = 9 वर्षों के लिए चक्रवृद्धि होता है। चरण 2: चूंकि 23 वर्ष की आयु में अंतिम राशि समान है: P_S (1.10)¹⁰ = P_C (1.10)⁹ ⇒ (P_C)\/(P_S) = 11\/10। चरण 3: ₹25,200 को 10 : 11 (कुल 21 भाग) में बांटें: चेतन का हिस्सा P_C = 11\/21 × 25200 = ₹13,200। शॉर्टकट: आयु का अंतर 1 वर्ष है और दर 10% = 1\/10 है, अतः हिस्सों का अनुपात सीधे 10 : 11 होगा; 11\/21 × 25200 = 13200। नोट: जो व्यक्ति लक्ष्य आयु के अधिक निकट होता है, उसे प्रारंभ में अधिक मूलधन मिलता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
