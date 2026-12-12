@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_2_q28_2f7012fe7fec",
+      "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2_q28",
+      "testId": "custom_practice_mock_1797074149176",
+      "questionOrder": 1,
+      "exam": "SSC GD",
+      "subject": "GK",
+      "userId": "vIRzl6b0voh2uLxSQ0odbf7lHjD2",
+      "reporterName": "MockTest Do Aspirant",
+      "issueType": "Typo",
+      "comment": "प्रश्न #1 में Typo की समस्या",
+      "questionSnippet": "The Constitution (Scheduled Castes and Scheduled Tribes) Orders (Amendment) Bill, 2024 intends to modify the list of Scheduled Castes and Scheduled Tribes in which of the following Indian states?",
+      "status": "OPEN",
+      "createdAtMillis": 1797074176524
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q20_6270bf1b7cd5",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q20",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
