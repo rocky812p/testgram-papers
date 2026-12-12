@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 13,
-  "versionTimestamp": 1796875562143,
+  "version": 14,
+  "versionTimestamp": 1797094771048,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -893,7 +893,7 @@
       "optionsEn": [
         "Shah Waliullah",
         "Muhammad Qasim Nanotavi",
-        "Maulana Abul Kalam Azad",
+        "Maulana Abul Kalam Azad (Maulana Abul Kalam Azad)",
         "Syed Ahmed Khan"
       ],
       "optionsHi": [
@@ -903,7 +903,7 @@
         "सैयद अहमद खान (Syed Ahmed Khan)"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Phase 1: Darul Uloom Deoband Movement was started in 1866 for the protection of Islamic culture against Western influence in Deoband (Saharanpur, Uttar Pradesh). Phase 2: Its main founders and leaders were Mohammad Qasim Nanotawi and Rashid Ahmed Gangohi. Shortcut: Deoband Movement = Mohammad Qasim Nanotvi; Aligarh Movement = Sir Syed Ahmed Khan Note: Unlike the Aligarh Movement, the Deoband Movement opposed British rule and supported the Indian National Congress.",
+      "explanationEn": "Step 1: Deobal movement was started in 1866 to protect Islamic culture against the Western influence in Darul Uloom Deoband (Saharanpur, Uttar Pradesh). Step 2: Its major founder and leader Mohammed Kasim Nanotvi and Rashid Ahmed were Gangohi. Shortcut: Deoband Movement = Mohammed Qasim Nanotvi; Aligarh Movement = Sir Syed Ahmed Khan Note: Unlike Aligarh movement, the British rule was opposed to the Deoband movement and they supported the Indian National Congress.",
       "explanationHi": "चरण 1: डारुल उलूम देवबंद (सहारनपुर, उत्तर प्रदेश) में पश्चिमी प्रभाव के खिलाफ इस्लामी संस्कृति की सुरक्षा के लिए 1866 में देवबंद आंदोलन शुरू किया गया था। चरण 2: इसके प्रमुख संस्थापक और नेता मोहम्मद कासिम नैनोतवी और रशीद अहमद गंगोही थे। शॉर्टकट: देवबंद आंदोलन = मोहम्मद कासिम नैनोटवी; अलीगढ़ आंदोलन = सर सैयद अहमद खान नोट: अलीगढ़ आंदोलन के विपरीत, देवबंद आंदोलन का विरोध ब्रिटिश शासन का विरोध किया गया और उन्होंने भारतीय राष्ट्रीय कांग्रेस का समर्थन किया।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -970,7 +970,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Evaluate Statement A: Typhoid fever is caused by the bacterium Salmonella typhi, NOT Streptococcus pneumoniae (which causes pneumonia). So Statement A is false. Step 2: Evaluate Statement B: The Widal test is the standard diagnostic serological test used to confirm typhoid fever. So Statement B is true. Step 3: Evaluate Statement C: Severe untreated typhoid fever damages the small intestine and can lead to intestinal perforation and death. So Statement C is true. Shortcut: Eliminate Statement A immediately because 'pneumoniae' clearly causes pneumonia, leaving only 'Statements B and C are correct'. Note: Salmonella typhi enters the small intestine through contaminated food and water.",
-      "explanationHi": "चरण 1: कथन A की जाँच करें: टाइफाइड ज्वर Salmonella typhi जीवाणु के कारण होता है, न कि Streptococcus pneumoniae के कारण (जो निमोनिया करता है)। अतः कथन A गलत है। चरण 2: कथन B की जाँच करें: टाइफाइड की पुष्टि Widal test द्वारा की जाती है, अतः कथन B सही है। चरण 3: कथन C की जाँच करें: गंभीर स्थिति में टाइफाइड छोटी आंत में छिद्र (intestinal perforation) उत्पन्न कर सकता है, अतः कथन C सही है। शॉर्टकट: Streptococcus pneumoniae निमोनिया करता है, इसलिए कथन A को हटाते ही सही विकल्प 'Statements B and C are correct' मिल जाता है। नोट: Salmonella typhi दूषित भोजन और पानी के माध्यम से छोटी आंत में प्रवेश करता है।",
+      "explanationHi": "टाइफाइड ज्वर Salmonella typhi जीवाणु के कारण होता है, न कि Streptococcus pneumoniae के कारण जो निमोनिया करता है, अतः कथन A गलत है। टाइफाइड की पुष्टि Widal test द्वारा की जाती है, अतः कथन B सही है। गंभीर स्थिति में टाइफाइड छोटी आंत में छिद्र उत्पन्न कर सकता है, अतः कथन C सही है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
