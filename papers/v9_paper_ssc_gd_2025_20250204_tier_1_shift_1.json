@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 1,
-  "versionTimestamp": 1797064567319,
+  "versionTimestamp": 1797064596135,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 1)",
@@ -640,7 +640,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Arrange Row 1 (facing south — left is towards east\/right on paper): 'Only D sits to the left of E' means E is 2nd from the left end and D is at the extreme left end: (Left) D, E, O, S (Right), where 1 person (E) sits between D and O. Step 2: Arrange Row 2 (facing north — left is towards west\/left on paper): 'Only R sits to the left of A' means R is at the extreme left end and A is 2nd from the left end: (Left) R, A, M, F (Right), where 1 person (M) sits between A and F. Step 3: Matching positions from left to right: D faces R, E faces A, O faces M, S faces F. Thus, E and A face each other. Shortcut: Both E and A are 2nd from the left end of their respective rows, so they directly face each other! Note: Remember that for south-facing people, 'left' is towards the viewer's right.",
-      "explanationHi": "चरण 1: पंक्ति 1 (दक्षिण की ओर मुख): 'E के बाएं केवल D बैठा है' का अर्थ है कि बाएं छोर से क्रम D, E, O, S है (D और O के बीच एक व्यक्ति E है)। चरण 2: पंक्ति 2 (उत्तर की ओर मुख): 'A के बाएं केवल R बैठा है' का अर्थ है कि बाएं छोर से क्रम R, A, M, F है (A और F के बीच एक व्यक्ति M है)। चरण 3: बाएं से दाएं आमने-सामने के जोड़े: D-R, E-A, O-M, S-F। अतः E और A एक-दूसरे की ओर मुख करके बैठे हैं। संक्षिप्त विधि: E और A दोनों अपनी-अपनी पंक्तियों में बाएं छोर से दूसरे स्थान पर हैं, इसलिए वे सीधे एक-दूसरे के सामने होंगे। नोट: दक्षिण की ओर मुख करने वाले व्यक्तियों का बायां दर्शक के दाएं की ओर होता है।",
+      "explanationHi": "चरण 1: पंक्ति 1 (दक्षिण की ओर मुख): 'E के बाएं केवल D बैठा है' का अर्थ है कि बाएं छोर से क्रम D, E, O, S है (D और O के बीच एक व्यक्ति E है)। चरण 2: पंक्ति 2 (उत्तर की ओर मुख): 'A के बाएं केवल R बैठा है' का अर्थ है कि बाएं छोर से क्रम R, A, M, F है (A और F के बीच एक व्यक्ति M है)। चरण 3: बाएं से दाएं आमने-सामने के जोड़े: D-R, E-A, O-M, S-F। अतः E और A एक-दूसरे की ओर मुख करके बैठे हैं। Shortcut: E और A दोनों अपनी-अपनी पंक्तियों में बाएं छोर से दूसरे स्थान पर हैं, इसलिए वे सीधे एक-दूसरे के सामने होंगे। Note: दक्षिण की ओर मुख करने वाले व्यक्तियों का बायां दर्शक के दाएं की ओर होता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -805,7 +805,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Justice Hima Kohli served as the first woman Chief Justice of the Telangana High Court (Jan 2021 – Aug 2021) before being elevated to the Supreme Court of India on August 31, 2021. Step 2: She retired from the Supreme Court in August\/September 2024. Shortcut: Justice Hima Kohli is the only sitting\/retired woman Supreme Court judge among the four options! Note: Three women judges (Hima Kohli, B.V. Nagarathna, Bela M. Trivedi) took oath together on August 31, 2021.",
-      "explanationHi": "चरण 1: न्यायमूर्ति हिमा कोहली ने 31 अगस्त 2021 को भारत के सर्वोच्च न्यायालय में पदोन्नत होने से पहले तेलंगाना उच्च न्यायालय की पहली महिला मुख्य न्यायाधीश के रूप में कार्य किया। चरण 2: वे अगस्त\/सितंबर 2024 में सर्वोच्च न्यायालय से सेवानिवृत्त हुईं। संक्षिप्त विधि: चारों विकल्पों में केवल हिमा कोहली ही सर्वोच्च न्यायालय की महिला न्यायाधीश रही हैं। नोट: 31 अगस्त 2021 को तीन महिला न्यायाधीशों (हिमा कोहली, बी.वी. नागरत्ना, बेला एम. त्रिवेदी) ने एक साथ शपथ ली थी।",
+      "explanationHi": "चरण 1: न्यायमूर्ति हिमा कोहली ने 31 अगस्त 2021 को भारत के सर्वोच्च न्यायालय में पदोन्नत होने से पहले तेलंगाना उच्च न्यायालय की पहली महिला मुख्य न्यायाधीश के रूप में कार्य किया। चरण 2: वे अगस्त\/सितंबर 2024 में सर्वोच्च न्यायालय से सेवानिवृत्त हुईं। शॉर्टकट: चारों विकल्पों में केवल हिमा कोहली ही सर्वोच्च न्यायालय की महिला न्यायाधीश रही हैं। नोट: 31 अगस्त 2021 को तीन महिला न्यायाधीशों (हिमा कोहली, बी.वी. नागरत्ना, बेला एम. त्रिवेदी) ने एक साथ शपथ ली थी।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -1464,8 +1464,8 @@
         "42"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Total weight of (Gopal + Akshay + Atul) = 46 × 3 = 138 kg. Step 2: Total weight of (Gopal + Akshay) = 40 × 2 = 80 kg. Step 3: Total weight of (Akshay + Atul) = 45 × 2 = 90 kg. Step 4: Weight of Akshay = (80 + 90) – 138 = 170 – 138 = 32 kg. Abbreviated method: Deviation method: 46 + (40 – 46)×2 + (45 – 46)×2 = 46 – 12 – 2 = 32 kg. Note: Since Akshay is included in both the pairs, the weight of Akshay is directly obtained by subtracting the total of all three from the sum of both the pairs.",
-      "explanationHi": "चरण 1: (गोपाल + अक्षय + अतुल) का कुल वजन = 46 × 3 = 138 किग्रा। चरण 2: (गोपाल + अक्षय) का कुल वजन = 40 × 2 = 80 किग्रा। चरण 3: (अक्षय + अतुल) का कुल वजन = 45 × 2 = 90 किग्रा। चरण 4: अक्षय का वजन = (80 + 90) - 138 = 170 - 138 = 32 किग्रा। संक्षिप्त विधि: विचलन विधि: 46 + (40 - 46)×2 + (45 - 46)×2 = 46 - 12 - 2 = 32 किग्रा। नोट: चूंकि अक्षय दोनों युग्मों में शामिल है, इसलिए दोनों युग्मों के योग से तीनों का कुल योग घटाने पर सीधे अक्षय का वजन मिलता है।",
+      "explanationEn": "Step 1: Total weight of (Gopal + Akshay + Atul) = 46 × 3 = 138 kg. Step 2: Total weight of (Gopal + Akshay) = 40 × 2 = 80 kg. Step 3: Total weight of (Akshay + Atul) = 45 × 2 = 90 kg. Step 4: Weight of Akshay = (80 + 90) – 138 = 170 – 138 = 32 kg. Shortcut: Deviation method: 46 + (40 – 46)×2 + (45 – 46)×2 = 46 – 12 – 2 = 32 kg. Note: Since Akshay is included in both the pairs, the weight of Akshay is directly obtained by subtracting the total of all three from the sum of both the pairs.",
+      "explanationHi": "चरण 1: (गोपाल + अक्षय + अतुल) का कुल वजन = 46 × 3 = 138 किग्रा। चरण 2: (गोपाल + अक्षय) का कुल वजन = 40 × 2 = 80 किग्रा। चरण 3: (अक्षय + अतुल) का कुल वजन = 45 × 2 = 90 किग्रा। चरण 4: अक्षय का वजन = (80 + 90) - 138 = 170 - 138 = 32 किग्रा। शॉर्टकट: विचलन विधि: 46 + (40 - 46)×2 + (45 - 46)×2 = 46 - 12 - 2 = 32 किग्रा। नोट: चूंकि अक्षय दोनों युग्मों में शामिल है, इसलिए दोनों युग्मों के योग से तीनों का कुल योग घटाने पर सीधे अक्षय का वजन मिलता है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
