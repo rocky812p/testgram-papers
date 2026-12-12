@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1797060034777,
+  "version": 10,
+  "versionTimestamp": 1797095005385,
   "test": {
     "testId": "v9_paper_mp_police_2025_20251030_tier_1_shift_1",
     "titleEn": "MP Police Constable 2025 (30 Oct, Shift 1)",
@@ -1950,7 +1950,7 @@
         "Rescue of drowned bodies from water and their transport to hospitals.",
         "Providing financial aid for hospital bills of fire accident victims.",
         "Fire safety arrangements during visits of special guests to Bhopal.",
-        "Fire safety during festivals like Ganesh Visarjan, Durga Visarjan, Muharram, Diwali and Holi"
+        "Fire security during festivals like Ganesh Immersion, Durga Immersion, Muharram, Diwali and Holi"
       ],
       "optionsHi": [
         "पानी में डूबे शवों को बचाना और उन्हें अस्पताल पहुंचाना।",
