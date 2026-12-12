@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1796999620680,
+  "version": 10,
+  "versionTimestamp": 1797048276832,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -821,7 +821,7 @@
       "questionOrder": 25,
       "section": "GK",
       "questionEn": "Which compound is widely found in coffee and tea that has antioxidant and anti-inflammatory activity?",
-      "questionHi": "कॉफी और चाय में ऐसा कौन-सा यौगिक प्रचुर मात्रा में पाया जाता है जिसमें एंटीऑक्सीडेंट (antioxidant) और एंटी-इंफ्लेमेटरी (anti-inflammatory) गुण होते हैं?",
+      "questionHi": "कॉफी और चाय में ऐसा कौन-सा यौगिक प्रचुर मात्रा में पाया जाता है जिसमें एंटीऑक्सीडेंट और एंटी-इंफ्लेमेटरी गुण होते हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Terms like handstand, vault, bars, handspring, and split leap belong to artistic gymnastics. Step 2: Option 2 (Gymnastics) is correct. Shortcut: 'Vault' and 'bars' immediately point to Gymnastics. Note: Sports terminology questions frequently test apparatus and movement names.",
-      "explanationHi": "चरण 1: हैंडस्टैंड, वॉल्ट, बार्स, हैंडस्प्रिंग और स्प्लिट लीप जैसी शब्दावली gymnastics से संबंधित है। चरण 2: विकल्प 2 सही है।",
+      "explanationHi": "चरण 1: Handstand, vault, bars, handspring और split leap जैसे शब्द जिम्नास्टिक से संबंधित हैं। चरण 2: विकल्प 2 सही है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
