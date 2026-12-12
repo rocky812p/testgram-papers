@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1797063815401,
+  "version": 2,
+  "versionTimestamp": 1797095034969,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 3)",
@@ -787,7 +787,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_3",
       "questionOrder": 24,
       "section": "GK",
-      "questionEn": "In which year did Ujjain's Kathak dancer and guru Puru Dadhich receive the Sangeet Natak Akademi Award for his overall contribution to the performing arts?",
+      "questionEn": "For the next contribution of Ujjain's Kathak Dancer and Guru Puru Dadhi, for his overall contribution in art, the music drama academy award was received?",
       "questionHi": "उज्जैन के कथक नर्तक और गुरु पुरु दाधीच को प्रदर्शन कला में उनके समग्र योगदान के लिए किस वर्ष संगीत नाटक अकादमी पुरस्कार प्राप्त हुआ?",
       "latexFormula": "",
       "imageUrl": "",
@@ -804,7 +804,7 @@
         "2015"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Stage 1: Renowned Kathak dancer, Sanskrit scholar and guru Dr. Puru Dadhich from Ujjain (Madhya Pradesh) was presented with the Sangeet Natak Akademi Award for the year 2018 for his overall contribution to the performing arts. Step 2: He was also awarded the Padma Shri in 2020. Shortcut: Remember that he received the Sangeet Natak Akademi Award (2018) two years before the Padma Shri (2020). Note: Sangeet Natak Akademi award years of Padma award winning classical artistes are frequently asked in SSC examinations.",
+      "explanationEn": "Step 1: The famous Kathak Dancer of Ujjain (Madhya Pradesh), Sanskrit scholar and Guru Dr. Puru Dadhich was awarded the 2018 Music Natam Academy Award for his overall contribution to the art. Step 2: He was also honored with Padma Shri in 2020. Shortcut: Remember that they had received two years ago from the Music Drama Academy Award (2018) Padma Sri (2020). Note: The Music drama Academy Award of the Padma Award received is often asked in SSC examinations.",
       "explanationHi": "चरण 1: उज्जैन (मध्य प्रदेश) के प्रसिद्ध कथक नर्तक, संस्कृत विद्वान और गुरु डॉ. पुरु दाधीच को प्रदर्शन कला में उनके समग्र योगदान के लिए वर्ष 2018 का संगीत नाटक अकादमी पुरस्कार प्रदान किया गया। चरण 2: उन्हें 2020 में पद्म श्री से भी सम्मानित किया गया। Shortcut: याद रखें कि उन्हें संगीत नाटक अकादमी पुरस्कार (2018) पद्म श्री (2020) से दो साल पहले मिला था। Note: पद्म पुरस्कार प्राप्त शास्त्रीय कलाकारों के संगीत नाटक अकादमी पुरस्कार वर्ष एसएससी परीक्षाओं में अक्सर पूछे जाते हैं।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -960,7 +960,7 @@
         "Tamil Nadu",
         "Manipur",
         "Kerala",
-        "Himachal Pradesh"
+        "Himachal pradesh"
       ],
       "optionsHi": [
         "तमिलनाडु",
