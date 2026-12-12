@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q20_6270bf1b7cd5",
+      "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q20",
+      "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
+      "questionOrder": 20,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "Zo4yF0A94bNgQI9uW2HGMkhKVpu1",
+      "reporterName": "Shiv",
+      "issueType": "Wrong Answer",
+      "comment": "प्रश्न #20 में Wrong Answer की समस्या",
+      "questionSnippet": "If PLANT is coded as QMBOU, how is QMBOU coded?",
+      "status": "OPEN",
+      "createdAtMillis": 1797048389291
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q26_a9b3f46c4b44",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_q26",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2_reattempt_mistake_drill",
