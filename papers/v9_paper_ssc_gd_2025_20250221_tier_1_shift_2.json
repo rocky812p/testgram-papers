@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 18,
-  "versionTimestamp": 1796899782916,
+  "version": 19,
+  "versionTimestamp": 1797060061145,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -95,7 +95,7 @@
       "questionOrder": 3,
       "section": "Reasoning",
       "questionEn": "In a {{certain}} {{code}} {{language}}, 'A < B' {{means}} 'A is the {{son}} of B', 'A' \/ B' {{means}} 'A is the father of B', 'A : B' {{means}} 'A is the wife of B' and 'A ! B' {{means}} 'A is the brother of B'. {{If}} 'F ! L : A < S '\/ H', {{then}} how is F {{related}} to H?",
-      "questionHi": "एक निश्चित कूट भाषा में, 'A < B' का अर्थ है कि 'A, B का पुत्र है', 'A' \/ B' का अर्थ है कि 'A, B का पिता है', 'A : B' means 'A is the wife of B' and 'A ! B' means 'A is the brother of B'. If 'F ! L : A < S '\/ H', then how is F related to H?",
+      "questionHi": "एक निश्चित code language में, 'A < B' का अर्थ है कि 'A, B का son है', 'A \/ B' का अर्थ है कि 'A, B का पिता है', 'A : B' means 'A is the wife of B' and 'A ! B' means 'A is the brother of B'. If 'F ! L : A < S '\/ H', then how is F related to H?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -112,7 +112,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Decode the expression 'F ! L : A < S \/ H' from left to right. Step 2: 'F ! L' means F is the brother of L; 'L : A' means L is the wife of A; 'A < S' means A is the son of S; 'S \/ H' means S is the father of H. Step 3: Since A is the son of S and S is the father of H, A is the brother of H. Since L is A's wife and F is L's brother, F is H's brother's wife's brother. Shortcut: F is male ('F ! L' = brother), so immediately eliminate female relations (Options 3 and 4). Note: Always verify the gender of the target person first to eliminate wrong options quickly.",
-      "explanationHi": "चरण 1: 'F ! L : A < S \/ H' को बाएं से दाएं डिकोड करें। चरण 2: 'F ! L' = F, L का भाई है; 'L : A' = L, A की पत्नी है; 'A < S' = A, S का पुत्र है; 'S \/ H' = S, H का पिता है। चरण 3: चूँकि A, S का पुत्र है और S, H का पिता है, इसलिए A, H का भाई है। L, A की पत्नी है और F, L का भाई है, अतः F, H के भाई की पत्नी का भाई है। Shortcut: F पुरुष है ('F ! L' = भाई), इसलिए महिला संबंध वाले विकल्प (3 और 4) तुरंत हटा दें। Note: विकल्प हटाने के लिए हमेशा पूछे गए व्यक्ति का लिंग पहले जांचें।",
+      "explanationHi": "चरण 1: 'F ! L : A < S \/ H' को बाएं से दाएं डिकोड करें। चरण 2: 'F ! L' का अर्थ है F, L का भाई है; 'L : A' का अर्थ है L, A की पत्नी है; 'A < S' का अर्थ है A, S का पुत्र है; 'S \/ H' का अर्थ है S, H का पिता है। चरण 3: चूंकि A, S का पुत्र है और S, H का पिता है, इसलिए A, H का भाई है। चूंकि L, A की पत्नी है और F, L का भाई है, अतः F, H के भाई की पत्नी का भाई है। शॉर्टकट: F पुरुष है ('F ! L' = भाई), इसलिए महिला संबंधों (विकल्प 3 और 4) को तुरंत हटा दें। नोट: गलत विकल्पों को जल्दी से हटाने के लिए हमेशा लक्षित व्यक्ति के लिंग की पहले जांच करें।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
@@ -733,7 +733,7 @@
       ],
       "optionsHi": [
         "जरायुज (viviparous)",
-        "अकशेरूकी (invertebrates)",
+        "अकशेरुकी (invertebrates)",
         "अंडप्रजक (oviparous)",
         "कशेरुकी (vertebrates)"
       ],
@@ -854,7 +854,7 @@
       "questionOrder": 26,
       "section": "GK",
       "questionEn": "Shruti Sadolikar is an Indian classical singer of the Khayal style belonging to which Gharana?",
-      "questionHi": "श्रुति सडोलीकर (Shruti Sadolikar) किस घराने की ख्याल शैली की भारतीय शास्त्रीय गायिका हैं?",
+      "questionHi": "श्रुति सडोलीकर किस घराने की ख्याल शैली की भारतीय शास्त्रीय गायिका हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
