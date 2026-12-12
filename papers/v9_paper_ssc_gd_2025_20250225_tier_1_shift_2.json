@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1797060977345,
+  "version": 5,
+  "versionTimestamp": 1797095110017,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 2)",
@@ -959,7 +959,7 @@
       "optionsEn": [
         "Kerala",
         "Bihar",
-        "Himachal Pradesh",
+        "Himachal pradesh",
         "Rajasthan"
       ],
       "optionsHi": [
@@ -969,7 +969,7 @@
         "राजस्थान"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Stage 1: Ustad Bismillah Khan (1916–2006) was born in Dumraon, located in the Buxar district of Bihar, before moving to Varanasi. Shortcut: Dumraon (Buxar district) -> Bihar. Note: Ustad Bismillah Khan was awarded the Bharat Ratna in 2001.",
+      "explanationEn": "Step 1: Ustad Bismillah Khan (1916-2006) was born in Dumraon, located in Buxar district of Bihar before going to Varanasi. Shortcut: Dumaron (Buxar District) -> Bihar. Note: Ustad Bismillah Khan was awarded Bharat Ratna in 2001.",
       "explanationHi": "चरण 1: उस्ताद बिस्मिल्लाह खान (1916–2006) का जन्म वाराणसी जाने से पहले बिहार के बक्सर जिले में स्थित डुमरांव में हुआ था। शॉर्टकट: डुमरांव (बक्सर जिला) -> बिहार। नोट: उस्ताद बिस्मिल्लाह खान को 2001 में भारत रत्न से सम्मानित किया गया था।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
@@ -1381,7 +1381,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_2",
       "questionOrder": 42,
       "section": "Maths",
-      "questionEn": "Mukund has two grandsons Sachin and Chetan. 13 year old Sachin gets some money from Mukund's estate and 14 year old Chetan gets the remaining money. But Sachin and Chetan will get this money only when they turn 23 years old. Till then the money remains deposited in the bank at the rate of 10% compound interest annually. When both are 23 years old, they receive the same amount. If the total money with Mukund was ₹ 25200, then how much money (in ₹) did Mukund give to Chetan initially?",
+      "questionEn": "Two grandchildren of Mukund are Sachin and Animate. 13-year-old Sachin gets some money from Mukund's property and 14-year-old Chetan gets remaining money. But Sachin and Chetan will get this money only when they will be 23 years old. By then, 10% annual compounds in the money bank are stored at the rate of interest. When both are 23 years old, they receive the same amount. If Mukund had a total wealth ₹ 25200, then Mukund initially gave Chetan how much money (in ₹)?",
       "questionHi": "मुकुंद के दो पोते सचिन और चेतन हैं। 13 वर्षीय सचिन को मुकुंद की संपत्ति से कुछ धन मिलता है और 14 वर्षीय चेतन को शेष धन मिलता है। लेकिन सचिन और चेतन को यह धन तभी मिलेगा जब वे 23 वर्ष के हो जाएंगे। तब तक धन बैंक में 10% वार्षिक चक्रवृद्धि ब्याज की दर से जमा रहता है। जब दोनों 23 वर्ष के होते हैं, तो उन्हें समान राशि प्राप्त होती है। यदि मुकुंद के पास कुल धन ₹25200 था, तो मुकुंद ने प्रारंभ में चेतन को कितना धन (₹ में) दिया था?",
       "latexFormula": "",
       "imageUrl": "",
