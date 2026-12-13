@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1797094853605,
+  "version": 13,
+  "versionTimestamp": 1797181766642,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 3)",
@@ -1920,10 +1920,10 @@
         "2² × 9³ × 13 × 19²"
       ],
       "optionsHi": [
-        "2² × 9² × 13² × 1 19³",
+        "2² × 9² × 13² × 19³",
         "2³ × 9² × 13² × 19",
-        "2³ × 9³ × 13² × 1 19²",
-        "2² × 9³ × 13 × 1 19²"
+        "2³ × 9³ × 13² × 19²",
+        "2² × 9³ × 13 × 19²"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: To find the LCM of numbers in factored form, take the highest power of every base present across all expressions. Step 2: Bases are 2, 9, 13, and 19: Highest power of 2 = 2³; Highest power of 9 = 9³; Highest power of 13 = 13²; Highest power of 19 = 19². Step 3: Multiply them together: 2³ × 9³ × 13² × 19². Shortcut: Pick the maximum exponent of each base: (2³, 9³, 13², 19²) -> Option 3! Note: For LCM take the highest powers of all bases; for HCF take the lowest powers of common bases only.",
