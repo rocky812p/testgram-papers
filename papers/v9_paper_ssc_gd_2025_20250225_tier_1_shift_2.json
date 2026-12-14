@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1797095110017,
+  "version": 6,
+  "versionTimestamp": 1797216529445,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (25 Feb, Shift 2)",
@@ -1381,7 +1381,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_2",
       "questionOrder": 42,
       "section": "Maths",
-      "questionEn": "Two grandchildren of Mukund are Sachin and Animate. 13-year-old Sachin gets some money from Mukund's property and 14-year-old Chetan gets remaining money. But Sachin and Chetan will get this money only when they will be 23 years old. By then, 10% annual compounds in the money bank are stored at the rate of interest. When both are 23 years old, they receive the same amount. If Mukund had a total wealth ₹ 25200, then Mukund initially gave Chetan how much money (in ₹)?",
+      "questionEn": "Mukund has two grandsons Sachin and Chetan. 13 year old Sachin gets some money from Mukund's estate and 14 year old Chetan gets the remaining money. But Sachin and Chetan will get this money only when they turn 23 years old. Till then the money remains deposited in the bank at the rate of 10% compound interest annually. When both are 23 years old, they receive the same amount. If the total money with Mukund was ₹ 25200, then how much money (in ₹) did Mukund give to Chetan initially?",
       "questionHi": "मुकुंद के दो पोते सचिन और चेतन हैं। 13 वर्षीय सचिन को मुकुंद की संपत्ति से कुछ धन मिलता है और 14 वर्षीय चेतन को शेष धन मिलता है। लेकिन सचिन और चेतन को यह धन तभी मिलेगा जब वे 23 वर्ष के हो जाएंगे। तब तक धन बैंक में 10% वार्षिक चक्रवृद्धि ब्याज की दर से जमा रहता है। जब दोनों 23 वर्ष के होते हैं, तो उन्हें समान राशि प्राप्त होती है। यदि मुकुंद के पास कुल धन ₹25200 था, तो मुकुंद ने प्रारंभ में चेतन को कितना धन (₹ में) दिया था?",
       "latexFormula": "",
       "imageUrl": "",
