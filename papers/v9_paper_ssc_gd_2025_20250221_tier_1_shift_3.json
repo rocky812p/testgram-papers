@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 14,
-  "versionTimestamp": 1797392358689,
+  "version": 15,
+  "versionTimestamp": 1797700583233,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -458,7 +458,7 @@
       "questionOrder": 14,
       "section": "Reasoning",
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes. Cow, Cheetah, Wild animals",
-      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच के संबंध को सर्वोत्तम रूप से दर्शाता है: Cow, Cheetah, Wild animals।",
+      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच के संबंध को सर्वोत्तम रूप से दर्शाता है: Cow, Cheetah, Wild animals",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Terms like handstand, vault, bars, handspring, and split leap belong to artistic gymnastics. Step 2: Option 2 (Gymnastics) is correct. Shortcut: 'Vault' and 'bars' immediately point to Gymnastics. Note: Sports terminology questions frequently test apparatus and movement names.",
-      "explanationHi": "चरण 1: handstand, vault, bars, handspring और split leap जैसे शब्द कलात्मक जिम्नास्टिक्स से संबंधित हैं। चरण 2: विकल्प 2 (Gymnastics) सही है।",
+      "explanationHi": "चरण 1: Handstand, vault, bars, handspring और split leap जैसे शब्द जिम्नास्टिक्स से संबंधित हैं। चरण 2: विकल्प 2 (Gymnastics) सही है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
