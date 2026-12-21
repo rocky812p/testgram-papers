@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 19,
-  "versionTimestamp": 1797753392109,
+  "version": 20,
+  "versionTimestamp": 1797827098560,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -623,7 +623,7 @@
       "questionOrder": 19,
       "section": "Reasoning",
       "questionEn": "Statements: All bins are tins. Some pins are fins. All fins are tins. Conclusions:\n(I) All pins are tins.\n(II) Some bins are fins.",
-      "questionHi": "कथन: All bins are tins. Some pins are fins. All fins are tins. निष्कर्ष:\n(I) All pins are tins.\n(II) Some bins are fins.",
+      "questionHi": "कथन: All bins are tins. Some pins are fins. All fins are tins. निष्कर्ष: (I) All pins are tins. (II) Some bins are fins.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1696,7 +1696,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: M + S + C = 46 × 3 = 138. Step 2: (M + S) + (S + C) = 39×2 + 45×2 = 78 + 90 = 168. Step 3: Sachin = (M + S + C) - sum... wait: (M + S + C) + S = 168 => 138 + S = 168 => S = 30 kg. Shortcut: S = 78 + 90 - 138 = 30 kg. Note: Adding the two pairs double-counts Sachin.",
-      "explanationHi": "चरण 1: Mukund + Sachin + Chetan = 46 × 3 = 138। चरण 2: (Mukund + Sachin) + (Sachin + Chetan) = 39 × 2 + 45 × 2 = 78 + 90 = 168। चरण 3: Sachin = 168 - 138 = 30 kg। शॉर्टकट: Sachin = 78 + 90 - 138 = 30 kg।",
+      "explanationHi": "चरण 1: Mukund + Sachin + Chetan = 46 × 3 = 138। चरण 2: (Mukund + Sachin) + (Sachin + Chetan) = 39 × 2 + 45 × 2 = 78 + 90 = 168। चरण 3: Sachin = 168 - 138 = 30 kg। शॉर्टकट: Sachin = 78 + 90 - 138 = 30 kg। नोट: दोनों युग्मों को जोड़ने पर Sachin की दो बार गिनती होती है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
