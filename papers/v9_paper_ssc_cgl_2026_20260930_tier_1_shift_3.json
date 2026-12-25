@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 29,
-  "versionTimestamp": 1798210520759,
+  "version": 31,
+  "versionTimestamp": 1798210625377,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 3)",
@@ -1183,7 +1183,7 @@
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
       "questionOrder": 36,
       "section": "GK",
-      "questionEn": "Mahan Sngeetakaron and Unase Juda़e Gharanon of following Yugmon on Vichar tax: 1. Ustad Alee Akabar Khan - Maihar Gharana 2. Pndit Bheemasen Joshee - Kirana Gharana above Die were Yugmon in from who-Sa\/from correct Sumelit is\/are?",
+      "questionEn": "Consider the following pairs of great musicians and their associated gharanas: 1. Ustad Ali Akbar Khan – Maihar Gharana 2. Pandit Bhimsen Joshi – Kirana Gharana Which of the pairs given above is\/are correctly matched?",
       "questionHi": "महान संगीतकारों और उनसे जुड़े घरानों के निम्नलिखित युग्मों पर विचार करें: 1. उस्ताद अली अकबर खान - मैहर घराना 2. पंडित भीमसेन जोशी - किराना घराना ऊपर दिए गए युग्मों में से कौन-सा\/से सही सुमेलित है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
