@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 28,
-  "versionTimestamp": 1797749756398,
+  "version": 29,
+  "versionTimestamp": 1798210521680,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 3)",
@@ -1353,7 +1353,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Admiral Dinesh Kumar Tripathi",
+        "Edamiral Dinesh Kumar Tripathee",
         "Admiral Krishna Swaminathan",
         "Admiral Radhakrishnan Hari Kumar",
         "Vice Admiral Sanjay Vatsayan"
