@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 18,
-  "versionTimestamp": 1797827075484,
+  "version": 19,
+  "versionTimestamp": 1798272620451,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Terms like handstand, vault, bars, handspring, and split leap belong to artistic gymnastics. Step 2: Option 2 (Gymnastics) is correct. Shortcut: 'Vault' and 'bars' immediately point to Gymnastics. Note: Sports terminology questions frequently test apparatus and movement names.",
-      "explanationHi": "चरण 1: handstand, vault, bars, handspring और split leap जैसे शब्द जिम्नास्टिक से संबंधित हैं। चरण 2: Option 2 सही है।",
+      "explanationHi": "चरण 1: handstand, vault, bars, handspring और split leap जैसे शब्द कलात्मक जिम्नास्टिक से संबंधित हैं। चरण 2: Option 2 (Gymnastics) सही है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
