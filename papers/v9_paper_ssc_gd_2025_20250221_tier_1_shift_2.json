@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 19,
-  "versionTimestamp": 1797060061145,
+  "version": 20,
+  "versionTimestamp": 1798272660410,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -898,7 +898,7 @@
       ],
       "optionsHi": [
         "एल्डिहाइड (Aldehyde)",
-        "एमाइड्स (Amides)",
+        "एमाइड (Amides)",
         "कार्बोक्जिलिक अम्ल (Carboxylic acids)",
         "कीटोन (Ketone)"
       ],
