@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1798279408915,
+  "version": 12,
+  "versionTimestamp": 1798297858709,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250211_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (11 Feb, Shift 2)",
@@ -1249,7 +1249,7 @@
       "testId": "v9_paper_ssc_gd_2025_20250211_tier_1_shift_2",
       "questionOrder": 38,
       "section": "GK",
-      "questionEn": "Which edition of Kumar Surendra Singh Memorial Shooting Championship 2023 was held in Bhopal and Trivandrum?",
+      "questionEn": "Kumar Surendra Singh Memorial Shooting Championship 2023 Which version of Bhopal and Trivandrum were held in Bhopal and Trivandrum?",
       "questionHi": "कुमार सुरेंद्र सिंह मेमोरियल शूटिंग चैंपियनशिप 2023 का कौन-सा संस्करण भोपाल और त्रिवेंद्रम में आयोजित किया गया था?",
       "latexFormula": "",
       "imageUrl": "",
