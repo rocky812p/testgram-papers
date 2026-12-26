@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 19,
-  "versionTimestamp": 1797753357414,
+  "version": 20,
+  "versionTimestamp": 1798272718276,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -1217,7 +1217,7 @@
       "questionOrder": 37,
       "section": "GK",
       "questionEn": "According to the Economic Survey 2022-23, how many students were enrolled in higher education in India during the year 2020-21?",
-      "questionHi": "आर्थिक सर्वेक्षण 2022-23 के अनुसार, वर्ष 2020-21 के दौरान भारत में higher education में कितने विद्यार्थियों का नामांकन हुआ था?",
+      "questionHi": "आर्थिक सर्वेक्षण 2022-23 के अनुसार, वर्ष 2020-21 के दौरान भारत में उच्च शिक्षा में कितने विद्यार्थियों का नामांकन हुआ था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
