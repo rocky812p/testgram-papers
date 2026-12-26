@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 20,
-  "versionTimestamp": 1798297066909,
+  "version": 21,
+  "versionTimestamp": 1798297158406,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 3)",
@@ -986,7 +986,7 @@
       "questionOrder": 30,
       "section": "GK",
       "questionEn": "In astronomy, Cassiopeia is a constellation in the northern sky that is easily identified by its cluster of how many bright stars?",
-      "questionHi": "खगोल विज्ञान में, Cassiopeia उत्तरी आकाश का एक तारामंडल है जिसे कितने चमकीले तारों کے समूह द्वारा आसानी से पहचाना जा सकता है?",
+      "questionHi": "खगोल विज्ञान में, Cassiopeia उत्तरी आकाश का एक तारामंडल है जिसे कितने चमकीले तारों के समूह द्वारा आसानी से पहचाना जा सकता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
