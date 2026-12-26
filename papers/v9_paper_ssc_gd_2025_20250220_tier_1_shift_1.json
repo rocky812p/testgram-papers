@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 20,
-  "versionTimestamp": 1797827232232,
+  "version": 21,
+  "versionTimestamp": 1798272708519,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -623,7 +623,7 @@
       "questionOrder": 19,
       "section": "Reasoning",
       "questionEn": "Statements: All bins are tins. Some pins are fins. All fins are tins. Conclusions:\n(I) All pins are tins.\n(II) Some bins are fins.",
-      "questionHi": "कथन: All bins are tins. Some pins are fins. All fins are tins. निष्कर्ष: (I) All pins are tins. (II) Some bins are fins.",
+      "questionHi": "कथन: All bins are tins. Some pins are fins. All fins are tins. निष्कर्ष:\n(I) All pins are tins.\n(II) Some bins are fins.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -870,7 +870,7 @@
         "अरबिंदो घोष और दादाभाई नौरोजी"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Ganesh Damodar Savarkar and Vinayak Damodar Savarkar founded Abhinav Bharat Sanstha. Shortcut: Innovative India = Savarkar brothers.",
+      "explanationEn": "Step 1: Ganesh Damodar Savarkar and Vinayak Damodar Savarkar founded Abhinav Bharat Sanstha. Shortcut: Abhinav Bharat = Savarkar Bandhu.",
       "explanationHi": "चरण 1: गणेश दामोदर सावरकर और विनायक दामोदर सावरकर ने अभिनव भारत संस्था की स्थापना की थी। शॉर्टकट: अभिनव भारत = सावरकर बंधु।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
