@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_617554e1f470",
+      "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1",
+      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
+      "questionOrder": 1,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #1 में Typo की समस्या",
+      "questionSnippet": "Select the Venn diagram that best illustrates the relationship between the following classes: Women, Cardiologist, Engineer",
+      "status": "OPEN",
+      "createdAtMillis": 1798342557838
+    },
+    {
       "reportId": "rep_v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15_22ffc22bcaf2",
       "questionId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3_q15",
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
