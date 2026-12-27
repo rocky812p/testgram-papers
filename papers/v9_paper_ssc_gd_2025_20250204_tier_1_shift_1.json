@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 1,
-  "versionTimestamp": 1798342514532,
+  "versionTimestamp": 1798342681766,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 1)",
@@ -31,18 +31,18 @@
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes: Women, Cardiologist, Engineer",
       "questionHi": "निम्नलिखित वर्गों के बीच संबंधों को सबसे उचित ढंग से निरूपित करने वाले वेन आरेख का चयन कीजिए। महिला, कार्डियोलॉजिस्ट, इंजीनियर।",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optA_snip_1798342613044_v1.png?t=v1_1798342681766]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optB_snip_1798342630867_v1.png?t=v1_1798342681766]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optC_snip_1798342641884_v1.png?t=v1_1798342681766]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optD_snip_1798342655858_v1.png?t=v1_1798342681766]]"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optA_snip_1798342613044_v1.png?t=v1_1798342681766]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optB_snip_1798342630867_v1.png?t=v1_1798342681766]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optC_snip_1798342641884_v1.png?t=v1_1798342681766]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_optD_snip_1798342655858_v1.png?t=v1_1798342681766]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: A woman can be a cardiologist, an engineer, both, or neither. A cardiologist is a medical doctor, so generally distinct from an engineer, though a person can hold degrees in both. Thus, Women overlaps with both Cardiologist and Engineer, representing the standard overlapping relationship in the correct diagram. Shortcut: Identify that 'Women' is a gender category that can belong to both professions, immediately eliminating disjoint diagrams. Note: In standard SSC Venn diagram questions, separate professions can both intersect with a gender circle.",
