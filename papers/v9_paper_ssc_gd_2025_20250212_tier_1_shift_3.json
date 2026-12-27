@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 19,
-  "versionTimestamp": 1798297402903,
+  "version": 20,
+  "versionTimestamp": 1798342750696,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (12 Feb, Shift 3)",
@@ -1920,9 +1920,9 @@
         "2² × 9³ × 13 × 19²"
       ],
       "optionsHi": [
-        "2² × 9² × 13² × 1 19³",
+        "2² × 9² × 13² × 19³",
         "2³ × 9² × 13² × 19",
-        "2³ × 9³ × 13² × 1 19²",
+        "2³ × 9³ × 13² × 19²",
         "2² × 9³ × 13 × 1 19²"
       ],
       "correctOptionIndex": 2,
