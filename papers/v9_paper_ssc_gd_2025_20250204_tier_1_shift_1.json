@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 1,
-  "versionTimestamp": 1798343084881,
+  "versionTimestamp": 1798343177281,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (04 Feb, Shift 1)",
@@ -526,18 +526,18 @@
       "questionEn": "The faces of a dice are marked with letters E, R, A, L, O and T. Two positions of the same dice are shown in the given figures. Which face is opposite to face E?",
       "questionHi": "एक पासे के फलकों पर अक्षर E, R, A, L, O और T अंकित हैं। दी गई आकृतियों में एक ही पासे की दो स्थितियाँ दर्शाई गई हैं। कौन-सा फलक, फलक E के विपरीत है?",
       "latexFormula": "",
-      "imageUrl": "pdf_auto_crop",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q16_snip_1798343135191_v1.png?t=v1_1798343177281",
       "optionsEn": [
         "R",
         "O",
         "L",
-        ""
+        "A"
       ],
       "optionsHi": [
         "R",
         "O",
         "L",
-        ""
+        "A"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Find the common letter between the two dice positions (R). Since the other 4 visible letters are L, T, A, and one more, the hidden face E must be opposite the common face R. Step 2: Therefore, R is opposite to E. Shortcut: When one face is common in two views of a dice and one letter is missing from both views, the missing letter is always opposite the common face. Note: Memorizing this one-common-face rule solves dice questions in 2 seconds.",
