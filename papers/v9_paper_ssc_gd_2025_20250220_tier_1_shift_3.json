@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 22,
-  "versionTimestamp": 1798342637578,
+  "version": 23,
+  "versionTimestamp": 1798344655681,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -897,10 +897,10 @@
         "Syed Ahmed Khan"
       ],
       "optionsHi": [
-        "शाह वलीउल्लाह (Shah Waliullah)",
-        "मोहम्मद कासिम नानोतवी (Muhammad Qasim Nanotavi)",
-        "मौलाना अबुल कलाम आजाद (Maulana Abul Kalam Azad)",
-        "सैयद अहमद खान (Syed Ahmed Khan)"
+        "शाह वलीउल्लाह",
+        "मोहम्मद कासिम नानोतवी",
+        "मौलाना अबुल कलाम आजाद",
+        "सैयद अहमद खान"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "The Deoband Movement was started in 1866 at Darul Uloom Deoband to protect Islamic culture against western influence. Its major founder and leader was Muhammad Qasim Nanotavi.",
@@ -1019,7 +1019,7 @@
       "questionOrder": 31,
       "section": "GK",
       "questionEn": "In which part of India were the earliest iron objects observed in the overlap between the Neolithic and Megalithic phases?",
-      "questionHi": "भारत के किस भाग में नवपाषाण और महापाषाण चरणों के अतिव्यापन (overlap) में प्रारंभिक लौह वस्तुएँ देखी गईं?",
+      "questionHi": "भारत के किस भाग में नवपाषाण और महापाषाण चरणों के अतिव्यापन में प्रारंभिक लौह वस्तुएँ देखी गईं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
