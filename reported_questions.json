@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q16_10a5cc44d07c",
+      "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q16",
+      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
+      "questionOrder": 16,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #16 में Typo की समस्या",
+      "questionSnippet": "The faces of a dice are marked with letters E, R, A, L, O and T. Two positions of the same dice are shown in the given figures. Which face is opposite to face E?",
+      "status": "OPEN",
+      "createdAtMillis": 1798343104300
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q9_9a2502941567",
       "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q9",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
