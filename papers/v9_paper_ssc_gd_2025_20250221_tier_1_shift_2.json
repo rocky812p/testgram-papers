@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 20,
-  "versionTimestamp": 1798272660410,
+  "version": 21,
+  "versionTimestamp": 1798342086165,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
     "titleEn": "SSC GD Constable 2025 (21 Feb, Shift 2)",
@@ -732,10 +732,10 @@
         "vertebrates"
       ],
       "optionsHi": [
-        "जरायुज (viviparous)",
-        "अकशेरुकी (invertebrates)",
-        "अंडप्रजक (oviparous)",
-        "कशेरुकी (vertebrates)"
+        "विविपाराउस",
+        "इनवेरटेबराटेस",
+        "ओविपाराउस",
+        "वेरटेबराटेस"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Viviparous animals are those in which internal fertilization occurs and the embryo develops inside the mother's womb, giving birth to live young (e.g., humans, dogs, cows). Step 2: Oviparous animals lay eggs outside the body (e.g., birds, frogs, most reptiles). Shortcut: 'Vivi' = live birth (inside mother); 'Ovi' = ova\/egg-laying (outside). Note: Do not confuse vertebrates\/invertebrates (presence\/absence of backbone) with reproductive modes.",
@@ -897,10 +897,10 @@
         "Ketone"
       ],
       "optionsHi": [
-        "एल्डिहाइड (Aldehyde)",
-        "एमाइड (Amides)",
-        "कार्बोक्जिलिक अम्ल (Carboxylic acids)",
-        "कीटोन (Ketone)"
+        "अलडेहयडे",
+        "अमिडेस",
+        "कारबोक्सयलिक अम्ल",
+        "केटोने"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: A carbonyl group (>C=O) bonded to at least one hydrogen atom and one carbon group (-CHO, i.e., R-CHO) defines an Aldehyde. Step 2: In a Ketone (R-CO-R'), the carbonyl carbon is bonded to two carbon atoms; in a Carboxylic acid (-COOH), it is bonded to an -OH group; in an Amide (-CONH2), it is bonded to a nitrogen atom. Shortcut: Carbonyl + Hydrogen (-CHO) = Aldehyde; Carbonyl between two Carbons = Ketone. Note: Formaldehyde (HCHO) is the simplest aldehyde where the carbonyl carbon is bonded to two hydrogens.",
@@ -963,10 +963,10 @@
         "Lord Curzon"
       ],
       "optionsHi": [
-        "लॉर्ड डलहौजी (Lord Dalhousie)",
-        "लॉर्ड कैनिंग (Lord Canning)",
-        "लॉर्ड रिपन (Lord Ripon)",
-        "लॉर्ड कर्जन (Lord Curzon)"
+        "लोरड डालहाउसिे",
+        "लोरड काननिनग",
+        "लोरड रिपोन",
+        "लोरड कुरज़ोन"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Lord Canning served as the Governor-General of India from 1856 to 1858, covering the entire Revolt of 1857. Step 2: Following the Government of India Act 1858, he became the first Viceroy of India (1858–1862). Lord Dalhousie (1848–1856) preceded him. Shortcut: 1857 Revolt = Lord Canning (last Governor-General of the East India Company and first Viceroy of India). Note: Do not confuse Dalhousie (whose Doctrine of Lapse caused the revolt) with Canning (who was in office during the revolt).",
@@ -1151,7 +1151,7 @@
       "questionOrder": 35,
       "section": "GK",
       "questionEn": "Mudiyettu, inscribed in the Representative List of the Intangible Cultural Heritage of Humanity in 2010, is a ritual dance drama of which state?",
-      "questionHi": "2010 में मानवता की अमूर्त सांस्कृतिक धरोहर की प्रतिनिधि सूची में शामिल मुडियेट्टू (Mudiyettu), किस राज्य का एक अनुष्ठान नृत्य नाटक है?",
+      "questionHi": "2010 में मानवता की अमूर्त सांस्कृतिक धरोहर की प्रतिनिधि सूची में शामिल Mudiyettu, किस राज्य का एक अनुष्ठान नृत्य नाटक है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
