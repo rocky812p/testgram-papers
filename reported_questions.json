@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q5_e93d1af6e8b1",
+      "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q5",
+      "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
+      "questionOrder": 5,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #5 में Typo की समस्या",
+      "questionSnippet": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "status": "OPEN",
+      "createdAtMillis": 1798342737017
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1_617554e1f470",
       "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q1",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
