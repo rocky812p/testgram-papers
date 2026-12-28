@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 718,
-  "updatedAtMillis": 1798347460021,
+  "manifestVersion": 719,
+  "updatedAtMillis": 1798430018577,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -283,6 +283,29 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/v9_paper_mp_police_2025_20251030_tier_1_shift_1.json"
+    },
+    {
+      "testId": "v9_paper_ssc_cgl_2025_20250917_tier_1_shift_2",
+      "version": 1,
+      "versionTimestamp": 1798430018339,
+      "titleEn": "SSC CGL 2025 - Tier 1 (17 Sep, Shift 2)",
+      "titleHi": "SSC CGL 2025 - Tier 1 (17 Sep, Shift 2)",
+      "exam": "SSC CGL",
+      "year": 2025,
+      "shift": "Shift 2",
+      "tier": "Tier 1",
+      "examDate": "2025-09-17",
+      "formatMode": "FULL_LENGTH",
+      "statusBadge": "LIVE",
+      "examTargetDate": "24 Dec 2026",
+      "durationMinutes": 60,
+      "totalMarks": 28,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 14,
+      "isActive": true,
+      "packPath": "papers\/v9_paper_ssc_cgl_2025_20250917_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_3",
