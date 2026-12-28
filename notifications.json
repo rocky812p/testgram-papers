@@ -1,4 +1,13 @@
 {
-  "updatedAtMillis": 1795709944316,
-  "notifications": []
+  "updatedAtMillis": 1798455327253,
+  "notifications": [
+    {
+      "notificationId": "notif_1798455326837",
+      "title": "📰 नया दैनिक (Daily) करंट अफेयर्स लाइव (2026-12-28)",
+      "message": "रेलवे (संशोधन) विधेयक, 2026: अलग नियामक ढांचा और एनआईए (NIA) जांच का अधिकार प्रस्तावित तथा 5 नए परीक्षा-उपयोगी टॉपिक्स, मुख्य तथ्य व प्रैक्टिस MCQs अभी पढ़ें!",
+      "targetExam": "All",
+      "createdAtMillis": 1798455326837,
+      "senderName": "MockTest Do Admin"
+    }
+  ]
 }
