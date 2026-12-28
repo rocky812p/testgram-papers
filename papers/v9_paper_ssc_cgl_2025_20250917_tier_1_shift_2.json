@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798430011692,
+  "version": 2,
+  "versionTimestamp": 1798430025374,
   "test": {
     "testId": "v9_paper_ssc_cgl_2025_20250917_tier_1_shift_2",
     "titleEn": "SSC CGL 2025 - Tier 1 (17 Sep, Shift 2)",
@@ -79,7 +79,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Compare each option with 'B-6, Lotus Enclave, Patliputra Colony, Patna, Bihar - 800013'. Option 1 has 'Biharr', Option 3 misses the hyphen in 'B6', Option 4 has '800031'. Option 2 matches exactly. Shortcut: Scan the pin code and spelling of the state first. Note: Always check hyphens, commas, and double letters carefully.",
-      "explanationHi": "चरण 1: प्रत्येक विकल्प की तुलना B-6, Lotus Enclave, Patliputra Colony, Patna, Bihar - 800013 से करें। विकल्प 1 में Biharr है, विकल्प 3 में B6 में हाइफन गायब है, और विकल्प 4 में 800031 है। विकल्प 2 बिल्कुल सही है।",
+      "explanationHi": "चरण 1: प्रत्येक विकल्प की तुलना B-6, Lotus Enclave, Patliputra Colony, Patna, Bihar - 800013 से करें। विकल्प 1 में Biharr है, विकल्प 3 में B6 में हाइफन नहीं है, और विकल्प 4 में 800031 है। विकल्प 2 बिल्कुल मेल खाता है। Shortcut: सबसे पहले पिन कोड और राज्य की वर्तनी की जाँच करें। Note: हाइफन, कॉमा और दोहरे अक्षरों को ध्यान से देखें।",
       "topperAvgTimeSec": 22,
       "exam": "SSC CGL",
       "year": 2025,
