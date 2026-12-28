@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798297133076,
+  "version": 4,
+  "versionTimestamp": 1798430052032,
   "test": {
     "testId": "v9_paper_army_agniveer_2023_20230218_tier_1_shift_1",
     "titleEn": "Army Agniveer GD 2023 (18 Feb, Shift 1)",
@@ -112,7 +112,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Ganesh Vasudev Mavalankar (G. V. Mavalankar) served as the first Speaker of the Lok Sabha from 1952 to 1956. Shortcut: M. A. Ayyangar was the first Deputy Speaker. Note: G. V. Mavalankar is also known as the 'Father of the Lok Sabha'.",
-      "explanationHi": "चरण 1: गणेश वासुदेव मावलंकर (G. V. Mavalankar) 1952 से 1956 तक लॉकसणललेने के पहले अध्यक्ष रहे।",
+      "explanationHi": "गणेश वासुदेव मावलंकर (G. V. Mavalankar) 1952 से 1956 तक लोकसभा के पहले अध्यक्ष रहे।",
       "topperAvgTimeSec": 22,
       "exam": "Army Agniveer",
       "year": 2023,
@@ -430,7 +430,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Uttarakhand",
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "Nagaland",
         "Sikkim"
       ],
@@ -1118,7 +1118,7 @@
       "questionOrder": 34,
       "section": "Maths",
       "questionEn": "If x + y = 5, xy = 10, find the value of x² + y².",
-      "questionHi": "यदि x + y = 5 और xy = 10 है, तो x&sup2; + y&sup2; का मान ग्यात किजिए।",
+      "questionHi": "यदि x + y = 5 और xy = 10 है, तो x² + y² का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
