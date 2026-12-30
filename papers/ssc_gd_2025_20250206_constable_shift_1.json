@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798628463502,
+  "version": 5,
+  "versionTimestamp": 1798633427948,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -1579,7 +1579,7 @@
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 48,
       "section": "Maths",
-      "questionEn": "Amit bought a piano and sold it to Gopal at a profit of 5%. Gopal sold it to Akshay at a loss of 25%. If Akshay paid ₹1890, then what is the cost price (in ₹) of the piano purchased by Amit?",
+      "questionEn": "Amit bought a piano and sold it to Gopal on the profit of 5%. Gopal sold it to Akshay on a loss of 25%. If Akshay paid ₹ 1890, how much is the purchase price of piano purchased by Amit?",
       "questionHi": "अमित ने एक पियानो खरीदा और इसे 5% के लाभ पर गोपाल को बेच दिया। गोपाल ने इसे 25% की हानि पर अक्षय को बेच दिया। यदि अक्षय ने ₹1890 का भुगतान किया, तो अमित द्वारा खरीदे गए पियानो का क्रय मूल्य (₹ में) कितना है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1596,7 +1596,7 @@
         "2150"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-step detailed solution: 1. Let the cost price of Amit be P . 2. Selling price for Gopal = P × (105 \/ 100) = 1.05 P . 3. Gopal sold to Akshay at 25% loss: Cost price of Akshay = 1.05 P × (75 \/ 100). 4. Given that Akshay paid ₹1890: P × (105 \/ 100) × (75 \/ 100) = 1890. 5. P × (21 \/ 20) × (3 \/ 4) = 1890 => P × (63 \/ 80) = 1890. 6. P = (1890 × 80) \/ 63 = 2400. Shortcut: P = 1890 × (100 \/ 75) × (100 \/ 105) = 2400. Note: In such sequential profit-loss questions the fastest method is to calculate in reverse order from the last value.",
+      "explanationEn": "Step-by-step Detailed Solution: 1. Suppose Amit's purchasing value is P . 2. Sales value for Gopal = P (105\/100) = 1.05 P . 3. Gopal sold Akshay on 25% loss: Akshay's purchasing value = 1.05 P × (75\/100). 4. It has been given that Akshay paid ₹ 1890: P (105\/100) × (75\/11) = 1890. 5. P × (21\/20) × (3\/4) = 1890 => P × (63\/80) = 1890. 6. P = (1890 × 80) \/ 63 = 2400. Shortcut: P = 1890 × (100\/75) × (100\/105) = 2400. Note: Calculating in reverse order in reverse order in such sequential benefit-loss questions are the fastest way.",
       "explanationHi": "चरण-दर-चरण विस्तृत हल: 1. मान लीजिए अमित का क्रय मूल्य P है। 2. गोपाल के लिए विक्रय मूल्य = P × (105 \/ 100) = 1.05P। 3. गोपाल ने अक्षय को 25% हानि पर बेचा: अक्षय का क्रय मूल्य = 1.05P × (75 \/ 100)। 4. दिया गया है कि अक्षय ने ₹1890 भुगतान किया: P × (105 \/ 100) × (75 \/ 100) = 1890। 5. P × (21 \/ 20) × (3 \/ 4) = 1890 => P × (63 \/ 80) = 1890। 6. P = (1890 × 80) \/ 63 = 2400। शॉर्टकट: P = 1890 × (100 \/ 75) × (100 \/ 105) = 2400। नोट: ऐसे क्रमिक लाभ-हानि के प्रश्नों में अंतिम मूल्य से उल्टे क्रम में गणना करना सबसे तेज तरीका है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
