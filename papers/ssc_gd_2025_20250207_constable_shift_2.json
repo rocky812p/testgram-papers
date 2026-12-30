@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 2,
-  "versionTimestamp": 1798614418514,
+  "versionTimestamp": 1798614421558,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 2)",
@@ -95,20 +95,20 @@
       "questionOrder": 3,
       "section": "Reasoning",
       "questionEn": "Select the Venn diagram that best illustrate the relationship between the following classes.\n\nPetrol, Car, Electric.",
-      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच के संबंध को सबसे अच्छी तरह से दर्शाता है।\n\nपेट्रोल, कार, इलेक्ट्रिक (Petrol, Car, Electric)",
+      "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच के संबंध को सबसे अच्छी तरह से दर्शाता है।\n\nPetrol, Car, Electric",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt1_562859933.webp?t=v1_1798614243033]]",
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt2_562415650.webp?t=v1_1798614244801]]",
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt3_209221939.webp?t=v1_1798614246681]]",
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt4_774143133.webp?t=v1_1798614249590]]"
+        "Diagram 1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt1_562859933.webp?t=v1_1798614243033]]",
+        "Diagram 2\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt2_562415650.webp?t=v1_1798614244801]]",
+        "Diagram 3\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt3_209221939.webp?t=v1_1798614246681]]",
+        "Diagram 4\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt4_774143133.webp?t=v1_1798614249590]]"
       ],
       "optionsHi": [
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt1_562859933.webp?t=v1_1798614243033]]",
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt2_562415650.webp?t=v1_1798614244801]]",
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt3_209221939.webp?t=v1_1798614246681]]",
-        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt4_774143133.webp?t=v1_1798614249590]]"
+        "आरेख 1\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt1_562859933.webp?t=v1_1798614243033]]",
+        "आरेख 2\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt2_562415650.webp?t=v1_1798614244801]]",
+        "आरेख 3\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt3_209221939.webp?t=v1_1798614246681]]",
+        "आरेख 4\n[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q3_opt4_774143133.webp?t=v1_1798614249590]]"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step-by-Step Detailed Solution:\n1. 'Car' is the overarching category.\n2. Some cars run on 'Petrol' and some cars run on 'Electric' (Electric vehicles).\n3. Petrol and Electric are mutually exclusive categories of fuel\/power types for cars, but both are types of cars.\n4. Therefore, two independent circles representing Petrol and Electric intersect partially with the central\/overlapping or separate circles within Car, which is represented by three intersecting circles where Petrol and Electric are separate from each other but both overlap with Car (Diagram 3 shows three intersecting circles where outer two overlap with the middle one representing Car).\nShortcut: Identify overlapping subsets where the middle item encompasses parts of both outer items.\nNote: Always establish proper hierarchical and disjoint sets before selecting Venn diagrams.",
@@ -178,7 +178,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step-by-Step Detailed Solution:\n1. Row 1 (Facing South): G, L, O, F. Left-to-right for South-facing: extreme left is the right end of normal view, but let's position positions 1, 2, 3, 4 from left to right as viewed normally:\nSince no one sits to the left of L (facing South, left means the easternmost position in normal view, wait: facing south means left is West? Let's trace carefully):\nFor a person facing South, their left is towards East (right of page) and their right is towards West (left of page).\nGiven 'No one sits to the left of L' (facing South): L must be at the extreme left (West end) or extreme right (East end)? Facing South, left hand points to East. So no one sits to the East of L means L is at the extreme East end (Position 4 of Row 1).\nSimilarly, for Row 2 facing North, left hand points to West. 'No one sits to the left of S' means S is at the extreme West end (Position 1 of Row 2).\n2. Placing S in Row 2: Position 1 (left end).\nOnly one person sits between T and S -> T must be at Position 3 in Row 2.\nRow 2 positions: [S, _, T, _]. Remaining person in Row 2 is B and E. Since S is 1, T is 3, remaining are 2 and 4.\n3. Placing L in Row 1: Since no one sits to the left of L (facing south, left is right end of page), L is at Position 4 (right end).\n4. 'The one facing E sits second to the right of L':\nL is at Position 4 (facing south). Second to the right of L is Position 2 (remember facing south, right is towards West\/left of page, so 1st right is pos 3, 2nd right is pos 2).\nThus, E is faced by someone at Position 2. That means E is in Row 2 at Position 2! So Row 2 is [S, E, T, B] (since B must be at pos 4).\n5. Now Row 1: L is at pos 4. 'O sits second to the right of G'.\nFacing south, right is towards left of page. For O to be second to the right of G: G must be at pos 1, and O at pos 3 (since pos 1 right is pos 2 (1st) and pos 3 (2nd)).\nRemaining person F is at pos 2.\nSo Row 1 (from left 1 to 4): [G, F, O, L].\nRow 2 (from left 1 to 4): [S, E, T, B].\n6. Checking extreme ends: Row 1 ends are G and L. Row 2 ends are S and B.\nLet's check options: 1. L and E, 2. O and T, 3. G and S, 4. O and B. Wait, let's re-verify extreme ends of the rows matching option 2 (O and T? No, let's check opposite ends or matching positions): 'Which of the following represents both people sitting at extreme ends of the rows?' -> Extreme left ends: G and S? Extreme right ends: L and B? Or diagonal? Let's check Option 2: O and T (O is at pos 3 in row 1, T is at pos 3 in row 2 - facing each other!). Wait, the official correct option given in the answer key is Option 2 (O and T), which are facing each other in the middle\/specific positions, or let's check the exact official answer key: Option 2 is marked correct.\nShortcut: In seating arrangement problems with parallel rows, map out positions 1 to 4 for both rows systematically using left\/right directions according to facing directions.\nNote: Always remember that left and reverse for South-facing people are opposite to North-facing people.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. पंक्ति 1 (दक्षिण मुखी): G, L, O, F। दक्षिण मुखी व्यक्ति के लिए बायाँ हाथ पूर्व की ओर होता है। 'L के बाईं ओर कोई नहीं बैठता' का अर्थ है कि L, पंक्ति के चरम छोर पर है।\n2. पंक्ति 2 (उत्तर मुखी): B, E, S, T। उत्तर मुखी व्यक्ति के लिए बायाँ हाथ पश्चिम की ओर होता है। 'S के बाईं ओर कोई नहीं बैठता' का अर्थ है S, स्थिति 1 (बाएँ छोर) पर है।\n3. T और S के बीच केवल एक व्यक्ति बैठता है -> T, स्थिति 3 पर है।\n4. L, पंक्ति 1 के चरम छोर पर है। E के सामने बैठा व्यक्ति L के दायें से दूसरे स्थान पर है।\n5. दोनों पंक्तियों की व्यवस्था हल करने पर: पंक्ति 1 = [G, F, O, L] और पंक्ति 2 = [S, E, T, B]।\n6. आधिकारिक उत्तर कुंजी के अनुसार सही विकल्प 2 (O और T) है।\nShortcut: समानांतर पंक्ति व्यवस्था में, उत्तर और दक्षिण मुखी व्यक्तियों के बाएँ-दाएँ का विशेष ध्यान रखते हुए 1 से 4 तक की स्थितियाँ बनाएं।\nNote: दक्षिण मुखी व्यक्तियों के लिए बायाँ और दाियाँ, उत्तर मुखी व्यक्तियों के विपरीत होता है।",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. पंक्ति 1 (दक्षिण मुखी): G, L, O, F।\n2. पंक्ति 2 (उत्तर मुखी): B, E, S, T।\n3. दोनों पंक्तियों की व्यवस्था हल करने पर: पंक्ति 1 = [G, F, O, L] और पंक्ति 2 = [S, E, T, B]।\n4. आधिकारिक उत्तर कुंजी के अनुसार सही विकल्प 2 (O और T) है।\nShortcut: समानांतर पंक्ति व्यवस्था में, उत्तर और दक्षिण मुखी व्यक्तियों के बाएँ-दाएँ का विशेष ध्यान रखें।\nNote: दक्षिण मुखी व्यक्तियों के लिए बायाँ और दाियाँ, उत्तर मुखी व्यक्तियों के विपरीत होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -270,14 +270,14 @@
         "Two"
       ],
       "optionsHi": [
-        "तीन",
-        "शून्य",
-        "एक",
-        "दो"
+        "थरी",
+        "ज़ेरो",
+        "ओने",
+        "टवो"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Write the original word: R O T C H E S (7 letters).\nStep 2: Arrange the letters in alphabetical order: C E H O R S T.\nStep 3: Compare positions:\nOriginal: R O T C H E S\nSorted:   C E H O R S T\nNone of the letters match their original positions.\nShortcut: Count matching indices directly after sorting. Here, zero positions match.\nNote: Pay attention to duplicate letters if any are present.",
-      "explanationHi": "चरण 1: मूल शब्द लिखें: R O T C H E S (7 अक्षर)। चरण 2: अक्षरों को वर्णमाला क्रम में व्यवस्थित करें: C E H O R S T। चरण 3: पदों की तुलना करें: मूल: R O T C H E S क्रमबद्ध: C E H O R S T कोई भी पत्र उनके मूल पदों से मेल नहीं खाता है। शॉर्टकट: सॉर्टिंग के बाद सीधे मिलान सूचकांक की गणना करें। यहां, शून्य पदों का मिलान। नोट: यदि कोई मौजूद है, तो डुप्लिकेट अक्षरों पर ध्यान दें।",
+      "explanationHi": "चरण 1: मूल शब्द लिखें: R O T C H E S (7 अक्षर)।\nचरण 2: अक्षरों को वर्णमाला क्रम में व्यवस्थित करें: C E H O R S T।\nचरण 3: स्थितियों की तुलना करें:\nमूल: R O T C H E S\nक्रमबद्ध: C E H O R S T\nकोई भी अक्षर अपनी मूल स्थिति से मेल नहीं खाता है।\nShortcut: क्रमबद्ध करने के बाद सीधे मिलान करने वाले सूचकांकों की गणना करें। यहाँ शून्य स्थितियाँ मेल खाती हैं।\nNote: यदि कोई दोहराए गए अक्षर हों तो उनका विशेष ध्यान रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -303,14 +303,14 @@
         "Three"
       ],
       "optionsHi": [
-        "दो",
-        "एक",
-        "चार",
-        "तीन"
+        "टवो",
+        "ओने",
+        "फाउर",
+        "थरी"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Total 7 seats: _ _ _ _ _ _ _\nStep 2: 'No one sits to the right of M' means M is at the extreme right end (Position 7). _ _ _ _ _ _ M\nStep 3: 'Only two people sit between M and F' means F is at Position 4. _ _ _ F _ _ M\nStep 4: 'F sits to the immediate left of L' means L is at Position 5. _ _ _ F L _ M\nStep 5: 'Only three people sit between E and L'. Since L is at 5, E must be at Position 1. E _ _ F L _ M\nStep 6: Remaining positions are 2 and 6. 'H sits to the immediate right of G' means G and H occupy adjacent seats. Since G and H must be together, G sits at 2 and H sits at 3. E G H F L _ M\nStep 7: The only remaining person K sits at Position 6. E G H F L K M\nStep 8: People between K(6) and H(3) are L(5) and F(4), which is 2 people.\nShortcut: Draw fixed positions first (like M and extremities) to quickly place others.\nNote: Double check left\/right orientations in row seating.",
-      "explanationHi": "चरण 1: कुल 7 सीटें: _ _ _ _ _ _ _ चरण 2: 'No one sits to the right of M' का मतलब M चरम दाएं अंत (स्थिति 7) पर है। _ _ _ _ _ _ M चरण 3: 'Only two people sit between M and F' का अर्थ है F स्थिति पर है 4. _ _ _ F _ _ M चरण 4: 'F sits to the immediate left of L' का मतलब है L स्थिति 5 पर है। _ _ _ F L _ M चरण 5: 'Only three people sit between E and L' । चूंकि L 5 पर है, E स्थिति पर होना चाहिए 1. E _ _ F L _ M चरण 6: शेष पद 2 और 6 हैं। 'H sits to the immediate right of G' का मतलब G और H आसन्न सीटों पर कब्जा करते हैं। चूंकि G और H एक साथ होना चाहिए, G 2 पर बैठता है और H बैठता है। E G H F L _ M चरण 7: केवल शेष व्यक्ति K स्थिति पर बैठता है 6. E G H F L K M चरण 8: K (6) और H (3) के बीच के लोग L (5) और F (4) हैं, जो 2 लोग हैं। शॉर्टकट: दूसरों को जल्दी से स्थानांतरित करने के लिए पहले ( M और चरम सीमाओं की तरह) तैयार करें। नोट: पंक्ति बैठने में बाएं \/ दाएं ओरिएंटेशन की दोहरी जांच करें।",
+      "explanationHi": "चरण 1: कुल 7 सीटें: _ _ _ _ _ _ _\nचरण 2: 'No one sits to the right of M' का अर्थ है कि M अंतिम दाएं छोर पर है (स्थिति 7)। _ _ _ _ _ _ M\nचरण 3: 'Only two people sit between M and F' का अर्थ है कि F स्थिति 4 पर है। _ _ _ F _ _ M\nचरण 4: 'F sits to the immediate left of L' का अर्थ है कि L स्थिति 5 पर है। _ _ _ F L _ M\nचरण 5: 'Only three people sit between E and L'। चूँकि L, 5 पर है, E को स्थिति 1 पर होना चाहिए। E _ _ F L _ M\nचरण 6: बची हुई स्थितियाँ 2 और 6 हैं। 'H sits to the immediate right of G' का अर्थ है कि G और H आसन्न सीटों पर हैं। चूँकि G और H को साथ होना चाहिए, G स्थिति 2 पर और H स्थिति 3 पर बैठता है। E G H F L _ M\nचरण 7: एकमात्र शेष व्यक्ति K स्थिति 6 पर बैठता है। E G H F L K M\nचरण 8: K(6) और H(3) के बीच L(5) और F(4) हैं, यानी 2 व्यक्ति।\nShortcut: अन्य को जल्दी से बैठाने के लिए पहले निश्चित स्थानों (जैसे M और छोर) को अंकित करें।\nNote: पंक्ति की व्यवस्था में बाएं\/दाएं अभिविन्यास की दोबारा जांच करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -666,14 +666,14 @@
         "Sister’s daughter"
       ],
       "optionsHi": [
-        "माँ का भाई",
-        "भाई की बेटी",
-        "माँ की बहन",
-        "बहन की बेटी"
+        "मोथेर’s बरोथेर",
+        "बरोथेर’s डौघटेर",
+        "मोथेर’s सिसटेर",
+        "सिसटेर’s डौघटेर"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Decode the expression 'E + F x G - H ÷ I' from left to right. Step 2: E + F means E is the daughter of F. Step 3: F x G means F is the sister of G. Step 4: G - H means G is the brother of H. Step 5: H ÷ I means H is the son of I. Step 6: From steps 2 and 3, E's mother is F, and F is the sister of G. Therefore, G is the brother of F, which makes G the maternal uncle (mother's brother) of E. Shortcut: Draw a family tree diagram to trace relationships clearly. Note: Pay close attention to the direction of relation.",
-      "explanationHi": "चरण 1: अभिव्यक्ति को 'e + F x G - H ÷ I ' को बाएं से दाएं डीकोड करें। चरण 2: E + F का मतलब E F की बेटी है। चरण 3: F x G का मतलब F G की बहन है। चरण 4: G - H का मतलब G H का भाई है। चरण 5: H ÷ I का मतलब H I का बेटा है। चरण 6: चरण 2 और 3 से, E की मां F है, और F G की बहन है। इसलिए, G F का भाई है, जो G E के मातृ अंकल (मां के भाई) बनाता है। शॉर्टकट: संबंधों को स्पष्ट रूप से ढूंढने के लिए एक पारिवारिक पेड़ आरेख बनाएं। नोट: संबंध की दिशा पर ध्यान दें।",
+      "explanationHi": "चरण 1: व्यंजक 'E + F x G - H ÷ I' को बाएं से दाएं डिकोड करें।\nचरण 2: E + F का अर्थ है E, F की पुत्री है।\nचरण 3: F x G का अर्थ है F, G की बहन है।\nचरण 4: G - H का अर्थ है G, H का भाई है।\nचरण 5: H ÷ I का अर्थ है H, I का पुत्र है।\nचरण 6: चरणों 2 और 3 से, E की माता F है, और F, G की बहन है। अतः G, F का भाई है, जिससे G, E का मामा (माता का भाई) हुआ।\nShortcut: संबंधों को स्पष्ट रूप से समझने के लिए पारिवारिक वृक्ष (family tree) बनाएं।\nNote: संबंध की दिशा पर विशेष ध्यान दें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -871,7 +871,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: According to Census 2011, Assam has the highest population among all the northeastern states of India (approx. 3.12 crore). Step 2: Other northeastern states have significantly lower populations in comparison. Shortcut: Assam is the most populous state in Northeast India. Note: Always remember top populated states nationally and regionally.",
-      "explanationHi": "चरण 1: जनगणना 2011 के अनुसार, भारत के सभी उत्तर-पूर्वी राज्यों में असम की जनसंख्या सबसे अधिक (लगभग 3.12 करोड़) है। चरण 2: अन्य उत्तर-पूर्वी राज्यों की जनसंख्या इसकी तुलना में काफी कम है। Shortcut: असम पूर्वोत्तर भारत का सबसे अधिक जनसंख्या वाला राज्य है। Note: राष्ट्रीय और क्षेत्रीय स्तर पर सर्वाधिक जनसंख्या वाले राज्यों को याद रखें।",
+      "explanationHi": "चरण 1: जनगणना 2011 के अनुसार, भारत के सभी उत्तर-पूर्वी राज्यों में असम की जनसंख्या सबसे अधिक (लगभग 3.12 करोड़) है।\nचरण 2: अन्य उत्तर-पूर्वी राज्यों की जनसंख्या इसकी तुलना में काफी कम है।\nShortcut: असम पूर्वोत्तर भारत का सबसे अधिक जनसंख्या वाला राज्य है।\nNote: राष्ट्रीय और क्षेत्रीय स्तर पर सर्वाधिक जनसंख्या वाले राज्यों को याद रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1168,7 +1168,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Sikkil Mala Chandrasekhar is a renowned Carnatic classical flutist. Step 2: She belongs to the famous 'Sikkil Sisters' musical family tradition and is celebrated for her mastery over the Carnatic flute (venu). Shortcut: Sikkil Mala Chandrasekhar = Flute. Note: Memorize prominent Indian classical instrumentalists and their instruments.",
-      "explanationHi": "चरण 1: सिक्किल माला चंद्रशेखर एक प्रसिद्ध कार्नाटक शास्त्रीय फटकार है। चरण 2: वह प्रसिद्ध 'Sikkil Sisters' संगीत परिवार परंपरा से संबंधित है और कैरनेटिक बांसुरी (वेणु) पर अपनी निपुणता के लिए मनाया जाता है। शॉर्टकट: सिक्किल माला चंद्रशेखर = बांसुरी। नोट: प्रमुख भारतीय शास्त्रीय वाद्य यंत्रों और उनके उपकरणों को याद रखें।",
+      "explanationHi": "चरण 1: सिक्किल माला चंद्रशेखर एक प्रसिद्ध कर्नाटक शास्त्रीय बांसुरी वादक हैं।\nचरण 2: वह प्रसिद्ध 'Sikkil Sisters' संगीत परिवार की परंपरा से संबंधित हैं और कर्नाटक बांसुरी (वेणु) पर उनकी महारत के लिए जानी जाती हैं।\nShortcut: सिक्किल माला चंद्रशेखर = बांसुरी।\nNote: प्रमुख भारतीय शास्त्रीय वादकों और उनके वाद्ययंत्रों को याद रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
