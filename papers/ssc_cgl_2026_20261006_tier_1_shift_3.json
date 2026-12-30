@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "version": 9,
+  "version": 10,
   "versionTimestamp": 1798649867606,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
@@ -513,16 +513,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q15_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "1",
+        "4",
+        "3",
+        "2"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "1",
+        "4",
+        "3",
+        "2"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Analyze transformation rule between figure 1 and figure 2. Step 2: Apply identical shift/rotation/reflection rules to figure 3 to yield figure 3 from answer options. Shortcut: Track individual element rotations. Note: Maintain consistency in step-by-step transformations.",
@@ -534,7 +534,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Analogy",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_16",
@@ -546,16 +552,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q16_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "1",
+        "2",
+        "3",
+        "4"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "1",
+        "2",
+        "3",
+        "4"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Identify geometric transformations between first pair. Step 2: Applying the exact rule to third pair yields figure 1. Shortcut: Observe vertex count and inversion patterns. Note: Compare positions of nested shapes carefully.",
@@ -567,7 +573,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Analogy",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_17",
@@ -657,16 +669,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q19_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "a",
+        "c",
+        "d",
+        "e"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "a",
+        "c",
+        "d",
+        "e"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Check symmetrical properties and element counts of figures (a) through (e). Step 2: Figure (a) deviates from the pattern shared by the other four figures. Shortcut: Identify common design rule across b, c, d, e to isolate 'a'. Note: Focus on minor visual inconsistencies.",
@@ -678,7 +690,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Classification",
-      "difficulty": "Easy"
+      "difficulty": "Easy",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_20",
@@ -723,16 +741,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q21_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "6",
+        "4",
+        "2",
+        "1"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "6",
+        "4",
+        "2",
+        "1"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Examine adjacent faces of '3' across positions: 1, 5, 4, 2 are adjacent to 3. Step 2: The only remaining number that cannot be adjacent to 3 is 6. Hence, 6 is opposite to 3. Shortcut: Numbers adjacent to 3 are 1, 5, 4, 2 -> opposite must be 6! Note: Numbers adjacent to a face can never be opposite to it.",
@@ -744,7 +762,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Dice",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_22",
@@ -756,16 +780,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q22_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "c",
+        "d",
+        "a",
+        "e"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "c",
+        "d",
+        "a",
+        "e"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Analyze structural orientations across figures. Step 2: Figure 'd' violates the shared rotational symmetry rule, making option B (figure d) the odd one out. Shortcut: Check inner lines direction to locate the outlier. Note: Read option mapping carefully (option B corresponds to figure d).",
@@ -777,7 +801,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Classification",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_23",
@@ -2280,16 +2310,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q68_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "70-90 to 90-110",
+        "110-130 to 130-150",
+        "90-110 to 110-130",
+        "130-150 to 150-170"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "70-90 to 90-110",
+        "110-130 to 130-150",
+        "90-110 to 110-130",
+        "130-150 to 150-170"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Inspect the frequency polygon graph. Step 2: The largest drop in value occurs moving from 70-90 to 90-110. Shortcut: Look for the steepest downward slope on the chart. Note: Sharpest decline = maximum negative difference.",
@@ -2301,7 +2331,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Data Interpretation",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_69",
@@ -2379,16 +2415,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q71_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "190-200",
+        "200-210",
+        "170-180",
+        "180-190"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "190-200",
+        "200-210",
+        "170-180",
+        "180-190"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Calculate cumulative frequency from the histogram. Step 2: Find total frequency N and locate N/2 position. Step 3: The cumulative frequency containing N/2 corresponds to class interval 190-200. Shortcut: Locate the middle frequency position. Note: Median class contains the (N/2)-th observation.",
@@ -2400,7 +2436,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Data Interpretation",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_72",
@@ -2412,16 +2454,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q72_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "35",
+        "40",
+        "45",
+        "50"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "35",
+        "40",
+        "45",
+        "50"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: High Growth Zone = Tropical Evergreen (20%) + Deciduous (50%) = 70%. Step 2: Sparse Zone = Scrub (10%) + Mangrove (25%) = 35%. Step 3: Difference = 70% - 35% = 35 percentage points. Shortcut: 70 - 35 = 35. Note: Percentage points means simple arithmetic difference between percentages.",
@@ -2433,7 +2475,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Data Interpretation",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_73",
@@ -2511,16 +2559,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q75_qEn.webp?t=v9",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "0",
+        "1",
+        "2",
+        "3"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "0",
+        "1",
+        "2",
+        "3"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Identify mode (highest frequency value) from chart. Step 2: Calculate median position and value. Step 3: Absolute difference |Mode - Median| = 0. Shortcut: Symmetrical distribution yields Mode = Median. Note: Absolute difference is always non-negative.",
@@ -2532,7 +2580,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Statistics",
-      "difficulty": "Medium"
+      "difficulty": "Medium",
+      "optionImageUrls": [
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_76",
