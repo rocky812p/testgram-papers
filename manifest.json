@@ -1,13 +1,36 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p/testgram-papers",
-  "manifestVersion": 797,
-  "updatedAtMillis": 1798619162055,
+  "manifestVersion": 798,
+  "updatedAtMillis": 1798619167683,
   "connectedRepos": [
     "https://github.com/rocky812p/testgram-papers#main",
     "https://github.com/rocky812p/testgram-papers2#main"
   ],
   "papers": [
+    {
+      "testId": "ssc_gd_2025_20250207_constable_shift_3",
+      "version": 2,
+      "versionTimestamp": 1798619163904,
+      "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 3)",
+      "titleHi": "SSC GD 2025 - Constable (07 Feb, Shift 3)",
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 3",
+      "tier": "Constable",
+      "examDate": "2025-02-07",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.25,
+      "negativeMarkingRatio": 0.12,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers/ssc_gd_2025_20250207_constable_shift_3.json"
+    },
     {
       "testId": "ssc_gd_2025_20250207_constable_shift_2",
       "version": 3,
@@ -1065,29 +1088,6 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers/v9_paper_ssc_gd_2025_20250210_tier_1_shift_3.json"
-    },
-    {
-      "testId": "ssc_gd_2025_20250207_constable_shift_3",
-      "version": 1,
-      "versionTimestamp": 1798615706345,
-      "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 3)",
-      "titleHi": "SSC GD 2025 - Constable (07 Feb, Shift 3)",
-      "exam": "SSC GD",
-      "year": 2025,
-      "shift": "Shift 3",
-      "tier": "Constable",
-      "examDate": "2025-02-07",
-      "formatMode": "PYQ",
-      "statusBadge": "LIVE",
-      "examTargetDate": "",
-      "durationMinutes": 60,
-      "totalMarks": 200,
-      "positiveMarks": 2,
-      "negativeMarks": 0.25,
-      "negativeMarkingRatio": 0.12,
-      "questionCount": 100,
-      "isActive": true,
-      "packPath": "papers/ssc_gd_2025_20250207_constable_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250207_tier_1_shift_1",
