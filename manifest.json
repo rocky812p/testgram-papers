@@ -1,13 +1,36 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p/testgram-papers",
-  "manifestVersion": 872,
-  "updatedAtMillis": 1798638695211,
+  "manifestVersion": 873,
+  "updatedAtMillis": 1798639340624,
   "connectedRepos": [
     "https://github.com/rocky812p/testgram-papers#main",
     "https://github.com/rocky812p/testgram-papers2#main"
   ],
   "papers": [
+    {
+      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
+      "version": 1,
+      "versionTimestamp": 1798639336206,
+      "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 1)",
+      "titleHi": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 1)",
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2026-10-05",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers/ssc_cgl_2026_20261005_tier_1_shift_1.json"
+    },
     {
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "version": 1,
