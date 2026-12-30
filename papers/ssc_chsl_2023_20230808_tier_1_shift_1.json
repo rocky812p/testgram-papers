@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798611753293,
+  "version": 7,
+  "versionTimestamp": 1798611853270,
   "test": {
     "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
     "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
@@ -1278,7 +1278,7 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_chsl_2023_20230808_tier_1_shift_1_q_39",
+      "id": "ssc_chsl_2023_20230808_tier_1_shift_1_q39",
       "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
       "questionOrder": 39,
       "section": "Reasoning",
@@ -1287,16 +1287,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_chsl_2023_20230808_tier_1_shift_1\/cloud_ssc_chsl_2023_20230808_tier_1_shift_1_q39_qEn_853671718.webp?t=v1_1798605653691",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "16",
+        "10",
+        "12",
+        "15"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "16",
+        "10",
+        "12",
+        "15"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Count the small inner triangles inside the central structure.\nStep 2: Count the larger combined triangles formed by joining adjacent sub-regions.\nStep 3: Summing up all individual and combined triangular regions gives a total of 15 triangles.\nShortcut: Group the central triangle divisions and outer vertex triangles systematically. Note: Avoid double counting overlapping triangles.",
