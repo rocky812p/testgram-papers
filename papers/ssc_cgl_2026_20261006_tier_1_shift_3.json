@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "version": 11,
+  "version": 12,
   "versionTimestamp": 1798649867606,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
@@ -196,7 +196,7 @@
       "questionEn": "How many triangles are there in the given figure?",
       "questionHi": "दी गई आकृति में कितने त्रिभुज हैं?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q6_qEn.webp?t=v9",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q6_qEn.webp?t=v12",
       "optionsEn": [
         "9",
         "11",
@@ -617,7 +617,7 @@
         "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt1.webp?t=v9",
         "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt2.webp?t=v9",
         "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt3.webp?t=v9",
-        ""
+        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt4.webp?t=v12"
       ]
     },
     {
