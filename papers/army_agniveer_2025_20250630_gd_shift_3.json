@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 5,
-  "versionTimestamp": 1798626914967,
+  "versionTimestamp": 1798626915374,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 3)",
@@ -309,8 +309,8 @@
         "डॉ. नरेश त्रेहन"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Overseas Indian Honor Award ( PBSA ) is the highest honor to be given to NRIs (NRIS) and Indian origin. Step 2: In the year 2025, Dr. Kaushik Lakshmidas Ramaiya of Tanzania was awarded this prestigious award in the field of medicine for his excellent contribution to medical and diabetic care. Shortcuts: Overseas Indian Award 2025 (Medicine) = Dr. Kaushik Laxmidas Ramayana. Note: This award was provided at the 18th Overseas Bharatiya Day Conference held in Bhubaneswar, Odisha.",
-      "explanationHi": "चरण 1: प्रवासी भारतीय सम्मान पुरस्कार (PBSA) अनिवासी भारतीयों (NRIs) और भारतीय मूल के व्यक्तियों को दिया जाने वाला सर्वोच्च सम्मान है।\nचरण 2: वर्ष 2025 में, तंजानिया के डॉ. कौशिक लक्ष्मीदास रमैया को चिकित्सा और मधुमेह देखभाल में उनके उत्कृष्ट योगदान के लिए चिकित्सा के क्षेत्र में इस प्रतिष्ठित पुरस्कार से सम्मानित किया गया।\nशॉर्टकट: प्रवासी भारतीय पुरस्कार 2025 (चिकित्सा) = डॉ. कौशिक लक्ष्मीदास रमैया।\nनोट: यह पुरस्कार भुवनेश्वर, ओडिशा में आयोजित 18वें प्रवासी भारतीय दिवस सम्मेलन में प्रदान किया गया।",
+      "explanationEn": "Step 1: Overseas Indian Honor Award ( PBSA ) is the highest honor to be given to NRIs and Indian origin. Step 2: In the year 2025, Dr. Kaushik Lakshmidas Ramaiya of Tanzania was awarded this prestigious award in the field of medicine for his excellent contribution to medical and diabetic care. Shortcut: Overseas Indian Award 2025 (Medical) = Dr. Kaushik Laxmidas Ramayana Note: This award was provided at the 18th Overseas Bharatiya Day Conference held in Bhubaneswar, Odisha.",
+      "explanationHi": "चरण 1: प्रवासी भारतीय सम्मान पुरस्कार (PBSA) अनिवासी भारतीयों और भारतीय मूल के व्यक्तियों को दिया जाने वाला सर्वोच्च सम्मान है।\nचरण 2: वर्ष 2025 में, तंजानिया के डॉ. कौशिक लक्ष्मीदास रमैया को चिकित्सा और मधुमेह देखभाल में उनके उत्कृष्ट योगदान के लिए चिकित्सा के क्षेत्र में इस प्रतिष्ठित पुरस्कार से सम्मानित किया गया।\nशॉर्टकट: प्रवासी भारतीय पुरस्कार 2025 (चिकित्सा) = Dr. Kaushik Laxmidas Ramayana।\nनोट: यह पुरस्कार भुवनेश्वर, ओडिशा में आयोजित 18वें प्रवासी भारतीय दिवस सम्मेलन में प्रदान किया गया।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -722,7 +722,7 @@
       "questionOrder": 22,
       "section": "GK",
       "questionEn": "The Xylem in plant are responsible for",
-      "questionHi": "पौधों में Xylem किसके लिए उत्तरदायी हैं?",
+      "questionHi": "पौधों में Xylem किसके लिए उत्तरदायी है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
