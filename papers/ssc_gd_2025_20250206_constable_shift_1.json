@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798613074831,
+  "version": 6,
+  "versionTimestamp": 1798613122538,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -651,7 +651,7 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "ssc_gd_2025_20250206_constable_shift_1_q_20",
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q20",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 20,
       "section": "Reasoning",
@@ -660,16 +660,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q20_qEn_180319515.webp?t=v1_1798612851785",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "10",
+        "8",
+        "7",
+        "9"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "10",
+        "8",
+        "7",
+        "9"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Look at the two dice positions: Position 1 has faces (10, 11, 12). Position 2 has faces (10, 12, 8).\nStep 2: Two faces (10 and 12) are common in both positions.\nStep 3: When two faces are common, the remaining third faces are opposite to each other.\nTherefore, 11 is opposite to 8.\nShortcut: 2-face common rule: 10 & 12 common -> remaining 11 is opposite to 8.\nNote: Always apply 2-common face rule for instant answers.",
