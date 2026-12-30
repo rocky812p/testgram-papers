@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798638232471,
+  "version": 8,
+  "versionTimestamp": 1798638240781,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 3)",
@@ -722,7 +722,7 @@
       "questionOrder": 22,
       "section": "GK",
       "questionEn": "The Xylem in plant are responsible for",
-      "questionHi": "पौधों में Xylem किसके लिए उत्तरदायी है?",
+      "questionHi": "पौधों में जाइलम (Xylem) किसके लिए उत्तरदायी है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -854,7 +854,7 @@
       "questionOrder": 26,
       "section": "GK",
       "questionEn": "Clinometer is used to ______",
-      "questionHi": "Clinometer का उपयोग ______ मापने के लिए किया जाता है।",
+      "questionHi": "क्लिनोमीटर (Clinometer) का उपयोग ______ मापने के लिए किया जाता है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
