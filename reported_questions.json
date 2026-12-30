@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_chsl_2023_20230808_tier_1_shift_1_q_39_de94a2d969ee",
+      "questionId": "ssc_chsl_2023_20230808_tier_1_shift_1_q_39",
+      "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
+      "questionOrder": 39,
+      "exam": "SSC CHSL",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #39 में Typo की समस्या",
+      "questionSnippet": "How many triangles are there in the given figure?",
+      "status": "OPEN",
+      "createdAtMillis": 1798605204743
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q17_711dbec41740",
       "questionId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1_q17",
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_1",
