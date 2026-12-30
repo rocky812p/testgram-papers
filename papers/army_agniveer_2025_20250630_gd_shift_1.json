@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798610866488,
+  "version": 3,
+  "versionTimestamp": 1798610882229,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
@@ -541,7 +541,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Acceleration is defined as the rate of change of velocity per unit time.\nFormula: Acceleration = (Change in Velocity) \/ Time = (m\/s) \/ s = m\/s² or ms⁻².\n\nShortcut: Velocity SI Unit = ms⁻¹, Acceleration SI Unit = ms⁻².\n\nNote: Acceleration is a vector quantity.",
-      "explanationHi": "त्वरण को प्रति यूनिट समय वेग के परिवर्तन की दर के रूप में परिभाषित किया जाता है। फॉर्मूला: त्वरण = (वेग में परिवर्तन) \/ समय = (एम \/ एस) \/ एस = एम \/ s² या मस⁻²। शॉर्टकट: वेग SI इकाई = मस⁻¹, त्वरण SI इकाई = मस⁻²। नोट: त्वरण एक वेक्टर मात्रा है।",
+      "explanationHi": "त्वरण को प्रति इकाई समय में वेग परिवर्तन की दर के रूप में परिभाषित किया जाता है।\nसूत्र: त्वरण = (वेग में परिवर्तन) \/ समय = (m\/s) \/ s = m\/s² या ms⁻²।\n\nShortcut: वेग की इकाई = ms⁻¹, त्वरण की इकाई = ms⁻²।\n\nNote: त्वरण एक सदिश राशि (Vector Quantity) है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
