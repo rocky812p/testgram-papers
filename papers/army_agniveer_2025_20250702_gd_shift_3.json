@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798628793051,
+  "version": 3,
+  "versionTimestamp": 1798634013135,
   "test": {
     "testId": "army_agniveer_2025_20250702_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (02 Jul, Shift 3)",
@@ -177,8 +177,8 @@
         "आदिल शाह"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Chhatrapati Shivaji Maharaj had established a strong navy fleet to protect the Konkan coast of Maharashtra. Step 2: He created water fortifications like Sindhudurg and Vijaydurg. Step 3: Due to naval strategy and vision, he is called 'Indian Navy's Parent'. Shivaji Maharaj = Indian Navy's father Note: Naval Day is celebrated every year in India.",
-      "explanationHi": "Step 1: छत्रपति शिवाजी महाराज ने महाराष्ट्र के कोंकण तट की सुरक्षा के लिए एक मजबूत नौसेना बेड़े की स्थापना की थी।\nStep 2: उन्होंने सिंधुदुर्ग और विजयदुर्ग जैसे जल दुर्गों का निर्माण करवाया।\nStep 3: नौसैनिक रणनीति और दृष्टि के कारण उन्हें 'Indian Navy' कहा जाता है।\n\nShortcut: शिवाजी महाराज = भारतीय नौसेना के जनक।\n\nNote: भारत में हर साल 4 दिसंबर को नौसेना दिवस मनाया जाता है।",
+      "explanationEn": "Step 1: Chhatrapati Shivaji Maharaj had established a strong navy fleet to protect the Konkan coast of Maharashtra. Step 2: He created water fortifications like Sindhudurg and Vijaydurg. Step 3: Due to naval strategy and vision, he is called Indian Navy's father. Shortcut: Shivaji Maharaj = Indian Navy's Parent Note: Naval Day is celebrated every year in India.",
+      "explanationHi": "चरण 1: छत्रपति शिवाजी महाराज ने महाराष्ट्र के कोंकण तट की सुरक्षा के लिए एक मजबूत नौसेना बेड़े की स्थापना की थी। चरण 2: उन्होंने सिंधुदुर्ग और विजयदुर्ग जैसे जल दुर्गों का निर्माण करवाया। चरण 3: नौसैनिक रणनीति और दृष्टि के कारण उन्हें Indian Navy का जनक कहा जाता है। शॉर्टकट: शिवाजी महाराज = भारतीय नौसेना के जनक। नोट: भारत में हर साल 4 दिसंबर को नौसेना दिवस मनाया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
