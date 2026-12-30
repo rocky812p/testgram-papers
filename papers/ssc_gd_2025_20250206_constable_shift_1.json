@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798613122538,
+  "version": 7,
+  "versionTimestamp": 1798613336000,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -19,7 +19,7 @@
     "positiveMarks": 2,
     "negativeMarks": 0.25,
     "negativeMarkingRatio": 0.12,
-    "questionCount": 120,
+    "questionCount": 121,
     "isActive": true
   },
   "questions": [
@@ -1796,6 +1796,39 @@
       "correctOptionIndex": 2,
       "explanationEn": "Step-by-Step Detailed Solution:\n1. The mean proportion of two numbers x and y is given by \\( \\sqrt{x \\cdot y} \\).\n2. Let x = \\( \\frac{a^2}{b^3} \\) and y = \\( \\frac{9b^2}{4a^3} \\).\n3. Multiply x and y: \\( \\frac{a^2}{b^3} \\times \\frac{9b^2}{4a^3} = \\frac{9a^2 b^2}{4a^3 b^3} = \\frac{9}{4ab} \\).\n4. Take the square root: \\( \\sqrt{\\frac{9}{4ab}} = \\frac{3}{2\\sqrt{ab}} \\).\nShortcut: Mean proportion = \\( \\sqrt{x \\cdot y} \\). Directly multiply the fractions and simplify variables before taking the square root.\nNote: Be careful with exponent simplification (\\( a^2 \/ a^3 = 1\/a \\) and \\( b^2 \/ b^3 = 1\/b \\)).",
       "explanationHi": "चरण-दर-चरण विस्तृत समाधान: 1. दो संख्या x और y का औसत अनुपात \\ ( \\सकरट{x \\कडोट y} \\) द्वारा दिया गया है। 2. x = \\ ( \\फराक{a^2}{b^3} \\) और y = \\ ( \\फराक{9b^2}{4a^3} \\) दें। 3. गुणा एक्स और वाई: \\ ( \\फराक{a^2}{b^3} \\समय \\फराक{9b^2}{4a^3} = \\फराक{9a^2 b^2}{4a^3 b^3} = \\फराक{9}{4ab} \\)। 4. वर्ग रूट लें: \\ ( \\सकरट{\\फराक{9}{4ab} } = \\फराक{3}{2\\सकरट{अब} } \\)। शॉर्टकट: मतलब अनुपात = \\ ( \\सकरट{x \\कडोट y} \\)। वर्ग रूट लेने से पहले सीधे भिन्नताओं को गुणा करें और चर को सरल बनाएं। नोट: एक्सपोनेंट सरलीकरण के साथ सावधान रहें (\\ (^ 2 \/ a ^ 3 = a \\) और \\ (b ^ 2 \/ b ^ 3 = 1 \/ b \\))।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Algebra",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q54",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 54,
+      "section": "Maths",
+      "questionEn": "The mean proportion of (a²)\/(b³) and (9b²)\/(4a³) is ________.",
+      "questionHi": "(a²)\/(b³) और (9b²)\/(4a³) का माध्य समानुपाती ________ है।",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "3 \/ (2ab)",
+        "9 \/ (4ab)",
+        "3 \/ 2√ab",
+        "9 \/ 4√ab"
+      ],
+      "optionsHi": [
+        "3 \/ (2ab)",
+        "9 \/ (4ab)",
+        "3 \/ 2√ab",
+        "9 \/ 4√ab"
+      ],
+      "correctOptionIndex": 2,
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. The mean proportion of two numbers x and y is given by √(x · y) .\n2. Let x = (a²)\/(b³) and y = (9b²)\/(4a³) .\n3. Multiply x and y: (a²)\/(b³) × (9b²)\/(4a³) = (9a² b²)\/(4a³ b³) = (9)\/(4ab) .\n4. Take the square root: √((9)\/(4ab)) = (3)\/(2√ab) .\nShortcut: Mean proportion = √(x · y) . Directly multiply the fractions and simplify variables before taking the square root.\nNote: Be careful with exponent simplification ( a² \/ a³ = 1\/a and b² \/ b³ = 1\/b ).",
+      "explanationHi": "चरण-दर-चरण विस्तृत समाधान:\n1. दो संख्या x और y का औसत अनुपात \\ ( \\सकरट{x \\कडोट y} द्वारा दिया गया है।\n2. x = \\ ( \\फराक{a²}{b³} और y = \\ ( \\फराक{9b²}{4a³} दें।\n3. गुणा एक्स और वाई: \\ ( \\फराक{a²}{b³} \\समय \\फराक{9b²}{4a³} = \\फराक{9a² b²}{4a³ b³} = \\फराक{9}{4ab} ।\n4. वर्ग रूट लें: \\ ( \\सकरट{\\फराक{9}{4ab} } = \\फराक{3}{2\\सकरट{अब} } । शॉर्टकट: मतलब अनुपात = \\ ( \\सकरट{x \\कडोट y} । वर्ग रूट लेने से पहले सीधे भिन्नताओं को गुणा करें और चर को सरल बनाएं। नोट: एक्सपोनेंट सरलीकरण के साथ सावधान रहें (\\ (^ 2 \/ a ^ 3 = a और \\ (b ^ 2 \/ b ^ 3 = 1 \/ b )।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
