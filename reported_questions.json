@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_chsl_2023_20230808_tier_1_shift_1_q_73_99ac03d6f24f",
+      "questionId": "ssc_chsl_2023_20230808_tier_1_shift_1_q_73",
+      "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
+      "questionOrder": 73,
+      "exam": "SSC CHSL",
+      "subject": "Maths",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #73 में Typo की समस्या",
+      "questionSnippet": "Study the following graph carefully and answer the question given below it.\n\nWhat is the ratio of companies having more demand than production to those having more production than demand?",
+      "status": "OPEN",
+      "createdAtMillis": 1798612047409
+    },
+    {
       "reportId": "rep_ssc_chsl_2023_20230808_tier_1_shift_1_q_58_41fcbe50c249",
       "questionId": "ssc_chsl_2023_20230808_tier_1_shift_1_q_58",
       "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
