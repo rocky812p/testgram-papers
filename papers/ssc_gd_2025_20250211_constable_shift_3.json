@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798628523265,
+  "version": 7,
+  "versionTimestamp": 1798632787506,
   "test": {
     "testId": "ssc_gd_2025_20250211_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (11 Feb, Shift 3)",
@@ -1151,7 +1151,7 @@
       "questionOrder": 35,
       "section": "GK",
       "questionEn": "In which of the following Five-Year Plans was the minimum needs programme introduced?",
-      "questionHi": "निम्नलिखित में से किस पंचवर्षीय योजना में Minimum Needs Programme शुरू किया गया था?",
+      "questionHi": "निम्नलिखित में से किस पंचवर्षीय योजना में minimum needs programme शुरू किया गया था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
