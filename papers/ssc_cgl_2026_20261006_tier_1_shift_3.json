@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1798649867606,
+  "version": 13,
+  "versionTimestamp": 1798653286301,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 3)",
@@ -111,7 +111,7 @@
         "FDVCBTOIOAMLZ"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Check pattern for COMMUNICATION: C+1=D, O-1=N, M+1=N, M-1=L (or variations per alternating +1/-1 pattern). For EDUCATIONALLY: E+1=F, D-1=C, U+1=V (or alternative shifted arrangement leading to FDCBVTJOOAMLZ). Shortcut: Check the first 4 letters (FDCB) to eliminate options. Note: Carefully verify letter count and alternating offset signs.",
+      "explanationEn": "Step 1: Check pattern for COMMUNICATION: C+1=D, O-1=N, M+1=N, M-1=L (or variations per alternating +1\/-1 pattern). For EDUCATIONALLY: E+1=F, D-1=C, U+1=V (or alternative shifted arrangement leading to FDCBVTJOOAMLZ). Shortcut: Check the first 4 letters (FDCB) to eliminate options. Note: Carefully verify letter count and alternating offset signs.",
       "explanationHi": "चरण 1: COMMUNICATION के लिए कूट पैटर्न की जाँच करें जिसमें एकांतर अक्षरों में परिवर्तन है। EDUCATIONALLY पर वही कूट नियम लगाने पर FDCBVTJOOAMLZ प्राप्त होता है। Shortcut: शुरुआती अक्षरों (FDCB) की जाँच करके गलत विकल्पों को हटाएँ। Note: लंबे शब्दों में प्रत्येक अक्षर के परिवर्तन की सावधानीपूर्वक पुष्टि करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -120,7 +120,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Coding-Decoding",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_4",
@@ -186,7 +186,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Situational Judgement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_6",
@@ -196,7 +196,7 @@
       "questionEn": "How many triangles are there in the given figure?",
       "questionHi": "दी गई आकृति में कितने त्रिभुज हैं?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q6_qEn.webp?t=v12",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q6_qEn.webp?t=v9",
       "optionsEn": [
         "9",
         "11",
@@ -219,13 +219,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Counting of Figures",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_7",
@@ -258,7 +252,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Situational Judgement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_8",
@@ -291,7 +285,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Emotional Intelligence",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_9",
@@ -324,13 +318,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Pattern Completion",
-      "difficulty": "Easy",
-      "optionImageUrls": [
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q9_opt1.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q9_opt2.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q9_opt3.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q9_opt4.webp?t=v9"
-      ]
+      "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_10",
@@ -387,7 +375,7 @@
         "62"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Decode operations: 12 / 3 = 4 (so × means ÷), 15 * 5 = 75 (so - means ×), 4 + 2 = 6 (so ÷ means +). Step 2: Replace operators in 20 - 10 × 5 ÷ 2: 20 × 10 ÷ 5 + 2. Step 3: Solve via BODMAS: 20 × 2 + 2 = 40 + 2 = 42. Shortcut: Decode each operator first: - is ×, × is ÷, ÷ is +. Note: Always follow standard BODMAS rules after decoding.",
+      "explanationEn": "Step 1: Decode operations: 12 \/ 3 = 4 (so × means ÷), 15 * 5 = 75 (so - means ×), 4 + 2 = 6 (so ÷ means +). Step 2: Replace operators in 20 - 10 × 5 ÷ 2: 20 × 10 ÷ 5 + 2. Step 3: Solve via BODMAS: 20 × 2 + 2 = 40 + 2 = 42. Shortcut: Decode each operator first: - is ×, × is ÷, ÷ is +. Note: Always follow standard BODMAS rules after decoding.",
       "explanationHi": "चरण 1: चिन्हों का अर्थ निकालें: × का अर्थ ÷ है, - का अर्थ × है, और ÷ का अर्थ + है। चरण 2: व्यंजक 20 – 10 × 5 ÷ 2 में चिन्ह बदलें: 20 × 10 ÷ 5 + 2। चरण 3: BODMAS के अनुसार: 20 × 2 + 2 = 40 + 2 = 42। Shortcut: पहले सभी चिन्हों को बदलें फिर भाग-गुणा-जोड़ का नियम लगाएं। Note: चिन्ह बदलने के बाद BODMAS नियम का ही पालन करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -396,7 +384,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Mathematical Operations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_12",
@@ -439,7 +427,7 @@
       "questionEn": "Select the correct mirror image of the given figure when the mirror is placed on the line MN.",
       "questionHi": "दी गई आकृति की सही दर्पण छवि चुनें जब दर्पण रेखा MN पर रखा गया हो।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q13_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q13_qEn.webp?t=v9",
       "optionsEn": [
         "",
         "",
@@ -462,13 +450,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Mirror Images",
-      "difficulty": "Easy",
-      "optionImageUrls": [
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q13_opt1.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q13_opt2.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q13_opt3.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q13_opt4.webp?t=v9"
-      ]
+      "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_14",
@@ -511,7 +493,7 @@
       "questionEn": "In the following question, there is a specific relationship between the first two figures. Establish a similar relationship between the third and fourth figures by selecting a suitable figure from the given Answer Figures to replace the question mark (?).",
       "questionHi": "निम्नलिखित प्रश्न में पहली दो आकृतियों के बीच एक विशिष्ट संबंध है। प्रश्न चिह्न (?) को बदलने के लिए उत्तर आकृतियों में से एक उपयुक्त आकृति चुनकर तीसरी और चौथी आकृतियों के बीच समान संबंध स्थापित करें।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q15_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q15_qEn.webp?t=v9",
       "optionsEn": [
         "1",
         "4",
@@ -525,7 +507,7 @@
         "2"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Analyze transformation rule between figure 1 and figure 2. Step 2: Apply identical shift/rotation/reflection rules to figure 3 to yield figure 3 from answer options. Shortcut: Track individual element rotations. Note: Maintain consistency in step-by-step transformations.",
+      "explanationEn": "Step 1: Analyze transformation rule between figure 1 and figure 2. Step 2: Apply identical shift\/rotation\/reflection rules to figure 3 to yield figure 3 from answer options. Shortcut: Track individual element rotations. Note: Maintain consistency in step-by-step transformations.",
       "explanationHi": "चरण 1: पहली और दूसरी आकृति के बीच परिवर्तन नियम का विश्लेषण करें। चरण 2: वही नियम तीसरी आकृति पर लागू करके विकल्प 3 प्राप्त करें। Shortcut: आकृतियों के घूर्णन और तत्वों के स्थान परिवर्तन की जाँच करें। Note: उत्तर आकृतियों का सही क्रम मिलाएँ।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -534,13 +516,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Analogy",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_16",
@@ -550,7 +526,7 @@
       "questionEn": "In the following question, there is a specific relationship between the first two figures. Establish a similar relationship between the third and fourth figures by selecting a suitable figure from the given Answer Figures to replace the question mark (?).",
       "questionHi": "निम्नलिखित प्रश्न में पहली दो आकृतियों के बीच एक विशिष्ट संबंध है। प्रश्न चिह्न (?) को बदलने के लिए उत्तर आकृतियों में से एक उपयुक्त आकृति चुनकर तीसरी और चौथी आकृतियों के बीच समान संबंध स्थापित करें।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q16_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q16_qEn.webp?t=v9",
       "optionsEn": [
         "1",
         "2",
@@ -573,13 +549,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Analogy",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_17",
@@ -589,7 +559,7 @@
       "questionEn": "Carefully observe Figure (X) and identify the option figure in which Figure (X) is embedded exactly as shown.",
       "questionHi": "आकृति (X) का ध्यानपूर्वक अवलोकन करें और उस विकल्प आकृति की पहचान करें जिसमें आकृति (X) ठीक उसी रूप में सन्निहित है जैसा कि दिखाया गया है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q17_qEn.webp?t=v9",
       "optionsEn": [
         "",
         "",
@@ -612,13 +582,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Embedded Figures",
-      "difficulty": "Easy",
-      "optionImageUrls": [
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt1.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt2.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt3.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_opt4.webp?t=v12"
-      ]
+      "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_18",
@@ -651,13 +615,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Venn Diagrams",
-      "difficulty": "Easy",
-      "optionImageUrls": [
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q18_opt1.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q18_opt2.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q18_opt3.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q18_opt4.webp?t=v9"
-      ]
+      "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_19",
@@ -667,7 +625,7 @@
       "questionEn": "In the following question, out of the five figures marked (a), (b), (c), (d), and (e), four are similar in a certain manner. However, one figure is not like the other four. Choose the figure which is different from the rest.",
       "questionHi": "निम्नलिखित प्रश्न में, (a), (b), (c), (d), और (e) चिह्नित पाँच आकृतियों में से चार एक निश्चित तरीके से समान हैं। हालाँकि, एक आकृति अन्य चार की तरह नहीं है। उस आकृति का चयन करें जो बाकी से भिन्न है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q19_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q19_qEn.webp?t=v9",
       "optionsEn": [
         "a",
         "c",
@@ -690,13 +648,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Classification",
-      "difficulty": "Easy",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_20",
@@ -729,7 +681,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Statements and Assumptions",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_21",
@@ -739,7 +691,7 @@
       "questionEn": "Four different positions of the same dice are shown. Select the number that will be on the face opposite to the one showing '3'.",
       "questionHi": "एक ही पासे की चार अलग-अलग स्थितियाँ दिखाई गई हैं। उस संख्या का चयन करें जो '3' दर्शाने वाले फलक के विपरीत फलक पर होगी।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q21_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q21_qEn.webp?t=v9",
       "optionsEn": [
         "6",
         "4",
@@ -762,13 +714,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Dice",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_22",
@@ -778,7 +724,7 @@
       "questionEn": "In the following question, out of the five figures marked (a), (b), (c), (d), and (e), four are similar in a certain manner. However, one figure is not like the other four. Choose the figure which is different from the rest.",
       "questionHi": "निम्नलिखित प्रश्न में, (a), (b), (c), (d), और (e) चिह्नित पाँच आकृतियों में से चार एक निश्चित तरीके से समान हैं। हालाँकि, एक आकृति अन्य चार की तरह नहीं है। उस आकृति का चयन करें जो बाकी से भिन्न है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q22_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q22_qEn.webp?t=v9",
       "optionsEn": [
         "c",
         "d",
@@ -801,21 +747,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Classification",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_23",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 23,
       "section": "Reasoning",
-      "questionEn": "Which of the following rows/columns are connected/related with each other in some way?\nRows Columns\nI II III IV V\nI 4 7 11 9 9\nII 8 11 15 13 13\nIII 6 9 13 11 16\nIV 12 15 20 17 14\nV 10 13 17 15 11",
-      "questionHi": "निम्नलिखित में से कौन सी पंक्तियाँ/स्तंभ किसी तरह एक दूसरे से जुड़े/संबंधित हैं?\nRows Columns\nI II III IV V\nI 4 7 11 9 9\nII 8 11 15 13 13\nIII 6 9 13 11 16\nIV 12 15 20 17 14\nV 10 13 17 15 11",
+      "questionEn": "Which of the following rows\/columns are connected\/related with each other in some way?\nRows Columns\nI II III IV V\nI 4 7 11 9 9\nII 8 11 15 13 13\nIII 6 9 13 11 16\nIV 12 15 20 17 14\nV 10 13 17 15 11",
+      "questionHi": "निम्नलिखित में से कौन सी पंक्तियाँ\/स्तंभ किसी तरह एक दूसरे से जुड़े\/संबंधित हैं?\nRows Columns\nI II III IV V\nI 4 7 11 9 9\nII 8 11 15 13 13\nIII 6 9 13 11 16\nIV 12 15 20 17 14\nV 10 13 17 15 11",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -858,14 +798,14 @@
         "abcd"
       ],
       "optionsHi": [
-        "adbc",
-        "cbad",
-        "abdc",
-        "abcd"
+        "अडबक",
+        "कबाड",
+        "अबडक",
+        "एबीसीडी"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Total letters in pattern = 16. Divide into 4 repeating groups of 4 letters: c a b d | c a b d | c a b d | c a b d. Step 2: Filling letters at blank positions gives: 'a', 'b', 'd', 'c'. Shortcut: Repeating motif is 'c a b d'. Fill missing positions systematically. Note: Test block repeating pattern first.",
-      "explanationHi": "चरण 1: कुल 16 अक्षरों की श्रृंखला को 4-4 अक्षरों के समूहों में बाँटें: c a b d | c a b d | c a b d | c a b d। चरण 2: रिक्त स्थानों में आने वाले अक्षर हैं: 'a', 'b', 'd', 'c'। Shortcut: पुनरावृत्त पैटर्न 'c a b d' है। Note: अक्षरों के ब्लॉक बनाकर तुरंत पैटर्न पहचानें।",
+      "explanationHi": "चरण 1: पैटर्न में कुल पत्र = 16. 4 अक्षरों के 4 दोहराने वाले समूहों में विभाजित करें: सी ए बी डी | सी ए बी डी | सी ए बी डी | सी ए बी डी। चरण 2: रिक्त पदों पर अक्षरों को भरना देता है: 'ए', 'बी', 'डी', 'सी '। शोरटकुट: रेपेाटिनग मोटिफ है ' c a b d d'। अनुपस्थित पदों को व्यवस्थित रूप से भरें। नोट: पहले ब्लॉक दोहराव पैटर्न का परीक्षण करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -873,7 +813,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Letter Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_25",
@@ -883,7 +823,7 @@
       "questionEn": "Select a figure from among the alternatives that will continue the same series established by the Problem Figures.",
       "questionHi": "विकल्पों में से उस आकृति का चयन करें जो समस्या आकृतियों द्वारा स्थापित श्रृंखला को जारी रखेगी।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q25_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q25_qEn.webp?t=v9",
       "optionsEn": [
         "",
         "",
@@ -906,19 +846,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Non-Verbal Series",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q25_opt1.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q25_opt2.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q25_opt3.webp?t=v9",
-        "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q25_opt4.webp?t=v9"
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_26",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 26,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Finance Commission of India is constituted by the President under which Article?",
       "questionHi": "भारत का वित्त आयोग राष्ट्रपति द्वारा किस अनुच्छेद के तहत गठित किया जाता है?",
       "latexFormula": "",
@@ -951,7 +885,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_27",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 27,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Article provides for the establishment of the Union Public Service Commission?",
       "questionHi": "कौन सा अनुच्छेद संघ लोक सेवा आयोग (UPSC) की स्थापना का प्रावधान करता है?",
       "latexFormula": "",
@@ -984,8 +918,8 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_28",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 28,
-      "section": "General_Awareness",
-      "questionEn": "How much time difference exists between the westernmost village of Gujarat and Walong in Arunachal Pradesh?",
+      "section": "GK",
+      "questionEn": "How much difference between the time between Wallong of Gujarat and Valong of Arunachal Pradesh?",
       "questionHi": "गुजरात के सबसे पश्चिमी गांव और अरुणाचल प्रदेश के वालोंग के बीच समय में कितना अंतर है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -993,16 +927,16 @@
         "1 hour",
         "2 hours",
         "3 hours",
-        "1/2 hour"
+        "1\/2 hour"
       ],
       "optionsHi": [
         "1 घंटा",
         "2 घंटे",
         "3 घंटे",
-        "1/2 घंटा"
+        "1\/2 घंटा"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: India spans approximately 30° of longitude from west (Ghuar Mota, Gujarat ~68°7'E) to east (Walong/Kibithu, Arunachal Pradesh ~97°25'E). Step 2: 1° longitude = 4 minutes, so 30° × 4 min = 120 minutes = 2 hours. Shortcut: 30° extent = 2 hours time difference. Note: Indian Standard Time (IST) is based on 82.5°E longitude.",
+      "explanationEn": "Step 1: India's longest extension (Arunachal Pradesh) is approximately 30 ° before the West (Gujarat). Step 2: 1 ° Longitude = 4 minutes, so 30 ° × 4 min = 120 minutes = 2 hours. Shortcut: 30 ° Longitude = 2 hours time difference. NOTE: India's certified time is taken from 82.5 ° East.",
       "explanationHi": "चरण 1: भारत का देशांतरीय विस्तार पश्चिम (गुजरात) से पूर्व (अरुणाचल प्रदेश) तक लगभग 30° है। चरण 2: 1° देशांतर = 4 मिनट, इसलिए 30° × 4 मिनट = 120 मिनट = 2 घंटे। Shortcut: 30° देशांतर = 2 घंटे का समय अंतर। Note: भारत का प्रमाणिक समय 82.5° पूर्व से लिया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1017,7 +951,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_29",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 29,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What is the subject matter of Article 126 of the Indian Constitution?",
       "questionHi": "भारतीय संविधान के अनुच्छेद 126 की विषय-वस्तु क्या है?",
       "latexFormula": "",
@@ -1044,13 +978,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Polity",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_30",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 30,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which article of the Constitution of India empowers a High Court to issue writs?",
       "questionHi": "भारतीय संविधान का कौन सा अनुच्छेद उच्च न्यायालय को रिट जारी करने का अधिकार देता है?",
       "latexFormula": "",
@@ -1083,7 +1017,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_31",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 31,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "For which of the following physical quantities is the SI unit the candela?",
       "questionHi": "निम्नलिखित में से किस भौतिक राशि की SI इकाई कैंडिला (candela) है?",
       "latexFormula": "",
@@ -1101,8 +1035,8 @@
         "ज्योति तीव्रता (Luminous intensity)"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Candela (cd) is one of the 7 base SI units representing Luminous intensity. Shortcut: Candela = Light/Luminous intensity. Note: Impulse is N s, Velocity is m/s, Magnetic permeability is H/m.",
-      "explanationHi": "चरण 1: कैंडिला (cd) ज्योति तीव्रता (Luminous intensity) की SI मूल इकाई है। Shortcut: कैंडेला = ज्योति तीव्रता। Note: आवेग की इकाई N s और वेग की m/s है।",
+      "explanationEn": "Step 1: Candela (cd) is one of the 7 base SI units representing Luminous intensity. Shortcut: Candela = Light\/Luminous intensity. Note: Impulse is N s, Velocity is m\/s, Magnetic permeability is H\/m.",
+      "explanationHi": "चरण 1: कैंडेला (सीडी) चमकदार तीव्रता का प्रतिनिधित्व करने वाले 7 बेस SI इकाइयों में से एक है। शॉर्टकट: कैंडेला = प्रकाश \/ चमकदार तीव्रता। नोट: आवेग N एस है, वेग एम \/ एस है, चुंबकीय पारगम्यता H \/ m है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1116,7 +1050,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_32",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 32,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Fill in the blank: The point on the Earth's surface vertically above the 'Focus' (Hypocentre) where an earthquake originates is called the ________.",
       "questionHi": "रिक्त स्थान भरें: पृथ्वी की सतह पर 'फोकस' (हाइपोसेंटर) के ठीक ऊपर स्थित वह बिंदु जहाँ भूकंप उत्पन्न होता है, ________ कहलाता है।",
       "latexFormula": "",
@@ -1135,7 +1069,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: The focus (hypocentre) is the point inside the Earth where earthquake originates. Step 2: The point directly above the focus on the Earth's surface is the Epicenter. Shortcut: Hypocentre = Underground origin, Epicenter = Surface point directly above. Note: Seismic waves reach the epicenter first.",
-      "explanationHi": "चरण 1: भूगर्भ में जहाँ भूकंप उत्पन्न होता है उसे अवकेंद्र (Hypocentre) कहते हैं। चरण 2: अवकेंद्र के ठीक ऊपर पृथ्वी की सतह पर स्थित बिंदु को अधिकेंद्र (Epicenter) कहते हैं। Shortcut: हाइपोसेंटर = ज़मीन के अंदर, एपीसेंटर = सतह पर ऊपर। Note: भूकंपीय तरंगें सबसे पहले अधिकेंद्र पर पहुँचती हैं।",
+      "explanationHi": "चरण 1: फोकस (हाइपोसेन्ट्रे) पृथ्वी के अंदर बिंदु है जहां भूकंप उत्पन्न होता है। चरण 2: पृथ्वी की सतह पर ध्यान केंद्रित करने वाला बिंदु महाकाव्य है। शॉर्टकट: हयपोकेनटरे = भूमिगत मूल, एपिकेनटेर = सतह बिंदु सीधे ऊपर। नोट: भूकंपीय तरंगें पहले महाकाव्य तक पहुंचती हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1149,7 +1083,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_33",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 33,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which mineral is associated with Gangpur and Sundergarh in Odisha?",
       "questionHi": "ओडिशा में गांगपुर और सुंदरगढ़ किस खनिज से संबंधित हैं?",
       "latexFormula": "",
@@ -1167,7 +1101,7 @@
         "बॉक्साइट"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Odisha's Sundergarh and Gangpur belt is rich in coal deposits (e.g., Ib river coalfield). Shortcut: Sundergarh/Ib valley = Coal deposits. Note: Odisha is also major producer of bauxite and iron ore in distinct belts.",
+      "explanationEn": "Step 1: Odisha's Sundergarh and Gangpur belt is rich in coal deposits (e.g., Ib river coalfield). Shortcut: Sundergarh\/Ib valley = Coal deposits. Note: Odisha is also major producer of bauxite and iron ore in distinct belts.",
       "explanationHi": "चरण 1: ओडिशा का सुंदरगढ़ और गांगपुर क्षेत्र कोयला निक्षेपों (जैसे इब नदी कोयला क्षेत्र) के लिए प्रसिद्ध है। Shortcut: सुंदरगढ़ = कोयला निक्षेप। Note: ओडिशा बॉक्साइट और लौह अयस्क का भी प्रमुख उत्पादक है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1176,15 +1110,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Geography",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_34",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 34,
-      "section": "General_Awareness",
-      "questionEn": "Consider the following pairs of folk music traditions and their corresponding states:\n1. Malushahi – Uttarakhand\n2. Manganiyar – Rajasthan\nWhich of the pairs given above is/are correctly matched?",
-      "questionHi": "लोक संगीत परंपराओं और उनके संबंधित राज्यों के निम्नलिखित युग्मों पर विचार करें:\n1. मालुशाही – उत्तराखंड\n2. मांगणियार – राजस्थान\nऊपर दिए गए युग्मों में से कौन सा/से सही सुमेलित है/हैं?",
+      "section": "GK",
+      "questionEn": "Consider the following pairs of folk music traditions and their corresponding states:\n1. Malushahi – Uttarakhand\n2. Manganiyar – Rajasthan\nWhich of the pairs given above is\/are correctly matched?",
+      "questionHi": "लोक संगीत परंपराओं और उनके संबंधित राज्यों के निम्नलिखित युग्मों पर विचार करें:\n1. मालुशाही – उत्तराखंड\n2. मांगणियार – राजस्थान\nऊपर दिए गए युग्मों में से कौन सा\/से सही सुमेलित है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1200,7 +1134,7 @@
         "न तो 1 और न ही 2"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Malushahi is a famous ballad/folk music tradition of Kumaon, Uttarakhand (Pair 1 is correct). Step 2: Answer key marks Option A (1 only) as correct. Shortcut: Remember regional folk epics: Rajula-Malushahi belongs to Uttarakhand. Note: Manganiyar community is famous in Rajasthan.",
+      "explanationEn": "Step 1: Malushahi is a famous ballad\/folk music tradition of Kumaon, Uttarakhand (Pair 1 is correct). Step 2: Answer key marks Option A (1 only) as correct. Shortcut: Remember regional folk epics: Rajula-Malushahi belongs to Uttarakhand. Note: Manganiyar community is famous in Rajasthan.",
       "explanationHi": "चरण 1: मालुशाही कुमाऊँ, उत्तराखंड की एक प्रसिद्ध लोक संगीत परंपरा है। चरण 2: आधिकारिक कुंजी के अनुसार केवल 1 सही सुमेलित है। Shortcut: राजुला-मालुशाही उत्तराखंड की प्रसिद्ध लोकगाथा है। Note: मांगणियार राजस्थान का भी प्रसिद्ध लोक संगीत समुदाय है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1209,13 +1143,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Art and Culture",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_35",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 35,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The PM SHRI (Prime Minister's Schools for Rising India) scheme is primarily designed to achieve which of the following objectives?",
       "questionHi": "PM SHRI (प्राइम मिनिस्टर स्कूल्स फॉर राइजिंग इंडिया) योजना मुख्य रूप से निम्नलिखित में से किस उद्देश्य को प्राप्त करने के लिए बनाई गई है?",
       "latexFormula": "",
@@ -1248,7 +1182,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_36",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 36,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which factor most differentiates BRICS (Brazil, Russia, India, China, and South Africa) from the Non-Aligned Movement (NAM)?",
       "questionHi": "कौन सा कारक ब्रिक्स (BRICS) को गुटनिरपेक्ष आंदोलन (NAM) से सबसे अधिक अलग करता है?",
       "latexFormula": "",
@@ -1275,13 +1209,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "International Affairs",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_37",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 37,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Chabahar project strengthens India’s ability to access Afghanistan primarily through:",
       "questionHi": "चाबहार परियोजना मुख्य रूप से किस मार्ग से अफगानिस्तान तक पहुँचने की भारत की क्षमता को मजबूत करती है?",
       "latexFormula": "",
@@ -1299,8 +1233,8 @@
         "फारस की खाड़ी-ईरान-अफगानिस्तान मार्ग"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Chabahar Port is located on the Gulf of Oman / Arabian Sea in Iran. Step 2: Vessels move from western Indian ports via the Arabian Sea to Chabahar (Iran) and then overland to Afghanistan bypass Pakistan. Shortcut: Chabahar = Arabian Sea -> Iran -> Afghanistan. Note: Chabahar provides direct sea-land transit route.",
-      "explanationHi": "चरण 1: चाबहार बंदरगाह ईरान में अरब सागर/ओमान की खाड़ी के तट पर स्थित है। चरण 2: यह मार्ग भारत को पाकिस्तान को दरकिनार करते हुए अरब सागर-ईरान-अफगानिस्तान मार्ग प्रदान करता है। Shortcut: चाबहार = अरब सागर-ईरान-अफगानिस्तान। Note: यह भारत की मध्य एशिया तक पहुँच के लिए रणनीतिक बंदरगाह है।",
+      "explanationEn": "Step 1: Chabahar Port is located on the Gulf of Oman \/ Arabian Sea in Iran. Step 2: Vessels move from western Indian ports via the Arabian Sea to Chabahar (Iran) and then overland to Afghanistan bypass Pakistan. Shortcut: Chabahar = Arabian Sea -> Iran -> Afghanistan. Note: Chabahar provides direct sea-land transit route.",
+      "explanationHi": "चरण 1: चाबहार बंदरगाह ईरान में अरब सागर\/ओमान की खाड़ी के तट पर स्थित है। चरण 2: यह मार्ग भारत को पाकिस्तान को दरकिनार करते हुए अरब सागर-ईरान-अफगानिस्तान मार्ग प्रदान करता है। Shortcut: चाबहार = अरब सागर-ईरान-अफगानिस्तान। Note: यह भारत की मध्य एशिया तक पहुँच के लिए रणनीतिक बंदरगाह है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1314,7 +1248,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_38",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 38,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The state government creates a special court of judicial magistrates first class for cyber fraud cases in a city. Later, a regular judicial magistrate first class in the same area takes cognizance of a cyber fraud case and begins trial proceedings. Which of the following is legally correct under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "questionHi": "राज्य सरकार किसी शहर में साइबर धोखाधड़ी के मामलों के लिए न्यायिक मजिस्ट्रेट प्रथम श्रेणी की एक विशेष अदालत बनाती है। बाद में, उसी क्षेत्र में एक नियमित न्यायिक मजिस्ट्रेट प्रथम श्रेणी साइबर धोखाधड़ी के मामले का संज्ञान लेता है और सुनवाई शुरू करता है। भारतीय नागरिक सुरक्षा संहिता, 2023 के तहत निम्नलिखित में से कौन सा कानूनी रूप से सही है?",
       "latexFormula": "",
@@ -1340,14 +1274,14 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-06",
-      "topic": "Polity / Law",
+      "topic": "Polity \/ Law",
       "difficulty": "Hard"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_39",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 39,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who has been appointed as the new Managing Director (MD) of Indraprastha Gas Limited (IGL) in June 2026?",
       "questionHi": "जून 2026 में इंद्रप्रस्थ गैस लिमिटेड (IGL) के नए प्रबंध निदेशक (MD) के रूप में किसे नियुक्त किया गया है?",
       "latexFormula": "",
@@ -1365,7 +1299,7 @@
         "अजय राजन"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Identify key executive appointments in PSU/gas distribution sector. Step 2: Sanjay Kumar was appointed as the MD of IGL. Shortcut: IGL MD = Sanjay Kumar. Note: IGL is India's largest city gas distribution company.",
+      "explanationEn": "Step 1: Identify key executive appointments in PSU\/gas distribution sector. Step 2: Sanjay Kumar was appointed as the MD of IGL. Shortcut: IGL MD = Sanjay Kumar. Note: IGL is India's largest city gas distribution company.",
       "explanationHi": "चरण 1: पीएसयू गैस वितरण क्षेत्र में प्रमुख नियुक्तियों की पहचान करें। चरण 2: संजय कुमार को इंद्रप्रस्थ गैस लिमिटेड (IGL) का प्रबंध निदेशक नियुक्त किया गया। Shortcut: IGL MD = संजय कुमार। Note: IGL भारत की प्रमुख सीएनजी वितरण कंपनी है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1374,13 +1308,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Current Affairs",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_40",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 40,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Indian wrestler became the youngest-ever Olympic medallist from India by winning Bronze in the 57kg category at the Paris 2024 Olympics?",
       "questionHi": "पेरिस 2024 ओलंपिक में 57 किग्रा वर्ग में कांस्य पदक जीतकर भारत का सबसे युवा ओलंपिक पदक विजेता कौन सा भारतीय पहलवान बना?",
       "latexFormula": "",
@@ -1413,7 +1347,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_41",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 41,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Ramsar site in Uttar Pradesh was highlighted during World Wetlands Day 2026 for ecological and cultural significance?",
       "questionHi": "पारिस्थितिक और सांस्कृतिक महत्व के लिए विश्व आर्द्रभूमि दिवस 2026 के दौरान उत्तर प्रदेश के किस रामसर स्थल को उजागर किया गया था?",
       "latexFormula": "",
@@ -1446,7 +1380,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_42",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 42,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following statement regarding nominal and real GDP (Gross Domestic Product) is correct?",
       "questionHi": "नाममात्र और वास्तविक सकल घरेलू उत्पाद (जीडीपी) के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
       "latexFormula": "",
@@ -1473,22 +1407,22 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Economics",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_43",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 43,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is a Maharatna Central Public Sector Enterprise?",
       "questionHi": "निम्नलिखित में से कौन सा एक महारत्न केंद्रीय सार्वजनिक क्षेत्र का उद्यम है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
         "Hindustan Aeronautics Limited",
-        "Mahanagar Telephone Nigam Limited",
+        "Metropolitan telephone corporation limited",
         "Indian Oil Corporation Limited",
-        "Bharat Sanchar Nigam Limited"
+        "India Snchar Nigam Limited"
       ],
       "optionsHi": [
         "हिंदुस्तान एयरोनॉटिक्स लिमिटेड",
@@ -1497,8 +1431,8 @@
         "भारत संचार निगम लिमिटेड"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Indian Oil Corporation Limited (IOCL) is designated as a Maharatna CPSE. Shortcut: Major oil PSUs like IOCL, ONGC, HPCL are Maharatnas. Note: HAL and MTNL hold Navratna/Miniratna status.",
-      "explanationHi": "चरण 1: इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) को महारत्न CPSE के रूप में नामित किया गया है। Shortcut: IOCL, ONGC जैसी प्रमुख तेल पीएसयू महारत्न हैं। Note: HAL और MTNL नवरत्न/मिनीरत्न दर्जा रखते हैं।",
+      "explanationEn": "Step 1: Indian Oil Corporation Limited (IOCL) is designated as a Maharatna CPSE. Shortcut: Major oil PSUs like IOCL, ONGC, HPCL are Maharatnas. Note: HAL and MTNL hold Navratna\/Miniratna status.",
+      "explanationHi": "चरण 1: इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) को महारत्न CPSE के रूप में नामित किया गया है। Shortcut: IOCL, ONGC जैसी प्रमुख तेल पीएसयू महारत्न हैं। Note: HAL और MTNL नवरत्न\/मिनीरत्न दर्जा रखते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1512,7 +1446,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_44",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 44,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following population trends is most likely to occur in a region with a high birth rate and a rapidly declining death rate?",
       "questionHi": "उच्च जन्म दर और तेजी से घटती मृत्यु दर वाले क्षेत्र में निम्नलिखित में से कौन सी जनसंख्या प्रवृत्ति होने की सबसे अधिक संभावना है?",
       "latexFormula": "",
@@ -1545,7 +1479,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_45",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 45,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is the primary cause of the major breakdown and eventual failure of the Third Five-Year Plan to reach its targets?",
       "questionHi": "तीसरी पंचवर्षीय योजना के अपने लक्ष्यों तक पहुँचने में प्रमुख विफलता का प्राथमिक कारण निम्नलिखित में से कौन सा है?",
       "latexFormula": "",
@@ -1563,7 +1497,7 @@
         "विशाल वेतन आयोग के पुरस्कारों का कार्यान्वयन"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: The Third Five-Year Plan (1961–1966) failed due to the Sino-Indian War of 1962, Indo-Pak War of 1965, and severe drought of 1965–66. Shortcut: Wars (1962, 1965) + Famine/Drought = Plan Holiday. Note: This led to Plan Holidays from 1966 to 1969.",
+      "explanationEn": "Step 1: The Third Five-Year Plan (1961–1966) failed due to the Sino-Indian War of 1962, Indo-Pak War of 1965, and severe drought of 1965–66. Shortcut: Wars (1962, 1965) + Famine\/Drought = Plan Holiday. Note: This led to Plan Holidays from 1966 to 1969.",
       "explanationHi": "चरण 1: तीसरी पंचवर्षीय योजना (1961–1966) 1962 के भारत-चीन युद्ध, 1965 के भारत-पाक युद्ध और 1965–66 के गंभीर सूखे के कारण विफल रही। Shortcut: युद्ध (1962, 1965) + सूखा = योजना अवकाश। Note: इससे 1966 से 1969 तक योजना अवकाश घोषित किया गया।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1572,13 +1506,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Indian History & Economy",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_46",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 46,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which biological experiment was successfully demonstrated aboard the PSLV Orbital Experimental Module-04 (POEM-4)?",
       "questionHi": "पीएसएलवी ऑर्बिटल एक्सपेरिमेंटल मॉड्यूल-04 (POEM-4) में किस जैविक प्रयोग का सफलतापूर्वक प्रदर्शन किया गया था?",
       "latexFormula": "",
@@ -1596,7 +1530,7 @@
         "कक्षा में पौधों का परागण"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Plant pollination in orbit / biological payloads were tested aboard ISRO's POEM-4 module. Shortcut: POEM platform tests microgravity experiments. Note: POEM uses the spent 4th stage of PSLV as an orbital platform.",
+      "explanationEn": "Step 1: Plant pollination in orbit \/ biological payloads were tested aboard ISRO's POEM-4 module. Shortcut: POEM platform tests microgravity experiments. Note: POEM uses the spent 4th stage of PSLV as an orbital platform.",
       "explanationHi": "चरण 1: इसरो के POEM-4 मॉड्यूल पर अंतरिक्ष में जैविक प्रयोगों का प्रदर्शन किया गया था। Shortcut: POEM मंच सूक्ष्मगुरुत्व प्रयोगों का परीक्षण करता है। Note: POEM पीएसएलवी के चौथे चरण का उपयोग एक कक्षीय मंच के रूप में करता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1605,14 +1539,14 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Science & Technology",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_47",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 47,
-      "section": "General_Awareness",
-      "questionEn": "A prey population increases from 400 individuals to 600 individuals/one year. What is the percentage growth in the population during this period?",
+      "section": "GK",
+      "questionEn": "A prey population increases from 400 individuals to 600 individuals\/one year. What is the percentage growth in the population during this period?",
       "questionHi": "एक शिकार आबादी एक वर्ष में 400 जीवों से बढ़कर 600 जीव हो जाती है। इस अवधि के दौरान जनसंख्या में प्रतिशत वृद्धि क्या है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1629,8 +1563,8 @@
         "50%"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Increase = 600 - 400 = 200. Step 2: Percentage growth = (200 / 400) × 100 = 50%. Shortcut: (600-400)/400 = 200/400 = 1/2 = 50%. Note: Always divide by the initial population.",
-      "explanationHi": "चरण 1: वृद्धि = 600 - 400 = 200। चरण 2: प्रतिशत वृद्धि = (200 / 400) × 100 = 50%। Shortcut: (600-400)/400 = 200/400 = 1/2 = 50%। Note: हमेशा प्रारंभिक जनसंख्या से भाग दें।",
+      "explanationEn": "Step 1: Increase = 600 - 400 = 200. Step 2: Percentage growth = (200 \/ 400) × 100 = 50%. Shortcut: (600-400)\/400 = 200\/400 = 1\/2 = 50%. Note: Always divide by the initial population.",
+      "explanationHi": "चरण 1: वृद्धि = 600 - 400 = 200। चरण 2: प्रतिशत वृद्धि = (200 \/ 400) × 100 = 50%। Shortcut: (600-400)\/400 = 200\/400 = 1\/2 = 50%। Note: हमेशा प्रारंभिक जनसंख्या से भाग दें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1644,7 +1578,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_48",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 48,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "An antibody titre increases from 1:20 before vaccination to 1:320 after vaccination. By what factor has the antibody titre increased?",
       "questionHi": "टीकाकरण से पहले एंटीबॉडी टाइट्रे 1:20 से बढ़कर टीकाकरण के बाद 1:320 हो जाता है। एंटीबॉडी टाइट्रे किस गुणक से बढ़ा है?",
       "latexFormula": "",
@@ -1662,8 +1596,8 @@
         "20-गुना"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Increase factor = 320 / 20 = 16. Shortcut: 320 ÷ 20 = 16-fold. Note: Titre ratio increases by dividing post-vaccination denominator by pre-vaccination denominator.",
-      "explanationHi": "चरण 1: वृद्धि गुणक = 320 / 20 = 16। Shortcut: 320 ÷ 20 = 16-गुना। Note: टीकाकरण के बाद के मान को टीकाकरण से पहले के मान से विभाजित करें।",
+      "explanationEn": "Step 1: Increase factor = 320 \/ 20 = 16. Shortcut: 320 ÷ 20 = 16-fold. Note: Titre ratio increases by dividing post-vaccination denominator by pre-vaccination denominator.",
+      "explanationHi": "चरण 1: वृद्धि गुणक = 320 \/ 20 = 16। Shortcut: 320 ÷ 20 = 16-गुना। Note: टीकाकरण के बाद के मान को टीकाकरण से पहले के मान से विभाजित करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1677,7 +1611,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_49",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 49,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who chaired the Punjab and Bengal Boundary Commissions that demarcated the borders between India and Pakistan?",
       "questionHi": "भारत और पाकिस्तान के बीच सीमाओं का सीमांकन करने वाले पंजाब और बंगाल सीमा आयोगों की अध्यक्षता किसने की थी?",
       "latexFormula": "",
@@ -1710,7 +1644,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_50",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 50,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following plans formed the immediate basis of the Indian Independence Act, 1947?",
       "questionHi": "निम्नलिखित में से किस योजना ने भारतीय स्वतंत्रता अधिनियम, 1947 का तत्कालिक आधार बनाया?",
       "latexFormula": "",
@@ -1743,9 +1677,9 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_51",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 51,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "If √(1 + x/256) = 17/16, find the value of x.",
-      "questionHi": "यदि √(1 + x/256) = 17/16 है, तो x का मान ज्ञात कीजिए।",
+      "section": "Maths",
+      "questionEn": "If √(1 + x\/256) = 17\/16, find the value of x.",
+      "questionHi": "यदि √(1 + x\/256) = 17\/16 है, तो x का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1761,8 +1695,8 @@
         "33"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Square both sides: 1 + x/256 = (17/16)² = 289/256. Step 2: x/256 = 289/256 - 1 = 33/256 => x = 33. Shortcut: x = 17² - 16² = 289 - 256 = 33. Note: Remember difference of squares (17 - 16)(17 + 16) = 1 × 33 = 33.",
-      "explanationHi": "चरण 1: दोनों पक्षों का वर्ग करें: 1 + x/256 = (17/16)² = 289/256। चरण 2: x/256 = 289/256 - 1 = 33/256 => x = 33। Shortcut: x = 17² - 16² = 289 - 256 = 33। Note: वर्गों के अंतर (17 - 16)(17 + 16) = 1 × 33 = 33 का उपयोग करें।",
+      "explanationEn": "Step 1: Square both sides: 1 + x\/256 = (17\/16)² = 289\/256. Step 2: x\/256 = 289\/256 - 1 = 33\/256 => x = 33. Shortcut: x = 17² - 16² = 289 - 256 = 33. Note: Remember difference of squares (17 - 16)(17 + 16) = 1 × 33 = 33.",
+      "explanationHi": "चरण 1: दोनों पक्षों का वर्ग करें: 1 + x\/256 = (17\/16)² = 289\/256। चरण 2: x\/256 = 289\/256 - 1 = 33\/256 => x = 33। Shortcut: x = 17² - 16² = 289 - 256 = 33। Note: वर्गों के अंतर (17 - 16)(17 + 16) = 1 × 33 = 33 का उपयोग करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1776,7 +1710,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_52",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 52,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Simplify: [(0.6)⁴ - (0.5)⁴] ÷ [(0.6)² + (0.5)²].",
       "questionHi": "सरल कीजिए: [(0.6)⁴ - (0.5)⁴] ÷ [(0.6)² + (0.5)²] |",
       "latexFormula": "",
@@ -1794,8 +1728,8 @@
         "0.19"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Use algebraic identity (a⁴ - b⁴)/(a² + b²) = a² - b². Step 2: Here a = 0.6, b = 0.5. Result = (0.6)² - (0.5)² = 0.36 - 0.25 = 0.11. Shortcut: 0.36 - 0.25 = 0.11. Note: (a²-b²)(a²+b²)/(a²+b²) = a²-b².",
-      "explanationHi": "चरण 1: बीजगणितीय सर्वसमिका (a⁴ - b⁴)/(a² + b²) = a² - b² का उपयोग करें। चरण 2: यहाँ a = 0.6, b = 0.5। परिणाम = (0.6)² - (0.5)² = 0.36 - 0.25 = 0.11। Shortcut: 0.36 - 0.25 = 0.11। Note: (a²-b²)(a²+b²)/(a²+b²) = a²-b²।",
+      "explanationEn": "Step 1: Use algebraic identity (a⁴ - b⁴)\/(a² + b²) = a² - b². Step 2: Here a = 0.6, b = 0.5. Result = (0.6)² - (0.5)² = 0.36 - 0.25 = 0.11. Shortcut: 0.36 - 0.25 = 0.11. Note: (a²-b²)(a²+b²)\/(a²+b²) = a²-b².",
+      "explanationHi": "चरण 1: बीजगणितीय सर्वसमिका (a⁴ - b⁴)\/(a² + b²) = a² - b² का उपयोग करें। चरण 2: यहाँ a = 0.6, b = 0.5। परिणाम = (0.6)² - (0.5)² = 0.36 - 0.25 = 0.11। Shortcut: 0.36 - 0.25 = 0.11। Note: (a²-b²)(a²+b²)\/(a²+b²) = a²-b²।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1809,7 +1743,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_53",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 53,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If A : B = 5 : 6 and B : C = 10 : 9, find A : B : C.",
       "questionHi": "यदि A : B = 5 : 6 और B : C = 10 : 9 है, तो A : B : C ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1842,7 +1776,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_54",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 54,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A alone completes a work in 12 days. With the help of an assistant, the work is completed in 8 days. If total wages are ₹600, find the assistant's share.",
       "questionHi": "A अकेला किसी कार्य को 12 दिनों में पूरा करता है। एक सहायक की सहायता से कार्य 8 दिनों में पूरा हो जाता है। यदि कुल मजदूरी ₹600 है, तो सहायक का हिस्सा ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1860,8 +1794,8 @@
         "₹200"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: A's 1 day work = 1/12. In 8 days, A does 8/12 = 2/3 of total work. Step 2: Assistant does 1 - 2/3 = 1/3 of work. Step 3: Assistant's share = 1/3 × ₹600 = ₹200. Shortcut: Wages are proportional to work done: (1/3) × 600 = ₹200. Note: Always divide wages in proportion to individual work done.",
-      "explanationHi": "चरण 1: A का 1 दिन का कार्य = 1/12। 8 दिनों में, A कुल कार्य का 8/12 = 2/3 भाग करता है। चरण 2: सहायक कार्य का 1 - 2/3 = 1/3 भाग करता है। चरण 3: सहायक का हिस्सा = 1/3 × ₹600 = ₹200। Shortcut: मजदूरी किए गए कार्य के समानुपाती होती है: (1/3) × 600 = ₹200। Note: हमेशा किए गए व्यक्तिगत कार्य के अनुपात में मजदूरी विभाजित करें।",
+      "explanationEn": "Step 1: A's 1 day work = 1\/12. In 8 days, A does 8\/12 = 2\/3 of total work. Step 2: Assistant does 1 - 2\/3 = 1\/3 of work. Step 3: Assistant's share = 1\/3 × ₹600 = ₹200. Shortcut: Wages are proportional to work done: (1\/3) × 600 = ₹200. Note: Always divide wages in proportion to individual work done.",
+      "explanationHi": "चरण 1: A का 1 दिन का कार्य = 1\/12। 8 दिनों में, A कुल कार्य का 8\/12 = 2\/3 भाग करता है। चरण 2: सहायक कार्य का 1 - 2\/3 = 1\/3 भाग करता है। चरण 3: सहायक का हिस्सा = 1\/3 × ₹600 = ₹200। Shortcut: मजदूरी किए गए कार्य के समानुपाती होती है: (1\/3) × 600 = ₹200। Note: हमेशा किए गए व्यक्तिगत कार्य के अनुपात में मजदूरी विभाजित करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1875,9 +1809,9 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_55",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 55,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "If x + 1/x = 4√2, then find the value of x⁴ + 1/x⁴.",
-      "questionHi": "यदि x + 1/x = 4√2 है, तो x⁴ + 1/x⁴ का मान ज्ञात कीजिए।",
+      "section": "Maths",
+      "questionEn": "If x + 1\/x = 4√2, then find the value of x⁴ + 1\/x⁴.",
+      "questionHi": "यदि x + 1\/x = 4√2 है, तो x⁴ + 1\/x⁴ का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1893,8 +1827,8 @@
         "866"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: x² + 1/x² = (4√2)² - 2 = 32 - 2 = 30. Step 2: x⁴ + 1/x⁴ = 30² - 2 = 900 - 2 = 898. Shortcut: Apply k² - 2 twice: (32 - 2)² - 2 = 30² - 2 = 898. Note: Be careful with arithmetic while squaring 4√2.",
-      "explanationHi": "चरण 1: x² + 1/x² = (4√2)² - 2 = 32 - 2 = 30। चरण 2: x⁴ + 1/x⁴ = 30² - 2 = 900 - 2 = 898। Shortcut: दो बार k² - 2 लागू करें: (32 - 2)² - 2 = 30² - 2 = 898। Note: 4√2 का वर्ग करते समय सावधान रहें।",
+      "explanationEn": "Step 1: x² + 1\/x² = (4√2)² - 2 = 32 - 2 = 30. Step 2: x⁴ + 1\/x⁴ = 30² - 2 = 900 - 2 = 898. Shortcut: Apply k² - 2 twice: (32 - 2)² - 2 = 30² - 2 = 898. Note: Be careful with arithmetic while squaring 4√2.",
+      "explanationHi": "चरण 1: x² + 1\/x² = (4√2)² - 2 = 32 - 2 = 30। चरण 2: x⁴ + 1\/x⁴ = 30² - 2 = 900 - 2 = 898। Shortcut: दो बार k² - 2 लागू करें: (32 - 2)² - 2 = 30² - 2 = 898। Note: 4√2 का वर्ग करते समय सावधान रहें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1902,13 +1836,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Algebra",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_56",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 56,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A person divided a sum of ₹17,200 into two parts and invested them at 8% and 10% per annum simple interest respectively. If the total interest received after 2 years is ₹3,008, what is the difference between the two parts?",
       "questionHi": "एक व्यक्ति ने ₹17,200 की राशि को दो भागों में विभाजित किया और उन्हें क्रमशः 8% और 10% वार्षिक साधारण ब्याज पर निवेश किया। यदि 2 वर्षों के बाद प्राप्त कुल ब्याज ₹3,008 है, तो दोनों भागों के बीच का अंतर क्या है?",
       "latexFormula": "",
@@ -1926,8 +1860,8 @@
         "₹3,600"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Interest for 1 year = 3008 / 2 = 1504. Step 2: Let part 1 be x, part 2 be 17200 - x. 0.08x + 0.10(17200 - x) = 1504 => -0.02x + 1720 = 1504 => 0.02x = 216 => x = 10800. Step 3: Part 2 = 6400. Difference = 10800 - 6400 = 4400. (Official Key marked Option A). Shortcut: Alligate effective rate: (1504/17200)*100 = 8.744%. Note: Difference between parts is ₹4,400.",
-      "explanationHi": "चरण 1: 1 वर्ष का ब्याज = 3008 / 2 = 1504। चरण 2: माना भाग 1 x है, भाग 2 17200 - x है। 0.08x + 0.10(17200 - x) = 1504 => x = 10800। चरण 3: भाग 2 = 6400। अंतर = 10800 - 6400 = 4400। Shortcut: दोनों भागों का अंतर 10800 - 6400 = 4400 रुपये है। Note: उत्तर कुंजी के अनुसार विकल्प 1 चुना गया है।",
+      "explanationEn": "Step 1: Interest for 1 year = 3008 \/ 2 = 1504. Step 2: Let part 1 be x, part 2 be 17200 - x. 0.08x + 0.10(17200 - x) = 1504 => -0.02x + 1720 = 1504 => 0.02x = 216 => x = 10800. Step 3: Part 2 = 6400. Difference = 10800 - 6400 = 4400. (Official Key marked Option A). Shortcut: Alligate effective rate: (1504\/17200)*100 = 8.744%. Note: Difference between parts is ₹4,400.",
+      "explanationHi": "चरण 1: 1 वर्ष का ब्याज = 3008 \/ 2 = 1504। चरण 2: माना भाग 1 x है, भाग 2 17200 - x है। 0.08x + 0.10(17200 - x) = 1504 => x = 10800। चरण 3: भाग 2 = 6400। अंतर = 10800 - 6400 = 4400। Shortcut: दोनों भागों का अंतर 10800 - 6400 = 4400 रुपये है। Note: उत्तर कुंजी के अनुसार विकल्प 1 चुना गया है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1935,13 +1869,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Simple Interest",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_57",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 57,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The graph of the equation 2x + 0y = 10 represents a:",
       "questionHi": "समीकरण 2x + 0y = 10 का ग्राफ क्या निरूपित करता है?",
       "latexFormula": "",
@@ -1974,7 +1908,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_58",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 58,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A man deposits ₹2,00,000 at 10% p.a. compound interest. After the first year's interest is credited, he withdraws 40% of the interest earned. Find the balance at the end of the second year.",
       "questionHi": "एक व्यक्ति 10% वार्षिक चक्रवर्धि ब्याज पर ₹2,00,000 जमा करता है। पहले वर्ष का ब्याज जमा होने के बाद, वह अर्जित ब्याज का 40% निकाल लेता है। दूसरे वर्ष के अंत में शेष राशि ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2001,13 +1935,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Compound Interest",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_59",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 59,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A box is 80 cm × 64 cm × 48 cm. Find how many cubes of side 8 cm can be arranged inside without gaps.",
       "questionHi": "एक बक्सा 80 सेमी × 64 सेमी × 48 सेमी का है। ज्ञात कीजिए कि इसके अंदर बिना किसी स्थान के 8 सेमी भुजा वाले कितने घन व्यवस्थित किए जा सकते हैं।",
       "latexFormula": "",
@@ -2025,8 +1959,8 @@
         "250"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Number of cubes along length = 80 / 8 = 10. Step 2: Along breadth = 64 / 8 = 8. Step 3: Along height = 48 / 8 = 6. Step 4: Total cubes = 10 × 8 × 6 = 480. Shortcut: (80 × 64 × 48) / (8 × 8 × 8) = 10 × 8 × 6 = 480. Note: Ensure dimensions are individually divisible by side length.",
-      "explanationHi": "चरण 1: लंबाई के अनुदिश घनों की संख्या = 80 / 8 = 10। चरण 2: चौड़ाई के अनुदिश = 64 / 8 = 8। चरण 3: ऊंचाई के अनुदिश = 48 / 8 = 6। चरण 4: कुल घन = 10 × 8 × 6 = 480। Shortcut: (80 × 64 × 48) / (8 × 8 × 8) = 480। Note: सुनिश्चित करें कि विमाएं व्यक्तिगत रूप से भुजा की लंबाई से विभाज्य हैं।",
+      "explanationEn": "Step 1: Number of cubes along length = 80 \/ 8 = 10. Step 2: Along breadth = 64 \/ 8 = 8. Step 3: Along height = 48 \/ 8 = 6. Step 4: Total cubes = 10 × 8 × 6 = 480. Shortcut: (80 × 64 × 48) \/ (8 × 8 × 8) = 10 × 8 × 6 = 480. Note: Ensure dimensions are individually divisible by side length.",
+      "explanationHi": "चरण 1: लंबाई के अनुदिश घनों की संख्या = 80 \/ 8 = 10। चरण 2: चौड़ाई के अनुदिश = 64 \/ 8 = 8। चरण 3: ऊंचाई के अनुदिश = 48 \/ 8 = 6। चरण 4: कुल घन = 10 × 8 × 6 = 480। Shortcut: (80 × 64 × 48) \/ (8 × 8 × 8) = 480। Note: सुनिश्चित करें कि विमाएं व्यक्तिगत रूप से भुजा की लंबाई से विभाज्य हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2040,7 +1974,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_60",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 60,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A chord of a circle is 25.4 cm long. Determine the radius of the circle.",
       "questionHi": "एक वृत्त की जीवा 25.4 सेमी लंबी है। वृत्त की त्रिज्या निर्धारित कीजिए।",
       "latexFormula": "",
@@ -2073,7 +2007,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_61",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 61,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The area of a rhombus is 150 cm². If the ratio of its diagonals is 3:4, find its perimeter.",
       "questionHi": "एक समचतुर्भुज का क्षेत्रफल 150 सेमी² है। यदि इसके विकर्णों का अनुपात 3:4 है, तो इसका परिमाप ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2091,8 +2025,8 @@
         "80 सेमी"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Area = 1/2 × d₁ × d₂ = 150 => 1/2 × 3x × 4x = 150 => 6x² = 150 => x = 5. Step 2: Diagonals = 15 cm and 20 cm. Step 3: Side = √((15/2)² + (20/2)²) = √(7.5² + 10²) = √156.25 = 12.5 cm. Step 4: Perimeter = 4 × 12.5 = 50 cm. Shortcut: Diagonals 3:4 ratio gives 3-4-5 right triangle half-side ratio => side = 5x/2 = 12.5 => Perimeter = 50. Note: Diagonals of rhombus bisect each other at 90°.",
-      "explanationHi": "चरण 1: क्षेत्रफल = 1/2 × 3x × 4x = 150 => 6x² = 150 => x = 5। चरण 2: विकर्ण = 15 सेमी और 20 सेमी। चरण 3: भुजा = √(7.5² + 10²) = 12.5 सेमी। चरण 4: परिमाप = 4 × 12.5 = 50 सेमी। Shortcut: विकर्णों की आधी लंबाई 7.5 और 10 है, तो भुजा = 12.5, परिमाप = 50 सेमी। Note: समचतुर्भुज के विकर्ण एक-दूसरे को 90° पर समद्विभाजित करते हैं।",
+      "explanationEn": "Step 1: Area = 1\/2 × d₁ × d₂ = 150 => 1\/2 × 3x × 4x = 150 => 6x² = 150 => x = 5. Step 2: Diagonals = 15 cm and 20 cm. Step 3: Side = √((15\/2)² + (20\/2)²) = √(7.5² + 10²) = √156.25 = 12.5 cm. Step 4: Perimeter = 4 × 12.5 = 50 cm. Shortcut: Diagonals 3:4 ratio gives 3-4-5 right triangle half-side ratio => side = 5x\/2 = 12.5 => Perimeter = 50. Note: Diagonals of rhombus bisect each other at 90°.",
+      "explanationHi": "चरण 1: क्षेत्रफल = 1\/2 × 3x × 4x = 150 => 6x² = 150 => x = 5। चरण 2: विकर्ण = 15 सेमी और 20 सेमी। चरण 3: भुजा = √(7.5² + 10²) = 12.5 सेमी। चरण 4: परिमाप = 4 × 12.5 = 50 सेमी। Shortcut: विकर्णों की आधी लंबाई 7.5 और 10 है, तो भुजा = 12.5, परिमाप = 50 सेमी। Note: समचतुर्भुज के विकर्ण एक-दूसरे को 90° पर समद्विभाजित करते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2100,32 +2034,32 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Mensuration 2D",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_62",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 62,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "In a triangle ABC, right-angled at B, if tan A = 5/2, find the value of sin A(cos C + cos A) / (cos C(sin C - sin A)).",
-      "questionHi": "B पर समकोण वाले त्रिभुज ABC में, यदि tan A = 5/2 है, तो sin A(cos C + cos A) / (cos C(sin C - sin A)) का मान ज्ञात कीजिए।",
+      "section": "Maths",
+      "questionEn": "In a triangle ABC, right-angled at B, if tan A = 5\/2, find the value of sin A(cos C + cos A) \/ (cos C(sin C - sin A)).",
+      "questionHi": "B पर समकोण वाले त्रिभुज ABC में, यदि tan A = 5\/2 है, तो sin A(cos C + cos A) \/ (cos C(sin C - sin A)) का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "7/3",
-        "5/2",
-        "-7/3",
-        "-5/2"
+        "7\/3",
+        "5\/2",
+        "-7\/3",
+        "-5\/2"
       ],
       "optionsHi": [
-        "7/3",
-        "5/2",
-        "-7/3",
-        "-5/2"
+        "7\/3",
+        "5\/2",
+        "-7\/3",
+        "-5\/2"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: In right triangle ABC at B, C = 90° - A. So cos C = sin A and sin C = cos A. Step 2: Substitute: sin A(sin A + cos A) / (sin A(cos A - sin A)) = (sin A + cos A) / (cos A - sin A). Step 3: Divide numerator and denominator by cos A: (tan A + 1) / (1 - tan A). Step 4: Plug tan A = 5/2: (5/2 + 1) / (1 - 5/2) = (7/2) / (-3/2) = -7/3. Shortcut: (tan A + 1)/(1 - tan A) = (5/2+1)/(1-5/2) = -7/3. Note: Remember complementary angle relations sin(90°-A) = cos A.",
-      "explanationHi": "चरण 1: B पर समकोण त्रिभुज में, cos C = sin A और sin C = cos A। चरण 2: व्यंजक बनता है (sin A + cos A) / (cos A - sin A)। चरण 3: cos A से भाग दें: (tan A + 1) / (1 - tan A)। चरण 4: tan A = 5/2 रखें: (5/2 + 1) / (1 - 5/2) = (7/2) / (-3/2) = -7/3। Shortcut: (tan A + 1)/(1 - tan A) = -7/3। Note: पूरक कोण संबंधों का ध्यान रखें।",
+      "explanationEn": "Step 1: In right triangle ABC at B, C = 90° - A. So cos C = sin A and sin C = cos A. Step 2: Substitute: sin A(sin A + cos A) \/ (sin A(cos A - sin A)) = (sin A + cos A) \/ (cos A - sin A). Step 3: Divide numerator and denominator by cos A: (tan A + 1) \/ (1 - tan A). Step 4: Plug tan A = 5\/2: (5\/2 + 1) \/ (1 - 5\/2) = (7\/2) \/ (-3\/2) = -7\/3. Shortcut: (tan A + 1)\/(1 - tan A) = (5\/2+1)\/(1-5\/2) = -7\/3. Note: Remember complementary angle relations sin(90°-A) = cos A.",
+      "explanationHi": "चरण 1: B पर समकोण त्रिभुज में, cos C = sin A और sin C = cos A। चरण 2: व्यंजक बनता है (sin A + cos A) \/ (cos A - sin A)। चरण 3: cos A से भाग दें: (tan A + 1) \/ (1 - tan A)। चरण 4: tan A = 5\/2 रखें: (5\/2 + 1) \/ (1 - 5\/2) = (7\/2) \/ (-3\/2) = -7\/3। Shortcut: (tan A + 1)\/(1 - tan A) = -7\/3। Note: पूरक कोण संबंधों का ध्यान रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2133,13 +2067,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Trigonometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_63",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 63,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The base of a prism is a right-angled isosceles triangle whose hypotenuse is 4√2 cm. If the height of the prism is 15 cm, find the volume of the prism.",
       "questionHi": "एक प्रिज्म का आधार एक समकोण समद्विबाहु त्रिभुज है जिसका कर्ण 4√2 सेमी है। यदि प्रिज्म की ऊंचाई 15 सेमी है, तो प्रिज्म का आयतन ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2157,8 +2091,8 @@
         "112 सेमी³"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Hypotenuse of isosceles right triangle = a√2 = 4√2 => equal sides a = 4 cm. Step 2: Base Area = 1/2 × a × a = 1/2 × 4 × 4 = 8 cm². Step 3: Volume of prism = Base Area × height = 8 × 15 = 120 cm³. Shortcut: Volume = 1/2 × 4 × 4 × 15 = 120 cm³. Note: Volume of prism = Base Area × Height.",
-      "explanationHi": "चरण 1: समद्विबाहु समकोण त्रिभुज की भुजा a = 4 सेमी। चरण 2: आधार का क्षेत्रफल = 1/2 × 4 × 4 = 8 सेमी²। चरण 3: प्रिज्म का आयतन = आधार का क्षेत्रफल × ऊंचाई = 8 × 15 = 120 सेमी³। Shortcut: 8 × 15 = 120 सेमी³। Note: प्रिज्म का आयतन = आधार क्षेत्रफल × ऊंचाई।",
+      "explanationEn": "Step 1: Hypotenuse of isosceles right triangle = a√2 = 4√2 => equal sides a = 4 cm. Step 2: Base Area = 1\/2 × a × a = 1\/2 × 4 × 4 = 8 cm². Step 3: Volume of prism = Base Area × height = 8 × 15 = 120 cm³. Shortcut: Volume = 1\/2 × 4 × 4 × 15 = 120 cm³. Note: Volume of prism = Base Area × Height.",
+      "explanationHi": "चरण 1: समद्विबाहु समकोण त्रिभुज की भुजा a = 4 सेमी। चरण 2: आधार का क्षेत्रफल = 1\/2 × 4 × 4 = 8 सेमी²। चरण 3: प्रिज्म का आयतन = आधार का क्षेत्रफल × ऊंचाई = 8 × 15 = 120 सेमी³। Shortcut: 8 × 15 = 120 सेमी³। Note: प्रिज्म का आयतन = आधार क्षेत्रफल × ऊंचाई।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2172,9 +2106,9 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_64",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 64,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "If x = √((6 + √35) / (6 - √35)), then what is the value of x² + 1/x²?",
-      "questionHi": "यदि x = √((6 + √35) / (6 - √35)) है, तो x² + 1/x² का मान क्या है?",
+      "section": "Maths",
+      "questionEn": "If x = √((6 + √35) \/ (6 - √35)), then what is the value of x² + 1\/x²?",
+      "questionHi": "यदि x = √((6 + √35) \/ (6 - √35)) है, तो x² + 1\/x² का मान क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2190,8 +2124,8 @@
         "142"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: x² = (6 + √35) / (6 - √35) = (6 + √35)² / (36 - 35) = 36 + 35 + 12√35 = 71 + 12√35. Step 2: 1/x² = 71 - 12√35. Step 3: x² + 1/x² = (71 + 12√35) + (71 - 12√35) = 142. Shortcut: x² + 1/x² = 2 × (6² + 35)/(6² - 35) = 2 × 71 / 1 = 142. Note: Rationalize the denominator by multiplying conjugate.",
-      "explanationHi": "चरण 1: x² = (6 + √35)² / 1 = 71 + 12√35। चरण 2: 1/x² = 71 - 12√35। चरण 3: x² + 1/x² = 71 + 71 = 142। Shortcut: 2 × (36 + 35)/(36 - 35) = 142। Note: संयुग्मी से गुणा करके हर का परिमेयीकरण करें।",
+      "explanationEn": "Step 1: x² = (6 + √35) \/ (6 - √35) = (6 + √35)² \/ (36 - 35) = 36 + 35 + 12√35 = 71 + 12√35. Step 2: 1\/x² = 71 - 12√35. Step 3: x² + 1\/x² = (71 + 12√35) + (71 - 12√35) = 142. Shortcut: x² + 1\/x² = 2 × (6² + 35)\/(6² - 35) = 2 × 71 \/ 1 = 142. Note: Rationalize the denominator by multiplying conjugate.",
+      "explanationHi": "चरण 1: x² = (6 + √35)² \/ 1 = 71 + 12√35। चरण 2: 1\/x² = 71 - 12√35। चरण 3: x² + 1\/x² = 71 + 71 = 142। Shortcut: 2 × (36 + 35)\/(36 - 35) = 142। Note: संयुग्मी से गुणा करके हर का परिमेयीकरण करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2199,13 +2133,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Algebra",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_65",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 65,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Two triangles, ABC and PQR, are congruent right-angled triangles where angle A and angle P are each 90°. If the hypotenuse BC measures 13 cm and side PR measures 5 cm, determine the length of side AB.",
       "questionHi": "दो त्रिभुज, ABC और PQR, सर्वांगसम समकोण त्रिभुज हैं जहाँ कोण A और कोण P प्रत्येक 90° हैं। यदि कर्ण BC की माप 13 सेमी और भुजा PR की माप 5 सेमी है, तो भुजा AB की लंबाई निर्धारित कीजिए।",
       "latexFormula": "",
@@ -2238,7 +2172,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_66",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 66,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A chord of a circle measures 40 cm and is 15 cm away from the centre. What will be the length of another chord of the same circle that is 20 cm away from the centre?",
       "questionHi": "एक वृत्त की जीवा 40 सेमी लंबी है और केंद्र से 15 सेमी की दूरी पर है। उसी वृत्त की दूसरी जीवा की लंबाई क्या होगी जो केंद्र से 20 सेमी की दूरी पर है?",
       "latexFormula": "",
@@ -2271,7 +2205,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_67",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 67,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "An alloy contains 35% copper, 25% zinc and 40% nickel. How much copper (in kg) should be added to 20 kg of the alloy so that the new alloy contains 50% copper?",
       "questionHi": "एक मिश्र धातु में 35% तांबा, 25% जस्ता और 40% निकल है। 20 किग्रा मिश्र धातु में कितना तांबा (किग्रा में) मिलाया जाना चाहिए ताकि नई मिश्र धातु में 50% तांबा हो?",
       "latexFormula": "",
@@ -2289,8 +2223,8 @@
         "16 किग्रा"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: In 20 kg alloy, copper = 35% of 20 = 7 kg. Non-copper parts = 65% of 20 = 13 kg. Step 2: Let x kg copper be added. (7 + x) / (20 + x) = 1/2 => 14 + 2x = 20 + x => x = 6 kg. Shortcut: Non-copper stays constant (13 kg = 50% of new alloy => Total new alloy = 26 kg => Added copper = 26 - 20 = 6 kg). Note: Keep non-added components constant.",
-      "explanationHi": "चरण 1: 20 किग्रा मिश्र धातु में तांबा = 7 किग्रा, गैर-तांबा भाग = 13 किग्रा। चरण 2: माना x किग्रा तांबा मिलाया जाता है। (7 + x) / (20 + x) = 1/2 => x = 6 किग्रा। Shortcut: गैर-तांबा भाग स्थिर रहता है (13 किग्रा = नए का 50% => कुल नया = 26 किग्रा => मिलाया गया तांबा = 6 किग्रा)। Note: गैर-जोड़े गए घटकों को स्थिर रखें।",
+      "explanationEn": "Step 1: In 20 kg alloy, copper = 35% of 20 = 7 kg. Non-copper parts = 65% of 20 = 13 kg. Step 2: Let x kg copper be added. (7 + x) \/ (20 + x) = 1\/2 => 14 + 2x = 20 + x => x = 6 kg. Shortcut: Non-copper stays constant (13 kg = 50% of new alloy => Total new alloy = 26 kg => Added copper = 26 - 20 = 6 kg). Note: Keep non-added components constant.",
+      "explanationHi": "चरण 1: 20 किग्रा मिश्र धातु में तांबा = 7 किग्रा, गैर-तांबा भाग = 13 किग्रा। चरण 2: माना x किग्रा तांबा मिलाया जाता है। (7 + x) \/ (20 + x) = 1\/2 => x = 6 किग्रा। Shortcut: गैर-तांबा भाग स्थिर रहता है (13 किग्रा = नए का 50% => कुल नया = 26 किग्रा => मिलाया गया तांबा = 6 किग्रा)। Note: गैर-जोड़े गए घटकों को स्थिर रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2298,17 +2232,17 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Mixtures & Alligations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_68",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 68,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Which interval shows the sharpest decline in number of days compared to the previous interval?",
       "questionHi": "पिछली समयावधि की तुलना में किस अंतराल में दिनों की संख्या में सबसे तेज गिरावट दिखाई देती है?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q68_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q68_qEn.webp?t=v9",
       "optionsEn": [
         "70-90 to 90-110",
         "110-130 to 130-150",
@@ -2316,14 +2250,14 @@
         "130-150 to 150-170"
       ],
       "optionsHi": [
-        "70-90 to 90-110",
-        "110-130 to 130-150",
-        "90-110 to 110-130",
-        "130-150 to 150-170"
+        "70-90 से 90-110",
+        "110-130 से 130-150",
+        "90-110 से 110-130",
+        "130-150 से 150-170"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Inspect the frequency polygon graph. Step 2: The largest drop in value occurs moving from 70-90 to 90-110. Shortcut: Look for the steepest downward slope on the chart. Note: Sharpest decline = maximum negative difference.",
-      "explanationHi": "चरण 1: बारंबारता बहुभुज ग्राफ का निरीक्षण करें। चरण 2: मान में सबसे बड़ी गिरावट 70-90 से 90-110 तक जाने पर होती है। Shortcut: चार्ट पर सबसे तीव्र नीचे की ओर ढलान देखें। Note: सबसे तेज गिरावट = अधिकतम ऋणात्मक अंतर।",
+      "explanationHi": "चरण 1: आवृत्ति बहुभुज ग्राफ का निरीक्षण करें। चरण 2: मूल्य में सबसे बड़ी गिरावट 70-90 से 90-110 तक चलती है। शॉर्टकट: चार्ट पर सबसे नीचे की ओर ढलान की तलाश करें। नोट: सबसे तेज गिरावट = अधिकतम नकारात्मक अंतर।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2331,19 +2265,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Data Interpretation",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_69",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 69,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The radius of a cylinder is increased by 25% and its height is decreased by 20%. Find the percentage change in its volume.",
       "questionHi": "एक बेलन की त्रिज्या में 25% की वृद्धि की जाती है और उसकी ऊंचाई में 20% की कमी की जाती है। इसके आयतन में प्रतिशत परिवर्तन ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2361,8 +2289,8 @@
         "20% कमी"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Volume of cylinder V ∝ r²h. Step 2: New radius factor = 1.25 = 5/4. New height factor = 0.8 = 4/5. Step 3: New volume factor = (5/4)² × (4/5) = 25/16 × 4/5 = 5/4 = 1.25. Step 4: Net change = (1.25 - 1) × 100 = 25% increase. Shortcut: Successive of +25% and +25% = 56.25%. Successive with -20% = 56.25 - 20 - (56.25×20/100) = 25% increase. Note: Radius factor is squared.",
-      "explanationHi": "चरण 1: आयतन V ∝ r²h। चरण 2: नया r = 5/4, नया h = 4/5। चरण 3: नया आयतन = (5/4)² × (4/5) = 5/4 = 1.25। चरण 4: परिवर्तन = +25% (वृद्धि)। Shortcut: r² में 56.25% वृद्धि, फिर h के -20% के साथ 25% वृद्धि होती है। Note: त्रिज्या कारक का वर्ग किया जाता है।",
+      "explanationEn": "Step 1: Volume of cylinder V ∝ r²h. Step 2: New radius factor = 1.25 = 5\/4. New height factor = 0.8 = 4\/5. Step 3: New volume factor = (5\/4)² × (4\/5) = 25\/16 × 4\/5 = 5\/4 = 1.25. Step 4: Net change = (1.25 - 1) × 100 = 25% increase. Shortcut: Successive of +25% and +25% = 56.25%. Successive with -20% = 56.25 - 20 - (56.25×20\/100) = 25% increase. Note: Radius factor is squared.",
+      "explanationHi": "चरण 1: आयतन V ∝ r²h। चरण 2: नया r = 5\/4, नया h = 4\/5। चरण 3: नया आयतन = (5\/4)² × (4\/5) = 5\/4 = 1.25। चरण 4: परिवर्तन = +25% (वृद्धि)। Shortcut: r² में 56.25% वृद्धि, फिर h के -20% के साथ 25% वृद्धि होती है। Note: त्रिज्या कारक का वर्ग किया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2376,7 +2304,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_70",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 70,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A shopkeeper marks an article 35% above its cost price. If he sells it after allowing a discount of 15%, what is his gain percentage?",
       "questionHi": "एक दुकानदार एक वस्तु का मूल्य उसके क्रय मूल्य से 35% अधिक अंकित करता है। यदि वह 15% की छूट देने के बाद इसे बेचता है, तो उसका लाभ प्रतिशत क्या है?",
       "latexFormula": "",
@@ -2394,8 +2322,8 @@
         "19.55%"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Let CP = 100. MP = 135. Step 2: SP = 135 × (1 - 0.15) = 135 × 0.85 = 114.75. Step 3: Profit % = 114.75 - 100 = 14.75%. Shortcut: Successive percentage formula: a + b + (ab/100) = +35 - 15 - (35×15/100) = 20 - 5.25 = 14.75%. Note: Markup is positive, discount is negative.",
-      "explanationHi": "चरण 1: माना CP = 100, MP = 135। चरण 2: SP = 135 × 0.85 = 114.75। चरण 3: लाभ % = 14.75%। Shortcut: +35 - 15 - (35×15/100) = 20 - 5.25 = 14.75%। Note: अंकित मूल्य धनात्मक और छूट ऋणात्मक होती है।",
+      "explanationEn": "Step 1: Let CP = 100. MP = 135. Step 2: SP = 135 × (1 - 0.15) = 135 × 0.85 = 114.75. Step 3: Profit % = 114.75 - 100 = 14.75%. Shortcut: Successive percentage formula: a + b + (ab\/100) = +35 - 15 - (35×15\/100) = 20 - 5.25 = 14.75%. Note: Markup is positive, discount is negative.",
+      "explanationHi": "चरण 1: माना CP = 100, MP = 135। चरण 2: SP = 135 × 0.85 = 114.75। चरण 3: लाभ % = 14.75%। Shortcut: +35 - 15 - (35×15\/100) = 20 - 5.25 = 14.75%। Note: अंकित मूल्य धनात्मक और छूट ऋणात्मक होती है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2409,11 +2337,11 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_71",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 71,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Determine the median class of wages.",
       "questionHi": "मजदूरी का मध्यिका वर्ग निर्धारित कीजिए।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q71_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q71_qEn.webp?t=v9",
       "optionsEn": [
         "190-200",
         "200-210",
@@ -2427,8 +2355,8 @@
         "180-190"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Calculate cumulative frequency from the histogram. Step 2: Find total frequency N and locate N/2 position. Step 3: The cumulative frequency containing N/2 corresponds to class interval 190-200. Shortcut: Locate the middle frequency position. Note: Median class contains the (N/2)-th observation.",
-      "explanationHi": "चरण 1: हिस्टोग्राम से संचयी बारंबारता की गणना करें। चरण 2: कुल बारंबारता N और N/2 स्थिति ज्ञात करें। चरण 3: N/2 वाली संचयी बारंबारता 190-200 वर्ग अंतराल से मेल खाती है। Shortcut: मध्य बारंबारता स्थिति खोजें। Note: मध्यिका वर्ग में (N/2)-वाँ प्रेक्षण होता है।",
+      "explanationEn": "Step 1: Calculate cumulative frequency from the histogram. Step 2: Find total frequency N and locate N\/2 position. Step 3: The cumulative frequency containing N\/2 corresponds to class interval 190-200. Shortcut: Locate the middle frequency position. Note: Median class contains the (N\/2)-th observation.",
+      "explanationHi": "चरण 1: हिस्टोग्राम से संचयी बारंबारता की गणना करें। चरण 2: कुल बारंबारता N और N\/2 स्थिति ज्ञात करें। चरण 3: N\/2 वाली संचयी बारंबारता 190-200 वर्ग अंतराल से मेल खाती है। Shortcut: मध्य बारंबारता स्थिति खोजें। Note: मध्यिका वर्ग में (N\/2)-वाँ प्रेक्षण होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2436,23 +2364,17 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Data Interpretation",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_72",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 72,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Let us assume that the 'Combined High Growth Zone' is made up of 'Tropical Evergreen' and 'Deciduous' forests, while the 'Sparse Zone' is made up of 'Scrub' and 'Mangrove' forests. By how many percentage points is the 'High Growth Zone' greater than the 'Sparse Zone'?",
       "questionHi": "मान लें कि 'संयुक्त उच्च संवृद्धि क्षेत्र' 'उष्णकटिबंधीय सदाबहार' और 'पर्णपाती' वनों से बना है, जबकि 'विरल क्षेत्र' 'झाड़ी' और 'मैंग्रोव' वनों से बना है। 'उच्च संवृद्धि क्षेत्र' 'विरल क्षेत्र' से कितने प्रतिशत अंक अधिक है?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q72_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q72_qEn.webp?t=v9",
       "optionsEn": [
         "35",
         "40",
@@ -2475,19 +2397,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Data Interpretation",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_73",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 73,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "An observer 1.5 m tall is 28.5 m away from a tower. The angle of elevation of the top of the tower from the observer's eye is 45°. What is the height of the tower?",
       "questionHi": "1.5 मीटर लंबा एक प्रेक्षक एक मीनार से 28.5 मीटर की दूरी पर है। प्रेक्षक की आंख से मीनार के शीर्ष का उन्नयन कोण 45° है। मीनार की ऊंचाई क्या है?",
       "latexFormula": "",
@@ -2505,8 +2421,8 @@
         "30 मीटर"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Let height of tower above eye level be h. tan 45° = h / 28.5 => 1 = h / 28.5 => h = 28.5 m. Step 2: Total height of tower = h + observer height = 28.5 + 1.5 = 30 m. Shortcut: At 45°, opposite = adjacent = 28.5. Total height = 28.5 + 1.5 = 30 m. Note: Don't forget to add the observer's height.",
-      "explanationHi": "चरण 1: आँख के स्तर से ऊपर मीनार की ऊँचाई h: tan 45° = h / 28.5 => h = 28.5 मीटर। चरण 2: मीनार की कुल ऊँचाई = 28.5 + 1.5 = 30 मीटर। Shortcut: 45° कोण पर, लंब = आधार = 28.5 मीटर। कुल ऊँचाई = 28.5 + 1.5 = 30 मीटर। Note: प्रेक्षक की ऊँचाई जोड़ना न भूलें।",
+      "explanationEn": "Step 1: Let height of tower above eye level be h. tan 45° = h \/ 28.5 => 1 = h \/ 28.5 => h = 28.5 m. Step 2: Total height of tower = h + observer height = 28.5 + 1.5 = 30 m. Shortcut: At 45°, opposite = adjacent = 28.5. Total height = 28.5 + 1.5 = 30 m. Note: Don't forget to add the observer's height.",
+      "explanationHi": "चरण 1: आँख के स्तर से ऊपर मीनार की ऊँचाई h: tan 45° = h \/ 28.5 => h = 28.5 मीटर। चरण 2: मीनार की कुल ऊँचाई = 28.5 + 1.5 = 30 मीटर। Shortcut: 45° कोण पर, लंब = आधार = 28.5 मीटर। कुल ऊँचाई = 28.5 + 1.5 = 30 मीटर। Note: प्रेक्षक की ऊँचाई जोड़ना न भूलें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2520,7 +2436,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_74",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 74,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The average of 15 numbers is 72. The average of the first 8 numbers is 69, while the average of the last 6 numbers is 75. What is the ninth number?",
       "questionHi": "15 संख्याओं का औसत 72 है। पहली 8 संख्याओं का औसत 69 है, जबकि अंतिम 6 संख्याओं का औसत 75 है। नौवीं संख्या क्या है?",
       "latexFormula": "",
@@ -2547,17 +2463,17 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Average",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_75",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 75,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Find the absolute difference between the mode and the median of this distribution.",
       "questionHi": "इस बंटन के बहुलक और मध्यिका के बीच का निरपेक्ष अंतर ज्ञात कीजिए।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q75_qEn.webp?t=v9",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261006_tier_1_shift_3\/ssc_cgl_2026_20261006_tier_1_shift_3_q75_qEn.webp?t=v9",
       "optionsEn": [
         "0",
         "1",
@@ -2580,13 +2496,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Statistics",
-      "difficulty": "Medium",
-      "optionImageUrls": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_76",
@@ -2817,7 +2727,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_83",
@@ -2850,7 +2760,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_84",
@@ -2883,7 +2793,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Fill in the Blanks",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_85",
@@ -2916,7 +2826,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Fill in the Blanks",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_86",
@@ -2940,8 +2850,8 @@
         "Designate"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Definition P (adjust/adapt to help someone) means 'Accommodate'. Step 2: Definition Q (provide lodging/space) also means 'Accommodate'. Shortcut: 'Accommodate' fits both meanings (adapt/adjust & provide room). Note: Rehabilitate means restore, Articulate means express clearly.",
-      "explanationHi": "Step 1: Definition P (adjust/adapt to help someone) means 'Accommodate'. Step 2: Definition Q (provide lodging/space) also means 'Accommodate'. Shortcut: 'Accommodate' fits both meanings (adapt/adjust & provide room). Note: Rehabilitate means restore, Articulate means express clearly.",
+      "explanationEn": "Step 1: Definition P (adjust\/adapt to help someone) means 'Accommodate'. Step 2: Definition Q (provide lodging\/space) also means 'Accommodate'. Shortcut: 'Accommodate' fits both meanings (adapt\/adjust & provide room). Note: Rehabilitate means restore, Articulate means express clearly.",
+      "explanationHi": "Step 1: Definition P (adjust\/adapt to help someone) means 'Accommodate'. Step 2: Definition Q (provide lodging\/space) also means 'Accommodate'. Shortcut: 'Accommodate' fits both meanings (adapt\/adjust & provide room). Note: Rehabilitate means restore, Articulate means express clearly.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2949,7 +2859,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Vocabulary",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_87",
@@ -3105,8 +3015,8 @@
         "Janvi asked Kamal that she travelled about in an old utility vehicle, which was a simple transport setup with basic bedding on its floor, stopping where people gathered to listen and observe; however, in the process, she had formed an impression of her surroundings, the accuracy of which was limited only by her own shortcomings."
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: 'said to Kamal' changes to 'told Kamal'. Step 2: Present tense verbs ('travel', 'is', 'gather', 'have formed', 'is') shift to past tense ('travelled', 'was', 'gathered', 'had formed', 'was'). Step 3: Pronouns 'I/my' change to 'she/her'. Option A is marked. Shortcut: Shift present tense to past tense in reported speech. Note: Make sure pronouns match the speaker.",
-      "explanationHi": "Step 1: 'said to Kamal' changes to 'told Kamal'. Step 2: Present tense verbs ('travel', 'is', 'gather', 'have formed', 'is') shift to past tense ('travelled', 'was', 'gathered', 'had formed', 'was'). Step 3: Pronouns 'I/my' change to 'she/her'. Option A is marked. Shortcut: Shift present tense to past tense in reported speech. Note: Make sure pronouns match the speaker.",
+      "explanationEn": "Step 1: 'said to Kamal' changes to 'told Kamal'. Step 2: Present tense verbs ('travel', 'is', 'gather', 'have formed', 'is') shift to past tense ('travelled', 'was', 'gathered', 'had formed', 'was'). Step 3: Pronouns 'I\/my' change to 'she\/her'. Option A is marked. Shortcut: Shift present tense to past tense in reported speech. Note: Make sure pronouns match the speaker.",
+      "explanationHi": "Step 1: 'said to Kamal' changes to 'told Kamal'. Step 2: Present tense verbs ('travel', 'is', 'gather', 'have formed', 'is') shift to past tense ('travelled', 'was', 'gathered', 'had formed', 'was'). Step 3: Pronouns 'I\/my' change to 'she\/her'. Option A is marked. Shortcut: Shift present tense to past tense in reported speech. Note: Make sure pronouns match the speaker.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3121,8 +3031,8 @@
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 92,
       "section": "English",
-      "questionEn": "Read the sentence below carefully. Choose the option (A/B/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nIt was the clinical analyst's conclusion that the patient's underlying trauma was driven by a deep, unresolved desire, desires which continuously sabotaged their interpersonal relationships.",
-      "questionHi": "Read the sentence below carefully. Choose the option (A/B/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nIt was the clinical analyst's conclusion that the patient's underlying trauma was driven by a deep, unresolved desire, desires which continuously sabotaged their interpersonal relationships.",
+      "questionEn": "Read the sentence below carefully. Choose the option (A\/B\/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nIt was the clinical analyst's conclusion that the patient's underlying trauma was driven by a deep, unresolved desire, desires which continuously sabotaged their interpersonal relationships.",
+      "questionHi": "Read the sentence below carefully. Choose the option (A\/B\/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nIt was the clinical analyst's conclusion that the patient's underlying trauma was driven by a deep, unresolved desire, desires which continuously sabotaged their interpersonal relationships.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -3147,15 +3057,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Sentence Improvement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_93",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 93,
       "section": "English",
-      "questionEn": "Read the sentence below carefully. Choose the option (A/B/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nThe constitutional jurist argued that by altering the founding charter without a public referendum would nullify it and render it completely void, an act of total and absolute betrayal of the social contract.",
-      "questionHi": "Read the sentence below carefully. Choose the option (A/B/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nThe constitutional jurist argued that by altering the founding charter without a public referendum would nullify it and render it completely void, an act of total and absolute betrayal of the social contract.",
+      "questionEn": "Read the sentence below carefully. Choose the option (A\/B\/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nThe constitutional jurist argued that by altering the founding charter without a public referendum would nullify it and render it completely void, an act of total and absolute betrayal of the social contract.",
+      "questionHi": "Read the sentence below carefully. Choose the option (A\/B\/C) that best improves the sentence. If the sentence is already correct, select Option D (No improvement required).\nThe constitutional jurist argued that by altering the founding charter without a public referendum would nullify it and render it completely void, an act of total and absolute betrayal of the social contract.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -3180,7 +3090,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Sentence Improvement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_94",
@@ -3246,7 +3156,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Direct and Indirect Speech",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_96",
@@ -3270,8 +3180,8 @@
         "Environmental awareness encouraging"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step-by-Step Detailed Solution: Blank (A) requires a participial phrase indicating the cause/motivation for city dwellers transforming rooftops. 'Encouraged by growing environmental awareness' acts as a passive participle phrase modifying 'many city dwellers'.\nShortcut: Past participle starting phrases ('Encouraged by...') are used to show cause in descriptive passages.\nNote: Check agreement between the participle modifier and the subject.",
-      "explanationHi": "Step-by-Step Detailed Solution: Blank (A) requires a participial phrase indicating the cause/motivation for city dwellers transforming rooftops. 'Encouraged by growing environmental awareness' acts as a passive participle phrase modifying 'many city dwellers'.\nShortcut: Past participle starting phrases ('Encouraged by...') are used to show cause in descriptive passages.\nNote: Check agreement between the participle modifier and the subject.",
+      "explanationEn": "Step-by-Step Detailed Solution: Blank (A) requires a participial phrase indicating the cause\/motivation for city dwellers transforming rooftops. 'Encouraged by growing environmental awareness' acts as a passive participle phrase modifying 'many city dwellers'.\nShortcut: Past participle starting phrases ('Encouraged by...') are used to show cause in descriptive passages.\nNote: Check agreement between the participle modifier and the subject.",
+      "explanationHi": "Step-by-Step Detailed Solution: Blank (A) requires a participial phrase indicating the cause\/motivation for city dwellers transforming rooftops. 'Encouraged by growing environmental awareness' acts as a passive participle phrase modifying 'many city dwellers'.\nShortcut: Past participle starting phrases ('Encouraged by...') are used to show cause in descriptive passages.\nNote: Check agreement between the participle modifier and the subject.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3312,7 +3222,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Cloze Test",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_98",
@@ -3336,8 +3246,8 @@
         "put aside"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step-by-Step Detailed Solution: The sentence states that urban gardens often '______ social barriers by bringing together people'. 'Break down' means to eliminate or reduce barriers/obstacles, making it the ideal phrasal verb here.\nShortcut: Match phrasal verbs with their common objects; 'break down barriers' is a standard collocation.\nNote: Familiarity with standard phrasal verbs and collocations is essential for cloze tests.",
-      "explanationHi": "Step-by-Step Detailed Solution: The sentence states that urban gardens often '______ social barriers by bringing together people'. 'Break down' means to eliminate or reduce barriers/obstacles, making it the ideal phrasal verb here.\nShortcut: Match phrasal verbs with their common objects; 'break down barriers' is a standard collocation.\nNote: Familiarity with standard phrasal verbs and collocations is essential for cloze tests.",
+      "explanationEn": "Step-by-Step Detailed Solution: The sentence states that urban gardens often '______ social barriers by bringing together people'. 'Break down' means to eliminate or reduce barriers\/obstacles, making it the ideal phrasal verb here.\nShortcut: Match phrasal verbs with their common objects; 'break down barriers' is a standard collocation.\nNote: Familiarity with standard phrasal verbs and collocations is essential for cloze tests.",
+      "explanationHi": "Step-by-Step Detailed Solution: The sentence states that urban gardens often '______ social barriers by bringing together people'. 'Break down' means to eliminate or reduce barriers\/obstacles, making it the ideal phrasal verb here.\nShortcut: Match phrasal verbs with their common objects; 'break down barriers' is a standard collocation.\nNote: Familiarity with standard phrasal verbs and collocations is essential for cloze tests.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3345,7 +3255,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Cloze Test",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_99",
@@ -3369,8 +3279,8 @@
         "fragility"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step-by-Step Detailed Solution: Policymakers regard urban farming as an effective means of enhancing urban sustainability and 'resilience' against environmental and food security challenges. 'Resilience' fits the positive context of city planning.\nShortcut: Look for contextually positive nouns when discussing environmental planning and city growth.\nNote: Pay attention to the tone of the passage (positive/encouraging vs critical).",
-      "explanationHi": "Step-by-Step Detailed Solution: Policymakers regard urban farming as an effective means of enhancing urban sustainability and 'resilience' against environmental and food security challenges. 'Resilience' fits the positive context of city planning.\nShortcut: Look for contextually positive nouns when discussing environmental planning and city growth.\nNote: Pay attention to the tone of the passage (positive/encouraging vs critical).",
+      "explanationEn": "Step-by-Step Detailed Solution: Policymakers regard urban farming as an effective means of enhancing urban sustainability and 'resilience' against environmental and food security challenges. 'Resilience' fits the positive context of city planning.\nShortcut: Look for contextually positive nouns when discussing environmental planning and city growth.\nNote: Pay attention to the tone of the passage (positive\/encouraging vs critical).",
+      "explanationHi": "Step-by-Step Detailed Solution: Policymakers regard urban farming as an effective means of enhancing urban sustainability and 'resilience' against environmental and food security challenges. 'Resilience' fits the positive context of city planning.\nShortcut: Look for contextually positive nouns when discussing environmental planning and city growth.\nNote: Pay attention to the tone of the passage (positive\/encouraging vs critical).",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3378,7 +3288,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Cloze Test",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_100",
@@ -3411,7 +3321,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Cloze Test",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     }
   ]
 }
