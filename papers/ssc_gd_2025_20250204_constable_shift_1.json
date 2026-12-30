@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798611924187,
+  "version": 2,
+  "versionTimestamp": 1798619147218,
   "test": {
     "testId": "ssc_gd_2025_20250204_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (04 Feb, Shift 1)",
@@ -561,16 +561,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250204_constable_shift_1/cloud_ssc_gd_2025_20250204_constable_shift_1_q17_qEn_453926595.webp?t=v1_1798611924184",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "L",
+        "R",
+        "O",
+        "A"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "L",
+        "R",
+        "O",
+        "A"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Common face in both positions is 'R'. Step 2: Adjacent faces to R in figure 1 are L and T; adjacent faces to R in figure 2 are O and A. Step 3: Thus, faces L, T, O, A are all adjacent to R. The remaining face 'E' must be directly opposite to face 'R'.\nShortcut: The letter not visible adjacent to common letter R is E, so R is opposite to E.\nNote: The face adjacent to four distinct faces must be opposite to the 6th remaining face.",
