@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_cgl_2026_20261006_tier_1_shift_1_q1_f09873fa23ea",
+      "questionId": "ssc_cgl_2026_20261006_tier_1_shift_1_q1",
+      "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
+      "questionOrder": 1,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #1 में Typo की समस्या",
+      "questionSnippet": "Point a girl, Rohan Sade, \"She is the daughter of the only child of my father.\" How was the girl redded to Rohan?",
+      "status": "OPEN",
+      "createdAtMillis": 1798647051805
+    },
+    {
       "reportId": "rep_ssc_cgl_2026_20261006_tier_1_shift_1_q_23_d4ec87043b9e",
       "questionId": "ssc_cgl_2026_20261006_tier_1_shift_1_q_23",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
