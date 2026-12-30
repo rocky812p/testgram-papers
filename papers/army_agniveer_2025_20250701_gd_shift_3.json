@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798637638319,
+  "version": 5,
+  "versionTimestamp": 1798640177127,
   "test": {
     "testId": "army_agniveer_2025_20250701_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (01 Jul, Shift 3)",
@@ -78,8 +78,8 @@
         "लाला लाजपत राय, बाल गंगाधर तिलक, बिपिन चंद्र पाल"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Lala Lajpat Rai, Bal Gangadhar Tilak and Bipin Chandra Pal are popularly known as 'Lal-Bal-Pal'. He used to represent the hot group of Indian National Congress (militant taws) and he played a major role in the indigenous movement. Shortcut: Lal = Lala Lajpat Rai, Hair = Bal Gangadhar Tilak, Pal = Bipin Chandra Pal. NOTE: Lala Lajpat Rai was known as 'Punjab Kesari', Tilak 'Lokmanya' and Pal 'Paranak' of 'Revolutionary Ideas'.",
-      "explanationHi": "लाला लाजपत राय, बाल गंगाधर तिलक और बिपिन चंद्र पाल को लोकप्रिय रूप से 'लाल-बाल-पाल' के रूप में जाना जाता है। वे भारतीय राष्ट्रीय कांग्रेस के गरम दल (उग्रवादी धड़े) का प्रतिनिधित्व करते थे और उन्होंने स्वदेशी आंदोलन में प्रमुख भूमिका निभाई थी।\n\nShortcut: लाल = लाला लाजपत राय, बाल = बाल गंगाधर तिलक, पाल = बिपिन चंद्र पाल।\n\nNote: लाला लाजपत राय को 'पंजाब केसरी', तिलक को 'लोकमान्य' और पाल को 'क्रांतिकारी विचारों के जनक' के रूप में जाना जाता था।",
+      "explanationEn": "Lala Lajpat Rai, Bal Gangadhar Tilak and Bipin Chandra Pal are popularly known as 'Lal-Bal-Pal'. He used to represent the hot group of Indian National Congress (militant taws) and he played a major role in the indigenous movement. Shortcut: Lal = Lala Lajpat Rai, Hair = Bal Gangadhar Tilak, Pal = Bipin Chandra Pal. Note: Lala Lajpat Rai was known as' Punjab Kesari ', Tilak' Lokmanya 'and Pal' Generator of Revolutionary Ideas.",
+      "explanationHi": "लाला लाजपत राय, बाल गंगाधर तिलक और बिपिन चंद्र पाल को लोकप्रिय रूप से 'लाल-बाल-पाल' के रूप में जाना जाता है। वे भारतीय राष्ट्रीय कांग्रेस के गरम दल (उग्रवादी धड़े) का प्रतिनिधित्व करते थे और उन्होंने स्वदेशी आंदोलन में प्रमुख भूमिका निभाई थी। शॉर्टकट: लाल = लाला लाजपत राय, बाल = बाल गंगाधर तिलक, पाल = बिपिन चंद्र पाल। नोट: लाला लाजपत राय को 'पंजाब केसरी', तिलक को 'लोकमान्य' और पाल को 'क्रांतिकारी विचारों के जनक' के रूप में जाना जाता था।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -508,7 +508,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "According to Census 2011, Sikkim is the least populous state in India with a population of approximately 6.1 lakh (610,577).\n\nShortcut: Least populous state = Sikkim; Most populous state = Uttar Pradesh.\n\nNote: Mizoram is the second least populous state in India.",
-      "explanationHi": "2011 की जनगणना के अनुसार, सिक्किम लगभग 6.1 लाख की जनसंख्या के साथ भारत का सबसे कम जनसंख्या वाला राज्य है।\n\nShortcut: सबसे कम जनसंख्या वाला राज्य = सिक्किम; सबसे अधिक जनसंख्या वाला राज्य = उत्तर प्रदेश।\n\nNote: मिजोरम भारत का दूसरा सबसे कम जनसंख्या वाला राज्य है।",
+      "explanationHi": "2011 की जनगणना के अनुसार, सिक्किम लगभग 6.1 लाख की जनसंख्या के साथ भारत का सबसे कम जनसंख्या वाला राज्य है। शॉर्टकट: सबसे कम जनसंख्या वाला राज्य = सिक्किम; सबसे अधिक जनसंख्या वाला राज्य = उत्तर प्रदेश। नोट: मिजोरम भारत का दूसरा सबसे कम जनसंख्या वाला राज्य है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -854,7 +854,7 @@
       "questionOrder": 26,
       "section": "GK",
       "questionEn": "Which of the following contains \"Lactic Acid\"?",
-      "questionHi": "निम्नलिखित में से किसमें \"Lactic Acid\" (Lactic Acid) पाया जाता है?",
+      "questionHi": "निम्नलिखित में से किसमें \"Lactic Acid\" पाया जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
