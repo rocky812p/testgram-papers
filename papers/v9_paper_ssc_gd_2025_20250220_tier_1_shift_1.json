@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 24,
-  "versionTimestamp": 1798344671586,
+  "version": 25,
+  "versionTimestamp": 1798622680243,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 1)",
@@ -1217,7 +1217,7 @@
       "questionOrder": 37,
       "section": "GK",
       "questionEn": "How many characters make up an Indian Financial System Code (IFSC)?",
-      "questionHi": "Indian Financial System Code (IFSC) कितने characters का होता है?",
+      "questionHi": "Indian Financial System Code (IFSC) में कुल कितने characters होते हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
