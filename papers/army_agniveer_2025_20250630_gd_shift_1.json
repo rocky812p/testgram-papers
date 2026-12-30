@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798610882229,
+  "version": 4,
+  "versionTimestamp": 1798610918636,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
@@ -376,7 +376,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Ustad Zakir Hussain is a globally renowned Indian tabla player and composer, son of legendary tabla maestro Ustad Alla Rakha.\n\nShortcut: Zakir Hussain = Tabla Maestro.\n\nNote: He has received major national honours including the Padma Vibhushan.",
-      "explanationHi": "उस्ताद जाकिर हुसैन विश्व स्तर पर प्रसिद्ध भारतीय तबला वादक और संगीतकार हैं। वे महान तबला वादक उस्ताद अल्ला रखा के पुत्र हैं।\n\nShortcut: जाकिर हुसैन = तबला वादक।\n\nNote: उन्हें पद्म विभूषण सहित देश के प्रमुख नागरिक सम्मानों से सम्मानित किया जा चुका है।",
+      "explanationHi": "उस्ताद जाकिर हुसैन विश्व स्तर पर प्रसिद्ध भारतीय तबला वादक और संगीतकार हैं। वे महान तबला वादक उस्ताद अल्ला रखा के पुत्र हैं। शॉर्टकट: जाकिर हुसैन = तबला वादक। नोट: उन्हें पद्म विभूषण सहित देश के प्रमुख नागरिक सम्मानों से सम्मानित किया जा चुका है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -458,7 +458,7 @@
       "questionOrder": 14,
       "section": "GK",
       "questionEn": "What is the motto of 'Indian Air Force'?",
-      "questionHi": "'Indian Air Force' (Indian Air Force) का आदर्श वाक्य क्या है?",
+      "questionHi": "'Indian Air Force' का आदर्श वाक्य क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -474,7 +474,7 @@
         "आकाशे शत्रून् जहि"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "The motto of the Indian Air Force is \"Nabha Sparsham Deeptam\", which translates to \"Touch the Sky with Glory\". It is derived from Chapter 11 of the Bhagavad Gita.\n\nShortcut: Air Force = Nabha Sparsham Deeptam, Army = Sewa Paramo Dharma, Navy = Sham-no Varuna.\n\nNote: Indian Air Force Day is observed on October 8.",
+      "explanationEn": "The motto of the Indian Air Force is \"Nabha Sparsham Deeptam\", which translates to \"Touch the Sky with Glory\". It is derived from Chapter 11 of the Bhagavad Gita. Shortcut: Air Force = Nabha Sparsham Deeptam, Army = Sewa Paramo Dharma, Navy = Sham-no Varuna. Note: Indian Air Force Day is observed on October 8.",
       "explanationHi": "इंडियन एयर फोर्स का आदर्श वाक्य \"Nabha Sparsham Deeptam\" है, जो \"Touch the Sky with Glory\" में अनुवाद करता है। यह भगवद गीता के अध्याय 11 से लिया गया है। शॉर्टकट: वायु सेना = नभा स्पर्शम दीपटम, सेना = सेवा परमो धर्म, नौसेना = शाम-कोई वरुना। नोट: भारतीय वायुसेना दिवस 8 अक्टूबर को मनाया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -689,7 +689,7 @@
       "questionOrder": 21,
       "section": "GK",
       "questionEn": "How many canine teeth are there in adult human?",
-      "questionHi": "एक वयस्क मानव में कितने रदनक (कैनाइन \/ Canine) दांत होते हैं?",
+      "questionHi": "एक वयस्क मानव में कितने रदनक (Canine) दांत होते हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
