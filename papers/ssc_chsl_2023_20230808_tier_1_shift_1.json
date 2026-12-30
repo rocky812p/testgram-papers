@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 3,
-  "versionTimestamp": 1798605208309,
+  "versionTimestamp": 1798605209455,
   "test": {
     "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
     "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
@@ -1815,16 +1815,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_chsl_2023_20230808_tier_1_shift_1\/cloud_ssc_chsl_2023_20230808_tier_1_shift_1_q55_qEn_83201487.webp?t=v1_1798605073080",
       "optionsEn": [
-        "35",
+        "38",
         "40",
-        "45",
-        "50"
+        "42",
+        "45"
       ],
       "optionsHi": [
-        "35",
+        "38",
         "40",
-        "45",
-        "50"
+        "42",
+        "45"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Marks in Chemistry for students A, B, C, D, E, F are:\nA = 43, B = 35, C = 22, D = 40, E = 52, F = 48.\nStep 2: Total marks in Chemistry = 43 + 35 + 22 + 40 + 52 + 48 = 240.\nStep 3: Average marks = Total marks \/ Number of students = 240 \/ 6 = 40.\nShortcut: Sum = 240, Average = 240\/6 = 40. Note: Read values carefully from Chemistry column.",
@@ -2554,7 +2554,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "PURA (Provision of Urban Amenities to Rural Areas) concept was propounded by former President Dr. A.P.J. Abdul Kalam to address rural-urban divide and create economic opportunities in rural India.\n\nShortcut: PURA model is directly associated with Dr. A.P.J. Abdul Kalam.\nNote: PURA aimed at physical, electronic, and knowledge connectivity in rural areas.",
-      "explanationHi": "PURA (ग्रामीण क्षेत्रों में शहरी सुविधाओं का प्रावधान) अवधारणा पूर्व राष्ट्रपति डॉ. ए.पी.जे. अब्दुल कलाम द्वारा ग्रामीण-शहरी विभाजन को दूर करने और ग्रामीण भारत में आर्थिक अवसर पैदा करने के लिए प्रतिपादित की गई थी।\n\nShortcut: PURA मॉडल सीधे डॉ. ए.पी.जे. अब्दुल कलाम से जुड़ा हुआ है।\nNote: PURA का उद्देश्य ग्रामीण क्षेत्रों में भौतिक, इलेक्ट्रॉनिक और ज्ञान कनेक्टिविटी प्रदान करना था।",
+      "explanationHi": "PURA (Provision of Urban Amenities to Rural Areas) अवधारणा पूर्व राष्ट्रपति डॉ. ए.पी.जे. अब्दुल कलाम द्वारा ग्रामीण-शहरी विभाजन को दूर करने और ग्रामीण भारत में आर्थिक अवसर पैदा करने के लिए प्रतिपादित की गई थी। Shortcut: PURA मॉडल सीधे डॉ. ए.पी.जे. अब्दुल कलाम से जुड़ा हुआ है। Note: PURA का उद्देश्य ग्रामीण क्षेत्रों में भौतिक, इलेक्ट्रॉनिक और ज्ञान कनेक्टिविटी प्रदान करना था।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -2784,8 +2784,8 @@
         "टी. के. रंगराजन"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "CPI(M)'s ( CPI - M ) former Rajya Sabha MP T.K. Rangarajan was honored with the Dr. APJ Abdul Kalam Lifetime Achievement Award at the 13th Sansad Ratna Awards ceremony in 2023.\n\nShortcut: 13th Parliament Ratna Lifetime = T.K. Rangarajan.\nNote: Sansad Ratna Awards were started on the suggestion of Dr. APJ Abdul Kalam to honor outstanding performing parliamentarians.",
-      "explanationHi": "माकपा (CPI-M) के पूर्व राज्यसभा सांसद टी. के. रंगराजन को 2023 में 13वें संसद रत्न पुरस्कार समारोह में डॉ. एपीजे अब्दुल कलाम लाइफटाइम अचीवमेंट अवार्ड से सम्मानित किया गया।\n\nShortcut: 13वें संसद रत्न लाइफटाइम = टी. के. रंगराजन।\nNote: संसद रत्न पुरस्कारों की शुरुआत डॉ. एपीजे अब्दुल कलाम के सुझाव पर उत्कृष्ट प्रदर्शन करने वाले सांसदों को सम्मानित करने के लिए की गई थी।",
+      "explanationEn": "Former CPI(M) Rajya Sabha MP T.K. Rangarajan was honoured with the Dr. APJ Abdul Kalam Lifetime Achievement Award at the 13th edition of Sansad Ratna Awards in 2023. Shortcut: 13th Sansad Ratna Lifetime = T.K. Rangarajan. Note: The Sansad Ratna Awards were instituted on the suggestion of Dr. APJ Abdul Kalam to honour top-performing parliamentarians.",
+      "explanationHi": "माकपा (CPI-M) के पूर्व राज्यसभा सांसद T.K. Rangarajan को 2023 में 13वें Sansad Ratna Awards समारोह में Dr. APJ Abdul Kalam Lifetime Achievement Award से सम्मानित किया गया। Shortcut: 13th Sansad Ratna Lifetime = T.K. Rangarajan। Note: Sansad Ratna Awards की शुरुआत Dr. APJ Abdul Kalam के सुझाव पर उत्कृष्ट प्रदर्शन करने वाले सांसदों को सम्मानित करने के लिए की गई थी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -2917,7 +2917,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Escheat refers to the government's right to claim ownerless property or assets when a person dies without a valid legal heir or will.\n\nShortcut: Property without legal heir = Escheat.\nNote: Revenue generated from Escheat is categorized under non-tax revenue.",
-      "explanationHi": "राजगामी (Escheat) सरकार के उस अधिकार को संदर्भित करता है जिसके तहत यदि कोई व्यक्ति बिना किसी कानूनी वारिस या वसीयत के मर जाता है, तो उसकी लावारिस संपत्ति सरकार के खाते में चली जाती है।\n\nShortcut: वारिस के बिना संपत्ति = Escheat।\nNote: Escheat से प्राप्त राजस्व गैर-कर राजस्व के अंतर्गत आता है।",
+      "explanationHi": "Escheat सरकार के उस अधिकार को संदर्भित करता है जिसके तहत यदि कोई व्यक्ति बिना किसी कानूनी वारिस या वसीयत के मर जाता है, तो उसकी लावारिस संपत्ति सरकार के खाते में चली जाती है। Shortcut: वारिस के बिना संपत्ति = Escheat। Note: Escheat से प्राप्त राजस्व गैर-कर राजस्व के अंतर्गत आता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -2983,7 +2983,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Stanford ecologist Paul Ehrlich proposed the 'Rivet popper hypothesis', comparing an ecosystem to an airplane where species are rivets holding it together. Removing rivets (extinction of species) affects the flight safety (ecosystem functioning).\n\nShortcut: Paul Ehrlich = Rivet Popper Hypothesis.\nNote: Key species removal represents removing rivets from critical structural parts like wings.",
-      "explanationHi": "स्टैनफोर्ड पारिस्थितिकीविज्ञानी पॉल एर्लिच ने 'Rivet popper hypothesis' का प्रस्ताव रखा, जिसमें एक पारिस्थितिकी तंत्र की तुलना एक हवाई जहाज से की गई जहां प्रजातियां इसे एक साथ पकड़कर रखती हैं। रिवेट्स हटाने (प्रजातियों का विलुप्त होने) से उड़ान सुरक्षा (पारिस्थितिकी तंत्र कार्यप्रणाली) प्रभावित होती है।\n\nशॉर्टकट: पॉल एर्लिच = रिवेट पॉपर परिकल्पना।\nनोट: प्रमुख प्रजातियों को हटाना पंखों जैसे महत्वपूर्ण संरचनात्मक भागों से रिवेट्स को हटाने का प्रतिनिधित्व करता है।",
+      "explanationHi": "स्टैनफोर्ड के पारिस्थितिकी विज्ञानी पॉल एर्लिच ने 'Rivet popper hypothesis' प्रस्तुत की, जिसमें पारिस्थितिकी तंत्र की तुलना एक हवाई जहाज से की गई है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -3263,7 +3263,7 @@
       "questionOrder": 99,
       "section": "GK",
       "questionEn": "____________ became the first Indian footballer to play in the UEFA Women's Champions League in 2022.",
-      "questionHi": "कौन सी भारतीय फुटबॉलर 2022 में यूईएफए महिला चैंपियंस लीग (UEFA Women's Champions League) में खेलने वाली पहली खिलाड़ी बनीं?",
+      "questionHi": "वर्ष 2022 में यूईएफए महिला चैंपियंस लीग (UEFA Women's Champions League) में खेलने वाली पहली भारतीय फुटबॉलर कौन बनीं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -3280,7 +3280,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Manisha Kalyan made history in August 2022 by becoming the first Indian footballer to play in the UEFA Women's Champions League, representing Cypriot club Apollon Ladies.\n\nShortcut: First Indian in UEFA Champions League = Manisha Kalyan.\nNote: She won the AIFF Women's Footballer of the Year award twice.",
-      "explanationHi": "मनीषा कल्याण ने अगस्त 2022 में साइप्रस के क्लब एपोलॉन लेडीज का प्रतिनिधित्व करते हुए यूईएफए महिला चैंपियंस लीग में खेलने वाली पहली भारतीय फुटबॉलर बनकर इतिहास रचा। शॉर्टकट: यूईएफए चैंपियंस लीग में पहली भारतीय = मनीषा कल्याण।",
+      "explanationHi": "मनीषा कल्याण ने अगस्त 2022 में यूईएफए महिला चैंपियंस लीग में खेलने वाली पहली भारतीय फुटबॉलर बनकर इतिहास रचा।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -3313,7 +3313,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "The Radhakrishna Committee (2007) on Agricultural Indebtedness recommended establishing a comprehensive credit-cum-skills program, which led to the creation\/initiation of the National Rural Livelihood Mission (NRLM) \/ Aajeevika.\n\nShortcut: Radhakrishna Committee = NRLM initiation.\nNote: NRLM was launched by the Ministry of Rural Development in 2011.",
-      "explanationHi": "कृषि ऋणग्रस्तता पर गठित राधाकृष्णन समिति (2007) ने एक व्यापक ऋण-सह-कौशल कार्यक्रम स्थापित करने की सिफारिश की थी, जिसके परिणामस्वरूप राष्ट्रीय ग्रामीण आजीविका मिशन (NRLM) की शुरुआत हुई। शॉर्टकट: राधाकृष्णन समिति = राष्ट्रीय ग्रामीण आजीविका मिशन (NRLM)।",
+      "explanationHi": "कृषि ऋणग्रस्तता पर गठित राधाकृष्णन समिति ने राष्ट्रीय ग्रामीण आजीविका मिशन (NRLM) की शुरुआत की सिफारिश की थी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
