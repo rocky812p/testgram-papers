@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798628697720,
+  "version": 3,
+  "versionTimestamp": 1798633900280,
   "test": {
     "testId": "army_agniveer_2025_20250702_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (02 Jul, Shift 1)",
@@ -474,8 +474,8 @@
         "न्यायमूर्ति वी. रामसुब्रमण्यन"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Former Supreme Court judge Justice V. Ramasubramanian was appointed Chairman of NHRC in December 2024.\nShortcut: December 2024 NHRC Chairman = Justice V. Ramasubramanian.\nNote: He replaced Justice Arun Kumar Mishra.",
-      "explanationHi": "Step 1: उच्चतम न्यायालय के पूर्व न्यायाधीश न्यायमूर्ति वी. रामसुब्रमण्यन को दिसंबर 2024 में NHRC का अध्यक्ष नियुक्त किया गया।\nShortcut: दिसंबर 2024 NHRC अध्यक्ष = जस्टिस वी. रामसुब्रमण्यन।\nNote: उन्होंने न्यायमूर्ति अरुण कुमार मिश्रा का स्थान लिया।",
+      "explanationEn": "Step 1: Former Judge of the Supreme Court Justice V. Ramasubramanyan was appointed the president of NHRC in December 2024. Shortcut: December 2024 NHRC President = Justice V. Ram Subramanyan. Note: He took place in Justice Arun Kumar Mishra.",
+      "explanationHi": "चरण 1: उच्चतम न्यायालय के पूर्व न्यायाधीश न्यायमूर्ति वी. रामसुब्रमण्यन को दिसंबर 2024 में NHRC का अध्यक्ष नियुक्त किया गया।\nशॉर्टकट: दिसंबर 2024 NHRC अध्यक्ष = जस्टिस वी. रामसुब्रमण्यन।\nनोट: उन्होंने न्यायमूर्ति अरुण कुमार मिश्रा का स्थान लिया।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -766,7 +766,7 @@
       ],
       "optionsHi": [
         "ब्रेड",
-        "जाम (Jam)",
+        "जाम",
         "दवाइयों",
         "पेय पदार्थ"
       ],
@@ -897,10 +897,10 @@
         "solute"
       ],
       "optionsHi": [
-        "विलायक (Solvent)",
-        "अवशेष (Residue)",
-        "फ़िल्टरेट (Filtrate)",
-        "विलेय (Solute)"
+        "सोलवेनट",
+        "रेसिडुे",
+        "फिलटराटे",
+        "सोलुटे"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Filtration is a process used to separate an insoluble solid from a liquid mixture.\nStep 2: The liquid that passes through the filter paper is called the filtrate, while the solid particles that remain on the filter paper are called the residue.\nShortcut: Retained on paper = Residue; Passed through paper = Filtrate.\nNote: Solute is the substance dissolved, and solvent is the dissolving medium.",
@@ -964,9 +964,9 @@
       ],
       "optionsHi": [
         "अंडाशय का एक जोड़ा",
-        "शुक्रवाहिका (Sperm duct)",
+        "सपेरम डुकट",
         "गर्भाशय",
-        "अंडवाहिका (Oviducts)"
+        "ओविडुकटस"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: The female reproductive system consists of ovaries, oviducts (fallopian tubes), uterus, cervix, and vagina.\nStep 2: The sperm duct (vas deferens) is a part of the male reproductive system that carries sperms from the testes.\nShortcut: Sperm duct is male-specific.\nNote: Eggs (ova) are produced in the ovaries, and fertilization takes place in the fallopian tube\/oviduct.",
@@ -1250,7 +1250,7 @@
       "questionOrder": 38,
       "section": "Maths",
       "questionEn": "7 × 22 + 11 = ?",
-      "questionHi": "7 × 22 + 11 = ?",
+      "questionHi": "7 × 22 + 11 =?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1656,10 +1656,10 @@
         "Uncle"
       ],
       "optionsHi": [
-        "दादा (Paternal grandfather)",
-        "जीजा\/साला (Brother-in-law)",
-        "नाना (Maternal grandfather)",
-        "चाचा\/मामा (Uncle)"
+        "पाटेरनाल गरानडफाथेर",
+        "साला \/ जीजा",
+        "माटेरनाल गरानडफाथेर",
+        "चाचा \/ मामा"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: 'My only son' refers to the man's son.\nStep 2: The lady is the niece of the man's only son. For a person to be the niece of his only son, she must be the daughter of his son's sister (i.e., the man's daughter).\nStep 3: Therefore, the man is the maternal grandfather (mother's father) of the lady.\nShortcut: Son's sister's daughter = Daughter's daughter $\\Rightarrow$ Man is Maternal Grandfather.\nNote: Since the son is the ONLY son, the niece can only come from a sister (man's daughter).",
