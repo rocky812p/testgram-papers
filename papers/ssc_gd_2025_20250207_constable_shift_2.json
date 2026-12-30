@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798614490119,
+  "version": 5,
+  "versionTimestamp": 1798615927333,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 2)",
@@ -420,7 +420,7 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "ssc_gd_2025_20250207_constable_shift_2_q_13",
+      "id": "ssc_gd_2025_20250207_constable_shift_2_q13",
       "testId": "ssc_gd_2025_20250207_constable_shift_2",
       "questionOrder": 13,
       "section": "Reasoning",
@@ -429,16 +429,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250207_constable_shift_2\/cloud_ssc_gd_2025_20250207_constable_shift_2_q13_qEn_942182988.webp?t=v1_1798614276225",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "10",
+        "9",
+        "11",
+        "7"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "10",
+        "9",
+        "11",
+        "7"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Identify common numbers in both dice positions. The common numbers are 8 and 9.\nStep 2: When two numbers are common on two different positions of the same dice (8 and 9 are common in both dice views: {7, 8, 9} and {9, 8, 12}), the remaining third numbers are opposite to each other.\nStep 3: Therefore, the number opposite to 12 is 7.\nShortcut: If two faces are common, the third remaining faces are always opposite.\nNote: Always check for common faces to apply the standard two-face common rule.",
