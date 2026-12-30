@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 11,
-  "versionTimestamp": 1798629364716,
+  "version": 12,
+  "versionTimestamp": 1798637686924,
   "test": {
     "testId": "v9_paper_army_agniveer_2026_20260601_tier_1_shift_2",
     "titleEn": "Army Agniveer GD 2026 (01 Jun, Shift 2)",
@@ -15,7 +15,7 @@
     "statusBadge": "LIVE",
     "examTargetDate": "10 Mar 2027",
     "durationMinutes": 60,
-    "totalMarks": 70,
+    "totalMarks": 100,
     "positiveMarks": 2,
     "negativeMarks": 0,
     "negativeMarkingRatio": 0,
@@ -1547,7 +1547,7 @@
       "questionOrder": 47,
       "section": "Reasoning",
       "questionEn": "[Army Agniveer 2026 • GD (Shift 2) Q2] Statements: All Officers are Graduates. Some Graduates are Athletes. Conclusion I: Some Officers are Athletes. Conclusion II: Some Athletes are Graduates.",
-      "questionHi": "[Army Agniveer 2026 • GD (Shift 2) प्र.2] कथन: सभी अधिकारी, स्नातक हैं। कुछ स्नातक, खिलाड़ी हैं। निष्कर्ष I: कुछ अधिकारी, खिलाड़ी हैं। निष्कर्ष II: कुछ खिलाड़ी, स्नातक हैं।",
+      "questionHi": "[Army Agniveer 2026 • GD (Shift 2) प्र.2] कथन: सभी Officers, Graduates हैं। कुछ Graduates, Athletes हैं। निष्कर्ष I: कुछ Officers, Athletes हैं। निष्कर्ष II: कुछ Athletes, Graduates हैं।",
       "latexFormula": "",
       "imageUrl": "diagram:\/\/venn_reasoning",
       "optionsEn": [
@@ -1580,7 +1580,7 @@
       "questionOrder": 48,
       "section": "Reasoning",
       "questionEn": "[Army Agniveer 2026 • Shift 2 Q3] In a certain code language, if 'EXAM' is coded as '45', how will 'TEST' be coded using the same pattern offset (+3)?",
-      "questionHi": "[Army Agniveer 2026 • Shift 2 प्र.3] एक निश्चित कूट भाषा में यदि 'EXAM' को '45' लिखा जाता है, तो उसी पैटर्न (+3) में 'TEST' को क्या लिखा जाएगा?",
+      "questionHi": "[Army Agniveer 2026 • Shift 2 प्र.3] एक निश्चित कूट भाषा में, यदि 'EXAM' को '45' के रूप में कूटबद्ध किया जाता है, तो समान पैटर्न ऑफसेट (+3) का उपयोग करके 'TEST' को कैसे कूटबद्ध किया जाएगा?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
