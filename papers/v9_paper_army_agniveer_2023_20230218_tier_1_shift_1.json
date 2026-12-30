@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798612947407,
+  "version": 7,
+  "versionTimestamp": 1798618281944,
   "test": {
     "testId": "v9_paper_army_agniveer_2023_20230218_tier_1_shift_1",
     "titleEn": "Army Agniveer GD 2023 (18 Feb, Shift 1)",
@@ -430,7 +430,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Uttarakhand",
-        "Himachal Pradesh",
+        "Himachal pradesh",
         "Nagaland",
         "Sikkim"
       ],
