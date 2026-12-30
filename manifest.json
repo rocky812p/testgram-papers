@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 794,
-  "updatedAtMillis": 1798618648853,
+  "manifestVersion": 795,
+  "updatedAtMillis": 1798618811473,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -861,8 +861,8 @@
     },
     {
       "testId": "ssc_gd_2025_20250211_constable_shift_3",
-      "version": 3,
-      "versionTimestamp": 1798618648802,
+      "version": 4,
+      "versionTimestamp": 1798618811418,
       "titleEn": "SSC GD 2025 - Constable (11 Feb, Shift 3)",
       "titleHi": "SSC GD 2025 - Constable (11 Feb, Shift 3)",
       "exam": "SSC GD",
@@ -874,7 +874,7 @@
       "statusBadge": "LIVE",
       "examTargetDate": "",
       "durationMinutes": 60,
-      "totalMarks": 200,
+      "totalMarks": 240,
       "positiveMarks": 2,
       "negativeMarks": 0.25,
       "negativeMarkingRatio": 0.12,
