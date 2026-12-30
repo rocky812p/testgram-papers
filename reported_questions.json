@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_gd_2025_20250206_constable_shift_1_q_54_64caaef88881",
+      "questionId": "ssc_gd_2025_20250206_constable_shift_1_q_54",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 54,
+      "exam": "SSC GD",
+      "subject": "Maths",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #54 में Typo की समस्या",
+      "questionSnippet": "The mean proportion of \\( \\frac{a^2}{b^3} \\) and \\( \\frac{9b^2}{4a^3} \\) is ________.",
+      "status": "OPEN",
+      "createdAtMillis": 1798613188527
+    },
+    {
       "reportId": "rep_ssc_gd_2025_20250206_constable_shift_1_q_20_f2494487ac0f",
       "questionId": "ssc_gd_2025_20250206_constable_shift_1_q_20",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
