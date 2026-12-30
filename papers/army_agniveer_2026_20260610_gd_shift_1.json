@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798640229853,
+  "version": 3,
+  "versionTimestamp": 1798649960110,
   "test": {
     "testId": "army_agniveer_2026_20260610_gd_shift_1",
     "titleEn": "Army Agniveer 2026 - GD (10 Jun, Shift 1)",
@@ -463,7 +463,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Govindballabh Pant",
-        "Schedule Prasad Bahuguna",
+        "Anusuya Prasad Bahuguna",
         "Mukundilal",
         "Badri Dutt Pandey"
       ],
