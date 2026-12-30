@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 25,
-  "versionTimestamp": 1798612094164,
+  "version": 26,
+  "versionTimestamp": 1798612962959,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -970,7 +970,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Evaluate Statement A: Typhoid fever is caused by the bacterium Salmonella typhi, NOT Streptococcus pneumoniae (which causes pneumonia). So Statement A is false. Step 2: Evaluate Statement B: The Widal test is the standard diagnostic serological test used to confirm typhoid fever. So Statement B is true. Step 3: Evaluate Statement C: Severe untreated typhoid fever damages the small intestine and can lead to intestinal perforation and death. So Statement C is true. Shortcut: Eliminate Statement A immediately because 'pneumoniae' clearly causes pneumonia, leaving only 'Statements B and C are correct'. Note: Salmonella typhi enters the small intestine through contaminated food and water.",
-      "explanationHi": "चरण 1: टाइफाइड ज्वर Salmonella typhi बैक्टीरिया के कारण होता है, Streptococcus pneumoniae (जो निमोनिया का कारण बनता है) के कारण नहीं। अतः कथन A गलत है। चरण 2: Widal test टाइफाइड ज्वर की पुष्टि के लिए उपयोग किया जाने वाला मानक नैदानिक परीक्षण है। अतः कथन B सही है। चरण 3: गंभीर अनुपचारित टाइफाइड आंत को नुकसान पहुंचाता है और intestinal perforation का कारण बन सकता है। अतः कथन C सही है।",
+      "explanationHi": "चरण 1: टाइफाइड ज्वर Salmonella typhi बैक्टीरिया के कारण होता है, Streptococcus pneumoniae के कारण नहीं। अतः कथन A गलत है। चरण 2: Widal test टाइफाइड ज्वर की पुष्टि के लिए उपयोग किया जाने वाला मानक परीक्षण है। अतः कथन B सही है। चरण 3: गंभीर टाइफाइड आंत को नुकसान पहुंचाता है और intestinal perforation का कारण बन सकता है। अतः कथन C सही है।",
       "topperAvgTimeSec": 22,
       "exam": "SSC GD",
       "year": 2025,
