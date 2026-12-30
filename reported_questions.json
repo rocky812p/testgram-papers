@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_gd_2025_20250206_constable_shift_1_q_54_81290853e307",
+      "questionId": "ssc_gd_2025_20250206_constable_shift_1_q_54",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 54,
+      "exam": "SSC GD",
+      "subject": "Maths",
+      "userId": "Wcmbkoe0WFgbBJFIwpSRAWhMIlr1",
+      "reporterName": "Stickworld Naresh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #54 में Typo की समस्या",
+      "questionSnippet": "The mean proportion of \\( \\frac{a^2}{b^3} \\) and \\( \\frac{9b^2}{4a^3} \\) is ________.",
+      "status": "OPEN",
+      "createdAtMillis": 1798623766970
+    },
+    {
       "reportId": "rep_ssc_gd_2025_20250213_constable_shift_2_q_17_80d55521c30d",
       "questionId": "ssc_gd_2025_20250213_constable_shift_2_q_17",
       "testId": "ssc_gd_2025_20250213_constable_shift_2",
@@ -44,6 +59,21 @@
       "questionSnippet": "A dice has its faces marked by letters G, E, D, A, N and R. Two positions of the same dice are shown in the given figures. Which face is opposite to face E?",
       "status": "RESOLVED",
       "createdAtMillis": 1798618785594
+    },
+    {
+      "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_49_ee666bf13510",
+      "questionId": "ssc_gd_2025_20250207_constable_shift_2_q_49",
+      "testId": "ssc_gd_2025_20250207_constable_shift_2",
+      "questionOrder": 49,
+      "exam": "SSC GD",
+      "subject": "Maths",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #49 में Typo की समस्या",
+      "questionSnippet": "The third proportional of (x²·⁵ \/ y¹·⁵) × z³·⁵ and x⁰·²⁵ × (y⁰·²⁵ \/ z⁻⁰·²⁵) is:",
+      "status": "OPEN",
+      "createdAtMillis": 1798618488962
     },
     {
       "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_49_da8b75d465f8",
