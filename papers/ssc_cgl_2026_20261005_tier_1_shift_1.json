@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 2,
-  "versionTimestamp": 1798639486417,
+  "versionTimestamp": 1798639493590,
   "test": {
     "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 1)",
@@ -123,9 +123,42 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_5",
+      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_4",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 4,
+      "section": "Maths",
+      "questionEn": "What is the simple interest earned on an investment of ₹5,000 for a period of 3 years at an annual interest rate of 5%?",
+      "questionHi": "5% की वार्षिक ब्याज दर पर 3 वर्ष की अवधि के लिए ₹5,000 के निवेश पर अर्जित साधारण ब्याज क्या है?",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "₹750",
+        "₹800",
+        "₹850",
+        "₹900"
+      ],
+      "optionsHi": [
+        "₹750",
+        "₹800",
+        "₹850",
+        "₹900"
+      ],
+      "correctOptionIndex": 0,
+      "explanationEn": "Step: SI = (P * R * T) \/ 100 = (5000 * 5 * 3) \/ 100 = 750. \nShortcut: SI = Principal * (Rate * Time) \/ 100 = 5000 * 15 \/ 100 = 750. \nNote: Ensure time is in years and rate is annual.",
+      "explanationHi": "Step: SI = (P * R * T) \/ 100 = (5000 * 5 * 3) \/ 100 = 750। \nShortcut: SI = मूलधन * (दर * समय) \/ 100 = 5000 * 15 \/ 100 = 750। \nNote: सुनिश्चित करें कि समय वर्षों में है और दर वार्षिक है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2026-10-05",
+      "topic": "Simple Interest",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_5",
+      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
+      "questionOrder": 5,
       "section": "Reasoning",
       "questionEn": "Instruction: Choose the inference that are clearly supported by the statement.\nStatement: All applicants accepted into the highly competitive Master's program scored in the top 5% on the entrance examination, and submitted a strong letter of recommendation from a university professor.\nInferences:\nInference I: An applicant who did not score in the top 5% on the entrance examination was not accepted into the Master's program.\nInference II: A strong letter of recommendation from a university professor is the sole factor determining acceptance into the Master's program.",
       "questionHi": "निर्देश: वह निष्कर्ष चुनें जो कथन द्वारा स्पष्ट रूप से समर्थित हो।\nकथन: अत्यधिक प्रतिस्पर्धी मास्टर कार्यक्रम में स्वीकार किए गए सभी आवेदक प्रवेश परीक्षा में शीर्ष 5% में रहे, और एक विश्वविद्यालय के प्रोफेसर से अनुशंसा का एक मजबूत पत्र प्रस्तुत किया।\nनिष्कर्ष:\nनिष्कर्ष I: प्रवेश परीक्षा में शीर्ष 5% में स्कोर नहीं करने वाले आवेदक को मास्टर कार्यक्रम में स्वीकार नहीं किया गया था।\nनिष्कर्ष II: मास्टर कार्यक्रम में स्वीकृति निर्धारित करने वाला एकमात्र कारक विश्वविद्यालय के प्रोफेसर से अनुशंसा का एक मजबूत पत्र है।",
@@ -158,7 +191,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_6",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 5,
+      "questionOrder": 6,
       "section": "Reasoning",
       "questionEn": "If DOCTOR is coded as EPDUPS, how is EPDUPS coded?",
       "questionHi": "यदि DOCTOR को EPDUPS के रूप में कोडित किया जाता है, तो EPDUPS को कैसे कोडित किया जाता है?",
@@ -191,7 +224,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_7",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 6,
+      "questionOrder": 7,
       "section": "Reasoning",
       "questionEn": "Carefully examine the address below and identify which of the following alternatives matches the given address.\nMs. A. Mishra 8902 Crescent View, 10th Floor, Malviya Nagar Delhi - 110017\nAlternatives:\nA) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017\nB) Ms. A. Mishra, 8902 Crescent View, 9th Floor, Malviya Nagar, Delhi - 110018\nC) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110016\nD) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017",
       "questionHi": "नीचे दिए गए पते की सावधानीपूर्वक जांच करें और पहचानें कि निम्नलिखित में से कौन सा विकल्प दिए गए पते से मेल खाता है।\nMs. A. Mishra 8902 Crescent View, 10th Floor, Malviya Nagar Delhi - 110017\nविकल्प: A) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017\nB) Ms. A. Mishra, 8902 Crescent View, 9th Floor, Malviya Nagar, Delhi - 110018\nC) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110016\nD) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017",
@@ -211,7 +244,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step: Compare each component (Name, Building, Floor, Area, City, PIN) with alternatives A and D. Both are exact matches. \nShortcut: Scan for exact PIN code '110017' and '10th Floor'. \nNote: Punctuation differences like commas do not invalidate the text match if specified alternatives duplicate it.",
-      "explanationHi": "Step: प्रत्येक घटक (नाम, भवन, मंजिल, क्षेत्र, शहर, पिन) की तुलना विकल्प A और D से करें। दोनों सटीक मिलान हैं। \nShortcut: सटीक पिन कोड '110017' और '10th Floor' देखें। \nNote: अल्पविराम जैसे विराम चिह्न अंतर पाठ मिलान को अमान्य नहीं करते हैं यदि निर्दिष्ट विकल्प इसे डुप्लिकेट करते हैं।",
+      "explanationHi": "चरण: प्रत्येक घटक (नाम, भवन, मंजिल, क्षेत्र, शहर, पिन) की तुलना विकल्प A और D से करें। दोनों सटीक मिलान हैं। Shortcut: सटीक पिन कोड '110017' और '10th Floor' देखें। Note: अल्पविराम जैसे विराम चिह्न अंतर पाठ मिलान को अमान्य नहीं करते हैं यदि निर्दिष्ट विकल्प इसे डुप्लिकेट करते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -224,7 +257,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_8",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 7,
+      "questionOrder": 8,
       "section": "Reasoning",
       "questionEn": "In a certain code language, \"WORLD\" is written as \"DLROW.\" How will \"CHAIR\" be written in the same code language?",
       "questionHi": "एक निश्चित कूट भाषा में, \"WORLD\" को \"DLROW\" लिखा जाता है। उसी कूट भाषा में \"CHAIR\" को कैसे लिखा जाएगा?",
@@ -255,9 +288,42 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_9",
+      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
+      "questionOrder": 9,
+      "section": "Maths",
+      "questionEn": "Two pipes can fill a tank in 16 hours and 24 hours, respectively, while a third pipe can empty it in 48 hours. If all three pipes are opened together, what fraction of the tank will be filled in 8 hours?",
+      "questionHi": "दो पाइप एक टैंक को क्रमशः 16 घंटे और 24 घंटे में भर सकते हैं, जबकि तीसरा पाइप इसे 48 घंटे में खाली कर सकता है। यदि तीनों पाइपों को एक साथ खोल दिया जाए, तो 8 घंटे में टैंक का कितना भाग भर जाएगा?",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "2\/3",
+        "3\/4",
+        "5\/6",
+        "7\/8"
+      ],
+      "optionsHi": [
+        "2\/3",
+        "3\/4",
+        "5\/6",
+        "7\/8"
+      ],
+      "correctOptionIndex": 0,
+      "explanationEn": "Step: LCM of 16, 24, 48 = 48 units. Efficiencies: Pipe 1 = +3, Pipe 2 = +2, Pipe 3 = -1. Net = 4 units\/hr. \nShortcut: In 8 hours, work done = 8 * 4 = 32 units. Fraction = 32\/48 = 2\/3. \nNote: Outlet pipe efficiency is subtracted from inlet efficiencies.",
+      "explanationHi": "Step: 16, 24, 48 का लघुत्तम समापवर्त्य = 48 इकाइयाँ। दक्षता: पाइप 1 = +3, पाइप 2 = +2, पाइप 3 = -1। शुद्ध = 4 यूनिट\/घंटा। \nShortcut: 8 घंटे में, किया गया कार्य = 8 * 4 = 32 यूनिट। अंश = 32\/48 = 2\/3। \nNote: आउटलेट पाइप की दक्षता को इनलेट दक्षता से घटाया जाता है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2026-10-05",
+      "topic": "Time and Work",
+      "difficulty": "Moderate"
+    },
+    {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_10",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 8,
+      "questionOrder": 10,
       "section": "Reasoning",
       "questionEn": "Choose the option that perfectly matches the given address.\n\nOriginal Address:\n\nSuite No 18B7Grand Royal Residency Tower 14Saint Patrick Avenue Sector 9Brooklyn New York NY 11217United States of America",
       "questionHi": "दिए गए पते से बिल्कुल मेल खाने वाले विकल्प को चुनें।\n\nमूल पता:\nSuite No 18B7Grand Royal Residency Tower 14Saint Patrick Avenue Sector 9Brooklyn New York NY 11217United States of America",
@@ -277,7 +343,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step: Check for spelling, numbers, and spacing. Option 4 matches every character identically without typos. \nShortcut: Verify zip code '11217', tower '14', and spacing in 'New York'. \nNote: Small typos like missing spaces or transposed digits invalidate other choices.",
-      "explanationHi": "Step: वर्तनी, संख्याओं और रिक्ति की जाँच करें। विकल्प 4 बिना किसी टाइपो के प्रत्येक वर्ण से बिल्कुल मेल खाता है। \nShortcut: पिन कोड '11217', टॉवर '14', और 'New York' में रिक्ति सत्यापित करें। \nNote: गायब रिक्त स्थान या स्थानांतरित अंकों जैसे छोटे टाइपो अन्य विकल्पों को अमान्य करते हैं।",
+      "explanationHi": "चरण: वर्तनी, संख्याओं और रिक्ति की जाँच करें। विकल्प 4 बिना किसी टाइपो के प्रत्येक वर्ण से बिल्कुल मेल खाता है। Shortcut: पिन कोड '11217', टॉवर '14', और 'New York' में रिक्ति सत्यापित करें। Note: गायब रिक्त स्थान या स्थानांतरित अंकों जैसे छोटे टाइपो अन्य विकल्पों को अमान्य करते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -290,7 +356,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_11",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 9,
+      "questionOrder": 11,
       "section": "Reasoning",
       "questionEn": "Directions: Use the following definitions to answer the question that follows.\n1. P # Q means P is the father of Q.\n2. P $ Q means P is the sister of Q.\n3. P * Q means P is the son of Q.\n4. P ^ Q means P is the wife of Q.\n5. P ! Q means P is the mother of Q.\nQuestion: If 'M ! N * O # P ^ Q', how is Q related to M?",
       "questionHi": "दिशा-निर्देश: निम्नलिखित प्रश्न का उत्तर देने के लिए निम्नलिखित परिभाषाओं का उपयोग करें।\n1. P # Q का अर्थ है P, Q का पिता है।\n2. P $ Q का अर्थ है P, Q की बहन है।\n3. P * Q का अर्थ है P, Q का पुत्र है।\n4. P ^ Q का अर्थ है P, Q की पत्नी है।\n5. P ! Q का अर्थ है P, Q की माता है।\nप्रश्न: यदि 'M ! N * O # P ^ Q' है, तो Q, M से किस प्रकार संबंधित है?",
@@ -323,7 +389,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_12",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 10,
+      "questionOrder": 12,
       "section": "Reasoning",
       "questionEn": "Study the pattern in the given series and find the next set of letters in the series.\nHAB, DBX, ZCT, ?",
       "questionHi": "दी गई श्रृंखला में पैटर्न का अध्ययन करें और श्रृंखला में अक्षरों का अगला सेट ज्ञात करें।\nHAB, DBX, ZCT, ?",
@@ -356,7 +422,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_13",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 11,
+      "questionOrder": 13,
       "section": "Reasoning",
       "questionEn": "Which of the following centre code does not follow the pattern of \"two consonants followed by the sum of their positions in the alphabet\"?",
       "questionHi": "निम्नलिखित में से कौन सा केंद्र कोड \"वर्णमाला में उनके पदों के योग के बाद दो व्यंजन\" के पैटर्न का पालन नहीं करता है?",
@@ -389,7 +455,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_14",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 12,
+      "questionOrder": 14,
       "section": "Reasoning",
       "questionEn": "During a high-stakes client meeting, two of your coworkers suddenly engage in a heated argument. The client becomes visibly uncomfortable and stressed by the unprofessional display. What is the most effective and professional action for you to take to manage the situation?",
       "questionHi": "एक उच्च-दांव वाली ग्राहक बैठक के दौरान, आपके दो सहकर्मी अचानक गरما-गरम बहस में उलझ जाते हैं। अव्यवसायिक प्रदर्शन से ग्राहक स्पष्ट रूप से असहज और तनावग्रस्त हो जाता है। स्थिति को प्रबंधित करने के लिए आपके लिए सबसे प्रभावी और पेशेवर कार्रवाई क्या है?",
@@ -422,7 +488,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_15",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 13,
+      "questionOrder": 15,
       "section": "Reasoning",
       "questionEn": "Read the question carefully and choose the most appropriate option.\nYou are a district officer. A new road project requires the relocation of several street vendors who depend on the area for their livelihood. What would you do?",
       "questionHi": "प्रश्न को ध्यान से पढ़ें और सबसे उपयुक्त विकल्प चुनें।\nआप एक जिला अधिकारी हैं। एक नई सड़क परियोजना के लिए कई सड़क विक्रेताओं के पुनर्स्थापन की आवश्यकता है जो अपनी आजीविका के लिए क्षेत्र पर निर्भर हैं। आप क्या करेंगे?",
@@ -455,7 +521,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_16",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 14,
+      "questionOrder": 16,
       "section": "Reasoning",
       "questionEn": "Choose the option which is exactly similar to: Flat 302, Anant Residency, Dhole Patil Road, Pune-411001",
       "questionHi": "उस विकल्प को चुनें जो इसके बिल्कुल समान है: Flat 302, Anant Residency, Dhole Patil Road, Pune-411001",
@@ -475,7 +541,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step: Compare text character by character. Option 1 is an identical match. \nShortcut: Check flat numbers, city names, and punctuation marks simultaneously. \nNote: Even a single altered character makes an option incorrect.",
-      "explanationHi": "Step: अक्षर दर अक्षर पाठ की तुलना करें। विकल्प 1 एक समान मिलान है। \nShortcut: फ्लैट नंबर, शहर के नाम और विराम चिह्नों की एक साथ जांच करें। \nNote: एक भी बदला हुआ वर्ण विकल्प को गलत बनाता है।",
+      "explanationHi": "चरण: अक्षर दर अक्षर पाठ की तुलना करें। विकल्प 1 एक समान मिलान है। Shortcut: फ्लैट नंबर, शहर के नाम और विराम चिह्नों की एक साथ जांच करें। Note: एक भी बदला हुआ वर्ण विकल्प को गलत बनाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -488,7 +554,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_17",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 15,
+      "questionOrder": 17,
       "section": "Reasoning",
       "questionEn": "What should come in place of question mark (?) in the following analogy?\n\nZXV : YWU :: TRP : ?",
       "questionHi": "निम्नलिखित सादृश्य में प्रश्न चिह्न (?) के स्थान पर क्या आना चाहिए?\n\nZXV : YWU :: TRP : ?",
@@ -521,7 +587,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_18",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 16,
+      "questionOrder": 18,
       "section": "Reasoning",
       "questionEn": "In the given question, a few statements have been given followed by conclusions based on them. Consider the statements to be true and answer which of the given conclusions logically follow the statement.\n\nStatements\n1. Some journalists are activists.\n2. No activist is impartial.\n3. All impartial persons are trusted.\n\nConclusions\nI. Some journalists are not impartial.\nII. No journalist is trusted.\nIII. Some activists are not trusted.\nIV. All trusted persons are impartial.",
       "questionHi": "दिए गए प्रश्न में, कुछ कथन दिए गए हैं जिनके बाद उन पर आधारित निष्कर्ष दिए गए हैं। कथनों को सत्य मानिए और उत्तर दीजिए कि दिए गए निष्कर्षों में से कौन सा कथन का तार्किक रूप से अनुसरण करता है।\n\nकथन\n1. कुछ पत्रकार कार्यकर्ता हैं।\n2. कोई भी कार्यकर्ता निष्पक्ष नहीं है।\n3. सभी निष्पक्ष व्यक्ति भरोसेमंद हैं।\n\nनिष्कर्ष\nI. कुछ पत्रकार निष्पक्ष नहीं हैं।\nII. किसी भी पत्रकार पर भरोसा नहीं किया जाता है।\nIII. कुछ कार्यकर्ताओं पर भरोसा नहीं किया जाता है।\nIV. सभी भरोसेमंद व्यक्ति निष्पक्ष हैं।",
@@ -554,7 +620,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_19",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 17,
+      "questionOrder": 19,
       "section": "Reasoning",
       "questionEn": "A department manager must deliver bad news about a high-stakes, rejected project proposal to a team that invested months of hard work and late nights into its development.\n\nWhich of the following approaches demonstrates the highest level of emotional intelligence (EQ)?",
       "questionHi": "एक विभाग प्रबंधक को एक उच्च-दांव वाले, अस्वीकृत परियोजना प्रस्ताव के बारे में एक ऐसी टीम को बुरी खबर देनी चाहिए जिसने इसके विकास में महीनों की कड़ी मेहनत और देर रातें निवेश की हैं।\n\nनिम्नलिखित में से कौन सा दृष्टिकोण उच्चतम स्तर की भावनात्मक बुद्धिमत्ता (EQ) को प्रदर्शित करता है?",
@@ -587,7 +653,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_20",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 18,
+      "questionOrder": 20,
       "section": "Reasoning",
       "questionEn": "Urban traffic congestion is leading to massive loss of productivity. What is the most effective solution the government should implement?",
       "questionHi": "शहरी यातायात भीड़भाड़ से उत्पादकता का भारी नुकसान हो रहा है। सरकार को कौन सा सबसे प्रभावी समाधान लागू करना चाहिए?",
@@ -620,7 +686,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_21",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 19,
+      "questionOrder": 21,
       "section": "Reasoning",
       "questionEn": "A regular client frequently calls you after working hours to discuss personal issues that are unrelated to your business contract. These calls are starting to affect your work-life balance. What should you do?",
       "questionHi": "एक नियमित ग्राहक व्यावसायिक अनुबंध से संबंधित व्यक्तिगत मुद्दों पर चर्चा करने के लिए अक्सर काम के घंटों के बाद आपको फोन करता है। ये कॉल आपके कार्य-जीवन संतुलन को प्रभावित करने लगे हैं। आपको क्या करना चाहिए?",
@@ -653,7 +719,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_22",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 20,
+      "questionOrder": 22,
       "section": "Reasoning",
       "questionEn": "Read the statement carefully and assume it to be true. Then examine the two conclusions given below it and decide which conclusion(s), if any, logically follow from the statement.\nStatement:\nA national health mission has expanded telemedicine services to rural regions to improve accessibility to specialist medical consultations.\nConclusions:\nI. Rural areas face limitations in accessing healthcare specialists.\nII. The initiative aims to improve healthcare accessibility.",
       "questionHi": "कथन को ध्यान से पढ़ें और इसे सत्य मानें। फिर इसके नीचे दिए गए दो निष्कर्षों की जाँच करें और तय करें कि कौन सा\/से निष्कर्ष तार्किक रूप से कथन का अनुसरण करता है\/हैं।\nकथन:\nएक राष्ट्रीय स्वास्थ्य मिशन ने विशेषज्ञ चिकित्सा परामर्श तक पहुंच में सुधार के लिए ग्रामीण क्षेत्रों में टेलीमेडिसिन सेवाओं का विस्तार किया है।\nनिष्कर्ष:\nI. ग्रामीण क्षेत्रों को स्वास्थ्य सेवा विशेषज्ञों तक पहुँचने में सीमाओं का सामना करना पड़ता है।\nII. इस पहल का उद्देश्य स्वास्थ्य सेवा की पहुँच में सुधार करना है।",
@@ -686,7 +752,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_23",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 21,
+      "questionOrder": 23,
       "section": "Reasoning",
       "questionEn": "In a certain code language, \"THINGS\" is written as \"TiIoGt\". How will \"BRIGHT\" be written in the same code language?",
       "questionHi": "एक निश्चित कूट भाषा में, \"THINGS\" को \"TiIoGt\" लिखा जाता है। उसी कूट भाषा में \"BRIGHT\" को कैसे लिखा जाएगा?",
@@ -719,7 +785,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_24",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 22,
+      "questionOrder": 24,
       "section": "Reasoning",
       "questionEn": "The plant manager has introduced a mandatory virtual reality (VR) safety training program for all employees handling high-voltage machinery to reduce workplace accidents. Which assumption underlies this program?",
       "questionHi": "प्लांट मैनेजर ने कार्यस्थल की दुर्घटनाओं को कम करने के लिए उच्च-वोल्टेज मशीनरी को संभालने वाले सभी कर्मचारियों के लिए एक अनिवार्य वर्चुअल रियलिटी (वीआर) सुरक्षा प्रशिक्षण कार्यक्रम शुरू किया है। इस कार्यक्रम के पीछे कौन सी धारणा निहित है?",
@@ -752,7 +818,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_25",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 23,
+      "questionOrder": 25,
       "section": "Reasoning",
       "questionEn": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters\/number of consonants\/vowels in the word.)\nSimmer : Boil :: Chill : ?",
       "questionHi": "उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है। (शब्दों को सार्थक अंग्रेजी शब्दों के रूप में माना जाना चाहिए और शब्द में अक्षरों की संख्या\/व्यंजनों\/स्वरों की संख्या के आधार पर एक दूसरे से संबंधित नहीं होना चाहिए।)\nSimmer : Boil :: Chill : ?",
@@ -765,10 +831,10 @@
         "Melt"
       ],
       "optionsHi": [
-        "ठंडा",
-        "जमाना",
-        "गरम",
-        "पिघलना"
+        "कूल",
+        "फरीज़े",
+        "वारम",
+        "मेलट"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step: Determine the semantic relationship of degree of intensity between the words. \nShortcut: Boil is an intense form of simmer; Freeze is an intense form of chill. \nNote: Intensity scale analogies are common in verbal reasoning.",
@@ -785,7 +851,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_26",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 24,
+      "questionOrder": 26,
       "section": "GK",
       "questionEn": "The concept of a socialist economy was propounded by:",
       "questionHi": "समाजवादी अर्थव्यवस्था की अवधारणा किसके द्वारा प्रतिपादित की गई थी:",
@@ -818,7 +884,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_27",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 25,
+      "questionOrder": 27,
       "section": "GK",
       "questionEn": "Which of the following factors does NOT determine demand?",
       "questionHi": "निम्नलिखित में से कौन सा कारक मांग निर्धारित नहीं करता है?",
@@ -851,7 +917,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_28",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 26,
+      "questionOrder": 28,
       "section": "GK",
       "questionEn": "Which BRICS nation uses the Ruble as its official currency?",
       "questionHi": "कौन सा ब्रिक्स राष्ट्र रूबल को अपनी आधिकारिक मुद्रा के रूप में उपयोग करता है?",
@@ -884,7 +950,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_29",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 27,
+      "questionOrder": 29,
       "section": "GK",
       "questionEn": "What is the term for a score of zero in tennis?",
       "questionHi": "टेनिस में शून्य के स्कोर के लिए किस शब्द का उपयोग किया जाता है?",
@@ -897,10 +963,10 @@
         "Ace"
       ],
       "optionsHi": [
-        "लव (लोवे)",
-        "ड्यूस (Deuce)",
-        "एडवांटेज (Advantage)",
-        "ऐस (अके)"
+        "लोवे",
+        "डेुके",
+        "अडवानटागे",
+        "अके"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step: Identify tennis terminology for scores. \nShortcut: 'Love' represents a score of zero. \nNote: Derived from the French word 'l’œuf' meaning egg (shape of zero).",
@@ -917,7 +983,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_30",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 28,
+      "questionOrder": 30,
       "section": "GK",
       "questionEn": "The final of the 2017 FIFA U-17 World Cup was held in Kolkata. Which stadium hosted the final match?",
       "questionHi": "2017 फीफा अंडर-17 विश्व कप का फाइनल कोलकाता में आयोजित किया गया था। किस स्टेडियम ने फाइनल मैच की मेजबानी की थी?",
@@ -950,10 +1016,10 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_31",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 29,
+      "questionOrder": 31,
       "section": "GK",
       "questionEn": "What is \"En Passant\" in chess?",
-      "questionHi": "शतरंज में \"En Passant\" (En Passant) क्या है?",
+      "questionHi": "शतरंज में \"En Passant\" क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -983,7 +1049,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_32",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 30,
+      "questionOrder": 32,
       "section": "GK",
       "questionEn": "In September 2021, who was appointed Tamil Nadu's Governor by then President of India Ram Nath Kovind?",
       "questionHi": "सितंबर 2021 में, तत्कालीन भारत के राष्ट्रपति राम नाथ कोविंद द्वारा तमिलनाडु का राज्यपाल किसे नियुक्त किया गया था?",
@@ -1016,7 +1082,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_33",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 31,
+      "questionOrder": 33,
       "section": "GK",
       "questionEn": "Who among the following was the last ruler of the Pallava dynasty?",
       "questionHi": "निम्नलिखित में से कौन पल्लव वंश का अंतिम शासक था?",
@@ -1049,7 +1115,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_34",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 32,
+      "questionOrder": 34,
       "section": "GK",
       "questionEn": "Which of the following statements is INCORRECT with reference to the development of ports in India?",
       "questionHi": "भारत में बंदरगाहों के विकास के संदर्भ में निम्नलिखित में से कौन सा कथन गलत है?",
@@ -1082,7 +1148,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_35",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 33,
+      "questionOrder": 35,
       "section": "GK",
       "questionEn": "What is the 'gharana' system in Hindustani music?",
       "questionHi": "हिन्दुस्तानी संगीत में 'घराना' प्रणाली क्या है?",
@@ -1115,7 +1181,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_36",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 34,
+      "questionOrder": 36,
       "section": "GK",
       "questionEn": "Consider the following statements about the international comparisons of human development:\n1. The territorial area of a country and per capita income are directly related to human development.\n2. Generally, countries with low levels of human development tend to spend more on defence rather than social sectors.\n3. Countries with high levels of human development invest more in the social sectors.\nWhich of the statements given above is\/are CORRECT?",
       "questionHi": "मानव विकास की अंतरराष्ट्रीय तुलना के बारे में निम्नलिखित कथनों पर विचार करें:\n1. किसी देश का क्षेत्रीय क्षेत्रफल और प्रति व्यक्ति आय सीधे मानव विकास से संबंधित हैं।\n2. आम तौर पर, निम्न मानव विकास स्तर वाले देश सामाजिक क्षेत्रों के बजाय रक्षा पर अधिक खर्च करते हैं।\n3. उच्च मानव विकास स्तर वाले देश सामाजिक क्षेत्रों में अधिक निवेश करते हैं।\nउपर्युक्त में से कौन सा\/से कथन सही है\/हैं?",
@@ -1148,7 +1214,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_37",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 35,
+      "questionOrder": 37,
       "section": "GK",
       "questionEn": "Which is correct about the long jump runway and take-off board?",
       "questionHi": "लंबी कूद रनवे और टेक-ऑफ बोर्ड के बारे में कौन सा सही है?",
@@ -1181,7 +1247,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_38",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 36,
+      "questionOrder": 38,
       "section": "GK",
       "questionEn": "Bara Pani Lake is located in which Indian state?",
       "questionHi": "बड़ा पानी झील किस भारतीय राज्य में स्थित है?",
@@ -1214,7 +1280,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_39",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 37,
+      "questionOrder": 39,
       "section": "GK",
       "questionEn": "Indian planning was inspired by",
       "questionHi": "भारतीय योजना किससे प्रेरित थी",
@@ -1247,7 +1313,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_40",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 38,
+      "questionOrder": 40,
       "section": "GK",
       "questionEn": "With reference to the 'Indian Ocean Dipole (IOD)', which of the following statements is\/are correct?\n1. IOD phenomenon is characterized by a difference in sea surface temperature between the tropical Western Indian Ocean and the tropical Eastern Pacific Ocean.\n2. An IOD phenomenon can influence an El Niño's impact on the monsoon.",
       "questionHi": "'हिंद महासागर द्विध्रुव (IOD)' के संदर्भ में, निम्नलिखित में से कौन सा\/से कथन सही है\/हैं?\n1. IOD घटना को उष्णकटिबंधीय पश्चिमी हिंद महासागर और उष्णकटिबंधीय पूर्वी प्रशांत महासागर के बीच समुद्र की सतह के तापमान में अंतर की विशेषता है।\n2. एक IOD घटना मानसून पर अल नीनो के प्रभाव को प्रभावित कर सकती है।",
@@ -1280,7 +1346,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_41",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 39,
+      "questionOrder": 41,
       "section": "GK",
       "questionEn": "Which Mahajanapada was located at the modern location of Rajori & Hajra (Kashmir) with its capital at Pooncha?",
       "questionHi": "कौन सा महाजनपद आधुनिक राजोरी और हाजरा (कश्मीर) के स्थान पर स्थित था जिसकी राजधानी पुंछ में थी?",
@@ -1313,7 +1379,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_42",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 40,
+      "questionOrder": 42,
       "section": "GK",
       "questionEn": "Under which article of the Indian Constitution is the office of the President of India established?",
       "questionHi": "भारतीय संविधान के किस अनुच्छेद के तहत भारत के राष्ट्रपति का पद स्थापित किया गया है?",
@@ -1346,7 +1412,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_43",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 41,
+      "questionOrder": 43,
       "section": "GK",
       "questionEn": "What specific restriction is placed on a Minister or the Advocate-General when they participate in the proceedings of a House under Article 177 of the Indian Constitution?",
       "questionHi": "भारतीय संविधान के अनुच्छेद 177 के तहत जब कोई मंत्री या महाधिवक्ता सदन की कार्यवाही में भाग लेता है, तो उस पर क्या विशेष प्रतिबंध लगाया जाता है?",
@@ -1379,7 +1445,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_44",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 42,
+      "questionOrder": 44,
       "section": "GK",
       "questionEn": "Aus', 'Aman', and 'Boro' are varieties of:",
       "questionHi": "'औस', 'अमन' और 'बोरो' किसकी किस्में हैं?",
@@ -1412,7 +1478,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_45",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 43,
+      "questionOrder": 45,
       "section": "GK",
       "questionEn": "In the Indian parliamentary system, which statement best describes the doctrine of collective responsibility?",
       "questionHi": "भारतीय संसदीय प्रणाली में, कौन सा कथन सामूहिक उत्तरदायित्व के सिद्धांत का सबसे अच्छा वर्णन करता है?",
@@ -1445,7 +1511,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_46",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 44,
+      "questionOrder": 46,
       "section": "GK",
       "questionEn": "Consider the following statements:\n1. Five products from Tamil Nadu were awarded the Geographical Indication (GI) tag in December 2025.\n2. Thooyamalli, a traditional rice variety, was among the products that received the GI tag in December 2025.\nWhich of the statements given above is\/are correct?",
       "questionHi": "निम्नलिखित कथनों पर विचार करें:\n1. दिसंबर 2025 में तमिलनाडु के पांच उत्पादों को भौगोलिक संकेत (GI) टैग प्रदान किया गया।\n2. पारंपरिक चावल की किस्म थूयामल्ली, दिसंबर 2025 में GI टैग प्राप्त करने वाले उत्पादों में शामिल थी।\nउपरोक्त में से कौन सा\/से कथन सही है\/हैं?",
@@ -1478,7 +1544,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_47",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 45,
+      "questionOrder": 47,
       "section": "GK",
       "questionEn": "In which year did India face a balance-of-payments crisis that led to the introduction of economic reforms?",
       "questionHi": "भारत को किस वर्ष भुगतान संतुलन संकट का सामना करना पड़ा जिसके कारण आर्थिक सुधारों की शुरुआत हुई?",
@@ -1511,7 +1577,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_48",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 46,
+      "questionOrder": 48,
       "section": "GK",
       "questionEn": "Who is the author of the grammar text Ashtadhyayi?",
       "questionHi": "व्याकरण ग्रंथ 'अष्टाध्यायी' के लेखक कौन हैं?",
@@ -1544,7 +1610,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_49",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 47,
+      "questionOrder": 49,
       "section": "GK",
       "questionEn": "Which international Institutions provided financial assistance to India to overcome the severe balance of payments crisis in 1991?",
       "questionHi": "1991 में गंभीर भुगतान संतुलन संकट से उबरने के लिए किस अंतरराष्ट्रीय संस्थान ने भारत को वित्तीय सहायता प्रदान की थी?",
@@ -1577,7 +1643,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_50",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 48,
+      "questionOrder": 50,
       "section": "GK",
       "questionEn": "A wire of length L and diameter d extends under a tensile force F. If both its length and diameter are doubled while the same force is applied, what will be its new extension relative to the original extension? Assume that the material remains unchanged and the wire is within its elastic limit.",
       "questionHi": "लंबाई L और व्यास d का एक तार एक तन्य बल F के तहत खिंचता है। यदि समान बल लागू करते समय इसकी लंबाई और व्यास दोनों को दोगुना कर दिया जाए, तो मूल विस्तार के सापेक्ष इसका नया विस्तार क्या होगा? मान लीजिए कि सामग्री अपरिवर्तित रहती है और तार अपनी लोचदार सीमा के भीतर है।",
@@ -1606,72 +1672,6 @@
       "examDate": "2026-10-05",
       "topic": "Physics - Elasticity",
       "difficulty": "Hard"
-    },
-    {
-      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_4",
-      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 49,
-      "section": "Maths",
-      "questionEn": "What is the simple interest earned on an investment of ₹5,000 for a period of 3 years at an annual interest rate of 5%?",
-      "questionHi": "5% की वार्षिक ब्याज दर पर 3 वर्ष की अवधि के लिए ₹5,000 के निवेश पर अर्जित साधारण ब्याज क्या है?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "₹750",
-        "₹800",
-        "₹850",
-        "₹900"
-      ],
-      "optionsHi": [
-        "₹750",
-        "₹800",
-        "₹850",
-        "₹900"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Step: SI = (P * R * T) \/ 100 = (5000 * 5 * 3) \/ 100 = 750. \nShortcut: SI = Principal * (Rate * Time) \/ 100 = 5000 * 15 \/ 100 = 750. \nNote: Ensure time is in years and rate is annual.",
-      "explanationHi": "Step: SI = (P * R * T) \/ 100 = (5000 * 5 * 3) \/ 100 = 750। \nShortcut: SI = मूलधन * (दर * समय) \/ 100 = 5000 * 15 \/ 100 = 750। \nNote: सुनिश्चित करें कि समय वर्षों में है और दर वार्षिक है।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC CGL",
-      "year": 2026,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2026-10-05",
-      "topic": "Simple Interest",
-      "difficulty": "Easy"
-    },
-    {
-      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_9",
-      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 50,
-      "section": "Maths",
-      "questionEn": "Two pipes can fill a tank in 16 hours and 24 hours, respectively, while a third pipe can empty it in 48 hours. If all three pipes are opened together, what fraction of the tank will be filled in 8 hours?",
-      "questionHi": "दो पाइप एक टैंक को क्रमशः 16 घंटे और 24 घंटे में भर सकते हैं, जबकि तीसरा पाइप इसे 48 घंटे में खाली कर सकता है। यदि तीनों पाइपों को एक साथ खोल दिया जाए, तो 8 घंटे में टैंक का कितना भाग भर जाएगा?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "2\/3",
-        "3\/4",
-        "5\/6",
-        "7\/8"
-      ],
-      "optionsHi": [
-        "2\/3",
-        "3\/4",
-        "5\/6",
-        "7\/8"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Step: LCM of 16, 24, 48 = 48 units. Efficiencies: Pipe 1 = +3, Pipe 2 = +2, Pipe 3 = -1. Net = 4 units\/hr. \nShortcut: In 8 hours, work done = 8 * 4 = 32 units. Fraction = 32\/48 = 2\/3. \nNote: Outlet pipe efficiency is subtracted from inlet efficiencies.",
-      "explanationHi": "Step: 16, 24, 48 का लघुत्तम समापवर्त्य = 48 इकाइयाँ। दक्षता: पाइप 1 = +3, पाइप 2 = +2, पाइप 3 = -1। शुद्ध = 4 यूनिट\/घंटा। \nShortcut: 8 घंटे में, किया गया कार्य = 8 * 4 = 32 यूनिट। अंश = 32\/48 = 2\/3। \nNote: आउटलेट पाइप की दक्षता को इनलेट दक्षता से घटाया जाता है।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC CGL",
-      "year": 2026,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2026-10-05",
-      "topic": "Time and Work",
-      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_51",
@@ -1844,7 +1844,7 @@
       "questionOrder": 56,
       "section": "Maths",
       "questionEn": "If tanx=cot(3x-30°), and x is an acute angle, find the value of x",
-      "questionHi": "यदि tanx=cot(3x-30°), और x एक न्यून कोण है, तो x का मान ज्ञात कीजिए।",
+      "questionHi": "यदि tan x = cot(3x - 30°), और x एक न्यून कोण है, तो x का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2108,7 +2108,7 @@
       "questionOrder": 64,
       "section": "Maths",
       "questionEn": "If A + B = C, then find the value of tanAtanBtanC .",
-      "questionHi": "यदि A + B = C है, तो tanAtanBtanC का मान ज्ञात कीजिए।",
+      "questionHi": "यदि A + B = C है, तो tan A tan B tan C का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2125,7 +2125,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step: Since A + B = C, tan(A + B) = tan C. Using formula: (tan A + tan B) \/ (1 − tan A tan B) = tan C. Cross-multiplying: tan A + tan B = tan C − tan A tan B tan C. Rearranging: tan A tan B tan C = tan C − tan A − tan B. Shortcut: Standard identity for angles where A + B = C. Note: If A + B + C = 180°, then tan A + tan B + tan C = tan A tan B tan C.",
-      "explanationHi": "Step: दिया है A + B = C, अतः tan(A + B) = tan C। सूत्र से: (tan A + tan B) \/ (1 − tan A tan B) = tan C। तिर्यक गुणा करने पर: tan A + tan B = tan C − tan A tan B tan C। पक्षांतरण करने पर: tan A tan B tan C = tan C − tan A − tan B। Shortcut: जब A + B = C हो, तो यह एक मानक त्रिकोणमितीय सर्वसमिका है। Note: यदि A + B + C = 180° हो, तो tan A + tan B + tan C = tan A tan B tan C होता है।",
+      "explanationHi": "Step: दिया है A + B = C, अतः tan(A + B) = tan C। सूत्र से: (tan A + tan B) \/ (1 - tan A tan B) = tan C। तिर्यक गुणा करने पर: tan A + tan B = tan C - tan A tan B tan C। पक्षांतरण करने पर: tan A tan B tan C = tan C - tan A - tan B। Shortcut: जब A + B = C हो, तो यह एक मानक त्रिकोणमितीय सर्वसमिका है। Note: यदि A + B + C = 180° हो, तो tan A + tan B + tan C = tan A tan B tan C होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2252,12 +2252,12 @@
       "optionsHi": [
         "55°",
         "50°",
-        "65^(∘)",
-        "60^(∘)"
+        "65°",
+        "60°"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC. In ΔADE and ΔABC, ∠A is common and sides are proportional, so ΔADE ~ ΔABC (SAS similarity). Hence, ∠ADE = ∠ABC = 65°. Given ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° − 15° = 50°. In ΔABC, ∠A = 180° − (65° + 50°) = 65°. Shortcut: Direct similarity gives ∠ADE = ∠B = 65°, so ∠C = 50°, thus ∠A = 180° − (65° + 50°) = 65°. Note: Corresponding angles of similar triangles are equal.",
-      "explanationHi": "चरण: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC। ΔADE और ΔABC में, ∠ A उभयनिष्ठ है और भुजाएँ आनुपातिक हैं, इसलिए ΔADE ~ ΔABC ( SAS समानता)। अतः, ∠ ADE = ∠ ABC = 65°. दिया गया है ∠ ADE = ∠ ACB + 15° ⇒ ∠ ACB = 65° − 15° = 50°. ΔABC में, ∠ A = 180° - (65° + 50°) = 65°. शॉर्टकट: सीधी समानता ∠ ADE = ∠ B = 65° देती है, इसलिए ∠ C = 50°, इस प्रकार ∠ A = 180° - (65° + 50°) = 65°। नोट: समरूप त्रिभुजों के संगत कोण बराबर होते हैं।",
+      "explanationHi": "Step: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC। कोण A उभयनिष्ठ है, इसलिए ΔADE ~ ΔABC (SAS समरूपता)। अतः ∠ADE = ∠ABC = 65°। दिया है ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° - 15° = 50°। ΔABC में, ∠A = 180° - (65° + 50°) = 65°। Shortcut: समरूपता से ∠ADE = ∠B = 65°, जिससे ∠C = 50° प्राप्त होता है, अतः ∠A = 180° - 115° = 65°। Note: समरूप त्रिभुजों के संगत कोण बराबर होते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
