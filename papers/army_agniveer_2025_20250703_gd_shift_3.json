@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798629020042,
+  "version": 3,
+  "versionTimestamp": 1798629079180,
   "test": {
     "testId": "army_agniveer_2025_20250703_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (03 Jul, Shift 3)",
@@ -27,7 +27,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_1",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 1,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "At the 25th IIFA function held in Jaipur in March 2025, which film won the award for Best Picture?",
       "questionHi": "मार्च 2025 में जयपुर में आयोजित 25वें IIFA समारोह में किस फिल्म ने सर्वश्रेष्ठ फिल्म का पुरस्कार जीता?",
       "latexFormula": "",
@@ -54,13 +54,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Current Affairs",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_2",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 2,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Directive Principles of State Policy are in which Part of the Constitution?",
       "questionHi": "राज्य के नीति निर्देशक तत्व संविधान के किस भाग में हैं?",
       "latexFormula": "",
@@ -93,7 +93,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_3",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 3,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "In Maharashtra, the Ajanta Caves are located in which district?",
       "questionHi": "महाराष्ट्र में, अजंता की गुफाएं किस जिले में स्थित हैं?",
       "latexFormula": "",
@@ -119,14 +119,14 @@
       "shift": "Shift 3",
       "tier": "GD",
       "examDate": "2025-07-03",
-      "topic": "Geography/History",
-      "difficulty": "Medium"
+      "topic": "Geography\/History",
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_4",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 4,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which is the only active volcano located in the Andaman and Nicobar Islands?",
       "questionHi": "अंडमान और निकोबार द्वीप समूह में स्थित एकमात्र सक्रिय ज्वालामुखी कौन सा है?",
       "latexFormula": "",
@@ -153,13 +153,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Geography",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_5",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 5,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "When was the Indian Air Force established?",
       "questionHi": "भारतीय वायु सेना की स्थापना कब हुई थी?",
       "latexFormula": "",
@@ -192,7 +192,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_6",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 6,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What type of body is India’s Finance Commission?",
       "questionHi": "भारत का वित्त आयोग किस प्रकार का निकाय है?",
       "latexFormula": "",
@@ -219,13 +219,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Polity",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_7",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 7,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who was the President of the Indian National Congress in 1896?",
       "questionHi": "1896 में भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन थे?",
       "latexFormula": "",
@@ -258,7 +258,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_8",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 8,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following did not follow the rules made by Brahmans in ancient India?",
       "questionHi": "प्राचीन भारत में निम्नलिखित में से किसने ब्राह्मणों द्वारा बनाए गए नियमों का पालन नहीं किया?",
       "latexFormula": "",
@@ -291,7 +291,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_9",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 9,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What is the primary characteristic of Indian classical music?",
       "questionHi": "भारतीय शास्त्रीय संगीत की मुख्य विशेषता क्या है?",
       "latexFormula": "",
@@ -318,13 +318,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Art and Culture",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_10",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 10,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What was the theme of the World Economic Forum held in Davos?",
       "questionHi": "दावोस में आयोजित विश्व आर्थिक मंच का विषय क्या था?",
       "latexFormula": "",
@@ -351,20 +351,20 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Current Affairs",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_11",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 11,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Kakori Conspiracy (Train Action) was led by which revolutionary fighters?",
       "questionHi": "काकोरी षड्यंत्र (ट्रेन एक्शन) का नेतृत्व किन क्रांतिकारी सेनानियों ने किया था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
         "Subhas Chandra Bose and Bhagat Singh",
-        "Ram Prasad Bismil and Ashfaqulla Khan",
+        "Ram Prasad Bismil and Ashfaqullah Khan",
         "Chandrashekhar Azad and Rajguru",
         "Lala Lajpat Rai and Sukhdev"
       ],
@@ -390,7 +390,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_12",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 12,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who received the Padma Bhushan award posthumously in the field of Literature and Education in 2025?",
       "questionHi": "2025 में साहित्य और शिक्षा के क्षेत्र में मरणोपरांत पद्म भूषण पुरस्कार किसे मिला?",
       "latexFormula": "",
@@ -417,13 +417,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Current Affairs",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_13",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 13,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What is the famous painting style of West Bengal?",
       "questionHi": "पश्चिम बंगाल की प्रसिद्ध चित्रकला शैली कौन सी है?",
       "latexFormula": "",
@@ -441,8 +441,8 @@
         "फड़ पेंटिंग"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Identify regional art. Shortcut: Kalighat = Kolkata/Bengal. Note: Known for bold lines.",
-      "explanationHi": "चरण: क्षेत्रीय कला की पहचान करें। शॉर्टकट: कालीघाट = कोलकाता/बंगाल। नोट: बोल्ड लाइनों के लिए जाना जाता है।",
+      "explanationEn": "Step: Identify regional art. Shortcut: Kalighat = Kolkata\/Bengal. Note: Known for bold lines.",
+      "explanationHi": "चरण: क्षेत्रीय कला की पहचान करें। शॉर्टकट: कालीघाट = कोलकाता\/बंगाल। नोट: बोल्ड लाइनों के लिए जाना जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -456,7 +456,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_14",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 14,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "In which state can we commonly see the dispersed settlement pattern?",
       "questionHi": "किस राज्य में हम आमतौर पर बिखरी हुई बस्ती पैटर्न देख सकते हैं?",
       "latexFormula": "",
@@ -483,13 +483,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Geography",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_15",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 15,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What is the definition of a village in India?",
       "questionHi": "भारत में गाँव की परिभाषा क्या है?",
       "latexFormula": "",
@@ -497,13 +497,13 @@
       "optionsEn": [
         "Any settlement with a population below 2,000",
         "Any area where everyone is engaged in agriculture",
-        "A settlement classified as rural by the Census, typically a revenue village not meeting urban (statutory/census town) criteria and generally governed by a Gram Panchayat",
+        "A settlement classified as rural by the Census, typically a revenue village not meeting urban (statutory\/census town) criteria and generally governed by a Gram Panchayat",
         "Any place without a police station"
       ],
       "optionsHi": [
         "2,000 से कम आबादी वाली कोई भी बस्ती",
         "कोई भी क्षेत्र जहाँ हर कोई कृषि में लगा हुआ है",
-        "जनगणना द्वारा ग्रामीण के रूप में वर्गीकृत एक बस्ती, आमतौर पर एक राजस्व गाँव जो शहरी (सांविधिक/जनगणना शहर) मानदंडों को पूरा नहीं करता है और आम तौर पर ग्राम पंचायत द्वारा शासित होता है",
+        "जनगणना द्वारा ग्रामीण के रूप में वर्गीकृत एक बस्ती, आमतौर पर एक राजस्व गाँव जो शहरी (सांविधिक\/जनगणना शहर) मानदंडों को पूरा नहीं करता है और आम तौर पर ग्राम पंचायत द्वारा शासित होता है",
         "पुलिस स्टेशन के बिना कोई भी जगह"
       ],
       "correctOptionIndex": 2,
@@ -515,14 +515,14 @@
       "shift": "Shift 3",
       "tier": "GD",
       "examDate": "2025-07-03",
-      "topic": "Geography/Polity",
-      "difficulty": "Medium"
+      "topic": "Geography\/Polity",
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_16",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 16,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What is the direct change of a substance from a solid to a gaseous state is called?",
       "questionHi": "किसी पदार्थ का ठोस से गैसीय अवस्था में सीधे परिवर्तन क्या कहलाता है?",
       "latexFormula": "",
@@ -555,7 +555,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_17",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 17,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The rearview mirrors of the vehicle should produce:",
       "questionHi": "वाहन के रियरव्यू मिरर को क्या उत्पन्न करना चाहिए?",
       "latexFormula": "",
@@ -573,8 +573,8 @@
         "छोटा, आभासी और सीधा प्रतिबिंब"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: Identify mirror type. Shortcut: Convex = Diminished/Virtual/Erect. Note: Wide field of view.",
-      "explanationHi": "चरण: दर्पण के प्रकार की पहचान करें। शॉर्टकट: उत्तल = छोटा/आभासी/सीधा। नोट: व्यापक दृश्य क्षेत्र।",
+      "explanationEn": "Step: Identify mirror type. Shortcut: Convex = Diminished\/Virtual\/Erect. Note: Wide field of view.",
+      "explanationHi": "चरण: दर्पण के प्रकार की पहचान करें। शॉर्टकट: उत्तल = छोटा\/आभासी\/सीधा। नोट: व्यापक दृश्य क्षेत्र।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -582,13 +582,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Science",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_18",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 18,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following molecules has single covalent bond?",
       "questionHi": "निम्नलिखित में से किस अणु में एकल सहसंयोजक बंधन है?",
       "latexFormula": "",
@@ -615,13 +615,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Science",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_19",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 19,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Red algae are generally found in:",
       "questionHi": "लाल शैवाल आमतौर पर कहाँ पाए जाते हैं?",
       "latexFormula": "",
@@ -654,7 +654,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_20",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 20,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which acid is used for cleaning gold ornaments?",
       "questionHi": "सोने के आभूषणों की सफाई के लिए किस अम्ल का उपयोग किया जाता है?",
       "latexFormula": "",
@@ -681,13 +681,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Science",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_21",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 21,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Solid Carbon dioxide is known as ________,",
       "questionHi": "ठोस कार्बन डाइऑक्साइड को ________ के रूप में जाना जाता है,",
       "latexFormula": "",
@@ -720,7 +720,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_22",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 22,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "_______  is the largest phylum of Animalia which includes insects.",
       "questionHi": "_______ एनिमेलिया का सबसे बड़ा संघ है जिसमें कीड़े शामिल हैं।",
       "latexFormula": "",
@@ -747,13 +747,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Science",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_23",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 23,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following are present in higher amount in hard water?",
       "questionHi": "कठोर जल में निम्नलिखित में से कौन सी मात्रा अधिक होती है?",
       "latexFormula": "",
@@ -780,13 +780,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Science",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_24",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 24,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The direction of the magnetic field produced by the current carrying solenoid is:",
       "questionHi": "धारा ले जाने वाले सोलनॉइड द्वारा उत्पन्न चुंबकीय क्षेत्र की दिशा है:",
       "latexFormula": "",
@@ -819,7 +819,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_25",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 25,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following processes is known as fusion?",
       "questionHi": "निम्नलिखित में से किस प्रक्रिया को संलयन (फ्यूजन) के रूप में जाना जाता है?",
       "latexFormula": "",
@@ -852,7 +852,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_26",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 26,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following cell organelles have their own DNA and ribosomes?",
       "questionHi": "निम्नलिखित में से किस कोशिकांग में अपना डीएनए और राइबोसोम होता है?",
       "latexFormula": "",
@@ -879,13 +879,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Biology",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_27",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 27,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which among the following is an insectivorous plant?",
       "questionHi": "निम्नलिखित में से कौन सा कीटभक्षी पौधा है?",
       "latexFormula": "",
@@ -918,9 +918,9 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_28",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 28,
-      "section": "General_Awareness",
-      "questionEn": "________ is/are responsible for water transportation in plants.",
-      "questionHi": "पौधों में जल परिवहन के लिए ________ जिम्मेदार है/हैं।",
+      "section": "GK",
+      "questionEn": "________ is\/are responsible for water transportation in plants.",
+      "questionHi": "पौधों में जल परिवहन के लिए ________ जिम्मेदार है\/हैं।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -951,7 +951,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_29",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 29,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Protective nutrients in a Balanced diet are",
       "questionHi": "संतुलित आहार में सुरक्षात्मक पोषक तत्व हैं",
       "latexFormula": "",
@@ -969,8 +969,8 @@
         "कार्बोहाइड्रेट"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Classify nutrients by function. Shortcut: Vitamins/Minerals protect against diseases. Note: They are required in small quantities.",
-      "explanationHi": "चरण: पोषक तत्वों को उनके कार्य के अनुसार वर्गीकृत करें। शॉर्टकट: विटामिन/खनिज बीमारियों से बचाते हैं। नोट: इनकी आवश्यकता कम मात्रा में होती है।",
+      "explanationEn": "Step: Classify nutrients by function. Shortcut: Vitamins\/Minerals protect against diseases. Note: They are required in small quantities.",
+      "explanationHi": "चरण: पोषक तत्वों को उनके कार्य के अनुसार वर्गीकृत करें। शॉर्टकट: विटामिन\/खनिज बीमारियों से बचाते हैं। नोट: इनकी आवश्यकता कम मात्रा में होती है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -978,15 +978,15 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Biology",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_30",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 30,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Superconductors are substances which",
-      "questionHi": "अतिचालक (Superconductors) वे पदार्थ हैं जो",
+      "questionHi": "Superconductors वे पदार्थ हैं जो।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1011,13 +1011,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Physics",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_31",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 31,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Evaluate (3 × 25 ) ÷ 5 - 20 × 4 + 75",
       "questionHi": "(3 × 25 ) ÷ 5 - 20 × 4 + 75 का मूल्यांकन करें",
       "latexFormula": "",
@@ -1035,8 +1035,8 @@
         "10"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: Use BODMAS. 75/5 - 80 + 75 = 15 - 80 + 75 = 10. Shortcut: Solve brackets first, then division/multiplication. Note: Addition and subtraction follow.",
-      "explanationHi": "चरण: BODMAS का उपयोग करें। 75/5 - 80 + 75 = 15 - 80 + 75 = 10. शॉर्टकट: पहले कोष्ठक हल करें, फिर भाग/गुणा। नोट: जोड़ और घटाव बाद में करें।",
+      "explanationEn": "Step: Use BODMAS. 75\/5 - 80 + 75 = 15 - 80 + 75 = 10. Shortcut: Solve brackets first, then division\/multiplication. Note: Addition and subtraction follow.",
+      "explanationHi": "चरण: BODMAS का उपयोग करें। 75\/5 - 80 + 75 = 15 - 80 + 75 = 10. शॉर्टकट: पहले कोष्ठक हल करें, फिर भाग\/गुणा। नोट: जोड़ और घटाव बाद में करें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1050,7 +1050,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_32",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 32,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "20 men can pack 180 packets in 1 day. How many men are required to pack 135 packets in 15 days?",
       "questionHi": "20 पुरुष 1 दिन में 180 पैकेट पैक कर सकते हैं। 15 दिनों में 135 पैकेट पैक करने के लिए कितने पुरुषों की आवश्यकता है?",
       "latexFormula": "",
@@ -1068,8 +1068,8 @@
         "4"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step: Use M1D1/W1 = M2D2/W2. (20*1)/180 = (M2*15)/135. Shortcut: 1/9 = M2/9. Note: M2 = 1.",
-      "explanationHi": "चरण: M1D1/W1 = M2D2/W2 का उपयोग करें। (20*1)/180 = (M2*15)/135. शॉर्टकट: 1/9 = M2/9. नोट: M2 = 1.",
+      "explanationEn": "Step: Use M1D1\/W1 = M2D2\/W2. (20*1)\/180 = (M2*15)\/135. Shortcut: 1\/9 = M2\/9. Note: M2 = 1.",
+      "explanationHi": "चरण: M1D1\/W1 = M2D2\/W2 का उपयोग करें। (20*1)\/180 = (M2*15)\/135. शॉर्टकट: 1\/9 = M2\/9. नोट: M2 = 1.",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1077,13 +1077,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Work and Time",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_33",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 33,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "At what rate of simple interest should a sum of ₹ 4000 be invested, so that it earns an interest of ₹ 800 in 5 years?",
       "questionHi": "₹ 4000 की राशि को किस साधारण ब्याज दर पर निवेश किया जाना चाहिए, ताकि यह 5 वर्षों में ₹ 800 का ब्याज अर्जित करे?",
       "latexFormula": "",
@@ -1101,8 +1101,8 @@
         "3%"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step: SI = PRT/100. 800 = (4000*R*5)/100. Shortcut: R = 80000/20000 = 4%. Note: SI is simple interest.",
-      "explanationHi": "चरण: SI = PRT/100. 800 = (4000*R*5)/100. शॉर्टकट: R = 80000/20000 = 4%. नोट: SI साधारण ब्याज है।",
+      "explanationEn": "Step: SI = PRT\/100. 800 = (4000*R*5)\/100. Shortcut: R = 80000\/20000 = 4%. Note: SI is simple interest.",
+      "explanationHi": "चरण: SI = PRT\/100. 800 = (4000*R*5)\/100. शॉर्टकट: R = 80000\/20000 = 4%. नोट: SI साधारण ब्याज है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1116,7 +1116,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_34",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 34,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A 1.5 kg cake is divided equally among 10 boys. How much cake will each boy get?",
       "questionHi": "1.5 किलो का केक 10 लड़कों में समान रूप से बांटा गया है। प्रत्येक लड़के को कितना केक मिलेगा?",
       "latexFormula": "",
@@ -1134,8 +1134,8 @@
         "15 ग्राम"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Convert kg to g. 1.5 kg = 1500 g. Shortcut: 1500/10 = 150 g. Note: 1 kg = 1000 g.",
-      "explanationHi": "चरण: किग्रा को ग्राम में बदलें। 1.5 किग्रा = 1500 ग्राम। शॉर्टकट: 1500/10 = 150 ग्राम। नोट: 1 किग्रा = 1000 ग्राम।",
+      "explanationEn": "Step: Convert kg to g. 1.5 kg = 1500 g. Shortcut: 1500\/10 = 150 g. Note: 1 kg = 1000 g.",
+      "explanationHi": "चरण: किग्रा को ग्राम में बदलें। 1.5 किग्रा = 1500 ग्राम। शॉर्टकट: 1500\/10 = 150 ग्राम। नोट: 1 किग्रा = 1000 ग्राम।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1149,26 +1149,26 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_35",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 35,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Convert 36 km/hr. into meter/sec?",
-      "questionHi": "36 किमी/घंटा को मीटर/सेकंड में बदलें?",
+      "section": "Maths",
+      "questionEn": "Convert 36 km\/hr. into meter\/sec?",
+      "questionHi": "36 किमी\/घंटा को मीटर\/सेकंड में बदलें?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "10 meter/sec",
-        "15 meter/sec",
-        "12 meter/sec",
-        "8 meter/sec"
+        "10 meter\/sec",
+        "15 meter\/sec",
+        "12 meter\/sec",
+        "8 meter\/sec"
       ],
       "optionsHi": [
-        "10 मीटर/सेकंड",
-        "15 मीटर/सेकंड",
-        "12 मीटर/सेकंड",
-        "8 मीटर/सेकंड"
+        "10 मीटर\/सेकंड",
+        "15 मीटर\/सेकंड",
+        "12 मीटर\/सेकंड",
+        "8 मीटर\/सेकंड"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step: Multiply by 5/18. Shortcut: 36 * 5/18 = 2 * 5 = 10. Note: km/h to m/s conversion factor is 5/18.",
-      "explanationHi": "चरण: 5/18 से गुणा करें। शॉर्टकट: 36 * 5/18 = 2 * 5 = 10. नोट: किमी/घंटा से मीटर/सेकंड रूपांतरण कारक 5/18 है।",
+      "explanationEn": "Step: Multiply by 5\/18. Shortcut: 36 * 5\/18 = 2 * 5 = 10. Note: km\/h to m\/s conversion factor is 5\/18.",
+      "explanationHi": "चरण: 5\/18 से गुणा करें। शॉर्टकट: 36 * 5\/18 = 2 * 5 = 10. नोट: किमी\/घंटा से मीटर\/सेकंड रूपांतरण कारक 5\/18 है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1182,7 +1182,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_36",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 36,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If the circumference of circle is 176 cm then, what is the diameter of the circle?",
       "questionHi": "यदि वृत्त की परिधि 176 सेमी है, तो वृत्त का व्यास क्या है?",
       "latexFormula": "",
@@ -1200,8 +1200,8 @@
         "7 सेमी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step: C = 2πr. 176 = 2 * (22/7) * r. Shortcut: r = 176 * 7 / 44 = 28. Diameter = 2r = 56. Note: Diameter is twice the radius.",
-      "explanationHi": "चरण: C = 2πr. 176 = 2 * (22/7) * r. शॉर्टकट: r = 176 * 7 / 44 = 28. व्यास = 2r = 56. नोट: व्यास त्रिज्या का दोगुना होता है।",
+      "explanationEn": "Step: C = 2πr. 176 = 2 * (22\/7) * r. Shortcut: r = 176 * 7 \/ 44 = 28. Diameter = 2r = 56. Note: Diameter is twice the radius.",
+      "explanationHi": "चरण: C = 2πr. 176 = 2 * (22\/7) * r. शॉर्टकट: r = 176 * 7 \/ 44 = 28. व्यास = 2r = 56. नोट: व्यास त्रिज्या का दोगुना होता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1209,32 +1209,32 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Mensuration",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_37",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 37,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Simplify the following expression: 2/3 + 4/9 ÷ (7/2 − 5/6) = ?",
-      "questionHi": "निम्नलिखित व्यंजक को सरल करें: 2/3 + 4/9 ÷ (7/2 − 5/6) = ?",
+      "section": "Maths",
+      "questionEn": "Simplify the following expression: 2\/3 + 4\/9 ÷ (7\/2 − 5\/6) = ?",
+      "questionHi": "निम्नलिखित व्यंजक को सरल करें: 2\/3 + 4\/9 ÷ (7\/2 − 5\/6) = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "11/12",
-        "5/6",
+        "11\/12",
+        "5\/6",
         "1",
-        "7/6"
+        "7\/6"
       ],
       "optionsHi": [
-        "11/12",
-        "5/6",
+        "11\/12",
+        "5\/6",
         "1",
-        "7/6"
+        "7\/6"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Solve bracket first. (21-5)/6 = 16/6 = 8/3. Then 2/3 + (4/9 * 3/8) = 2/3 + 1/6 = 5/6. Shortcut: BODMAS rule. Note: Division before addition.",
-      "explanationHi": "चरण: पहले कोष्ठक हल करें। (21-5)/6 = 16/6 = 8/3. फिर 2/3 + (4/9 * 3/8) = 2/3 + 1/6 = 5/6. शॉर्टकट: BODMAS नियम। नोट: जोड़ से पहले भाग करें।",
+      "explanationEn": "Step: Solve bracket first. (21-5)\/6 = 16\/6 = 8\/3. Then 2\/3 + (4\/9 * 3\/8) = 2\/3 + 1\/6 = 5\/6. Shortcut: BODMAS rule. Note: Division before addition.",
+      "explanationHi": "चरण: पहले कोष्ठक हल करें। (21-5)\/6 = 16\/6 = 8\/3. फिर 2\/3 + (4\/9 * 3\/8) = 2\/3 + 1\/6 = 5\/6. शॉर्टकट: BODMAS नियम। नोट: जोड़ से पहले भाग करें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1242,13 +1242,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Simplification",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_38",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 38,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "6 hours is what percent of a day?",
       "questionHi": "6 घंटे एक दिन का कितना प्रतिशत है?",
       "latexFormula": "",
@@ -1266,8 +1266,8 @@
         "45%"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: 1 day = 24 hours. Shortcut: (6/24) * 100 = 1/4 * 100 = 25%. Note: Always convert to same units.",
-      "explanationHi": "चरण: 1 दिन = 24 घंटे। शॉर्टकट: (6/24) * 100 = 1/4 * 100 = 25%. नोट: हमेशा समान इकाइयों में बदलें।",
+      "explanationEn": "Step: 1 day = 24 hours. Shortcut: (6\/24) * 100 = 1\/4 * 100 = 25%. Note: Always convert to same units.",
+      "explanationHi": "चरण: 1 दिन = 24 घंटे। शॉर्टकट: (6\/24) * 100 = 1\/4 * 100 = 25%. नोट: हमेशा समान इकाइयों में बदलें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1281,7 +1281,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_39",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 39,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If the ratio of A ∶ B is 3 ∶ 6 and ratio of B ∶ C is 7 ∶ 28, then find the ratio of A ∶ B ∶ C.",
       "questionHi": "यदि A ∶ B का अनुपात 3 ∶ 6 है और B ∶ C का अनुपात 7 ∶ 28 है, तो A ∶ B ∶ C का अनुपात ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1293,10 +1293,10 @@
         "6 ∶ 7 ∶ 28"
       ],
       "optionsHi": [
-        "3 ∶ 7 ∶ 28",
-        "1 ∶ 2 ∶ 8",
-        "2 ∶ 1 ∶ 8",
-        "6 ∶ 7 ∶ 28"
+        "3: 7: 28",
+        "1: 2: 8",
+        "2: 1: 8",
+        "6: 7: 28"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step: Simplify ratios. A:B = 1:2, B:C = 1:4. Make B common: A:B = 1:2, B:C = 2:8. Result: 1:2:8. Shortcut: Equate middle term. Note: Ratios must be in simplest form.",
@@ -1308,32 +1308,32 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Ratio and Proportion",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_40",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 40,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If the selling price of 45 articles is equal to the cost price of 50 articles, the loss or gain percentage is:",
       "questionHi": "यदि 45 वस्तुओं का विक्रय मूल्य 50 वस्तुओं के क्रय मूल्य के बराबर है, तो हानि या लाभ प्रतिशत है:",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Gain: 50/3 %",
-        "Loss: 50/9 %",
-        "Loss: 100/9 %",
-        "Gain: 100/9 %"
+        "Gain: 50\/3 %",
+        "Loss: 50\/9 %",
+        "Loss: 100\/9 %",
+        "Gain: 100\/9 %"
       ],
       "optionsHi": [
-        "लाभ: 50/3 %",
-        "हानि: 50/9 %",
-        "हानि: 100/9 %",
-        "लाभ: 100/9 %"
+        "लाभ: 50\/3 %",
+        "हानि: 50\/9 %",
+        "हानि: 100\/9 %",
+        "लाभ: 100\/9 %"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: 45*SP = 50*CP. SP/CP = 50/45 = 10/9. Gain = 1/9. Shortcut: (1/9)*100 = 100/9%. Note: Gain because SP > CP.",
-      "explanationHi": "चरण: 45*SP = 50*CP. SP/CP = 50/45 = 10/9. लाभ = 1/9. शॉर्टकट: (1/9)*100 = 100/9%. नोट: लाभ क्योंकि SP > CP.",
+      "explanationEn": "Step: 45*SP = 50*CP. SP\/CP = 50\/45 = 10\/9. Gain = 1\/9. Shortcut: (1\/9)*100 = 100\/9%. Note: Gain because SP > CP.",
+      "explanationHi": "चरण: 45*SP = 50*CP. SP\/CP = 50\/45 = 10\/9. लाभ = 1\/9. शॉर्टकट: (1\/9)*100 = 100\/9%. नोट: लाभ क्योंकि SP > CP.",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1341,13 +1341,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Profit and Loss",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_41",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 41,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The sum of three numbers is 108 and their ratio is 3 : 2 : 4. Find the sum of first and second number.",
       "questionHi": "तीन संख्याओं का योग 108 है और उनका अनुपात 3 : 2 : 4 है। पहली और दूसरी संख्या का योग ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1365,8 +1365,8 @@
         "60"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: 3x+2x+4x = 108 => 9x=108 => x=12. Sum of 1st and 2nd = 3x+2x = 5x = 5*12 = 60. Shortcut: (5/9)*108 = 60. Note: Total units = 9.",
-      "explanationHi": "चरण: 3x+2x+4x = 108 => 9x=108 => x=12. पहली और दूसरी का योग = 3x+2x = 5x = 5*12 = 60. शॉर्टकट: (5/9)*108 = 60. नोट: कुल इकाइयां = 9.",
+      "explanationEn": "Step: 3x+2x+4x = 108 => 9x=108 => x=12. Sum of 1st and 2nd = 3x+2x = 5x = 5*12 = 60. Shortcut: (5\/9)*108 = 60. Note: Total units = 9.",
+      "explanationHi": "चरण: 3x+2x+4x = 108 => 9x=108 => x=12. पहली और दूसरी का योग = 3x+2x = 5x = 5*12 = 60. शॉर्टकट: (5\/9)*108 = 60. नोट: कुल इकाइयां = 9.",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1380,9 +1380,9 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_42",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 42,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "A car running at an average speed of 60 km/hr covers a distance of 450 km. Time taken to cover the distance is",
-      "questionHi": "60 किमी/घंटा की औसत गति से चल रही एक कार 450 किमी की दूरी तय करती है। दूरी तय करने में लगा समय है",
+      "section": "Maths",
+      "questionEn": "A car running at an average speed of 60 km\/hr covers a distance of 450 km. Time taken to cover the distance is",
+      "questionHi": "60 किमी\/घंटा की औसत गति से चल रही एक कार 450 किमी की दूरी तय करती है। दूरी तय करने में लगा समय है",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1398,8 +1398,8 @@
         "9 घंटा"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step: Time = Distance / Speed. Shortcut: 450 / 60 = 45 / 6 = 7.5. Note: Units are consistent.",
-      "explanationHi": "चरण: समय = दूरी / गति। शॉर्टकट: 450 / 60 = 45 / 6 = 7.5. नोट: इकाइयां सुसंगत हैं।",
+      "explanationEn": "Step: Time = Distance \/ Speed. Shortcut: 450 \/ 60 = 45 \/ 6 = 7.5. Note: Units are consistent.",
+      "explanationHi": "चरण: समय = दूरी \/ गति। शॉर्टकट: 450 \/ 60 = 45 \/ 6 = 7.5. नोट: इकाइयां सुसंगत हैं।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1413,7 +1413,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_43",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 43,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Find the average of 10, 15, 20, 25, and 30.",
       "questionHi": "10, 15, 20, 25 और 30 का औसत ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1431,8 +1431,8 @@
         "22.5"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step: Sum = 10+15+20+25+30 = 100. Count = 5. Shortcut: Average = 100/5 = 20. Note: For arithmetic progression, average is the middle term.",
-      "explanationHi": "चरण: योग = 10+15+20+25+30 = 100. संख्या = 5. शॉर्टकट: औसत = 100/5 = 20. नोट: समांतर श्रेणी के लिए, औसत मध्य पद होता है।",
+      "explanationEn": "Step: Sum = 10+15+20+25+30 = 100. Count = 5. Shortcut: Average = 100\/5 = 20. Note: For arithmetic progression, average is the middle term.",
+      "explanationHi": "चरण: योग = 10+15+20+25+30 = 100. संख्या = 5. शॉर्टकट: औसत = 100\/5 = 20. नोट: समांतर श्रेणी के लिए, औसत मध्य पद होता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1446,7 +1446,7 @@
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_44",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 44,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Y has to score 40% marks to pass the exam. He gets 20 marks and fails by 40 marks. The maximum mark of the exam is?",
       "questionHi": "Y को परीक्षा पास करने के लिए 40% अंक प्राप्त करने हैं। उसे 20 अंक मिलते हैं और वह 40 अंकों से फेल हो जाता है। परीक्षा का अधिकतम अंक क्या है?",
       "latexFormula": "",
@@ -1464,8 +1464,8 @@
         "250"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Pass marks = 20 + 40 = 60. 40% of Max = 60. Shortcut: Max = 60 / 0.4 = 150. Note: Pass marks = Obtained + Failed marks.",
-      "explanationHi": "चरण: उत्तीर्ण अंक = 20 + 40 = 60. अधिकतम का 40% = 60. शॉर्टकट: अधिकतम = 60 / 0.4 = 150. नोट: उत्तीर्ण अंक = प्राप्त + अनुत्तीर्ण अंक।",
+      "explanationEn": "Step: Pass marks = 20 + 40 = 60. 40% of Max = 60. Shortcut: Max = 60 \/ 0.4 = 150. Note: Pass marks = Obtained + Failed marks.",
+      "explanationHi": "चरण: उत्तीर्ण अंक = 20 + 40 = 60. अधिकतम का 40% = 60. शॉर्टकट: अधिकतम = 60 \/ 0.4 = 150. नोट: उत्तीर्ण अंक = प्राप्त + अनुत्तीर्ण अंक।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1473,13 +1473,13 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Percentage",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_45",
       "testId": "army_agniveer_2025_20250703_gd_shift_3",
       "questionOrder": 45,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A senior citizen bought an old typewriter for Rs. 1800 and spent Rs. 400 on its repair. He sold it for Rs. 2640. His profit percent is",
       "questionHi": "एक वरिष्ठ नागरिक ने एक पुराना टाइपराइटर 1800 रुपये में खरीदा और उसकी मरम्मत पर 400 रुपये खर्च किए। उसने इसे 2640 रुपये में बेच दिया। उसका लाभ प्रतिशत है",
       "latexFormula": "",
@@ -1497,8 +1497,8 @@
         "60"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Total CP = 1800 + 400 = 2200. Profit = 2640 - 2200 = 440. Shortcut: (440/2200)*100 = 20%. Note: Include repair cost in CP.",
-      "explanationHi": "चरण: कुल CP = 1800 + 400 = 2200. लाभ = 2640 - 2200 = 440. शॉर्टकट: (440/2200)*100 = 20%. नोट: मरम्मत लागत को CP में शामिल करें।",
+      "explanationEn": "Step: Total CP = 1800 + 400 = 2200. Profit = 2640 - 2200 = 440. Shortcut: (440\/2200)*100 = 20%. Note: Include repair cost in CP.",
+      "explanationHi": "चरण: कुल CP = 1800 + 400 = 2200. लाभ = 2640 - 2200 = 440. शॉर्टकट: (440\/2200)*100 = 20%. नोट: मरम्मत लागत को CP में शामिल करें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1506,7 +1506,7 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Profit and Loss",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_46",
@@ -1572,7 +1572,7 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Number Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_48",
@@ -1605,7 +1605,7 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Direction Sense",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250703_gd_shift_3_q_49",
@@ -1615,7 +1615,7 @@
       "questionEn": "In the following figure, the triangle represents girls, the circle athletes, the rectangle boys and the square disciplined. The boys who are athletes and disciplined are indicated by which number?",
       "questionHi": "निम्नलिखित आकृति में, त्रिभुज लड़कियों का प्रतिनिधित्व करता है, वृत्त एथलीटों का, आयत लड़कों का और वर्ग अनुशासित का। जो लड़के एथलीट और अनुशासित हैं, उन्हें किस संख्या द्वारा दर्शाया गया है?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/army_agniveer_2025_20250703_gd_shift_3/cloud_army_agniveer_2025_20250703_gd_shift_3_q49_qEn_637923624.webp?t=v2_1798629020041",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/army_agniveer_2025_20250703_gd_shift_3\/cloud_army_agniveer_2025_20250703_gd_shift_3_q49_qEn_637923624.webp?t=v2_1798629020041",
       "optionsEn": [
         "1",
         "2",
@@ -1671,7 +1671,7 @@
       "tier": "GD",
       "examDate": "2025-07-03",
       "topic": "Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     }
   ]
 }
