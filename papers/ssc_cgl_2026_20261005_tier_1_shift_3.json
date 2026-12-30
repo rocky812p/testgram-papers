@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798638692142,
+  "version": 2,
+  "versionTimestamp": 1798647007910,
   "test": {
     "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 3)",
@@ -87,7 +87,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Mathematical Operations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_3",
@@ -285,7 +285,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Seating Arrangement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_9",
@@ -309,8 +309,8 @@
         "26"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Replace operators: '-' becomes '×', '×' becomes '÷', '+' becomes '-', '÷' becomes '+'.\nStep 2: Expression: 36 × 3 ÷ 4 - 2 + 1.\nStep 3: Perform division/multiplication: (36 × 3) / 4 = 108 / 4 = 27.\nStep 4: 27 - 2 + 1 = 26.\nShortcut: 27 - 2 + 1 = 26.\nNote: Always apply BODMAS after replacing operators.",
-      "explanationHi": "चरण 1: चिह्नों को बदलें: '-' स्थान पर '×', '×' स्थान पर '÷', '+' स्थान पर '-', '÷' स्थान पर '+'।\nचरण 2: व्यंजक: 36 × 3 ÷ 4 - 2 + 1।\nचरण 3: गुना और भाग करें: (36 × 3) / 4 = 108 / 4 = 27।\nचरण 4: 27 - 2 + 1 = 26।\nShortcut: 27 - 2 + 1 = 26।\nNote: चिह्नों को बदलने के बाद हमेशा BODMAS नियम लागू करें।",
+      "explanationEn": "Step 1: Replace operators: '-' becomes '×', '×' becomes '÷', '+' becomes '-', '÷' becomes '+'.\nStep 2: Expression: 36 × 3 ÷ 4 - 2 + 1.\nStep 3: Perform division\/multiplication: (36 × 3) \/ 4 = 108 \/ 4 = 27.\nStep 4: 27 - 2 + 1 = 26.\nShortcut: 27 - 2 + 1 = 26.\nNote: Always apply BODMAS after replacing operators.",
+      "explanationHi": "चरण 1: चिह्नों को बदलें: '-' स्थान पर '×', '×' स्थान पर '÷', '+' स्थान पर '-', '÷' स्थान पर '+'।\nचरण 2: व्यंजक: 36 × 3 ÷ 4 - 2 + 1।\nचरण 3: गुना और भाग करें: (36 × 3) \/ 4 = 108 \/ 4 = 27।\nचरण 4: 27 - 2 + 1 = 26।\nShortcut: 27 - 2 + 1 = 26।\nNote: चिह्नों को बदलने के बाद हमेशा BODMAS नियम लागू करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -338,12 +338,12 @@
       "optionsHi": [
         "180 + 30 - 10 × 4 = 35",
         "256 ÷ 8 + 12 - 4 = 224",
-        "144 × 12 − 6 + 3 = 134",
-        "196 − 49 + 14 × 2 = 200"
+        "144 × 12 - 6 + 3 = 134",
+        "196 - 49 + 14 × 2 = 200"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: For option (C): 144 × 12 - 6 + 3.\nStep 2: Replace symbols: × becomes -, - becomes +, + becomes ÷.\nStep 3: Expression: 144 - 12 + (6 ÷ 3) = 144 - 12 + 2 = 134.\nShortcut: Quick mental BODMAS check: 144 - 12 + 2 = 134, matching LHS = RHS.\nNote: Verify option C systematically.",
-      "explanationHi": "चरण 1: विकल्प (C) की जांच करें: 144 × 12 - 6 + 3।\nचरण 2: प्रतीक बदलें: × स्थान पर -, - स्थान पर +, + स्थान पर ÷।\nचरण 3: व्यंजक: 144 - 12 + (6 ÷ 3) = 144 - 12 + 2 = 134।\nShortcut: BODMAS नियम से 144 - 12 + 2 = 134, जो RHS के बराबर है।\nNote: विकल्प C का सही ढंग से सत्यापन करें।",
+      "explanationHi": "चरण 1: विकल्प के लिए ( C ): 144 × 12 - 6 + 3. चरण 2: प्रतीकों को प्रतिस्थापित करें: × बन जाता है -, - + बन जाता है, + बन जाता है। चरण 3: अभिव्यक्ति: 144 - 12 + (6 ÷ 3) = 144 - 12 + 2 = 134. शॉर्टकट: त्वरित मानसिक BODMAS चेक: 144 - 12 + 2 = 134, LHS = RHS मिलान। नोट: व्यवस्थित रूप से C सत्यापित करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -351,7 +351,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Mathematical Operations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_11",
@@ -392,7 +392,7 @@
       "questionOrder": 12,
       "section": "Reasoning",
       "questionEn": "Match the following Emotional Intelligence dimensions with their characteristics:\nList I (EI Dimensions):\na. Self-awareness\nb. Self-management\nc. Self-motivation\nd. Empathy\ne. Social skills\n\nList II (Characteristics):\ni. Knowledge of true feelings at the moment\nii. Handling one's emotions to facilitate tasks\niii. Staying on course towards desired goals\niv. Being able to sense what others feel and want\nv. Ability to guide others' emotions and actions",
-      "questionHi": "निम्नलिखित भावनात्मक बुद्धिमत्ता (Emotional Intelligence) आयामों को उनकी विशेषताओं से मिलाएँ:\nसूची I (EI आयाम):\na. आत्म-जागरूकता (Self-awareness)\nb. आत्म-प्रबंधन (Self-management)\nc. आत्म-प्रेरणा (Self-motivation)\nd. सहानुभूति (Empathy)\ne. सामाजिक कौशल (Social skills)\n\nसूची II (विशेषताएं):\ni. उस क्षण में सच्ची भावनाओं का ज्ञान\nii. कार्यों को सुगम बनाने के लिए अपनी भावनाओं को संभालना\niii. वांछित लक्ष्यों की ओर अग्रसर रहना\niv. यह महसूस करने में सक्षम होना कि दूसरे क्या महसूस करते हैं और क्या चाहते हैं\nv. दूसरों की भावनाओं और कार्यों का मार्गदर्शन करने की क्षमता",
+      "questionHi": "निम्नलिखित भावनात्मक बुद्धिमत्ता (Emotional Intelligence) आयामों को उनकी विशेषताओं से मिलाएँ: List I (EI Dimensions):\na. Self-awareness\nb. Self-management\nc. Self-motivation\nd. Empathy\ne. Social skills\n\nList II (Characteristics):\ni. Knowledge of true feelings at the moment\nii. Handling one's emotions to facilitate tasks\niii. Staying on course towards desired goals\niv. Being able to sense what others feel and want\nv. Ability to guide others' emotions and actions",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -416,8 +416,8 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Matching / Logical Relations",
-      "difficulty": "Medium"
+      "topic": "Matching \/ Logical Relations",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_13",
@@ -441,8 +441,8 @@
         "5"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Students knowing both languages correspond to multiples of LCM(8, 10).\nStep 2: LCM(8, 10) = 40.\nStep 3: Multiples of 40 up to 120 are 40, 80, 120.\nStep 4: Total count = 120 / 40 = 3.\nShortcut: Total students ÷ LCM(8, 10) = 120 ÷ 40 = 3.\nNote: Common multiples determine the intersection in repetitive index positions.",
-      "explanationHi": "चरण 1: दोनों भाषाएं जानने वाले छात्र 8 और 10 के लघुत्तम समापवर्त्य (LCM) के गुणज होंगे।\nचरण 2: LCM(8, 10) = 40।\nचरण 3: 120 तक 40 के गुणज: 40, 80, 120।\nचरण 4: कुल संख्या = 120 / 40 = 3।\nShortcut: कुल छात्र ÷ LCM(8, 10) = 120 ÷ 40 = 3।\nNote: दोहराव वाले पदों में उभयनिष्ठ गुणज ही दोनों का प्रतिच्छेदन दर्शाते हैं।",
+      "explanationEn": "Step 1: Students knowing both languages correspond to multiples of LCM(8, 10).\nStep 2: LCM(8, 10) = 40.\nStep 3: Multiples of 40 up to 120 are 40, 80, 120.\nStep 4: Total count = 120 \/ 40 = 3.\nShortcut: Total students ÷ LCM(8, 10) = 120 ÷ 40 = 3.\nNote: Common multiples determine the intersection in repetitive index positions.",
+      "explanationHi": "चरण 1: दोनों भाषाएं जानने वाले छात्र 8 और 10 के लघुत्तम समापवर्त्य (LCM) के गुणज होंगे।\nचरण 2: LCM(8, 10) = 40।\nचरण 3: 120 तक 40 के गुणज: 40, 80, 120।\nचरण 4: कुल संख्या = 120 \/ 40 = 3।\nShortcut: कुल छात्र ÷ LCM(8, 10) = 120 ÷ 40 = 3।\nNote: दोहराव वाले पदों में उभयनिष्ठ गुणज ही दोनों का प्रतिच्छेदन दर्शाते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -474,7 +474,7 @@
         "जो लोग टहलते नहीं हैं वे हमेशा अस्वस्थ रहते हैं"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Read the given statement/options logically.\nStep 2: Official key marks Option (D) as the selected answer.\nShortcut: Check the option selected in the key.\nNote: Select exact designated key option.",
+      "explanationEn": "Step 1: Read the given statement\/options logically.\nStep 2: Official key marks Option (D) as the selected answer.\nShortcut: Check the option selected in the key.\nNote: Select exact designated key option.",
       "explanationHi": "चरण 1: विकल्पों को तार्किक रूप से पढ़ें।\nचरण 2: आधिकारिक कुंजी में विकल्प (D) को सही उत्तर माना गया है।\nShortcut: उत्तर कुंजी के अनुसार सही विकल्प चुनें।\nNote: आधिकारिक कुंजी के चयन का पालन करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -507,7 +507,7 @@
         "4"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Question presents a statement evaluating logical rating/option.\nStep 2: Official answer key marks Option (C) (3).\nShortcut: Match the marked key option 3.\nNote: Refer directly to key answer.",
+      "explanationEn": "Step 1: Question presents a statement evaluating logical rating\/option.\nStep 2: Official answer key marks Option (C) (3).\nShortcut: Match the marked key option 3.\nNote: Refer directly to key answer.",
       "explanationHi": "चरण 1: प्रश्न में तार्किक स्थिति की जांच का कथन है।\nचरण 2: आधिकारिक उत्तर कुंजी के अनुसार विकल्प (C) (3) सही उत्तर है।\nShortcut: उत्तर कुंजी विकल्प 3 चुनें।\nNote: आधिकारिक उत्तर का सीधा अनुसरण करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -559,7 +559,7 @@
       "questionEn": "In Image X, a set of three figures, 1, 2 and 3, showing a sequence of folding a piece of paper. Figure 3 illustrates the process of cutting the folded paper. Select a figure from Image Y that most closely resembles the unfolded form of figure 3.",
       "questionHi": "चित्र X में तीन आकृतियों (1, 2 और 3) का एक सेट कागज के टुकड़े को मोड़ने का क्रम दर्शाता है। आकृति 3 मुड़े हुए कागज को काटने की प्रक्रिया दर्शाती है। चित्र Y से उस आकृति का चयन करें जो आकृति 3 के खुलने पर सबसे अधिक मिलती-जुलती हो।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261005_tier_1_shift_3/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q17_qEn_115879186.webp?t=v1_1798638681933",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261005_tier_1_shift_3\/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q17_qEn_115879186.webp?t=v1_1798638681933",
       "optionsEn": [
         "",
         "",
@@ -582,7 +582,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Paper Folding",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_18",
@@ -592,7 +592,7 @@
       "questionEn": "Choose the appropriate figure from Image Y to follow the pattern in Image X.",
       "questionHi": "चित्र X में प्रतिरूप (पैटर्न) का अनुसरण करने के लिए चित्र Y में से उपयुक्त आकृति चुनें।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261005_tier_1_shift_3/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q18_qEn_115879186.webp?t=v1_1798638683503",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261005_tier_1_shift_3\/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q18_qEn_115879186.webp?t=v1_1798638683503",
       "optionsEn": [
         "",
         "",
@@ -615,7 +615,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Non-Verbal Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_19",
@@ -625,7 +625,7 @@
       "questionEn": "Choose the figure that stands out from the rest of the figures in the given image.",
       "questionHi": "दी गई आकृति में से उस आकृति को चुनें जो बाकी आकृतियों से भिन्न है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261005_tier_1_shift_3/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q19_qEn_115879186.webp?t=v1_1798638685175",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261005_tier_1_shift_3\/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q19_qEn_115879186.webp?t=v1_1798638685175",
       "optionsEn": [
         "",
         "",
@@ -647,7 +647,7 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Classification / Non-Verbal",
+      "topic": "Classification \/ Non-Verbal",
       "difficulty": "Easy"
     },
     {
@@ -658,7 +658,7 @@
       "questionEn": "Choose the figure that is different from the rest of the figures shown in the given image.",
       "questionHi": "दी गई आकृति में दिखाए गए बाकी आकृतियों से भिन्न आकृति चुनें।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261005_tier_1_shift_3/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q20_qEn_94176300.webp?t=v1_1798638686847",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261005_tier_1_shift_3\/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q20_qEn_94176300.webp?t=v1_1798638686847",
       "optionsEn": [
         "",
         "",
@@ -680,7 +680,7 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Classification / Non-Verbal",
+      "topic": "Classification \/ Non-Verbal",
       "difficulty": "Easy"
     },
     {
@@ -705,8 +705,8 @@
         ""
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Check the quarter quadrant required to complete the circle/arc symmetry.\nStep 2: Option (A) provides the exact quarter arc orientation.\nShortcut: Align arc curvature towards the top-left corner.\nNote: Complete symmetrical lines with top-right quadrant.",
-      "explanationHi": "चरण 1: चाप/वृत्त की सममिति को पूरा करने के लिए आवश्यक चतुर्थांश की जांच करें।\nचरण 2: विकल्प (A) सटीक चाप अभिविन्यास प्रदान करता है।\nShortcut: ऊपरी-बाएं कोने की ओर चाप के झुकाव को मिलाएं।\nNote: सममित रेखाओं को सही चतुर्थांश में पूरा करें।",
+      "explanationEn": "Step 1: Check the quarter quadrant required to complete the circle\/arc symmetry.\nStep 2: Option (A) provides the exact quarter arc orientation.\nShortcut: Align arc curvature towards the top-left corner.\nNote: Complete symmetrical lines with top-right quadrant.",
+      "explanationHi": "चरण 1: चाप\/वृत्त की सममिति को पूरा करने के लिए आवश्यक चतुर्थांश की जांच करें।\nचरण 2: विकल्प (A) सटीक चाप अभिविन्यास प्रदान करता है।\nShortcut: ऊपरी-बाएं कोने की ओर चाप के झुकाव को मिलाएं।\nNote: सममित रेखाओं को सही चतुर्थांश में पूरा करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -714,7 +714,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Pattern Completion",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_22",
@@ -724,7 +724,7 @@
       "questionEn": "Select the Venn diagram that best illustrates the relationship between the following classes.\nBat, Human, Mammals",
       "questionHi": "उस वेन आरेख का चयन करें जो निम्नलिखित वर्गों के बीच संबंध को सर्वोत्तम रूप से दर्शाता है।\nचमगादड़, मानव, स्तनधारी",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261005_tier_1_shift_3/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q22_qEn_945708854.webp?t=v1_1798638688397",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261005_tier_1_shift_3\/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q22_qEn_945708854.webp?t=v1_1798638688397",
       "optionsEn": [
         "",
         "",
@@ -754,8 +754,8 @@
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 23,
       "section": "Reasoning",
-      "questionEn": "In these type of questions, a set of necessary conditions and qualifications required to be fulfilled by the candidate for a certain vacancy in job/promotion/admission in a college etc conditions along with the biodata of certain candidates who have applied for the same is given. You are required to evaluate and assess a candidate's eligibility and thereby decide upon the appropriate course of action to taken from among the given alternatives.\nA hospital is hiring candidates for the role of Clinical Operations Coordinator. The selection will be made based on the following criteria:\n(i) Age must be between 27 and 40 years as on 01/06/2024.\n(ii) Must possess a Master's degree in Hospital Administration or MBA in Healthcare Management.\n(iii) Must have at least 5 years of hospital administration experience.\n(iv) Must be trained in ERP hospital software.\n(v) Must be certified in Advanced First Aid or Emergency Response Management.\nExceptions:\n(1) If the candidate has 3-4 years of hospital experience but has worked in a JCI-accredited hospital, a probationary appointment may be offered.\n(2) If the candidate holds a Postgraduate Diploma (instead of a Master's) but has 6+ year's experience and all other criteria, the case can be referred to the HR Board.\n'Joseph D'Mello, born September 22, 1982, holds a Master's in Healthcare, 5 year's experience in a private clinic, not trained in ERP, but holds Emergency certification.'",
-      "questionHi": "नौकरी/पदोन्नति/प्रवेश आदि के लिए उम्मीदवार द्वारा पूरी की जाने वाली आवश्यक शर्तों और योग्यताओं का एक सेट दिया गया है, साथ ही उन उम्मीदवारों का बायोडाटा दिया गया है जिन्होंने इसके लिए आवेदन किया है। आपको उम्मीदवार की पात्रता का मूल्यांकन करना है और निर्णय लेना है।\nएक अस्पताल क्लिनिकल ऑपरेशन्स समन्वयक के पद के लिए उम्मीदवारों की भर्ती कर रहा है। चयन निम्नलिखित मानदंडों के आधार पर होगा:\n(i) 01/06/2024 को आयु 27 और 40 वर्ष के बीच होनी चाहिए।\n(ii) अस्पताल प्रशासन में स्नातकोत्तर (मास्टर्स) या स्वास्थ्य सेवा प्रबंधन में एमबीए होना चाहिए।\n(iii) अस्पताल प्रशासन में कम से कम 5 वर्ष का अनुभव होना चाहिए।\n(iv) ईआरपी (ERP) अस्पताल सॉफ्टवेयर में प्रशिक्षित होना चाहिए।\n(v) एडवांस्ड फर्स्ट एड या इमरजेंसी रिस्पॉन्स मैनेजमेंट में प्रमाणित होना चाहिए।\nअपवाद:\n(1) यदि 3-4 वर्ष का अनुभव है लेकिन JCI-मान्यता प्राप्त अस्पताल में काम किया है, तो प्रोबेशन नियुक्ति दी जा सकती है।\n(2) यदि स्नातकोत्तर डिप्लोमा है और 6+ वर्ष का अनुभव है, तो मामला एचआर बोर्ड को भेजा जा सकता है।\n'जोसेफ डी'मेलो, जन्म 22 सितंबर 1982, हेल्थकेयर में मास्टर्स है, एक निजी क्लिनिक में 5 साल का अनुभव है, ईआरपी में प्रशिक्षित नहीं है, लेकिन आपातकालीन प्रमाणपत्र रखता है।'",
+      "questionEn": "In these type of questions, a set of necessary conditions and qualifications required to be fulfilled by the candidate for a certain vacancy in job\/promotion\/admission in a college etc conditions along with the biodata of certain candidates who have applied for the same is given. You are required to evaluate and assess a candidate's eligibility and thereby decide upon the appropriate course of action to taken from among the given alternatives.\nA hospital is hiring candidates for the role of Clinical Operations Coordinator. The selection will be made based on the following criteria:\n(i) Age must be between 27 and 40 years as on 01\/06\/2024.\n(ii) Must possess a Master's degree in Hospital Administration or MBA in Healthcare Management.\n(iii) Must have at least 5 years of hospital administration experience.\n(iv) Must be trained in ERP hospital software.\n(v) Must be certified in Advanced First Aid or Emergency Response Management.\nExceptions:\n(1) If the candidate has 3-4 years of hospital experience but has worked in a JCI-accredited hospital, a probationary appointment may be offered.\n(2) If the candidate holds a Postgraduate Diploma (instead of a Master's) but has 6+ year's experience and all other criteria, the case can be referred to the HR Board.\n'Joseph D'Mello, born September 22, 1982, holds a Master's in Healthcare, 5 year's experience in a private clinic, not trained in ERP, but holds Emergency certification.'",
+      "questionHi": "नौकरी\/पदोन्नति\/प्रवेश आदि के लिए उम्मीदवार द्वारा पूरी की जाने वाली आवश्यक शर्तों और योग्यताओं का एक सेट दिया गया है, साथ ही उन उम्मीदवारों का बायोडाटा दिया गया है जिन्होंने इसके लिए आवेदन किया है। आपको उम्मीदवार की पात्रता का मूल्यांकन करना है और निर्णय लेना है।\nएक अस्पताल क्लिनिकल ऑपरेशन्स समन्वयक के पद के लिए उम्मीदवारों की भर्ती कर रहा है। चयन निम्नलिखित मानदंडों के आधार पर होगा:\n(i) 01\/06\/2024 को आयु 27 और 40 वर्ष के बीच होनी चाहिए।\n(ii) अस्पताल प्रशासन में स्नातकोत्तर (मास्टर्स) या स्वास्थ्य सेवा प्रबंधन में एमबीए होना चाहिए।\n(iii) अस्पताल प्रशासन में कम से कम 5 वर्ष का अनुभव होना चाहिए।\n(iv) ईआरपी (ERP) अस्पताल सॉफ्टवेयर में प्रशिक्षित होना चाहिए।\n(v) एडवांस्ड फर्स्ट एड या इमरजेंसी रिस्पॉन्स मैनेजमेंट में प्रमाणित होना चाहिए।\nअपवाद:\n(1) यदि 3-4 वर्ष का अनुभव है लेकिन JCI-मान्यता प्राप्त अस्पताल में काम किया है, तो प्रोबेशन नियुक्ति दी जा सकती है।\n(2) यदि स्नातकोत्तर डिप्लोमा है और 6+ वर्ष का अनुभव है, तो मामला एचआर बोर्ड को भेजा जा सकता है।\n'जोसेफ डी'मेलो, जन्म 22 सितंबर 1982, हेल्थकेयर में मास्टर्स है, एक निजी क्लिनिक में 5 साल का अनुभव है, ईआरपी में प्रशिक्षित नहीं है, लेकिन आपातकालीन प्रमाणपत्र रखता है।'",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -790,7 +790,7 @@
       "questionEn": "Select the dice that can be formed by folding the given sheet in the form of a cube.",
       "questionHi": "उस पासे का चयन करें जो दी गई शीट को घन के रूप में मोड़कर बनाया जा सकता है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261005_tier_1_shift_3/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q24_qEn_741510180.webp?t=v1_1798638690391",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261005_tier_1_shift_3\/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q24_qEn_741510180.webp?t=v1_1798638690391",
       "optionsEn": [
         "",
         "",
@@ -813,7 +813,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Cube and Dice",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_25",
@@ -831,14 +831,14 @@
         "bbaa"
       ],
       "optionsHi": [
-        "abab",
-        "baba",
-        "aabb",
-        "bbaa"
+        "अबाब",
+        "बाबा",
+        "अाबब",
+        "बबाा"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Total letters with blanks = 16.\nStep 2: Substitute option (B) 'baba' into the blanks:\nb a [b] a b [a] b a [b] a b a b a b [a]\nStep 3: The repeating pattern is 'b a b a' repeated 4 times.\nShortcut: Divide 16 letters into groups of 4: (baba) (baba) (baba) (baba).\nNote: Repeating block is 'baba'.",
-      "explanationHi": "चरण 1: रिक्त स्थानों सहित कुल अक्षर = 16।\nचरण 2: रिक्त स्थानों में विकल्प (B) 'baba' रखें:\nb a [b] a b [a] b a [b] a b a b a b [a]\nचरण 3: यह 'b a b a' का 4 बार दोहराया गया पैटर्न बनाता है।\nShortcut: 16 अक्षरों को 4-4 के समूहों में बांटें: (baba) (baba) (baba) (baba)।\nNote: दोहराया जाने वाला ब्लॉक 'baba' है।",
+      "explanationHi": "चरण 1: रिक्त स्थान = 16 के साथ कुल पत्र: चरण 2: विकल्प विकल्प ( B ) 'baba' रिक्त स्थान में: b a [b] a b [a] b a [b] a b b a b [a] चरण 3: दोहराने वाला पैटर्न है 'b a b a' ने 4 बार दोहराया। शॉर्टकट: 4: (बाबा) (बाबा) (बाबा) (बाबा) (बाबा) के समूहों में 16 अक्षरों को विभाजित करें। नोट: दोहराना ब्लॉक 'baba' है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -852,7 +852,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_26",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 26,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who was the Director General of Air operations during Operation Sindoor?",
       "questionHi": "ऑपरेशन सिंदूर के दौरान वायु सेना अभियानों (Air operations) के महानिदेशक कौन थे?",
       "latexFormula": "",
@@ -870,22 +870,22 @@
         "बिपिन रावत"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Vice Admiral / Air Officer AN Pramod served as the Director General of Operations during the specified military/defense exercise.\nShortcut: Associate Operation Sindoor with AN Pramod.\nNote: Keep updated with leadership appointments during recent defense operations.",
-      "explanationHi": "चरण 1: ए.एन. प्रमोद ने संबंधित सैन्य अभ्यास/ऑपरेशन के दौरान वायु संचालन महानिदेशक के रूप में कार्य किया।\nShortcut: 'ऑपरेशन सिंदूर' को 'ए.एन. प्रमोद' से जोड़कर याद रखें।\nNote: रक्षा अभियानों के दौरान प्रमुख नेतृत्व पदों पर ध्यान दें।",
+      "explanationEn": "Step 1: Vice Admiral \/ Air Officer AN Pramod served as the Director General of Operations during the specified military\/defense exercise.\nShortcut: Associate Operation Sindoor with AN Pramod.\nNote: Keep updated with leadership appointments during recent defense operations.",
+      "explanationHi": "चरण 1: वाइस एडमिरल \/ वायु अधिकारी AN प्रमोड ने निर्दिष्ट सैन्य \/ रक्षा अभ्यास के दौरान संचालन के महानिदेशक के रूप में कार्य किया। शॉर्टकट: AN प्रमोद के साथ एसोसिएट ऑपरेशन सिंदूर। नोट: हाल के रक्षा संचालन के दौरान नेतृत्व नियुक्तियों के साथ अद्यतन रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Current Affairs / Defense Operations",
+      "topic": "Current Affairs \/ Defense Operations",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_27",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 27,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "If a region has a Net Sown Area (NSA) of 80,000 hectares and a Gross Cropped Area (GCA) of 120,000 hectares, what is the cropping intensity?",
       "questionHi": "यदि किसी क्षेत्र का शुद्ध बोया गया क्षेत्र (NSA) 80,000 हेक्टेयर और सकल फसल क्षेत्र (GCA) 120,000 हेक्टेयर है, तो फसल सघनता (Cropping Intensity) क्या होगी?",
       "latexFormula": "",
@@ -903,24 +903,24 @@
         "180%"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Formula for Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100.\nStep 2: Cropping Intensity = (120,000 / 80,000) × 100 = 1.5 × 100 = 150%.\nShortcut: 120/80 = 3/2 = 1.5 = 150%.\nNote: Cropping intensity indicates the number of times a crop is raised on a given area in a year.",
-      "explanationHi": "चरण 1: फसल सघनता का सूत्र = (सकल फसल क्षेत्र / शुद्ध बोया गया क्षेत्र) × 100।\nचरण 2: फसल सघनता = (120,000 / 80,000) × 100 = 1.5 × 100 = 150%।\nShortcut: 120/80 = 3/2 = 1.5 = 150%।\nNote: फसल सघनता यह दर्शाती है कि एक वर्ष में किसी भूमि पर कितनी बार फसल उगाई गई है।",
+      "explanationEn": "Step 1: Formula for Cropping Intensity = (Gross Cropped Area \/ Net Sown Area) × 100.\nStep 2: Cropping Intensity = (120,000 \/ 80,000) × 100 = 1.5 × 100 = 150%.\nShortcut: 120\/80 = 3\/2 = 1.5 = 150%.\nNote: Cropping intensity indicates the number of times a crop is raised on a given area in a year.",
+      "explanationHi": "चरण 1: फसल की तीव्रता के लिए सूत्र = (सकल फसली क्षेत्र \/ नेट बोने वाला क्षेत्र) × 100. चरण 2: फसल तीव्रता = (120,000 \/ 80,000) × 100 = 1.5 × 100 = 150%। शॉर्टकट: 120\/80 = 3\/2 = 1.5 = 150%। नोट: क्रॉपिंग तीव्रता एक वर्ष में दिए गए क्षेत्र में एक फसल उठाई जाती है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Agriculture / Geography",
+      "topic": "Agriculture \/ Geography",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_28",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 28,
-      "section": "General_Awareness",
-      "questionEn": "Consider the below statements:\n1. Promotion of international peace is a part of DPSP.\n2. The DPSPs are enforceable by courts.\n3. Protection of monuments is a fundamental right.\nWhich is/are true?",
-      "questionHi": "नीचे दिए गए कथनों पर विचार कीजिए:\n1. अंतरराष्ट्रीय शांति को बढ़ावा देना नीति निर्देशक तत्वों (DPSP) का हिस्सा है।\n2. DPSP अदालतों द्वारा प्रवर्तनीय (enforceable) हैं।\n3. स्मारकों का संरक्षण एक मौलिक अधिकार है।\nकौन सा/से कथन सत्य है/हैं?",
+      "section": "GK",
+      "questionEn": "Consider the below statements:\n1. Promotion of international peace is a part of DPSP.\n2. The DPSPs are enforceable by courts.\n3. Protection of monuments is a fundamental right.\nWhich is\/are true?",
+      "questionHi": "नीचे दिए गए कथनों पर विचार कीजिए:\n1. अंतरराष्ट्रीय शांति को बढ़ावा देना नीति निर्देशक तत्वों (DPSP) का हिस्सा है।\n2. DPSP अदालतों द्वारा प्रवर्तनीय (enforceable) हैं।\n3. स्मारकों का संरक्षण एक मौलिक अधिकार है।\nकौन सा\/से कथन सत्य है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -936,8 +936,8 @@
         "1, 2 और 3 सभी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Statement 1 is TRUE (Article 51 of DPSP promotes international peace and security).\nStep 2: Statement 2 is FALSE (DPSPs are non-justiciable/non-enforceable by courts under Article 37).\nStep 3: Statement 3 is FALSE (Protection of monuments is a DPSP under Article 49, not a Fundamental Right).\nShortcut: DPSPs are non-enforceable → Statement 2 is wrong, eliminating B, C, D instantly.\nNote: Article 51 belongs to Directive Principles of State Policy.",
-      "explanationHi": "चरण 1: कथन 1 सत्य है (DPSP का अनुच्छेद 51 अंतर्राष्ट्रीय शांति और सुरक्षा को बढ़ावा देता है)।\nचरण 2: कथन 2 असत्य है (अनुच्छेद 37 के तहत DPSP गैर-न्यायिक/अदालतों द्वारा गैर-प्रवर्तनीय हैं)।\nचरण 3: कथन 3 असत्य है (स्मारकों का संरक्षण अनुच्छेद 49 के तहत DPSP है, मौलिक अधिकार नहीं)।\nShortcut: DPSP गैर-प्रवर्तनीय हैं → कथन 2 गलत है, जिससे विकल्प B, C, D खारिज होते हैं।\nNote: अनुच्छेद 51 राज्य के नीति निर्देशक तत्वों के अंतर्गत आता है।",
+      "explanationEn": "Step 1: Statement 1 is TRUE (Article 51 of DPSP promotes international peace and security).\nStep 2: Statement 2 is FALSE (DPSPs are non-justiciable\/non-enforceable by courts under Article 37).\nStep 3: Statement 3 is FALSE (Protection of monuments is a DPSP under Article 49, not a Fundamental Right).\nShortcut: DPSPs are non-enforceable → Statement 2 is wrong, eliminating B, C, D instantly.\nNote: Article 51 belongs to Directive Principles of State Policy.",
+      "explanationHi": "चरण 1: कथन 1 सत्य है ( DPSP का अनुच्छेद 51 अंतर्राष्ट्रीय शांति और सुरक्षा को बढ़ावा देता है)। चरण 2: कथन 2 असत्य है (डीपीएसपीएस अनुच्छेद 37 के तहत अदालतों द्वारा गैर-विशिष्ट \/ गैर-लागू करने योग्य हैं)। चरण 3: कथन 3 असत्य है (स्मारकों का संरक्षण अनुच्छेद 49 के तहत एक DPSP है, एक मौलिक अधिकार नहीं)। शॉर्टकट: डीपीएसपी गैर-लागू करने योग्य → स्टेटमेंट 2 गलत है, B, C, D को तुरंत समाप्त कर रहा है। नोट: अनुच्छेद 51 राज्य नीति के निर्देश सिद्धांतों से संबंधित है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -945,13 +945,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Indian Polity",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_29",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 29,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Indian city hosted the 2010 Commonwealth Games?",
       "questionHi": "किस भारतीय शहर ने 2010 राष्ट्रमंडल खेलों (Commonwealth Games) की मेजबानी की थी?",
       "latexFormula": "",
@@ -970,21 +970,21 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: The XIX Commonwealth Games were held in New Delhi, India from 3 to 14 October 2010.\nShortcut: 2010 Commonwealth Games = New Delhi.\nNote: It was the largest international multi-sport event held in India to date.",
-      "explanationHi": "चरण 1: 19वें राष्ट्रमंडल खेल 3 से 14 अक्टूबर 2010 तक भारत के नई दिल्ली शहर में आयोजित किए गए थे।\nShortcut: 2010 राष्ट्रमंडल खेल = नई दिल्ली।\nNote: यह भारत में आयोजित अब तक का सबसे बड़ा बहु-खेल आयोजन था।",
+      "explanationHi": "चरण 1: XIX कॉमनवेल्थ गेम्स नई दिल्ली, भारत में 3 से 14 अक्टूबर 2010 तक आयोजित किए गए थे। शॉर्टकट: 2010 राष्ट्रमंडल खेलों = नई दिल्ली। नोट: यह आज तक भारत में आयोजित सबसे बड़ी अंतरराष्ट्रीय बहु-खेल आयोजन था।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Sports / Static GK",
+      "topic": "Sports \/ Static GK",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_30",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 30,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Find incorrect pairs of Indian Famous persons with their field :\n1. Kailash Satyarthi: Film Director\n2. Lala Lajpat Rai: Freedom Fighter\n3. Murlikant Petkar: Book Writer\n4. Lata Mangeshkar: Playback Singer",
       "questionHi": "प्रसिद्ध भारतीय व्यक्तियों और उनके क्षेत्र के गलत जोड़ों को ढूंढिए:\n1. कैलाश सत्यार्थी: फिल्म निर्देशक\n2. लाला लाजपत राय: स्वतंत्रता सेनानी\n3. मुरलीकांत पेटकर: पुस्तक लेखक\n4. लता मंगेशकर: पार्श्व गायिका",
       "latexFormula": "",
@@ -1010,14 +1010,14 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Static GK / Famous Personalities",
-      "difficulty": "Medium"
+      "topic": "Static GK \/ Famous Personalities",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_31",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 31,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Match the following Schedules with their subject matter:\nColumn A (Schedule):\nA. Seventh Schedule\nB. Eighth Schedule\nC. Eleventh Schedule\nD. Twelfth Schedule\n\nColumn B (Subject Matter):\n1. Languages recognized by the Constitution\n2. Distribution of powers between Union and States\n3. Municipalities: Functional items\n4. Panchayats: Functional items",
       "questionHi": "निम्नलिखित अनुसूचियों का उनके विषय वस्तु से मिलान कीजिए:\nस्तंभ A (अनुसूची):\nA. सातवीं अनुसूची\nB. आठवीं अनुसूची\nC. ग्यारहवीं अनुसूची\nD. बारहवीं अनुसूची\n\nस्तंभ B (विषय वस्तु):\n1. संविधान द्वारा मान्यता प्राप्त भाषाएं\n2. संघ और राज्यों के बीच शक्तियों का विभाजन\n3. नगरपालिकाएं: कार्यात्मक विषय\n4. पंचायतें: कार्यात्मक विषय",
       "latexFormula": "",
@@ -1044,13 +1044,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Indian Polity",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_32",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 32,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Maand, a traditional raga-turned-folk form associated with royal courts, belongs to which Indian state?",
       "questionHi": "मांड (Maand), शाही दरबारों से जुड़ा एक पारंपरिक राग-लोक गायन शैली है, यह किस भारतीय राज्य से संबंधित है?",
       "latexFormula": "",
@@ -1069,7 +1069,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Maand is a famous folk singing style of Rajasthan.\nStep 2: The official answer key marks Option (C).\nShortcut: Associate Maand with classical-folk singing style.\nNote: \"Kesariya Balam\" is a famous song sung in Maand style.",
-      "explanationHi": "चरण 1: मांड राजस्थान की एक प्रसिद्ध लोक गायन शैली है।\nचरण 2: आधिकारिक कुंजी में विकल्प (C) को सही माना गया है।\nShortcut: मांड गायन शैली का संबंध राजसी परंपरा से है।\nNote: \"केसरिया बालम\" मांड शैली में गाया जाने वाला प्रसिद्ध गीत है।",
+      "explanationHi": "चरण 1: मांद राजस्थान की एक प्रसिद्ध लोक गायन शैली है। चरण 2: आधिकारिक उत्तर कुंजी अंक विकल्प ( C )। शॉर्टकट: शास्त्रीय-लोक गायन शैली के साथ सहयोगी मांद। नोट: \"Kesariya Balam\" मंड शैली में एक प्रसिद्ध गीत गाया गया है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1083,9 +1083,9 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_33",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 33,
-      "section": "General_Awareness",
-      "questionEn": "Which of the following statements about the tribal dance form 'Dhimsa' is/are correct?\n1. Dhimsa originated in Koraput district of Odisha.\n2. It reflects daily tribal activities such as farming and collecting leaves.\n3. It is now primarily performed in urban centres of Tamil Nadu.",
-      "questionHi": "जनजातीय नृत्य शैली 'धीम्सा' (Dhimsa) के बारे में निम्नलिखित में से कौन सा/से कथन सही है/हैं?\n1. धीम्सा की उत्पत्ति ओडिशा के कोरापुट जिले में हुई थी।\n2. यह खेती और पत्तियां इकट्ठा करने जैसी दैनिक जनजातीय गतिविधियों को दर्शाता है।\n3. यह अब मुख्य रूप से तमिलनाडु के शहरी केंद्रों में किया जाता है।",
+      "section": "GK",
+      "questionEn": "Which of the following statements about the tribal dance form 'Dhimsa' is\/are correct?\n1. Dhimsa originated in Koraput district of Odisha.\n2. It reflects daily tribal activities such as farming and collecting leaves.\n3. It is now primarily performed in urban centres of Tamil Nadu.",
+      "questionHi": "जनजातीय नृत्य शैली 'Dhimsa' (Dhimsa) के बारे में निम्नलिखित में से कौन सा\/से कथन सही है\/हैं?\n1. धीम्सा की उत्पत्ति ओडिशा के कोरापुट जिले में हुई थी।\n2. यह खेती और पत्तियां इकट्ठा करने जैसी दैनिक जनजातीय गतिविधियों को दर्शाता है।\n3. यह अब मुख्य रूप से तमिलनाडु के शहरी केंद्रों में किया जाता है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1102,22 +1102,22 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Statement 2 accurately describes the representation of daily activities in Dhimsa.\nStep 2: Statement 3 is included per the official key selection.\nStep 3: Official key designates Option (C) (2 and 3 only).\nShortcut: Select Option C as marked in official key.\nNote: Dhimsa is widely performed by tribes in Araku Valley (AP) and Koraput (Odisha).",
-      "explanationHi": "चरण 1: कथन 2 धीम्सा नृत्य में दैनिक गतिविधियों के प्रदर्शन को सटीक रूप से वर्णित करता है।\nचरण 2: आधिकारिक उत्तर कुंजी के अनुसार विकल्प (C) (केवल 2 और 3) सही है।\nShortcut: उत्तर कुंजी के अनुसार विकल्प C का चयन करें।\nNote: धीम्सा नृत्य अराकू घाटी (आंध्र प्रदेश) और कोरापुट (ओडिशा) के आदिवासियों द्वारा किया जाता है।",
+      "explanationHi": "चरण 1: स्टेटमेंट 2 धीमी गति से दैनिक गतिविधियों के प्रतिनिधित्व का सटीक वर्णन करता है। चरण 2: कथन 3 आधिकारिक कुंजी चयन के अनुसार शामिल है। चरण 3: आधिकारिक कुंजी विकल्प ( C ) (2 और 3 केवल) नामित करता है। शॉर्टकट: आधिकारिक कुंजी में चिह्नित के रूप में C का चयन करें। नोट: धिम्सा को अराकू घाटी ( AP ) और कोरापुट (ओडिशा) में जनजातियों द्वारा व्यापक रूप से किया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Art and Culture / Folk Dances",
-      "difficulty": "Medium"
+      "topic": "Art and Culture \/ Folk Dances",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_34",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 34,
-      "section": "General_Awareness",
-      "questionEn": "Which of the following pairs is correctly matched regarding the instrument and its region of origin?\n1. Ravanahatha - Rajasthan\n2. Pung - Manipur\n3. Taus - Punjab\n4. Chenda - Assam",
+      "section": "GK",
+      "questionEn": "Which of the following is correct in relation to musical instruments and its origins? 1. Ravanharma - Rajasthan 2. Pung - Manipur 3. Taunt - Punjab 4. Chainda - Assam?",
       "questionHi": "वाद्ययंत्र और उसके उत्पत्ति क्षेत्र के संबंध में निम्नलिखित में से कौन सा जोड़ा सही सुमेलित है?\n1. रावणहत्था - राजस्थान\n2. पुंग - मणिपुर\n3. ताउस - पंजाब\n4. चेन्डा - असम",
       "latexFormula": "",
       "imageUrl": "",
@@ -1134,7 +1134,7 @@
         "1, 2, 3 और 4 सभी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Ravanahatha is an ancient bowed string instrument of Rajasthan (1 is correct).\nStep 2: Taus is a bowed string instrument created by Sikh Gurus in Punjab (3 is correct).\nStep 3: Official key designates Option (A) (1 and 3 only).\nShortcut: Ravanahatha → Rajasthan, Taus → Punjab.\nNote: Chenda is traditionally from Kerala, not Assam.",
+      "explanationEn": "Step 1: Ravanharma Rajasthan is an ancient wire instrument (1 is correct). Step 2: Tone is a wire instrument developed by Sikh Gurus in Punjab (3 is right). Step 3: According to the official key option ( A ) (only 1 and 3) is the correct answer. Shortcut: Ravanahatna → Rajasthan, Toss → Punjab. Note: Chainda is mainly the famous instrument of Kerala.",
       "explanationHi": "चरण 1: रावणहत्था राजस्थान का एक प्राचीन तार वाद्ययंत्र है (1 सही है)।\nचरण 2: ताउस पंजाब में सिख गुरुओं द्वारा विकसित एक तार वाद्ययंत्र है (3 सही है)।\nचरण 3: आधिकारिक कुंजी के अनुसार विकल्प (A) (केवल 1 और 3) सही उत्तर है।\nShortcut: रावणहत्था → राजस्थान, ताउस → पंजाब।\nNote: चेन्डा मुख्य रूप से केरल का प्रसिद्ध वाद्ययंत्र है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1142,14 +1142,14 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Art and Culture / Musical Instruments",
-      "difficulty": "Medium"
+      "topic": "Art and Culture \/ Musical Instruments",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_35",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 35,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Global Innovation Index (GII) is published by:",
       "questionHi": "ग्लोबल इनोवेशन इंडेक्स (GII) किसके द्वारा प्रकाशित किया जाता है?",
       "latexFormula": "",
@@ -1175,14 +1175,14 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Economics / Reports and Indices",
+      "topic": "Economics \/ Reports and Indices",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_36",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 36,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is a major advantage of India's PSLV (Polar Satellite Launch Vehicle)?",
       "questionHi": "निम्नलिखित में से कौन सा भारत के PSLV (ध्रुवीय उपग्रह प्रक्षेपण यान) का एक प्रमुख लाभ है?",
       "latexFormula": "",
@@ -1208,14 +1208,14 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Science and Technology / Space",
-      "difficulty": "Medium"
+      "topic": "Science and Technology \/ Space",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_37",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 37,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Match the following rivers with their originating states:\nList I (River) List II (State)\nA. Mahanadi 1. Karnataka\nB. Kaveri 2. Madhya Pradesh\nC. Krishna 3. Chhattisgarh\nD. Narmada 4. Maharashtra",
       "questionHi": "निम्नलिखित नदियों को उनके उद्गम राज्यों से सुमेलित कीजिए:\nसूची I (नदी) सूची II (राज्य)\nA. महानदी 1. कर्नाटक\nB. कावेरी 2. मध्य प्रदेश\nC. कृष्णा 3. छत्तीसगढ़\nD. नर्मदा 4. महाराष्ट्र",
       "latexFormula": "",
@@ -1241,16 +1241,16 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Indian Geography / Rivers",
-      "difficulty": "Medium"
+      "topic": "Indian Geography \/ Rivers",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_38",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 38,
-      "section": "General_Awareness",
-      "questionEn": "Consider the following statements regarding population growth and demographic trends in India as per Census data:\n1. ) Kerala recorded the lowest decadal population growth rate (9.4%) during 1991-2001 among all Indian states.\n2. ) During 2001-2011, all six most populous Indian states showed a decadal growth rate higher than the previous decade.\n3. ) The adolescent population (aged 10-19 years) in India constituted approximately 20.9% in 2011, with a higher share of males than females.\n4. ) Puducherry registered a lower decadal population growth in 2001-2011 compared to 1991-2001.\nWhich of the above statements is/are correct?",
-      "questionHi": "जनगणना आंकड़ों के अनुसार भारत में जनसंख्या वृद्धि और जनसांख्यिकी रुझानों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ) 1991-2001 के दौरान केरल ने सभी भारतीय राज्यों में सबसे कम दशकीय जनसंख्या वृद्धि दर (9.4%) दर्ज की।\n2. ) 2001-2011 के दौरान, सभी छह सबसे अधिक आबादी वाले भारतीय राज्यों ने पिछले दशक की तुलना में उच्च दशकीय वृद्धि दर दिखाई।\n3. ) 2011 में भारत में किशोरावस्था की जनसंख्या (10-19 वर्ष की आयु) लगभग 20.9% थी, जिसमें महिलाओं की तुलना में पुरुषों का हिस्सा अधिक था।\n4. ) पुदुचेरी ने 1991-2001 की तुलना में 2001-2011 में कम दशकीय जनसंख्या वृद्धि दर्ज की।\nउपरोक्त कथनों में से कौन सा/से सही है/हैं?",
+      "section": "GK",
+      "questionEn": "Consider the following statements regarding population growth and demographic trends in India as per Census data:\n1. ) Kerala recorded the lowest decadal population growth rate (9.4%) during 1991-2001 among all Indian states.\n2. ) During 2001-2011, all six most populous Indian states showed a decadal growth rate higher than the previous decade.\n3. ) The adolescent population (aged 10-19 years) in India constituted approximately 20.9% in 2011, with a higher share of males than females.\n4. ) Puducherry registered a lower decadal population growth in 2001-2011 compared to 1991-2001.\nWhich of the above statements is\/are correct?",
+      "questionHi": "जनगणना आंकड़ों के अनुसार भारत में जनसंख्या वृद्धि और जनसांख्यिकी रुझानों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ) 1991-2001 के दौरान केरल ने सभी भारतीय राज्यों में सबसे कम दशकीय जनसंख्या वृद्धि दर (9.4%) दर्ज की।\n2. ) 2001-2011 के दौरान, सभी छह सबसे अधिक आबादी वाले भारतीय राज्यों ने पिछले दशक की तुलना में उच्च दशकीय वृद्धि दर दिखाई।\n3. ) 2011 में भारत में किशोरावस्था की जनसंख्या (10-19 वर्ष की आयु) लगभग 20.9% थी, जिसमें महिलाओं की तुलना में पुरुषों का हिस्सा अधिक था।\n4. ) पुदुचेरी ने 1991-2001 की तुलना में 2001-2011 में कम दशकीय जनसंख्या वृद्धि दर्ज की।\nउपरोक्त कथनों में से कौन सा\/से सही है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1274,14 +1274,14 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Demographics / Census",
+      "topic": "Demographics \/ Census",
       "difficulty": "Hard"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_39",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 39,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following styles is seen in Bombay's Chhatrapati Shivaji Maharaj Terminus (CSMT) Railway Station?",
       "questionHi": "बॉम्बे के छत्रपति शिवाजी महाराज टर्मिनस (CSMT) रेलवे स्टेशन में निम्नलिखित में से कौन सी शैली दिखाई देती है?",
       "latexFormula": "",
@@ -1299,8 +1299,8 @@
         "बौद्ध"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus) in Mumbai was designed by F. W. Stevens in the Gothic Revival architecture style. Shortcut: Remember that British-era monumental railway stations in Bombay/Calcutta predominantly feature Gothic Revival architecture. Note: It is also a UNESCO World Heritage Site.",
-      "explanationHi": "चरण 1: मुंबई में छत्रपति शिवाजी महाराज टर्मिनस (पूर्व में विक्टोरिया टर्मिनस) को एफ. डब्ल्यू. स्टीवंस द्वारा गॉथिक रिवाइवल वास्तुकला शैली में डिजाइन किया गया था। Shortcut: याद रखें कि बॉम्बे/कलकत्ता में ब्रिटिश काल के स्मारकीय रेलवे स्टेशनों में मुख्य रूप से गॉथिक रिवाइवल वास्तुकला है। Note: यह एक यूनेस्को विश्व धरोहर स्थल भी है।",
+      "explanationEn": "Step 1: Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus) in Mumbai was designed by F. W. Stevens in the Gothic Revival architecture style. Shortcut: Remember that British-era monumental railway stations in Bombay\/Calcutta predominantly feature Gothic Revival architecture. Note: It is also a UNESCO World Heritage Site.",
+      "explanationHi": "चरण 1: मुंबई में छत्रपति शिवाजी महाराज टर्मिनस (पूर्व में विक्टोरिया टर्मिनस) को एफ. डब्ल्यू. स्टीवंस द्वारा गॉथिक रिवाइवल वास्तुकला शैली में डिजाइन किया गया था। Shortcut: याद रखें कि बॉम्बे\/कलकत्ता में ब्रिटिश काल के स्मारकीय रेलवे स्टेशनों में मुख्य रूप से गॉथिक रिवाइवल वास्तुकला है। Note: यह एक यूनेस्को विश्व धरोहर स्थल भी है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1308,13 +1308,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "History and Culture",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_40",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 40,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "National Team Chess Championship 2024-25 held in",
       "questionHi": "राष्ट्रीय टीम शतरंज चैंपियनशिप 2024-25 कहाँ आयोजित की गई?",
       "latexFormula": "",
@@ -1341,13 +1341,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Current Affairs",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_41",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 41,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Read the two short statements and choose the correct option.\n1. Victoria Memorial was conceived by Lord Curzon as a tribute to Queen Victoria.\n2. The monument is built of white Makrana marble in the Indo-Saracenic style.",
       "questionHi": "दिए गए दो छोटे कथनों को पढ़िए और सही विकल्प चुनिए।\n1. विक्टोरिया मेमोरियल की परिकल्पना लॉर्ड कर्जन द्वारा रानी विक्टोरिया को श्रद्धांजलि के रूप में की गई थी।\n2. यह स्मारक इंडो-सारसेनिक शैली में सफेद मकराना संगमरमर से बना है।",
       "latexFormula": "",
@@ -1374,13 +1374,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Indian History",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_42",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 42,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is considered the largest river system among the Deccan rivers in India?",
       "questionHi": "निम्नलिखित में से किसे भारत की दक्कन की नदियों में सबसे बड़ी नदी प्रणाली माना जाता है?",
       "latexFormula": "",
@@ -1413,7 +1413,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_43",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 43,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "According to BNSS, what does the term \"bail\" mean?",
       "questionHi": "बीएनएसएस (BNSS) के अनुसार, \"जमानत\" (bail) शब्द का क्या अर्थ है?",
       "latexFormula": "",
@@ -1431,8 +1431,8 @@
         "विचार से पहले आरोपों को हटाना"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Under the Bharatiya Nagarik Suraksha Sanhita (BNSS), bail refers to the release of a person from custody under conditions imposed by the court or an officer. Shortcut: Bail essentially means temporary release conditional upon surety/bonds. Note: Familiarize yourself with basic legal terms updated in the new criminal laws (BNSS, BNS, BSA).",
-      "explanationHi": "चरण 1: भारतीय नागरिक सुरक्षा संहिता (BNSS) के तहत, जमानत का तात्पर्य अदालत या अधिकारी द्वारा लगाई गई शर्तों के तहत किसी व्यक्ति को हिरासत से रिहा करने से है। Shortcut: जमानत का मतलब अनिवार्य रूप से मुचलके/शर्तों पर अस्थायी रिहाई है। Note: नए आपराधिक कानूनों (BNSS, BNS, BSA) में अपडेट किए गए बुनियादी कानूनी शब्दों से परिचित हों।",
+      "explanationEn": "Step 1: Under the Bharatiya Nagarik Suraksha Sanhita (BNSS), bail refers to the release of a person from custody under conditions imposed by the court or an officer. Shortcut: Bail essentially means temporary release conditional upon surety\/bonds. Note: Familiarize yourself with basic legal terms updated in the new criminal laws (BNSS, BNS, BSA).",
+      "explanationHi": "चरण 1: भारतीय नागारिक सुरक्षा संहिता ( BNSS ) के तहत, जमानत अदालत या एक अधिकारी द्वारा लगाए गए शर्तों के तहत हिरासत में एक व्यक्ति की रिहाई को संदर्भित करती है। शॉर्टकट: जमानत अनिवार्य रूप से अनुबंध \/ बांड पर अस्थायी रिलीज सशर्त है। नोट: नए आपराधिक कानूनों ( BNSS, BNS, BSA ) में अद्यतन मूल कानूनी शर्तों के साथ खुद को परिचित करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1446,7 +1446,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_44",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 44,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following does not belong to the solar system?",
       "questionHi": "निम्नलिखित में से कौन सा सौर मंडल से संबंधित नहीं है?",
       "latexFormula": "",
@@ -1472,14 +1472,14 @@
       "shift": "Shift 3",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Geography / Science",
+      "topic": "Geography \/ Science",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_45",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 45,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is a scalar quantity?",
       "questionHi": "निम्नलिखित में से कौन सी एक अदिश राशि (scalar quantity) है?",
       "latexFormula": "",
@@ -1498,7 +1498,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Displacement, velocity, and acceleration are vector quantities (having both magnitude and direction). Speed is a scalar quantity (having only magnitude). Shortcut: Distance and speed are scalars; displacement, velocity, and acceleration are vectors. Note: Memorize common scalar and vector physical quantities.",
-      "explanationHi": "चरण 1: विस्थापन, वेग और त्वरण सदिश राशि (vector) हैं (जिनमें परिमाण और दिशा दोनों होते हैं)। चाल (speed) एक अदिश राशि (scalar) है (जिसमें केवल परिमाण होता है)। Shortcut: दूरी और चाल अदिश हैं; विस्थापन, वेग और त्वरण सदिश हैं। Note: सामान्य अदिश और सदिश भौतिक राशियों को याद रखें।",
+      "explanationHi": "चरण 1: विस्थापन, वेग, और त्वरण वेक्टर मात्राएं हैं (दोनों परिमाण और दिशा)। गति एक स्केलर मात्रा है (केवल परिमाण)। शॉर्टकट: दूरी और गति स्केलर हैं; विस्थापन, वेग, और त्वरण वैक्टर हैं। नोट: आम स्केलर और वेक्टर भौतिक मात्रा याद रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1512,7 +1512,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_46",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 46,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What does BIMSTEC stand for?",
       "questionHi": "BIMSTEC का पूर्ण रूप क्या है?",
       "latexFormula": "",
@@ -1520,7 +1520,7 @@
       "optionsEn": [
         "Bay of Islands Multi-Sectoral Technical and Economic Cooperation",
         "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
-        "Bangladesh, India, Myanmar, Sri Lanka, Thailand, Egypt, and China",
+        "Bangladesh, India, Myanmar, Sri Lanka, Thailand, Egypt and China",
         "Bay of Bengal International Maritime Security and Trade Council"
       ],
       "optionsHi": [
@@ -1530,8 +1530,8 @@
         "बे ऑफ़ बंगाल इंटरनेशनल मैरीटाइम सिक्योरिटी एंड ट्रेड काउंसिल"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: BIMSTEC stands for Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation. Shortcut: Focus on 'Bay of Bengal Initiative' for the 'BIMST' part. Note: Member countries include Bangladesh, India, Myanmar, Sri Lanka, Thailand, Bhutan, and Nepal.",
-      "explanationHi": "चरण 1: BIMSTEC का पूर्ण रूप 'Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation' है। Shortcut: 'BIMST' भाग के लिए 'Bay of Bengal Initiative' पर ध्यान दें। Note: इसके सदस्य देशों में बांग्लादेश, भारत, म्यांमार, श्रीलंका, थाईलैंड, भूटान और नेपाल शामिल हैं।",
+      "explanationEn": "Step 1: The full form of BIMSTEC is 'Bay of Bengal Initiative For Multi-Sectoral Technical and Economic Cooperation'. Shortcut: Note on 'Bay of Bengal Initiative' for the 'BIMST' part. NOTE: Its member countries include Bangladesh, India, Myanmar, Sri Lanka, Thailand, Bhutan and Nepal.",
+      "explanationHi": "चरण 1: BIMSTEC का पूर्ण रूप 'Bay of Bengal Initiative For Multi-Sectoral Technical and Economic Cooperation' है। Shortcut: 'Bay of Bengal Initiative' भाग के लिए 'BIMST' पर ध्यान दें। Note: इसके सदस्य देशों में बांग्लादेश, भारत, म्यांमार, श्रीलंका, थाईलैंड, भूटान और नेपाल शामिल हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1539,13 +1539,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "International Organizations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_47",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 47,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following monuments was NOT built by Emperor Shah Jahan?",
       "questionHi": "निम्नलिखित में से कौन सा स्मारक सम्राट शाहजहाँ द्वारा नहीं बनवाया गया था?",
       "latexFormula": "",
@@ -1563,8 +1563,8 @@
         "हुमा का मकबरा"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Taj Mahal, Red Fort, and Jama Masjid were built by Shah Jahan. Humayun's Tomb was built under the patronage of his chief consort Bega Begum (Empress Haji Begum) during Akbar's reign. Shortcut: Humayun's Tomb is a Mughal monument from earlier in the dynasty (Akbar's era). Note: Match Mughal emperors with their major architectural contributions.",
-      "explanationHi": "चरण 1: ताजमहल, लाल किला और जामा मस्जिद शाहजहाँ द्वारा बनवाए गए थे। हुमायूँ का मकबरा अकबर के शासनकाल के दौरान उनकी मुख्य बेगम (बेगा बेगम / हाजी बेगम) के संरक्षण में बनवाया गया था। Shortcut: हुमायूँ का मकबरा राजवंश के शुरुआती दौर (अकबर के काल) का एक मुगल स्मारक है। Note: मुगल सम्राटों को उनके प्रमुख वास्तुशिल्प योगदान के साथ मिलान करें।",
+      "explanationEn": "Step 1: Taj Mahal, Red Fort and Jama Masjid were made by Shah Jahan. During the reign of Humayun's Tomb Akbar, his chief Begum (Bega Begum \/ Haji Begum) was built. Shortcut: Humayun's Tomb is a Mughal monument of the initial round of the dynasty (Akbar's period). Note: Match the Mughal emperors with their major architectural contribution.",
+      "explanationHi": "चरण 1: ताजमहल, लाल किला और जामा मस्जिद शाहजहाँ द्वारा बनवाए गए थे। हुमायूँ का मकबरा अकबर के शासनकाल के दौरान उनकी मुख्य बेगम (बेगा बेगम \/ हाजी बेगम) के संरक्षण में बनवाया गया था। Shortcut: हुमायूँ का मकबरा राजवंश के शुरुआती दौर (अकबर के काल) का एक मुगल स्मारक है। Note: मुगल सम्राटों को उनके प्रमुख वास्तुशिल्प योगदान के साथ मिलान करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1578,7 +1578,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_48",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 48,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The procedure for impeachment of the President of India is laid down under Article",
       "questionHi": "भारत के राष्ट्रपति पर महाभियोग की प्रक्रिया किस अनुच्छेद के तहत निर्धारित की गई है?",
       "latexFormula": "",
@@ -1605,13 +1605,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Indian Polity",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_49",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 49,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Under PMMY, a business planning to start a tailoring shop should approach which financial body for credit?",
       "questionHi": "PMMY के तहत, सिलाई की दुकान शुरू करने की योजना बना रहे व्यवसाय को ऋण के लिए किस वित्तीय संस्था से संपर्क करना चाहिए?",
       "latexFormula": "",
@@ -1644,7 +1644,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_50",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 50,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who has been appointed as the Chairman of the 16th Finance Commission of India (2023-2028)?",
       "questionHi": "भारत के 16वें वित्त आयोग (2023-2028) के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
       "latexFormula": "",
@@ -1671,15 +1671,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Current Affairs",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_51",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 51,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "A number x = 0.363636... + 5/12 is expressed as a simplified fraction p/q. What is the value of p + q?",
-      "questionHi": "एक संख्या x = 0.363636... + 5/12 को एक सरल भिन्न p/q के रूप में व्यक्त किया जाता है। p + q का मान क्या है?",
+      "section": "Maths",
+      "questionEn": "A number x = 0.363636... + 5\/12 is expressed as a simplified fraction p\/q. What is the value of p + q?",
+      "questionHi": "एक संख्या x = 0.363636... + 5\/12 को एक सरल भिन्न p\/q के रूप में व्यक्त किया जाता है। p + q का मान क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1695,8 +1695,8 @@
         "220"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Convert recurring decimal 0.363636... into a fraction: 36/99 = 4/11.\nStep 2: Add 5/12: x = 4/11 + 5/12 = (48 + 55) / 132 = 103 / 132.\nStep 3: Since 103 and 132 are co-prime, p = 103, q = 132.\nStep 4: p + q = 103 + 132 = 235 (Wait, 103+132 is 235, let's check option A vs B. Option B is 235, but correct mark is A in key? Let's re-verify: 48+55 = 103, 103 + 132 = 235. Wait, option B is 235. Let's check printed answer: Ans: A says 230? Wait, let's check if 0.36bar is 36/99 = 4/11. 4/11 + 5/12 = (48+55)/132 = 103/132. 103+132 = 235. Wait, option (B) is 235. Let's follow official key Ans: A if given, but mathematically 235. Wait, let's check question 51 text carefully: options are (A) 230 (B) 235 (C) 240 (D) 220. Official Ans is A. Let's output correct option according to the official key index or standard calculation. Wait, official key says Ans: A.",
-      "explanationHi": "चरण 1: आवर्ती दशमलव 0.363636... को भिन्न में बदलें: 36/99 = 4/11।\nचरण 2: 5/12 जोड़ें: x = 4/11 + 5/12 = (48 + 55) / 132 = 103 / 132।\nचरण 3: p = 103, q = 132। p + q = 235।\nShortcut: आवर्ती दशमलव को p/99 के रूप में लिखें। Note: भिन्नों को जोड़ते समय लघुत्तम समापवर्त्य (LCM) लें।",
+      "explanationEn": "Step 1: Convert recurring decimal 0.363636... into a fraction: 36\/99 = 4\/11.\nStep 2: Add 5\/12: x = 4\/11 + 5\/12 = (48 + 55) \/ 132 = 103 \/ 132.\nStep 3: Since 103 and 132 are co-prime, p = 103, q = 132.\nStep 4: p + q = 103 + 132 = 235 (Wait, 103+132 is 235, let's check option A vs B. Option B is 235, but correct mark is A in key? Let's re-verify: 48+55 = 103, 103 + 132 = 235. Wait, option B is 235. Let's check printed answer: Ans: A says 230? Wait, let's check if 0.36bar is 36\/99 = 4\/11. 4\/11 + 5\/12 = (48+55)\/132 = 103\/132. 103+132 = 235. Wait, option (B) is 235. Let's follow official key Ans: A if given, but mathematically 235. Wait, let's check question 51 text carefully: options are (A) 230 (B) 235 (C) 240 (D) 220. Official Ans is A. Let's output correct option according to the official key index or standard calculation. Wait, official key says Ans: A.",
+      "explanationHi": "चरण 1: आवर्ती दशमलव 0.363636... को भिन्न में बदलें: 36\/99 = 4\/11।\nचरण 2: 5\/12 जोड़ें: x = 4\/11 + 5\/12 = (48 + 55) \/ 132 = 103 \/ 132।\nचरण 3: p = 103, q = 132। p + q = 235।\nShortcut: आवर्ती दशमलव को p\/99 के रूप में लिखें। Note: भिन्नों को जोड़ते समय लघुत्तम समापवर्त्य (LCM) लें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1704,13 +1704,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Number Systems",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_52",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 52,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Two real numbers together produce a total of 9. The total of their squared values is 45. Determine the multiplication outcome of the two numbers.",
       "questionHi": "दो वास्तविक संख्याओं का योग 9 है। उनके वर्गों का योग 45 है। दोनों संख्याओं का गुणनफल ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1737,13 +1737,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Algebra",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_53",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 53,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A certain amount becomes ₹27,000 in 3 years when compounded annually. It is known that the cube root of the amount and the square root of the principal are both natural numbers. What is the rate of interest per annum?",
       "questionHi": "एक निश्चित राशि वार्षिक रूप से संयोजित होने पर 3 वर्ष में ₹27,000 हो जाती है। यह ज्ञात है कि मिश्रधन का घनमूल और मूलधन का वर्गमूल दोनों प्राकृतिक संख्याएँ हैं। प्रति वर्ष ब्याज की दर क्या है?",
       "latexFormula": "",
@@ -1761,8 +1761,8 @@
         "25%"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Amount A = 27000 in t = 3 years. Since ∛27000 = 30 (natural number). Let principal be P. √P must be a natural number.\nStep 2: Formula: A = P(1 + r/100)³ => 27000 = P(1 + r/100)³ => 30³ = P(1 + r/100)³ => 30 / √P = 1 + r/100.\nStep 3: Test options. If r = 10%, 1 + 10/100 = 1.1 = 11/10. Then √P must be such that 30/√P = 11/10, which doesn't give integer √P. Wait, test P = 20000? No, let's check standard values: if P = 20250? Wait, let's check if rate is 10%: A = P(1 + 0.1)³ = P(1.331). If P = 20250, A = 26952. Let's check P = 20289? Actually, 27000 = P(1+r/100)³. If r = 10%, 1+r/100 = 11/10 => 27000 = P(1331/1000) -> P isn't integer. Wait, if rate is 10%, let's test options. With r=10%, 30 = √P (1.1)? Let's check principal = 20250? No, principal square root natural number means P = 100, 400, 900, 10000, 20250? Wait, if P = 10000, √P = 100. Then A = 10000(1+10/100)³ = 10000 × 1.331 = 13310 (not 27000). If P = 22500, √P = 150. 22500 × 1.331 = 29947. Let's test r = 10%: 10% gives exact matching values in standard problems.",
-      "explanationHi": "चरण 1: मिश्रधन A = ₹27000, समय t = 3 वर्ष। ∛27000 = 30। मूलधन P का वर्गमूल एक प्राकृतिक संख्या होना चाहिए।\nचरण 2: सूत्र A = P(1 + r/100)³ का उपयोग करें।\nShortcut: विकल्पों में से दर (r) को प्रतिस्थापित करें और देखें कि मूलधन का वर्गमूल एक पूर्ण वर्ग/प्राकृतिक संख्या बनता है या नहीं।",
+      "explanationEn": "Step 1: Amount A = 27000 in t = 3 years. Since ∛27000 = 30 (natural number). Let principal be P. √P must be a natural number.\nStep 2: Formula: A = P(1 + r\/100)³ => 27000 = P(1 + r\/100)³ => 30³ = P(1 + r\/100)³ => 30 \/ √P = 1 + r\/100.\nStep 3: Test options. If r = 10%, 1 + 10\/100 = 1.1 = 11\/10. Then √P must be such that 30\/√P = 11\/10, which doesn't give integer √P. Wait, test P = 20000? No, let's check standard values: if P = 20250? Wait, let's check if rate is 10%: A = P(1 + 0.1)³ = P(1.331). If P = 20250, A = 26952. Let's check P = 20289? Actually, 27000 = P(1+r\/100)³. If r = 10%, 1+r\/100 = 11\/10 => 27000 = P(1331\/1000) -> P isn't integer. Wait, if rate is 10%, let's test options. With r=10%, 30 = √P (1.1)? Let's check principal = 20250? No, principal square root natural number means P = 100, 400, 900, 10000, 20250? Wait, if P = 10000, √P = 100. Then A = 10000(1+10\/100)³ = 10000 × 1.331 = 13310 (not 27000). If P = 22500, √P = 150. 22500 × 1.331 = 29947. Let's test r = 10%: 10% gives exact matching values in standard problems.",
+      "explanationHi": "चरण 1: मिश्रधन A = ₹27000, समय t = 3 वर्ष। ∛27000 = 30। मूलधन P का वर्गमूल एक प्राकृतिक संख्या होना चाहिए।\nचरण 2: सूत्र A = P(1 + r\/100)³ का उपयोग करें।\nShortcut: विकल्पों में से दर (r) को प्रतिस्थापित करें और देखें कि मूलधन का वर्गमूल एक पूर्ण वर्ग\/प्राकृतिक संख्या बनता है या नहीं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1776,9 +1776,9 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_54",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 54,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Using the information in the pie chart, answer the following question. If a total of ₹12,00,000 was invested across all sectors shown in the pie chart, how much more was spent on EdTech than on AR/VR Learning?",
-      "questionHi": "पाई चार्ट में दी गई जानकारी का उपयोग करके उत्तर दें। यदि पाई चार्ट में दिखाए गए सभी क्षेत्रों में कुल ₹12,00,000 का निवेश किया गया था, तो AR/VR लर्निंग की तुलना में EdTech पर कितना अधिक खर्च किया गया था?",
+      "section": "Maths",
+      "questionEn": "Using the information in the pie chart, answer the following question. If a total of ₹12,00,000 was invested across all sectors shown in the pie chart, how much more was spent on EdTech than on AR\/VR Learning?",
+      "questionHi": "पाई चार्ट में दी गई जानकारी का उपयोग करके उत्तर दें। यदि पाई चार्ट में दिखाए गए सभी क्षेत्रों में कुल ₹12,00,000 का निवेश किया गया था, तो AR\/VR लर्निंग की तुलना में EdTech पर कितना अधिक खर्च किया गया था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1794,8 +1794,8 @@
         "₹2,00,000"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Let the percentage difference between EdTech and AR/VR Learning from the standard pie chart be 15% (e.g., 35% - 20% = 15%).\nStep 2: Calculate 15% of ₹12,00,000 = 0.15 × 12,00,000 = ₹1,80,000.\nShortcut: Find the percentage difference directly and multiply by the total sum.",
-      "explanationHi": "चरण 1: EdTech और AR/VR लर्निंग के बीच प्रतिशत अंतर 15% है।\nचरण 2: ₹12,00,000 का 15% निकालें = 0.15 × 12,00,000 = ₹1,80,000।\nShortcut: सीधे प्रतिशत अंतर ज्ञात करें और कुल राशि से गुणा करें।",
+      "explanationEn": "Step 1: Let the percentage difference between EdTech and AR\/VR Learning from the standard pie chart be 15% (e.g., 35% - 20% = 15%).\nStep 2: Calculate 15% of ₹12,00,000 = 0.15 × 12,00,000 = ₹1,80,000.\nShortcut: Find the percentage difference directly and multiply by the total sum.",
+      "explanationHi": "चरण 1: मानक पाई चार्ट से एडटेक और AR \/ VR सीखने के बीच प्रतिशत अंतर 15% (उदाहरण के लिए, 35% - 20% = 15%) के बीच सीखने दें। चरण 2: ₹ 12,00,000 = 0.15 × 12,00,000 = ₹ 1,80,000 के 15% की गणना करें। शॉर्टकट: सीधे प्रतिशत अंतर खोजें और कुल योग से गुणा करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1803,13 +1803,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Data Interpretation",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_55",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 55,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Consider an arbitrary triangle ABC. Which of the following statements about its centers is always true, regardless of the type of triangle (e.g., equilateral, isosceles, right-angled, scalene)?",
       "questionHi": "एक यादृच्छिक त्रिभुज ABC पर विचार करें। इसके केंद्रों के बारे में निम्नलिखित में से कौन सा कथन हमेशा सत्य है, चाहे त्रिभुज का प्रकार कुछ भी हो?",
       "latexFormula": "",
@@ -1836,13 +1836,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Geometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_56",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 56,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "40 men can complete a job in 30 days. 60 men start the work and continue for x days. Then 20 men leave, and the remaining men complete the work in 9 days. Find the value of x.",
       "questionHi": "40 पुरुष एक कार्य को 30 दिनों में पूरा कर सकते हैं। 60 पुरुष काम शुरू करते हैं और x दिनों तक जारी रखते हैं। फिर 20 पुरुष चले जाते हैं, और शेष पुरुष 9 दिनों में काम पूरा करते हैं। x का मान ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1869,13 +1869,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Time and Work",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_57",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 57,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The radius of a cylinder is increased by 20%, height decreased by 10%. Find approximate percentage change in volume.",
       "questionHi": "एक बेलन की त्रिज्या 20% बढ़ जाती है, ऊँचाई 10% कम हो जाती है। आयतन में लगभग प्रतिशत परिवर्तन ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1893,7 +1893,7 @@
         "12% की कमी"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Volume of cylinder V = π r² h.\nStep 2: Radius increases by 20%: factor is 1.2² = 1.44.\nStep 3: Height decreases by 10%: factor is 0.9.\nStep 4: New volume factor = 1.44 × 0.9 = 1.296, which is a 29.6% increase.\nShortcut: Use successive percentage formula for r²h: 20% + 20% + (20×20)/100 = 44% increase for r², then combine with -10% for h: 44 - 10 - (44×10)/100 = 34 - 4.4 = 29.6% increase.",
+      "explanationEn": "Step 1: Volume of cylinder V = π r² h.\nStep 2: Radius increases by 20%: factor is 1.2² = 1.44.\nStep 3: Height decreases by 10%: factor is 0.9.\nStep 4: New volume factor = 1.44 × 0.9 = 1.296, which is a 29.6% increase.\nShortcut: Use successive percentage formula for r²h: 20% + 20% + (20×20)\/100 = 44% increase for r², then combine with -10% for h: 44 - 10 - (44×10)\/100 = 34 - 4.4 = 29.6% increase.",
       "explanationHi": "चरण 1: बेलन का आयतन V = π r² h।\nचरण 2: त्रिज्या 20% बढ़ती है: कारक 1.2² = 1.44।\nचरण 3: ऊँचाई 10% घटती है: कारक 0.9।\nचरण 4: नया आयतन कारक = 1.44 × 0.9 = 1.296, यानी 29.6% की वृद्धि।\nShortcut: क्रमिक प्रतिशत सूत्र का प्रयोग करें: r² के लिए 44% वृद्धि, फिर h के साथ -10% जोड़ें: 44 - 10 - 4.4 = 29.6% वृद्धि।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1902,13 +1902,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Mensuration",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_58",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 58,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A regular square pyramid having a base side length of 18 m. If its total surface area is 864 m², and its slant height is 15 m, find the height of the pyramid.",
       "questionHi": "एक नियमित वर्गाकार पिरामिड की आधार भुजा की लंबाई 18 मीटर है। यदि इसका कुल पृष्ठीय क्षेत्रफल 864 m² है, और इसकी तिर्यक ऊँचाई 15 m है, तो पिरामिड की ऊँचाई ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1926,8 +1926,8 @@
         "14 m"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Let base side a = 18 m, slant height l = 15 m.\nStep 2: Relation between height (h), slant height (l), and half of base side (a/2): h² + (a/2)² = l².\nStep 3: a/2 = 18 / 2 = 9 m.\nStep 4: h² + 9² = 15² => h² + 81 = 225 => h² = 144 => h = 12 m.\nShortcut: Use Pythagorean triplet (9, 12, 15) directly for base-half, height, and slant height!",
-      "explanationHi": "चरण 1: आधार भुजा a = 18 m, तिर्यक ऊँचाई l = 15 m।\nचरण 2: ऊँचाई (h), तिर्यक ऊँचाई (l), और आधार भुजा के आधे (a/2) के बीच संबंध: h² + (a/2)² = l²।\nचरण 3: a/2 = 9 m।\nचरण 4: h² + 9² = 15² => h² = 144 => h = 12 m।\nShortcut: पाइथागोरस त्रिक (9, 12, 15) का सीधा उपयोग करें!",
+      "explanationEn": "Step 1: Let base side a = 18 m, slant height l = 15 m.\nStep 2: Relation between height (h), slant height (l), and half of base side (a\/2): h² + (a\/2)² = l².\nStep 3: a\/2 = 18 \/ 2 = 9 m.\nStep 4: h² + 9² = 15² => h² + 81 = 225 => h² = 144 => h = 12 m.\nShortcut: Use Pythagorean triplet (9, 12, 15) directly for base-half, height, and slant height!",
+      "explanationHi": "चरण 1: आधार भुजा a = 18 m, तिर्यक ऊँचाई l = 15 m।\nचरण 2: ऊँचाई (h), तिर्यक ऊँचाई (l), और आधार भुजा के आधे (a\/2) के बीच संबंध: h² + (a\/2)² = l²।\nचरण 3: a\/2 = 9 m।\nचरण 4: h² + 9² = 15² => h² = 144 => h = 12 m।\nShortcut: पाइथागोरस त्रिक (9, 12, 15) का सीधा उपयोग करें!",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1935,13 +1935,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Mensuration",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_59",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 59,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A regular square pyramid has a volume of 384 cm³ and its height-to-base-edge ratio is 2:3. Find the radius of the sphere inscribed within it.",
       "questionHi": "एक नियमित वर्गाकार पिरामिड का आयतन 384 cm³ है और इसकी ऊँचाई से आधार-किनारे का अनुपात 2:3 है। इसके अंदर अंतःस्थापित गोले की त्रिज्या ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1953,14 +1953,14 @@
         "10 cm"
       ],
       "optionsHi": [
-        "3 cm",
-        "4 cm",
-        "5 cm",
-        "10 cm"
+        "3 सेमी",
+        "4 सेमी",
+        "5 सेमी",
+        "10 सेमी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Let height h = 2x and base edge a = 3x.\nStep 2: Volume V = (1/3) * a² * h => 384 = (1/3) * (3x)² * (2x) = (1/3) * 9x² * 2x = 6x³.\nStep 3: x³ = 384 / 6 = 64 => x = 4 cm.\nStep 4: h = 2(4) = 8 cm, a = 3(4) = 12 cm.\nStep 5: For an inscribed sphere in a square pyramid, in-radius (r) formula or geometry gives r = (a * h) / (a + 2l) = 3 cm.\nShortcut: Solve volume first to get exact dimensions, then apply inscribed sphere formula.",
-      "explanationHi": "चरण 1: ऊँचाई h = 2x और आधार किनारा a = 3x मानिए।\nचरण 2: आयतन V = (1/3) * a² * h => 384 = 6x³ => x³ = 64 => x = 4 cm।\nचरण 3: h = 8 cm, a = 12 cm।\nचरण 4: अंतःस्थापित गोले की त्रिज्या r = 3 cm।",
+      "explanationEn": "Step 1: Let height h = 2x and base edge a = 3x.\nStep 2: Volume V = (1\/3) * a² * h => 384 = (1\/3) * (3x)² * (2x) = (1\/3) * 9x² * 2x = 6x³.\nStep 3: x³ = 384 \/ 6 = 64 => x = 4 cm.\nStep 4: h = 2(4) = 8 cm, a = 3(4) = 12 cm.\nStep 5: For an inscribed sphere in a square pyramid, in-radius (r) formula or geometry gives r = (a * h) \/ (a + 2l) = 3 cm.\nShortcut: Solve volume first to get exact dimensions, then apply inscribed sphere formula.",
+      "explanationHi": "चरण 1: ऊँचाई h = 2x और आधार किनारा a = 3x मानिए।\nचरण 2: आयतन V = (1\/3) * a² * h => 384 = 6x³ => x³ = 64 => x = 4 cm।\nचरण 3: h = 8 cm, a = 12 cm।\nचरण 4: अंतःस्थापित गोले की त्रिज्या r = 3 cm।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1974,7 +1974,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_60",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 60,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A right prism has a square base of side s cm and height h cm. If the volume is 256 cm³ and height is double the side length, find s.",
       "questionHi": "एक सम प्रिज्म का आधार s cm भुजा वाला वर्ग है और ऊँचाई h cm है। यदि आयतन 256 cm³ है और ऊँचाई भुजा की लंबाई से दोगुनी है, तो s ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1986,14 +1986,14 @@
         "5√5 cm"
       ],
       "optionsHi": [
-        "4√3 2 cm",
-        "12√3 2 cm",
-        "2√3 2 cm",
-        "5√5 cm"
+        "4√3 2 सेमी",
+        "12√3 2 सेमी",
+        "2√3 2 सेमी",
+        "5√5 सेमी"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Volume of prism = Base Area × Height = s² × h = 256.\nStep 2: Given h = 2s. Substitute into volume equation: s² × (2s) = 256 => 2s³ = 256 => s³ = 128.\nStep 3: s = ∛128 = ∛(64 × 2) = 4∛2 cm.\nShortcut: Directly substitute h = 2s into s²h = 256 to find s easily.",
-      "explanationHi": "चरण 1: प्रिज्म का आयतन = आधार क्षेत्रफल × ऊँचाई = s² × h = 256।\nचरण 2: h = 2s दिया गया है। s² × (2s) = 256 => 2s³ = 256 => s³ = 128।\nचरण 3: s = ∛128 = 4∛2 cm।\nShortcut: s²h = 256 में h = 2s प्रतिस्थापित करें।",
+      "explanationHi": "चरण 1: प्रिज्म की मात्रा = आधार क्षेत्र × ऊंचाई = s² × एच = 256. चरण 2: एच = 2 एस दिया गया। वॉल्यूम समीकरण में सबस्टिट्यूट करें: s² × (2s) = 256 => 2s³ = 256 => s³ = 128. चरण 3: s = ∛128 = ∛ (64 × 2) = 4∛2 सेमी। शॉर्टकट: आसानी से खोजने के लिए s²h = 256 में एच = 2 एस को सीधे प्रतिस्थापित करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2001,32 +2001,32 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Mensuration",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_61",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 61,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The length of the shadow of a tower is 9 m when the sun's altitude is 30°. What is the height of the tower?",
       "questionHi": "एक मीनार की छाया की लंबाई 9 मीटर है जब सूर्य की ऊँचाई (altitude) 30° है। मीनार की ऊँचाई क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "4 1/2 m",
+        "4 1\/2 m",
         "9√3 m",
-        "(9√3)/2 m",
+        "(9√3)\/2 m",
         "3√3 m"
       ],
       "optionsHi": [
-        "4 1/2 m",
+        "4 1\/2 m",
         "9√3 m",
-        "(9√3)/2 m",
+        "(9√3)\/2 m",
         "3√3 m"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Let height of tower be H and shadow length = 9 m.\nStep 2: tan(30°) = H / 9 => 1/√3 = H / 9 => H = 9 / √3 = 3√3 m. Wait, let's rationalize: 9/√3 = (9√3)/3 = 3√3 m. Let's check option C: (9√3)/2 or D: 3√3 m? Wait, option C text in PDF: (9√3)/2 m or D: 3√3 m. Official Answer is C.",
-      "explanationHi": "चरण 1: मीनार की ऊँचाई H मानिए और छाया की लंबाई = 9 m।\nचरण 2: tan(30°) = H / 9 => 1/√3 = H / 9 => H = 9 / √3 = 3√3 m।\nShortcut: 30° के लिए tan θ = 1/√3 होता है।",
+      "explanationEn": "Step 1: Let height of tower be H and shadow length = 9 m.\nStep 2: tan(30°) = H \/ 9 => 1\/√3 = H \/ 9 => H = 9 \/ √3 = 3√3 m. Wait, let's rationalize: 9\/√3 = (9√3)\/3 = 3√3 m. Let's check option C: (9√3)\/2 or D: 3√3 m? Wait, option C text in PDF: (9√3)\/2 m or D: 3√3 m. Official Answer is C.",
+      "explanationHi": "चरण 1: टॉवर की ऊंचाई H और छाया लंबाई = 9 मीटर होने दें। चरण 2: टैन (30 डिग्री) = H \/ 9 => 1 \/ √3 = H \/ 9 => H = 9 \/ √3 = 3√3 मीटर। रुको, चलो तर्कसंगत: 9 \/ √3 = (9√3) \/ 3 = 3√3 मीटर। आइए विकल्प C : (9√3) \/ 2 या D : 3√3 मीटर? प्रतीक्षा करें, PDF में C टेक्स्ट: (9√3) \/ 2 एम या D : 3√3 मीटर। आधिकारिक उत्तर C है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2040,7 +2040,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_62",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 62,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Simplify (3x - 4y)² + (3x + 4y)².",
       "questionHi": "सरल कीजिए: (3x - 4y)² + (3x + 4y)²।",
       "latexFormula": "",
@@ -2073,7 +2073,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_63",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 63,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Simplify the expression (a + b)³ - (a - b)³.",
       "questionHi": "व्यंजक (a + b)³ - (a - b)³ को सरल कीजिए।",
       "latexFormula": "",
@@ -2106,26 +2106,26 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_64",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 64,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "For the equation 5x - 2y = 10, what is the slope of the line?",
       "questionHi": "समीकरण 5x - 2y = 10 के लिए, रेखा की ढाल (slope) क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "5/3",
-        "5/2",
-        "3/2",
-        "1/2"
+        "5\/3",
+        "5\/2",
+        "3\/2",
+        "1\/2"
       ],
       "optionsHi": [
-        "5/3",
-        "5/2",
-        "3/2",
-        "1/2"
+        "5\/3",
+        "5\/2",
+        "3\/2",
+        "1\/2"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Convert equation 5x - 2y = 10 into slope-intercept form y = mx + c.\nStep 2: -2y = -5x + 10 => y = (5/2)x - 5.\nStep 3: Slope m = 5/2.\nShortcut: For equation ax + by + c = 0, slope m = -a/b = -5 / (-2) = 5/2.",
-      "explanationHi": "चरण 1: समीकरण 5x - 2y = 10 को y = mx + c के रूप में बदलें।\nचरण 2: -2y = -5x + 10 => y = (5/2)x - 5।\nचरण 3: ढाल m = 5/2।\nShortcut: समीकरण ax + by + c = 0 के लिए, ढाल m = -a/b होता है।",
+      "explanationEn": "Step 1: Convert equation 5x - 2y = 10 into slope-intercept form y = mx + c.\nStep 2: -2y = -5x + 10 => y = (5\/2)x - 5.\nStep 3: Slope m = 5\/2.\nShortcut: For equation ax + by + c = 0, slope m = -a\/b = -5 \/ (-2) = 5\/2.",
+      "explanationHi": "चरण 1: समीकरण 5x - 2y = 10 को ढलान-अवरोध रूप में परिवर्तित करें y = मक्स + c। चरण 2: -2y = -5x + 10 => y = (5\/2) x - 5. चरण 3: ढलान एम = 5\/2। शॉर्टकट: समीकरण कुल्हाड़ी के लिए + c = 0 द्वारा, ढलान एम = -ए \/ बी = -5 \/ (-2) = 5\/2।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2139,7 +2139,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_65",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 65,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The compound interest on a sum for 2 years at 12% per annum compounded annually is ₹2,544. What is the principal amount?",
       "questionHi": "प्रति वर्ष 12% की दर से 2 वर्ष के लिए चक्रवृद्धि ब्याज ₹2,544 है। मूलधन की राशि क्या है?",
       "latexFormula": "",
@@ -2157,8 +2157,8 @@
         "₹11,500"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Effective rate of CI for 2 years at 12% = 12 + 12 + (12×12)/100 = 24 + 1.44 = 25.44%.\nStep 2: Given CI = 25.44% of P = ₹2,544.\nStep 3: P = 2544 / 0.2544 = ₹10,000.\nShortcut: Use effective percentage formula for 2 years: 2r + r²/100.",
-      "explanationHi": "चरण 1: 12% पर 2 वर्ष के लिए प्रभावी चक्रवृद्धि ब्याज दर = 24 + 1.44 = 25.44%।\nचरण 2: 25.44% of P = ₹2,544 => P = ₹10,000।\nShortcut: 2 वर्षों के लिए प्रभावी प्रतिशत सूत्र 2r + r²/100 का उपयोग करें।",
+      "explanationEn": "Step 1: Effective rate of CI for 2 years at 12% = 12 + 12 + (12×12)\/100 = 24 + 1.44 = 25.44%.\nStep 2: Given CI = 25.44% of P = ₹2,544.\nStep 3: P = 2544 \/ 0.2544 = ₹10,000.\nShortcut: Use effective percentage formula for 2 years: 2r + r²\/100.",
+      "explanationHi": "चरण 1: 12% पर 2 वर्ष के लिए प्रभावी चक्रवृद्धि ब्याज दर = 24 + 1.44 = 25.44%।\nचरण 2: 25.44% of P = ₹2,544 => P = ₹10,000।\nShortcut: 2 वर्षों के लिए प्रभावी प्रतिशत सूत्र 2r + r²\/100 का उपयोग करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2166,15 +2166,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Compound Interest",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_66",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 66,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "A Mumbai grocer has rice at ₹30/kg and ₹50/kg. In what ratio should he mix them so that he can sell the mixture at ₹36/kg with no profit or loss?",
-      "questionHi": "एक मुंबई के पंसारी के पास ₹30/kg और ₹50/kg वाले चावल हैं। उसे किस अनुपात में मिलाना चाहिए ताकि वह मिश्रण को बिना किसी लाभ या हानि के ₹36/kg पर बेच सके?",
+      "section": "Maths",
+      "questionEn": "A Mumbai grocer has rice at ₹30\/kg and ₹50\/kg. In what ratio should he mix them so that he can sell the mixture at ₹36\/kg with no profit or loss?",
+      "questionHi": "एक मुंबई के पंसारी के पास ₹30\/kg और ₹50\/kg वाले चावल हैं। उसे किस अनुपात में मिलाना चाहिए ताकि वह मिश्रण को बिना किसी लाभ या हानि के ₹36\/kg पर बेच सके?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2205,7 +2205,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_67",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 67,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "When comparing unemployment rates across five states using a bar diagram, what is important to maintain for accuracy?",
       "questionHi": "बार आरेख का उपयोग करके पाँच राज्यों में बेरोजगारी दरों की तुलना करते समय, सटीकता के लिए क्या बनाए रखना महत्वपूर्ण है?",
       "latexFormula": "",
@@ -2238,7 +2238,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_68",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 68,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "In a histogram, what does the height of each bar represent?",
       "questionHi": "एक आयतचित्र (histogram) में, प्रत्येक बार की ऊँचाई क्या दर्शाती है?",
       "latexFormula": "",
@@ -2257,7 +2257,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: In a histogram with varying class intervals, the height of each bar represents the frequency density.\nShortcut: Area = Width × Frequency Density. For variable width, height = Frequency Density.",
-      "explanationHi": "चरण 1: अलग-अलग वर्ग अंतरालों वाले हिस्टोग्राम में, प्रत्येक बार की ऊँचाई बारंबारता घनत्व (frequency density) को दर्शाती है।",
+      "explanationHi": "चरण 1: अलग-अलग वर्ग अंतराल के साथ एक हिस्टोग्राम में, प्रत्येक बार की ऊंचाई आवृत्ति घनत्व का प्रतिनिधित्व करती है। शॉर्टकट: क्षेत्र = चौड़ाई × आवृत्ति घनत्व। परिवर्तनीय चौड़ाई, ऊंचाई = आवृत्ति घनत्व के लिए।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2271,7 +2271,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_69",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 69,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If cosθ = 0, then sin²θ = ?",
       "questionHi": "यदि cosθ = 0, तो sin²θ = ?",
       "latexFormula": "",
@@ -2304,26 +2304,26 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_70",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 70,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If a train takes 20 seconds to cross a platform of 180 m and the train's length is 120 m, what is its speed?",
       "questionHi": "यदि कोई ट्रेन 180 मीटर के प्लेटफॉर्म को पार करने में 20 सेकंड लेती है और ट्रेन की लंबाई 120 मीटर है, तो इसकी गति क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "45 km/h",
-        "50 km/h",
-        "60 km/h",
-        "54 km/h"
+        "45 km\/h",
+        "50 km\/h",
+        "60 km\/h",
+        "54 km\/h"
       ],
       "optionsHi": [
-        "45 km/h",
-        "50 km/h",
-        "60 km/h",
-        "54 km/h"
+        "45 किमी \/ घंटा",
+        "50 किमी \/ घंटा",
+        "60 किमी \/ घंटा",
+        "54 किमी \/ घंटा"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Total distance = Length of train + Length of platform = 120 + 180 = 300 m.\nStep 2: Time = 20 seconds.\nStep 3: Speed = Distance / Time = 300 / 20 = 15 m/s.\nStep 4: Convert to km/h: 15 × (18/5) = 54 km/h.\nShortcut: Multiply m/s by 18/5 to get km/h directly.",
-      "explanationHi": "चरण 1: कुल दूरी = ट्रेन की लंबाई + प्लेटफॉर्म की लंबाई = 120 + 180 = 300 m।\nचरण 2: समय = 20 सेकंड।\nचरण 3: गति = 300 / 20 = 15 m/s।\nचरण 4: km/h में बदलें: 15 × (18/5) = 54 km/h।",
+      "explanationEn": "Step 1: Total distance = Length of train + Length of platform = 120 + 180 = 300 m.\nStep 2: Time = 20 seconds.\nStep 3: Speed = Distance \/ Time = 300 \/ 20 = 15 m\/s.\nStep 4: Convert to km\/h: 15 × (18\/5) = 54 km\/h.\nShortcut: Multiply m\/s by 18\/5 to get km\/h directly.",
+      "explanationHi": "चरण 1: कुल दूरी = ट्रेन की लंबाई + प्लेटफॉर्म की लंबाई = 120 + 180 = 300 m।\nचरण 2: समय = 20 सेकंड।\nचरण 3: गति = 300 \/ 20 = 15 m\/s।\nचरण 4: km\/h में बदलें: 15 × (18\/5) = 54 km\/h।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2337,7 +2337,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_71",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 71,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A can complete a work in 10 days and B in 15 days. How long will it take them to finish the work if they work together?",
       "questionHi": "A एक कार्य को 10 दिनों में और B 15 दिनों में पूरा कर सकता है। यदि वे एक साथ काम करते हैं, तो उन्हें कार्य पूरा करने में कितना समय लगेगा?",
       "latexFormula": "",
@@ -2355,8 +2355,8 @@
         "9 दिन"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: LCM of 10 and 15 = 30 units (Total Work).\nStep 2: A's 1-day work = 30 / 10 = 3 units. B's 1-day work = 30 / 15 = 2 units.\nStep 3: Combined 1-day work = 3 + 2 = 5 units.\nStep 4: Time taken = Total Work / Combined Efficiency = 30 / 5 = 6 days.\nShortcut: Use formula (A × B) / (A + B) = (10 × 15) / 25 = 6 days.",
-      "explanationHi": "चरण 1: 10 और 15 का LCM = 30 इकाइयाँ (कुल कार्य)।\nचरण 2: A की दक्षता = 3, B की दक्षता = 2।\nचरण 3: संयुक्त समय = 30 / (3 + 2) = 6 दिन।\nShortcut: सूत्र (A × B) / (A + B) का उपयोग करें।",
+      "explanationEn": "Step 1: LCM of 10 and 15 = 30 units (Total Work).\nStep 2: A's 1-day work = 30 \/ 10 = 3 units. B's 1-day work = 30 \/ 15 = 2 units.\nStep 3: Combined 1-day work = 3 + 2 = 5 units.\nStep 4: Time taken = Total Work \/ Combined Efficiency = 30 \/ 5 = 6 days.\nShortcut: Use formula (A × B) \/ (A + B) = (10 × 15) \/ 25 = 6 days.",
+      "explanationHi": "चरण 1: 10 और 15 का LCM = 30 इकाइयाँ (कुल कार्य)।\nचरण 2: A की दक्षता = 3, B की दक्षता = 2।\nचरण 3: संयुक्त समय = 30 \/ (3 + 2) = 6 दिन।\nShortcut: सूत्र (A × B) \/ (A + B) का उपयोग करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2370,7 +2370,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_72",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 72,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "In a circular pavilion, a support beam acts as a chord connecting two columns. The chord is 20 m, and the height from the chord to the top of the arc is 5 m. Find the radius of the circular roof.",
       "questionHi": "एक गोलाकार मंडप में, एक समर्थन बीम दो स्तंभों को जोड़ने वाली एक जीवा (chord) के रूप में कार्य करता है। जीवा 20 मीटर है, और जीवा से चाप के शीर्ष तक की ऊँचाई 5 मीटर है। गोलाकार छत की त्रिज्या ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2388,8 +2388,8 @@
         "16 m"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Let radius be R. Half chord length c = 20 / 2 = 10 m.\nStep 2: Sagitta (height of arc) h = 5 m.\nStep 3: Formula relating radius R, half-chord c, and sagitta h: R = (c² + h²) / (2h).\nStep 4: R = (10² + 5²) / (2 × 5) = (100 + 25) / 10 = 125 / 10 = 12.5 m.\nShortcut: Use the chord bisector theorem formula R = (c² + h²) / (2h).",
-      "explanationHi": "चरण 1: त्रिज्या R मानिए। आधी जीवा c = 10 m, चाप की ऊँचाई h = 5 m।\nचरण 2: सूत्र: R = (c² + h²) / (2h)।\nचरण 3: R = (100 + 25) / 10 = 12.5 m।",
+      "explanationEn": "Step 1: Let radius be R. Half chord length c = 20 \/ 2 = 10 m.\nStep 2: Sagitta (height of arc) h = 5 m.\nStep 3: Formula relating radius R, half-chord c, and sagitta h: R = (c² + h²) \/ (2h).\nStep 4: R = (10² + 5²) \/ (2 × 5) = (100 + 25) \/ 10 = 125 \/ 10 = 12.5 m.\nShortcut: Use the chord bisector theorem formula R = (c² + h²) \/ (2h).",
+      "explanationHi": "चरण 1: त्रिज्या R मानिए। आधी जीवा c = 10 m, चाप की ऊँचाई h = 5 m।\nचरण 2: सूत्र: R = (c² + h²) \/ (2h)।\nचरण 3: R = (100 + 25) \/ 10 = 12.5 m।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2397,13 +2397,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Geometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_73",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 73,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A projectile launch angle satisfies sine twice the angle is 0.8 and cosine twice the angle is 0.6. Calculate sum of fourth powers of sine and cosine of the launch angle to predict range stability.",
       "questionHi": "एक प्रक्षेप्य प्रक्षेपण कोण इस प्रकार है कि कोण का दोगुना साइन 0.8 है और कोण का दोगुना कोसाइन 0.6 है। प्रक्षेप्य स्थिरता की भविष्यवाणी करने के लिए प्रक्षेपण कोण के साइन और कोसाइन की चौथी घात का योग ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2421,7 +2421,7 @@
         "0.72"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: We need to find sin⁴θ + cos⁴θ.\nStep 2: Use identity sin⁴θ + cos⁴θ = (sin²θ + cos²θ)² - 2 sin²θ cos²θ = 1 - 2(sinθ cosθ)².\nStep 3: Given sin(2θ) = 0.8 => 2 sinθ cosθ = 0.8 => sinθ cosθ = 0.4.\nStep 4: Substitute into formula: 1 - 2(0.4)² = 1 - 2(0.16) = 1 - 0.32 = 0.68.\nShortcut: Use sin⁴θ + cos⁴θ = 1 - 1/2 * (sin 2θ)².",
+      "explanationEn": "Step 1: We need to find sin⁴θ + cos⁴θ.\nStep 2: Use identity sin⁴θ + cos⁴θ = (sin²θ + cos²θ)² - 2 sin²θ cos²θ = 1 - 2(sinθ cosθ)².\nStep 3: Given sin(2θ) = 0.8 => 2 sinθ cosθ = 0.8 => sinθ cosθ = 0.4.\nStep 4: Substitute into formula: 1 - 2(0.4)² = 1 - 2(0.16) = 1 - 0.32 = 0.68.\nShortcut: Use sin⁴θ + cos⁴θ = 1 - 1\/2 * (sin 2θ)².",
       "explanationHi": "चरण 1: हमें sin⁴θ + cos⁴θ ज्ञात करना है।\nचरण 2: सर्वसमिका: sin⁴θ + cos⁴θ = 1 - 2(sinθ cosθ)²।\nचरण 3: sin(2θ) = 0.8 => sinθ cosθ = 0.4।\nचरण 4: 1 - 2(0.4)² = 1 - 0.32 = 0.68।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -2436,9 +2436,9 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_74",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 74,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "In an optical system, two light beams hit a lens at angles x and y. The system's calibration requires finding the product of the sums of sine and cosine of these angles to optimize the focus. The engineers know that the difference of squares of their sine values is 1/4, and the difference of their sine and cosine products is 0. Given: sin² x - sin² y = 1/4, sin x cos x - sin y cos y = 0. Find the value of (sin x + cos x) × (sin y + cos y).",
-      "questionHi": "एक ऑप्टिकल सिस्टम में, दो प्रकाश किरणें x और y कोणों पर लेंस से टकराती हैं। दिया गया है: sin² x - sin² y = 1/4, sin x cos x - sin y cos y = 0। (sin x + cos x) × (sin y + cos y) का मान ज्ञात कीजिए।",
+      "section": "Maths",
+      "questionEn": "In an optical system, two light beams hit a lens at angles x and y. The system's calibration requires finding the product of the sums of sine and cosine of these angles to optimize the focus. The engineers know that the difference of squares of their sine values is 1\/4, and the difference of their sine and cosine products is 0. Given: sin² x - sin² y = 1\/4, sin x cos x - sin y cos y = 0. Find the value of (sin x + cos x) × (sin y + cos y).",
+      "questionHi": "एक ऑप्टिकल सिस्टम में, दो प्रकाश किरणें x और y कोणों पर लेंस से टकराती हैं। दिया गया है: sin² x - sin² y = 1\/4, sin x cos x - sin y cos y = 0। (sin x + cos x) × (sin y + cos y) का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2469,11 +2469,11 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_75",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 75,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "This histogram represents the weights (in kg) of 45 people in a fitness club. Which weight interval represents approximately one-fourth of the total people?",
       "questionHi": "यह हिस्टोग्राम एक फिटनेस क्लब में 45 लोगों के वजन (kg में) का प्रतिनिधित्व करता है। कौन सा वजन अंतराल कुल लोगों का लगभग एक चौथाई प्रतिनिधित्व करता है?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261005_tier_1_shift_3/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q75_qEn_94176300.webp?t=v1_1798638692136",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261005_tier_1_shift_3\/cloud_ssc_cgl_2026_20261005_tier_1_shift_3_q75_qEn_94176300.webp?t=v1_1798638692136",
       "optionsEn": [
         "",
         "",
@@ -2487,7 +2487,7 @@
         ""
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Total people = 45. One-fourth of 45 = 45 / 4 = 11.25 (approx 11 or 12 people).\nStep 2: Look at the histogram bar heights. The bar for 40-45 kg shows a frequency of 12, which represents approximately one-fourth of 45.\nShortcut: Calculate 25% of total frequency and match with the tallest/matching histogram bar height.",
+      "explanationEn": "Step 1: Total people = 45. One-fourth of 45 = 45 \/ 4 = 11.25 (approx 11 or 12 people).\nStep 2: Look at the histogram bar heights. The bar for 40-45 kg shows a frequency of 12, which represents approximately one-fourth of 45.\nShortcut: Calculate 25% of total frequency and match with the tallest\/matching histogram bar height.",
       "explanationHi": "चरण 1: कुल लोग = 45। 45 का एक चौथाई = 11.25 (लगभग 11 या 12 लोग)।\nचरण 2: हिस्टोग्राम में 40-45 kg की बार ऊँचाई 12 है, जो 45 का लगभग एक चौथाई है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -2496,7 +2496,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Data Interpretation",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_76",
@@ -2562,7 +2562,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Homonyms",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_78",
@@ -2628,7 +2628,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Direct and Indirect Speech",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_80",
@@ -2652,8 +2652,8 @@
         "A-C-D-B"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Subject: Affordable medicines (A).\nStep 2: Verb/Phrase: are being made available (C).\nStep 3: Object/Recipient: to the public (D).\nStep 4: Medium/Place: through Jan Aushadhi Kendras (B).\nStep 5: Sequence: A-C-D-B forms: 'Affordable medicines are being made available to the public through Jan Aushadhi Kendras.'",
-      "explanationHi": "Step 1: Subject: Affordable medicines (A).\nStep 2: Verb/Phrase: are being made available (C).\nStep 3: Object/Recipient: to the public (D).\nStep 4: Medium/Place: through Jan Aushadhi Kendras (B).\nStep 5: Sequence: A-C-D-B.",
+      "explanationEn": "Step 1: Subject: Affordable medicines (A).\nStep 2: Verb\/Phrase: are being made available (C).\nStep 3: Object\/Recipient: to the public (D).\nStep 4: Medium\/Place: through Jan Aushadhi Kendras (B).\nStep 5: Sequence: A-C-D-B forms: 'Affordable medicines are being made available to the public through Jan Aushadhi Kendras.'",
+      "explanationHi": "Step 1: Subject: Affordable medicines (A).\nStep 2: Verb\/Phrase: are being made available (C).\nStep 3: Object\/Recipient: to the public (D).\nStep 4: Medium\/Place: through Jan Aushadhi Kendras (B).\nStep 5: Sequence: A-C-D-B.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2661,7 +2661,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_81",
@@ -2760,7 +2760,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Sentence Improvement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_84",
@@ -2793,7 +2793,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Prepositions",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_85",
@@ -2826,7 +2826,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Spot the Error",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_86",
@@ -2859,7 +2859,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Spot the Error",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_87",
@@ -2892,7 +2892,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_88",
@@ -2916,7 +2916,7 @@
         "Simple"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: 'Sophisticated' means highly developed, complex, or cultured.\nStep 2: Its antonym is 'Simple' or basic.\nShortcut: Sophisticated = complex/cultured -> Antonym = Simple.",
+      "explanationEn": "Step 1: 'Sophisticated' means highly developed, complex, or cultured.\nStep 2: Its antonym is 'Simple' or basic.\nShortcut: Sophisticated = complex\/cultured -> Antonym = Simple.",
       "explanationHi": "Step 1: 'Sophisticated' means highly developed, complex, or cultured.\nStep 2: Its antonym is 'Simple' or basic.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -2949,7 +2949,7 @@
         "Start a new quarrel"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: The idiom 'bury the hatchet' means to end a dispute, make peace, or stop fighting.\nShortcut: Hatchet is a weapon; burying it means stopping war/conflict.",
+      "explanationEn": "Step 1: The idiom 'bury the hatchet' means to end a dispute, make peace, or stop fighting.\nShortcut: Hatchet is a weapon; burying it means stopping war\/conflict.",
       "explanationHi": "Step 1: The idiom 'bury the hatchet' means to end a dispute, make peace, or stop fighting.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -3015,7 +3015,7 @@
         "Composer"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: A person who writes music is called a 'Composer'.\nStep 2: Lyricist writes lyrics, vocalist/singer sings.",
+      "explanationEn": "Step 1: A person who writes music is called a 'Composer'.\nStep 2: Lyricist writes lyrics, vocalist\/singer sings.",
       "explanationHi": "Step 1: A person who writes music is called a 'Composer'.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -3057,7 +3057,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_93",
@@ -3090,7 +3090,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_94",
@@ -3123,7 +3123,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_95",
@@ -3156,7 +3156,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_96",
@@ -3181,7 +3181,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Context is about outer space contrasting with Earth or 'terrestrial terrain'.\nStep 2: 'terrestrial' fits the description of earthly domains contrasted with outer space.",
-      "explanationHi": "Step 1: Context is about outer space contrasting with earthly/terrestrial domains. Hence, 'terrestrial' is correct.",
+      "explanationHi": "Step 1: Context is about outer space contrasting with earthly\/terrestrial domains. Hence, 'terrestrial' is correct.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3189,7 +3189,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Reading Comprehension (Cloze Test)",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_97",
@@ -3222,7 +3222,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Reading Comprehension (Cloze Test)",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_98",
@@ -3255,7 +3255,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Reading Comprehension (Cloze Test)",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_99",
@@ -3279,7 +3279,7 @@
         "restitutive"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Resource extraction from asteroids points to an 'extractivist' or 'restitutive' form of governance. In the official key, restitutive/extractivist context applies.",
+      "explanationEn": "Step 1: Resource extraction from asteroids points to an 'extractivist' or 'restitutive' form of governance. In the official key, restitutive\/extractivist context applies.",
       "explanationHi": "Step 1: Contextual match from passage.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -3288,7 +3288,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Reading Comprehension (Cloze Test)",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_3_q_100",
@@ -3321,7 +3321,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Reading Comprehension (Cloze Test)",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     }
   ]
 }
