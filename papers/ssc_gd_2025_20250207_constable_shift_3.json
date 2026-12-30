@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798615706345,
+  "version": 2,
+  "versionTimestamp": 1798619163904,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 3)",
@@ -33,16 +33,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250207_constable_shift_3/cloud_ssc_gd_2025_20250207_constable_shift_3_q1_qEn_90819322.webp?t=v1_1798615678497",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "S",
+        "A",
+        "E",
+        "I"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "S",
+        "A",
+        "E",
+        "I"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Identify the common face in both positions of the dice, which is 'S'.\nStep 2: From position 1, adjacent faces to S are E and A. From position 2, adjacent faces to S are I and D.\nStep 3: Since S is adjacent to E, A, I, and D, the remaining face 'Y' must be opposite to 'S'.\nShortcut: The face that appears in both positions (S) is opposite to the face that is not visible in either position (Y).\nNote: Opposite faces can never be adjacent to each other.",
@@ -594,16 +594,16 @@
       "latexFormula": "",
       "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250207_constable_shift_3/cloud_ssc_gd_2025_20250207_constable_shift_3_q18_qEn_560820960.webp?t=v1_1798615697541",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "O",
+        "P",
+        "E",
+        "C"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "O",
+        "P",
+        "E",
+        "C"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "From the two dice figures:\nPosition 1 shows faces: P, E, U\nPosition 2 shows faces: P, C, O\n\nNotice that 'P' is common to both positions.\nThe adjacent faces to P are E, U, C, and O.\nSince a face cannot be opposite to its adjacent faces, the face opposite to P must be the 6th remaining letter, which is M.\nTherefore, face opposite to M is P.\n\nShortcut: The common face (P) is always opposite to the missing/hidden face (M).\n\nNote: 4 adjacent faces leave only 1 face to be opposite.",
