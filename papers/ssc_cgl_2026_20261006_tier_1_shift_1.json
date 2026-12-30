@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798647154904,
+  "version": 7,
+  "versionTimestamp": 1798649866884,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
@@ -1058,7 +1058,7 @@
       "optionsEn": [
         "Droupadi Murmu",
         "Ram Nath Kovind",
-        "Dr. A. P. J. Abdul Kalam",
+        "Dr. A. P.J. abdul kalam",
         "Pratibha Patil"
       ],
       "optionsHi": [
@@ -1156,7 +1156,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Uttar Pradesh",
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "Punjab",
         "Haryana"
       ],
@@ -1689,10 +1689,10 @@
         "60 cm³"
       ],
       "optionsHi": [
-        "36 cm³",
-        "48 cm³",
-        "54 cm³",
-        "60 cm³"
+        "36 सेमी³",
+        "48 सेमी³",
+        "54 सेमी³",
+        "60 सेमी³"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "The sides (3, 4, 5) form a right-angled triangle. Area of base = 1\/2 × 3 × 4 = 6 cm². Volume of prism = Area of base × Height = 6 × 6 = 36 cm³. Shortcut: (1\/2 × 3 × 4) × 6 = 36. Note: Always check if triangle sides form a Pythagorean triplet.",
@@ -1920,10 +1920,10 @@
         "191 cm²"
       ],
       "optionsHi": [
-        "196 cm²",
-        "126 cm²",
-        "183 cm²",
-        "191 cm²"
+        "196 सेमी²",
+        "126 सेमी²",
+        "183 सेमी²",
+        "191 सेमी²"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Side of circumscribed square = Diameter of circle = 2 × 7 = 14 cm. Area of square = 14² = 196 cm². Shortcut: Side = 2r = 14 => Area = 14² = 196.",
