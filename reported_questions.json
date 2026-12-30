@@ -12,7 +12,7 @@
       "issueType": "Typo",
       "comment": "प्रश्न #60 में Typo की समस्या",
       "questionSnippet": "If x = 1.5 and y = 0.5, find the value of (x³ - y³)\/(x² + xy + y²) + (x³ + y³)\/(x² - xy + y²)",
-      "status": "OPEN",
+      "status": "RESOLVED",
       "createdAtMillis": 1798637691159
     },
     {
