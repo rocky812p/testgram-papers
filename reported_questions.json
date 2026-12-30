@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_20_429273850007",
+      "questionId": "ssc_gd_2025_20250207_constable_shift_2_q_20",
+      "testId": "ssc_gd_2025_20250207_constable_shift_2",
+      "questionOrder": 20,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #20 में Typo की समस्या",
+      "questionSnippet": "In a certain code language,\n'A + B' means 'A is the daughter of B',\n'A - B' means 'A is the brother of B',\n'A x B' means 'A is the sister of B' and\n'A ÷ B' means 'A is the son of B'.\nHow is G related to E if 'E + F x G - H ÷ I'?",
+      "status": "OPEN",
+      "createdAtMillis": 1798615968796
+    },
+    {
       "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_13_670dd942c4e2",
       "questionId": "ssc_gd_2025_20250207_constable_shift_2_q_13",
       "testId": "ssc_gd_2025_20250207_constable_shift_2",
