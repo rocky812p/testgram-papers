@@ -12,7 +12,7 @@
       "issueType": "Typo",
       "comment": "प्रश्न #23 में Typo की समस्या",
       "questionSnippet": "In a specific letter-casing pattern, every alternate letter in the English alphabet, starting from B, is written in lowercase, while all other letters are written in uppercase (i. e., A, b, C, d, E, f, ...). Under this rule, how will the wo",
-      "status": "OPEN",
+      "status": "RESOLVED",
       "createdAtMillis": 1798646992438
     },
     {
