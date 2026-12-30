@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 3,
-  "versionTimestamp": 1798628846161,
+  "versionTimestamp": 1798628846412,
   "test": {
     "testId": "army_agniveer_2025_20250703_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (03 Jul, Shift 3)",
@@ -62,7 +62,7 @@
       "questionOrder": 2,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q2] Who founded the 'Brahmo Samaj' in 1828 in Calcutta?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.2] 1828 में कलकत्ता में Brahmo Samaj की स्थापना किसने की थी?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.2] 1828 में कलकत्ता में 'Brahmo Samaj' की स्थापना किसने की थी?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -95,7 +95,7 @@
       "questionOrder": 3,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q3] Which river is also known as 'Dakshin Ganga' in Peninsular India?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.3] प्रायद्वीपीय भारत में किस नदी को Dakshin Ganga के नाम से जाना जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.3] प्रायद्वीपीय भारत में किस नदी को 'Dakshin Ganga' के नाम से जाना जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -161,7 +161,7 @@
       "questionOrder": 5,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q5] Which constitutional amendment is known as the 'Mini Constitution' of India?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.5] किस संविधान संशोधन को भारत का Mini Constitution कहा जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.5] किस संविधान संशोधन को भारत का 'Mini Constitution' कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -293,7 +293,7 @@
       "questionOrder": 9,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q9] Which planet in our Solar System is known as the 'Morning Star' and 'Evening Star'?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.9] हमारे सौर मंडल के किस ग्रह को Morning Star और Evening Star कहा जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.9] हमारे सौर मंडल के किस ग्रह को 'Morning Star' और 'Evening Star' कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -326,7 +326,7 @@
       "questionOrder": 10,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q10] Which organelle is known as the 'Powerhouse of the Cell'?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.10] कोशिका के किस अंगक को Powerhouse of the Cell कहा जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.10] कोशिका के किस अंगक को 'Powerhouse of the Cell' कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -425,7 +425,7 @@
       "questionOrder": 13,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q13] What is the chemical name of Baking Soda?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.13] बेकिंग सोडा (खाने का सोडा) का रासायनिक नाम क्या है?",
+      "questionHi": "बेकिंग सोडा (खाने का सोडा) का रासायनिक नाम क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -458,7 +458,7 @@
       "questionOrder": 14,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q14] Who presided over the historic 1929 Lahore Session of the Indian National Congress where 'Purna Swaraj' was declared?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.14] भारतीय राष्ट्रीय कांग्रेस के 1929 के ऐतिहासिक लाहौर अधिवेशन की अध्यक्षता किसने की थी जहाँ 'Purna Swaraj' की घोषणा की गई?",
+      "questionHi": "भारतीय राष्ट्रीय कांग्रेस के 1929 के ऐतिहासिक लाहौर अधिवेशन की अध्यक्षता किसने की थी जहाँ 'Purna Swaraj' की घोषणा की गई?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -491,7 +491,7 @@
       "questionOrder": 15,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q15] Which Schedule of the Indian Constitution contains provisions regarding the Anti-Defection Law?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.15] भारतीय संविधान की किस अनुसूची में दल-बदल विरोधी कानून से संबंधित प्रावधान हैं?",
+      "questionHi": "भारतीय संविधान की किस अनुसूची में दल-बदल विरोधी कानून से संबंधित प्रावधान हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -524,7 +524,7 @@
       "questionOrder": 16,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q16] Where is the headquarters of the Indian Space Research Organisation (ISRO) located?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.16] भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का मुख्यालय कहाँ स्थित है?",
+      "questionHi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का मुख्यालय कहाँ स्थित है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -557,7 +557,7 @@
       "questionOrder": 17,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q17] Which vitamin deficiency causes the disease 'Scurvy'?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.17] किस विटामिन की कमी से 'Scurvy' रोग होता है?",
+      "questionHi": "किस विटामिन की कमी से 'Scurvy' रोग होता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -590,7 +590,7 @@
       "questionOrder": 18,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q18] Which mountain pass connects Srinagar to Leh in the Himalayas?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.18] हिमालय में कौन सा पर्वतीय दर्रा श्रीनगर को लेह से जोड़ता है?",
+      "questionHi": "हिमालय में कौन सा पर्वतीय दर्रा श्रीनगर को लेह से जोड़ता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -623,7 +623,7 @@
       "questionOrder": 19,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q19] Who authored the ancient Sanskrit treatise on statecraft and economics, 'Arthashastra'?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.19] राजनीति और अर्थशास्त्र पर प्राचीन संस्कृत ग्रंथ 'Arthashastra' के लेखक कौन थे?",
+      "questionHi": "राजनीति और अर्थशास्त्र पर प्राचीन संस्कृत ग्रंथ 'Arthashastra' के लेखक कौन थे?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -656,7 +656,7 @@
       "questionOrder": 20,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q20] Under which Article of the Constitution of India is the Finance Commission constituted every five years?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.20] भारतीय संविधान के किस अनुच्छेद के तहत प्रत्येक पाँच वर्ष में वित्त आयोग का गठन किया जाता है?",
+      "questionHi": "भारतीय संविधान के किस अनुच्छेद के तहत प्रत्येक पाँच वर्ष में वित्त आयोग का गठन किया जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -689,7 +689,7 @@
       "questionOrder": 21,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q21] Which gas is predominantly responsible for the Greenhouse Effect in Earth's atmosphere?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.21] पृथ्वी के वायुमंडल में ग्रीनहाउस प्रभाव के लिए मुख्य रूप से कौन सी गैस उत्तरदायी है?",
+      "questionHi": "पृथ्वी के वायुमंडल में ग्रीनहाउस प्रभाव के लिए मुख्य रूप से कौन सी गैस उत्तरदायी है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -722,7 +722,7 @@
       "questionOrder": 22,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q22] Kaziranga National Park in Assam is world-famous for the conservation of which animal?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.22] असम में स्थित काजीरंगा राष्ट्रीय उद्यान किस जीव के संरक्षण के लिए विश्व प्रसिद्ध है?",
+      "questionHi": "असम में स्थित काजीरंगा राष्ट्रीय उद्यान किस जीव के संरक्षण के लिए विश्व प्रसिद्ध है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -755,7 +755,7 @@
       "questionOrder": 23,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q23] Which classical dance form originated in the state of Kerala?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.23] कौन सा शास्त्रीय नृत्य केरल राज्य में उत्पन्न हुआ है?",
+      "questionHi": "कौन सा शास्त्रीय नृत्य केरल राज्य में उत्पन्न हुआ है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -788,7 +788,7 @@
       "questionOrder": 24,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q24] Who was the first Indian woman to become the President of the Indian National Congress (1925 Kanpur Session)?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.24] भारतीय राष्ट्रीय कांग्रेस की अध्यक्ष बनने वाली प्रथम भारतीय महिला (1925 कानपुर अधिवेशन) कौन थीं?",
+      "questionHi": "भारतीय राष्ट्रीय कांग्रेस की अध्यक्ष बनने वाली प्रथम भारतीय महिला (1925 कानपुर अधिवेशन) कौन थीं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1580,7 +1580,7 @@
       "questionOrder": 48,
       "section": "Reasoning",
       "questionEn": "[Army Agniveer 2025 • Shift 3 Q3] In a certain code language, if 'EXAM' is coded as '45', how will 'TEST' be coded using the same pattern offset (+3)?",
-      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.3] एक निश्चित कूट भाषा में यदि 'EXAM' को '45' लिखा जाता है, तो उसी पैटर्न (+3) में 'TEST' को क्या लिखा जाएगा?",
+      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.3] एक निश्चित कूट भाषा में यदि 'EXAM' को '45' लिखा जाता है, तो उसी पैटर्न (+3) का उपयोग करके 'TEST' को क्या लिखा जाएगा?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1646,7 +1646,7 @@
       "questionOrder": 50,
       "section": "Reasoning",
       "questionEn": "[Army Agniveer 2025 • Shift 3 Q5] Select the correct mirror image of 'REASON26' when the mirror is placed on the right side (MN).",
-      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.5] जब दर्पण को दाईं ओर (MN पर) रखा जाए, तो 'REASON26' का सही दर्पण प्रतिबिंब (Mirror Image) चुनें।",
+      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.5] जब दर्पण को दाईं ओर (MN पर) रखा जाए, तो 'REASON26' का सही दर्पण प्रतिबिंब चुनें।",
       "latexFormula": "",
       "imageUrl": "pdf_auto_crop",
       "optionsEn": [
