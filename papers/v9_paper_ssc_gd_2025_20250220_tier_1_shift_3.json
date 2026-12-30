@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 27,
-  "versionTimestamp": 1798628036328,
+  "version": 28,
+  "versionTimestamp": 1798633374769,
   "test": {
     "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
     "titleEn": "SSC GD Constable 2025 (20 Feb, Shift 3)",
@@ -1118,7 +1118,7 @@
       "questionOrder": 34,
       "section": "GK",
       "questionEn": "In which year did Henry Moseley use X-rays to measure the wavelengths of elements and correlate these measurements with their atomic numbers?",
-      "questionHi": "हेनरी मोसले (Henry Moseley) ने किस वर्ष तत्वों की तरंगदैर्ध्य मापने के लिए X-rays का उपयोग किया और इन मापों को उनके atomic numbers के साथ सहसंबंधित किया?",
+      "questionHi": "किस वर्ष हेनरी मोसले (Henry Moseley) ने तत्वों की तरंगदैर्ध्य मापने के लिए X-rays का उपयोग किया और इन मापों को उनके atomic numbers के साथ सहसंबंधित किया?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
