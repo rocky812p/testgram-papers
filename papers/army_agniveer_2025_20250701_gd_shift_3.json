@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798628749071,
+  "version": 4,
+  "versionTimestamp": 1798637638319,
   "test": {
     "testId": "army_agniveer_2025_20250701_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (01 Jul, Shift 3)",
@@ -1590,10 +1590,10 @@
         "Mother"
       ],
       "optionsHi": [
-        "बहु (Daughter-in-law)",
-        "दादी (Paternal grandmother)",
-        "मौसी (Mother’s sister)",
-        "माता (Mother)"
+        "बहु",
+        "दादी",
+        "मौसी",
+        "माता"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Break down the statement starting from M:\n- M's mother = N\n- N's husband = O (O is M's father)\n- O's brother = P (P is M's paternal uncle)\n- P's mother = S (S is mother of O and P)\nStep 2: Since O is M's father and S is O's mother, S is M's paternal grandmother.\nShortcut: M's father's mother is S -> S is Paternal Grandmother of M.\nNote: T is S's husband (M's paternal grandfather).",
