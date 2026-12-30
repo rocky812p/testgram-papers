@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798612851789,
+  "version": 2,
+  "versionTimestamp": 1798612915746,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -54,15 +54,15 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Number Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_2",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 2,
       "section": "Reasoning",
-      "questionEn": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group?\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
-      "questionHi": "अंग्रेजी वर्णमाला के क्रम के आधार पर, निम्नलिखित चार में से तीन अक्षर-समूह एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन सा अक्षर-समूह उस समूह से संबंधित नहीं है?\n(नोट: विषम अक्षर-समूह की पहचान में व्यंजनों/स्वर की संख्या या अक्षर-समूह में उनकी स्थिति का आधार नहीं लिया गया है।)",
+      "questionEn": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group?\n(Note: The odd one out is not based on the number of consonants\/vowels or their position in the letter-cluster.)",
+      "questionHi": "अंग्रेजी वर्णमाला के क्रम के आधार पर, निम्नलिखित चार में से तीन अक्षर-समूह एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन सा अक्षर-समूह उस समूह से संबंधित नहीं है?\n(नोट: विषम अक्षर-समूह की पहचान में व्यंजनों\/स्वर की संख्या या अक्षर-समूह में उनकी स्थिति का आधार नहीं लिया गया है।)",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -87,7 +87,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Letter Analogy",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_3",
@@ -97,22 +97,22 @@
       "questionEn": "Select the option in which the given figure (X) is embedded (rotation is NOT allowed).",
       "questionHi": "उस विकल्प का चयन करें जिसमें दी गई आकृति (X) अंतःस्थापित है (घूर्णन की अनुमति नहीं है)।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_qEn_783285712.webp?t=v1_1798612816252",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_qEn_783285712.webp?t=v1_1798612816252",
       "optionsEn": [
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt1_921860049.webp?t=v1_1798612818130]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt2_17234639.webp?t=v1_1798612821002]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt3_715508657.webp?t=v1_1798612822731]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt4_693660520.webp?t=v1_1798612824714]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt1_921860049.webp?t=v1_1798612818130]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt2_17234639.webp?t=v1_1798612821002]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt3_715508657.webp?t=v1_1798612822731]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt4_693660520.webp?t=v1_1798612824714]]"
       ],
       "optionsHi": [
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt1_921860049.webp?t=v1_1798612818130]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt2_17234639.webp?t=v1_1798612821002]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt3_715508657.webp?t=v1_1798612822731]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt4_693660520.webp?t=v1_1798612824714]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt1_921860049.webp?t=v1_1798612818130]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt2_17234639.webp?t=v1_1798612821002]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt3_715508657.webp?t=v1_1798612822731]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q3_opt4_693660520.webp?t=v1_1798612824714]]"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Carefully examine the reference figure (X) which consists of a rectangle connected to a triangular/arrow shape on the right.\nStep 2: Trace figure (X) into each of the given options without rotating it.\nStep 3: Option 4 contains the exact orientation and components of figure (X) embedded within its structural layout.\nShortcut: Focus on the unique shape combination (rectangle + triangle attachment) and scan options directly.\nNote: Rotation is NOT allowed, so pay close attention to orientation.",
-      "explanationHi": "चरण 1: संदर्भ आकृति (X) का ध्यानपूर्वक निरीक्षण करें जिसमें दाईं ओर एक त्रिकोणीय/तीर के आकार से जुड़ा एक आयत होता है।\nचरण 2: बिना घुमाए प्रत्येक दिए गए विकल्प में आकृति (X) को खोजें।\nचरण 3: विकल्प 4 में इसके संरचनात्मक लेआउट के भीतर अंतःस्थापित आकृति (X) के सटीक अभिविन्यास और घटक शामिल हैं।\nShortcut: अद्वितीय आकार संयोजन (आयत + त्रिभुज संलग्नक) पर ध्यान दें और सीधे विकल्पों को स्कैन करें।\nNote: घूर्णन की अनुमति नहीं है, इसलिए अभिविन्यास पर विशेष ध्यान दें।",
+      "explanationEn": "Step 1: Carefully examine the reference figure (X) which consists of a rectangle connected to a triangular\/arrow shape on the right.\nStep 2: Trace figure (X) into each of the given options without rotating it.\nStep 3: Option 4 contains the exact orientation and components of figure (X) embedded within its structural layout.\nShortcut: Focus on the unique shape combination (rectangle + triangle attachment) and scan options directly.\nNote: Rotation is NOT allowed, so pay close attention to orientation.",
+      "explanationHi": "चरण 1: संदर्भ आकृति (X) का ध्यानपूर्वक निरीक्षण करें जिसमें दाईं ओर एक त्रिकोणीय\/तीर के आकार से जुड़ा एक आयत होता है।\nचरण 2: बिना घुमाए प्रत्येक दिए गए विकल्प में आकृति (X) को खोजें।\nचरण 3: विकल्प 4 में इसके संरचनात्मक लेआउट के भीतर अंतःस्थापित आकृति (X) के सटीक अभिविन्यास और घटक शामिल हैं।\nShortcut: अद्वितीय आकार संयोजन (आयत + त्रिभुज संलग्नक) पर ध्यान दें और सीधे विकल्पों को स्कैन करें।\nNote: घूर्णन की अनुमति नहीं है, इसलिए अभिविन्यास पर विशेष ध्यान दें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -120,7 +120,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Embedded Figures",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_4",
@@ -130,30 +130,30 @@
       "questionEn": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series.",
       "questionHi": "विकल्पों में दी गई उस आकृति को पहचानिए जिसे प्रश्न चिह्न (?) के स्थान पर रखने पर श्रृंखला तार्किक रूप से पूरी हो जाएगी।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_qEn_297662616.webp?t=v1_1798612828755",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_qEn_297662616.webp?t=v1_1798612828755",
       "optionsEn": [
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt1_514438033.webp?t=v1_1798612830716]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt2_825700536.webp?t=v1_1798612834145]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt3_330508110.webp?t=v1_1798612836047]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt4_178247670.webp?t=v1_1798612837725]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt1_514438033.webp?t=v1_1798612830716]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt2_825700536.webp?t=v1_1798612834145]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt3_330508110.webp?t=v1_1798612836047]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt4_178247670.webp?t=v1_1798612837725]]"
       ],
       "optionsHi": [
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt1_514438033.webp?t=v1_1798612830716]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt2_825700536.webp?t=v1_1798612834145]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt3_330508110.webp?t=v1_1798612836047]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt4_178247670.webp?t=v1_1798612837725]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt1_514438033.webp?t=v1_1798612830716]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt2_825700536.webp?t=v1_1798612834145]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt3_330508110.webp?t=v1_1798612836047]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q4_opt4_178247670.webp?t=v1_1798612837725]]"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Analyze the rotation and shifting of letters inside the grid across sequential figures.\nStep 2: Each letter shifts position following a systematic cyclic rule from one box to the next.\nStep 3: Following this logical rotation/shift sequence, Option 2 correctly places the letters to complete the sequence.\nShortcut: Track the movement of a single corner letter (like 'R' or 'M') to eliminate wrong options instantly.\nNote: Look for periodic shifts in clockwise or anti-clockwise directions.",
-      "explanationHi": "चरण 1: क्रमिक आकृतियों में ग्रिड के अंदर अक्षरों के घूर्णन और स्थानांतरण का विश्लेषण करें।\nचरण 2: प्रत्येक अक्षर एक डिब्बे से दूसरे डिब्बे में एक व्यवस्थित चक्रीय नियम का पालन करते हुए अपनी स्थिति बदलता है।\nचरण 3: इस तार्किक घूर्णन/स्थानांतरण अनुक्रम का पालन करते हुए, विकल्प 2 अनुक्रम को पूरा करने के लिए अक्षरों को सही ढंग से रखता है।\nShortcut: गलत विकल्पों को तुरंत हटाने के लिए किसी एक कोने के अक्षर (जैसे 'R' या 'M') की गति को ट्रैक करें।\nNote: दक्षिणावर्त या वामावर्त दिशाओं में आवधिक बदलाव की तलाश करें।",
+      "explanationEn": "Step 1: Analyze the rotation and shifting of letters inside the grid across sequential figures.\nStep 2: Each letter shifts position following a systematic cyclic rule from one box to the next.\nStep 3: Following this logical rotation\/shift sequence, Option 2 correctly places the letters to complete the sequence.\nShortcut: Track the movement of a single corner letter (like 'R' or 'M') to eliminate wrong options instantly.\nNote: Look for periodic shifts in clockwise or anti-clockwise directions.",
+      "explanationHi": "चरण 1: क्रमिक आकृतियों में ग्रिड के अंदर अक्षरों के घूर्णन और स्थानांतरण का विश्लेषण करें।\nचरण 2: प्रत्येक अक्षर एक डिब्बे से दूसरे डिब्बे में एक व्यवस्थित चक्रीय नियम का पालन करते हुए अपनी स्थिति बदलता है।\nचरण 3: इस तार्किक घूर्णन\/स्थानांतरण अनुक्रम का पालन करते हुए, विकल्प 2 अनुक्रम को पूरा करने के लिए अक्षरों को सही ढंग से रखता है।\nShortcut: गलत विकल्पों को तुरंत हटाने के लिए किसी एक कोने के अक्षर (जैसे 'R' या 'M') की गति को ट्रैक करें।\nNote: दक्षिणावर्त या वामावर्त दिशाओं में आवधिक बदलाव की तलाश करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
       "shift": "Shift 1",
       "tier": "Constable",
       "examDate": "2025-02-06",
-      "topic": "Matrix / Figure Series",
-      "difficulty": "Medium"
+      "topic": "Matrix \/ Figure Series",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_5",
@@ -177,8 +177,8 @@
         "N"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Total 7 positions in a row: _ _ _ _ _ _ _\nStep 2: 'No one sits to the left of H' means H is at the extreme left end (Position 1).\nStep 3: 'Only four people sit between H and F' means F is at Position 6 (since H is at 1).\nStep 4: 'Only three people sit to the right of N' means N is at Position 4 (since there are 7 positions, positions 5, 6, 7 are to the right).\nStep 5: 'K sits to the immediate left of L'. The only consecutive vacant slots are 2 and 3, so K is at 2 and L is at 3.\nStep 6: Remaining positions are 5 and 7 for E and G. Since 'G is not an immediate neighbour of N' (N is at 4, so G cannot be at 3 or 5), G must be at Position 7, and E must be at Position 5.\nArrangement from left to right: H(1), K(2), L(3), N(4), E(5), F(6), G(7).\nStep 7: Question asks: 'Who sits fourth to the left of G?' G is at 7. Fourth to the left of 7 is 7 - 4 = 3rd position, which is L.\nShortcut: Fix absolute positions first (H at 1, F at 6, N at 4) to solve seating puzzles in under 60 seconds.\nNote: Double check left/right directions carefully for a north-facing row.",
-      "explanationHi": "चरण 1: पंक्ति में कुल 7 स्थान हैं: _ _ _ _ _ _ _\nचरण 2: 'H के बाईं ओर कोई नहीं बैठता है' का अर्थ है H सबसे बाएं छोर पर है (स्थान 1)।\nचरण 3: 'H और F के बीच केवल चार व्यक्ति बैठते हैं' का अर्थ है F स्थान 6 पर है (चूंकि H स्थान 1 पर है)।\nचरण 4: 'N के दाईं ओर केवल तीन व्यक्ति बैठते हैं' का अर्थ है N स्थान 4 पर है (चूंकि कुल 7 स्थान हैं, स्थान 5, 6, 7 दाईं ओर हैं)।\nचरण 5: 'K, L के ठीक बाईं ओर बैठता है'। एकमात्र लगातार खाली स्थान 2 और 3 हैं, इसलिए K स्थान 2 पर और L स्थान 3 पर है।\nचरण 6: E और G के लिए शेष स्थान 5 और 7 हैं। चूंकि 'G, N का निकटतम पड़ोसी नहीं है' (N स्थान 4 पर है, इसलिए G, स्थान 3 या 5 पर नहीं हो सकता), G को स्थान 7 पर होना चाहिए, और E को स्थान 5 पर होना चाहिए।\nबाएं से दाएं व्यवस्था: H(1), K(2), L(3), N(4), E(5), F(6), G(7)।\nचरण 7: प्रश्न पूछता है: 'G के बाएं से चौथे स्थान पर कौन बैठा है?' G स्थान 7 पर है। 7 के बाएं से चौथा स्थान 7 - 4 = 3वां स्थान है, जो L है।\nShortcut: 60 सेकंड से कम समय में पहेली को हल करने के लिए पहले निश्चित स्थानों (H को 1 पर, F को 6 पर, N को 4 पर) को स्थापित करें।\nNote: उत्तर की ओर मुख वाली पंक्ति के लिए बाएं/दाएं दिशाओं की सावधानीपूर्वक दोबारा जांच करें।",
+      "explanationEn": "Step 1: Total 7 positions in a row: _ _ _ _ _ _ _\nStep 2: 'No one sits to the left of H' means H is at the extreme left end (Position 1).\nStep 3: 'Only four people sit between H and F' means F is at Position 6 (since H is at 1).\nStep 4: 'Only three people sit to the right of N' means N is at Position 4 (since there are 7 positions, positions 5, 6, 7 are to the right).\nStep 5: 'K sits to the immediate left of L'. The only consecutive vacant slots are 2 and 3, so K is at 2 and L is at 3.\nStep 6: Remaining positions are 5 and 7 for E and G. Since 'G is not an immediate neighbour of N' (N is at 4, so G cannot be at 3 or 5), G must be at Position 7, and E must be at Position 5.\nArrangement from left to right: H(1), K(2), L(3), N(4), E(5), F(6), G(7).\nStep 7: Question asks: 'Who sits fourth to the left of G?' G is at 7. Fourth to the left of 7 is 7 - 4 = 3rd position, which is L.\nShortcut: Fix absolute positions first (H at 1, F at 6, N at 4) to solve seating puzzles in under 60 seconds.\nNote: Double check left\/right directions carefully for a north-facing row.",
+      "explanationHi": "चरण 1: पंक्ति में कुल 7 स्थान हैं: _ _ _ _ _ _ _\nचरण 2: 'H के बाईं ओर कोई नहीं बैठता है' का अर्थ है H सबसे बाएं छोर पर है (स्थान 1)।\nचरण 3: 'H और F के बीच केवल चार व्यक्ति बैठते हैं' का अर्थ है F स्थान 6 पर है (चूंकि H स्थान 1 पर है)।\nचरण 4: 'N के दाईं ओर केवल तीन व्यक्ति बैठते हैं' का अर्थ है N स्थान 4 पर है (चूंकि कुल 7 स्थान हैं, स्थान 5, 6, 7 दाईं ओर हैं)।\nचरण 5: 'K, L के ठीक बाईं ओर बैठता है'। एकमात्र लगातार खाली स्थान 2 और 3 हैं, इसलिए K स्थान 2 पर और L स्थान 3 पर है।\nचरण 6: E और G के लिए शेष स्थान 5 और 7 हैं। चूंकि 'G, N का निकटतम पड़ोसी नहीं है' (N स्थान 4 पर है, इसलिए G, स्थान 3 या 5 पर नहीं हो सकता), G को स्थान 7 पर होना चाहिए, और E को स्थान 5 पर होना चाहिए।\nबाएं से दाएं व्यवस्था: H(1), K(2), L(3), N(4), E(5), F(6), G(7)।\nचरण 7: प्रश्न पूछता है: 'G के बाएं से चौथे स्थान पर कौन बैठा है?' G स्थान 7 पर है। 7 के बाएं से चौथा स्थान 7 - 4 = 3वां स्थान है, जो L है।\nShortcut: 60 सेकंड से कम समय में पहेली को हल करने के लिए पहले निश्चित स्थानों (H को 1 पर, F को 6 पर, N को 4 पर) को स्थापित करें।\nNote: उत्तर की ओर मुख वाली पंक्ति के लिए बाएं\/दाएं दिशाओं की सावधानीपूर्वक दोबारा जांच करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -219,7 +219,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Coding-Decoding",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_7",
@@ -252,7 +252,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Number Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_8",
@@ -260,7 +260,7 @@
       "questionOrder": 8,
       "section": "Reasoning",
       "questionEn": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\nStatements:\nAll tops are bags.\nSome bags are cats.\nNo cat is a dog.\nConclusions:\n(I): No top is a dog.\n(II): Some cats are tops.",
-      "questionHi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़ें। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, तय करें कि दिए गए निष्कर्षों में से कौन सा/से तार्किक रूप से कथन का/के अनुसरण करता/करते है/हैं।\nकथन:\nसभी टॉप, बैग हैं।\nकुछ बैग, कैट हैं।\nकोई कैट, डॉग नहीं है।\nनिष्कर्ष:\n(I): कोई टॉप, डॉग नहीं है।\n(II): कुछ कैट, टॉप हैं।",
+      "questionHi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़ें। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, तय करें कि दिए गए निष्कर्षों में से कौन सा\/से तार्किक रूप से कथन का\/के अनुसरण करता\/करते है\/हैं।\nकथन:\nसभी टॉप, बैग हैं।\nकुछ बैग, कैट हैं।\nकोई कैट, डॉग नहीं है।\nनिष्कर्ष:\n(I): कोई टॉप, डॉग नहीं है।\n(II): कुछ कैट, टॉप हैं।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -285,7 +285,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Syllogism",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_9",
@@ -351,7 +351,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Seating Arrangement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_11",
@@ -417,7 +417,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Coding-Decoding",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_13",
@@ -442,7 +442,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Compare sentence 1 ('can I go' -> 'pr nt gs') and sentence 2 ('he can swim' -> 'li ed pr').\nStep 2: Common word in both sentences is 'can'.\nStep 3: Common code in both code groups is 'pr'.\nTherefore, 'can' is coded as 'pr'.\nShortcut: Find the unique common element between both statements in 2 seconds.\nNote: Ignore non-common words when only one word code is asked.",
-      "explanationHi": "चरण 1: दोनों कथनों की तुलना करें:\n‘can I go’ -> ‘pr nt gs’\n‘he can swim’ -> ‘li ed pr’\nचरण 2: दोनों कथनों में उभयनिष्ठ (common) शब्द 'can' है।\nचरण 3: दोनों कोड समूहों में उभयनिष्ठ कोड 'pr' है।\nइसलिए, 'can' का कोड 'pr' है।\nShortcut: केवल common शब्द और कोड को 2 सेकंड में पहचानें।\nNote: अन्य शब्दों के कोड निकालने की आवश्यकता नहीं है।",
+      "explanationHi": "चरण 1: वाक्य 1 ( 'can I go' -> 'pr nt gs' ) और वाक्य 2 ( 'he can swim' -> 'li ed pr' ) की तुलना करें। चरण 2: दोनों वाक्यों में सामान्य शब्द 'can' है। चरण 3: दोनों कोड समूहों में सामान्य कोड 'pr' है। इसलिए, 'can' को 'pr' के रूप में कोडित किया गया है। शॉर्टकट: 2 सेकंड में दोनों बयानों के बीच अद्वितीय सामान्य तत्व खोजें। नोट: गैर-आम शब्दों को अनदेखा करें जब केवल एक शब्द कोड पूछा जाए।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -462,16 +462,16 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt1_676051741.webp?t=v1_1798612841474]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt2_401374915.webp?t=v1_1798612843189]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt3_925640528.webp?t=v1_1798612845079]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt4_247804089.webp?t=v1_1798612846562]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt1_676051741.webp?t=v1_1798612841474]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt2_401374915.webp?t=v1_1798612843189]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt3_925640528.webp?t=v1_1798612845079]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt4_247804089.webp?t=v1_1798612846562]]"
       ],
       "optionsHi": [
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt1_676051741.webp?t=v1_1798612841474]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt2_401374915.webp?t=v1_1798612843189]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt3_925640528.webp?t=v1_1798612845079]]",
-        "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt4_247804089.webp?t=v1_1798612846562]]"
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt1_676051741.webp?t=v1_1798612841474]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt2_401374915.webp?t=v1_1798612843189]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt3_925640528.webp?t=v1_1798612845079]]",
+        "[[IMG:https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q14_opt4_247804089.webp?t=v1_1798612846562]]"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Some grapes are green (intersection between Grapes and Green circles).\nStep 2: Some tables can be green (intersection between Table and Green circles).\nStep 3: Grapes and Table are completely disjoint (no intersection).\nThus, the 'Green' circle intersects both 'Grapes' and 'Table' separately, while 'Grapes' and 'Table' do not overlap. Diagram 2 correctly illustrates this.\nShortcut: 'Green' is an adjective common to both items, while 'Grapes' (fruit) and 'Table' (furniture) have zero connection.\nNote: Look for partial intersection through the common property 'Green'.",
@@ -549,7 +549,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Blood Relations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_17",
@@ -559,7 +559,7 @@
       "questionEn": "A dice has its faces marked by letters B, G, N, E, I and L. Two positions of the same dice are shown in the given figures. Which face is opposite to face B?",
       "questionHi": "एक पासे के फलकों पर B, G, N, E, I और L अक्षर अंकित हैं। एक ही पासे की दो स्थितियाँ नीचे दी गई आकृतियों में दर्शाई गई हैं। अक्षर B वाले फलक के विपरीत कौन सा फलक होगा?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q17_qEn_589082791.webp?t=v1_1798612849856",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q17_qEn_589082791.webp?t=v1_1798612849856",
       "optionsEn": [
         "",
         "",
@@ -606,7 +606,7 @@
         "HPQUX"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Divide into 5 blocks of 5 letters each:\nBlock 1: I N J O K\nBlock 2: P L Q M R\nBlock 3: N S O T P\nBlock 4: U Q V R W (Wait, pattern across corresponding positions):\nPosition 1: I(+7) -> P(-2) -> N(+7) -> U(-2) -> S ? No, let's trace letters: \nFilled options for [1, 2, 3, 4, 5] = I, P, N, U, W.\nFilling gives: INJOK / PLQMR / NSOTP / UQVRW / ...\nLet's check letter logic: I(9), N(14), J(10), O(15), K(11).\nNotice in each 5-letter group: 1st+5, 2nd-4, 3rd+5, 4th-4...\nThus the inserted letters are I, P, N, U, W (Option 2).\nShortcut: Check option 2 directly by placing in blanks to verify repeating numerical shift pattern.\nNote: Group the letters into blocks of equal lengths (5 each).",
+      "explanationEn": "Step 1: Divide into 5 blocks of 5 letters each:\nBlock 1: I N J O K\nBlock 2: P L Q M R\nBlock 3: N S O T P\nBlock 4: U Q V R W (Wait, pattern across corresponding positions):\nPosition 1: I(+7) -> P(-2) -> N(+7) -> U(-2) -> S ? No, let's trace letters: \nFilled options for [1, 2, 3, 4, 5] = I, P, N, U, W.\nFilling gives: INJOK \/ PLQMR \/ NSOTP \/ UQVRW \/ ...\nLet's check letter logic: I(9), N(14), J(10), O(15), K(11).\nNotice in each 5-letter group: 1st+5, 2nd-4, 3rd+5, 4th-4...\nThus the inserted letters are I, P, N, U, W (Option 2).\nShortcut: Check option 2 directly by placing in blanks to verify repeating numerical shift pattern.\nNote: Group the letters into blocks of equal lengths (5 each).",
       "explanationHi": "चरण 1: श्रृंखला को 5-5 अक्षरों के 5 समूहों में विभाजित करें:\nसमूह 1: I N J O K\nसमूह 2: P L Q M R\nसमूह 3: N S O T P\nसमूह 4: U Q V R W\nखाली स्थानों में भरे गए अक्षर = I, P, N, U, W (विकल्प 2)।\nShortcut: 5-5 के ब्लॉक बनाकर विकल्प 2 के अक्षरों को रखकर पैटर्न सत्यापित करें।\nNote: रिक्त स्थानों को समूहों में बांटकर अक्षरों के अंतर को देखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -615,7 +615,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Continuous Pattern Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_19",
@@ -640,7 +640,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Check pattern for CLICHE -> IHJAMF:\nSplit into two halves: CLI | CHE.\nCLI reverse = ILC (+0, -1, +2)? Let's check positional pattern:\nC(3)+6 = I(9), L(12)-4 = H(8), I(9)+1 = J(10), C(3)-2 = A(1), H(8)+5 = M(13), E(5)+1 = F(6).\nLet's check FUMBLE:\nF(6)+6 = L(12), U(21)-4 = Q(17), M(13)+1 = N(14), B(2)-2 = Z(26), L(12)+5 = Q(17), E(5)+1 = F(6).\nResult = L Q N Z Q F.\nShortcut: First letter F(6)+6 = L(12), last letter E(5)+1 = F(6). Option 4 ends with F and starts with L.\nNote: Apply the positional arithmetic shifts (+6, -4, +1, -2, +5, +1) carefully.",
-      "explanationHi": "चरण 1: अक्षरों में जोड़/घटाव का पैटर्न:\n1ला अक्षर: +6 (F+6 = L)\n2रा अक्षर: -4 (U-4 = Q)\n3रा अक्षर: +1 (M+1 = N)\n4था अक्षर: -2 (B-2 = Z)\n5वां अक्षर: +5 (L+5 = Q)\n6ठा अक्षर: +1 (E+1 = F)\nअतः FUMBLE का कूट LQNZQF होगा।\nShortcut: पहला अक्षर L (6+6) और अंतिम F (5+1) है, केवल विकल्प 4 ही LQNZQF है।\nNote: प्रत्येक अक्षर के स्थानांतरण मान को ध्यान से लागू करें।",
+      "explanationHi": "चरण 1: अक्षरों में जोड़\/घटाव का पैटर्न:\n1ला अक्षर: +6 (F+6 = L)\n2रा अक्षर: -4 (U-4 = Q)\n3रा अक्षर: +1 (M+1 = N)\n4था अक्षर: -2 (B-2 = Z)\n5वां अक्षर: +5 (L+5 = Q)\n6ठा अक्षर: +1 (E+1 = F)\nअतः FUMBLE का कूट LQNZQF होगा।\nShortcut: पहला अक्षर L (6+6) और अंतिम F (5+1) है, केवल विकल्प 4 ही LQNZQF है।\nNote: प्रत्येक अक्षर के स्थानांतरण मान को ध्यान से लागू करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -648,7 +648,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Coding-Decoding",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_20",
@@ -658,7 +658,7 @@
       "questionEn": "Two different positions of the same dice are given below. Which is the number on the face opposite to the face containing 11?",
       "questionHi": "एक ही पासे की दो अलग-अलग स्थितियाँ नीचे दी गई हैं। 11 वाले फलक के विपरीत फलक पर कौन सी संख्या होगी?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_gd_2025_20250206_constable_shift_1/cloud_ssc_gd_2025_20250206_constable_shift_1_q20_qEn_180319515.webp?t=v1_1798612851785",
+      "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q20_qEn_180319515.webp?t=v1_1798612851785",
       "optionsEn": [
         "",
         "",
@@ -687,7 +687,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_21",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 21,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which state government started the 'Shantala Natya Sri Award' in 1995 in the field of classical dance?",
       "questionHi": "किस राज्य सरकार ने शास्त्रीय नृत्य के क्षेत्र में 1995 में 'शांताला नाट्य श्री पुरस्कार' शुरू किया था?",
       "latexFormula": "",
@@ -705,7 +705,7 @@
         "कर्नाटक"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: 'Shantala Natya Sri Award' is a prestigious annual award in the field of classical dance.\nStep 2: It was instituted by the Karnataka State Government in 1995 in honor of Queen Shantala of the Hoysala dynasty, who was a patron of music and dance.\nShortcut: Shantala Devi is associated with Belur/Hoysala history in Karnataka.\nNote: Remember famous art & culture awards instituted by south Indian state governments.",
+      "explanationEn": "Step 1: 'Shantala Natya Sri Award' is a prestigious annual award in the field of classical dance.\nStep 2: It was instituted by the Karnataka State Government in 1995 in honor of Queen Shantala of the Hoysala dynasty, who was a patron of music and dance.\nShortcut: Shantala Devi is associated with Belur\/Hoysala history in Karnataka.\nNote: Remember famous art & culture awards instituted by south Indian state governments.",
       "explanationHi": "चरण 1: 'शांताला नाट्य श्री पुरस्कार' शास्त्रीय नृत्य के क्षेत्र में दिया जाने वाला एक प्रतिष्ठित वार्षिक पुरस्कार है।\nचरण 2: इसे 1995 में कर्नाटक सरकार द्वारा होयसल राजवंश की रानी शांताला के सम्मान में शुरू किया गया था।\nShortcut: रानी शांताला का संबंध कर्नाटक के होयसल वंश से है।\nNote: कला एवं संस्कृति पुरस्कारों का संबंध उनके मूल राज्य से याद रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -714,13 +714,13 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Awards and Honours",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_22",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 22,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "'Roppi’ is a popular folk dance from the state of _______________________.",
       "questionHi": "'रोप्पी' (Roppi) _______________________ राज्य का एक लोकप्रिय लोक नृत्य है।",
       "latexFormula": "",
@@ -738,8 +738,8 @@
         "अरुणाचल प्रदेश"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: 'Roppi' is a traditional folk dance performed by the Adi tribe of Arunachal Pradesh.\nStep 2: It is performed during festivals to celebrate harmony and good harvest.\nShortcut: Associate folk dances like Roppi, Buiya, and Wancho with North-East state Arunachal Pradesh.\nNote: Folk dances of North-East states are frequently asked in SSC exams.",
-      "explanationHi": "चरण 1: 'रोप्पी' अरुणाचल प्रदेश की आडी (Adi) जनजाति द्वारा किया जाने वाला एक पारंपरिक लोक नृत्य है।\nचरण 2: यह उत्सवों तथा अच्छी फसल की खुशी में प्रस्तुत किया जाता है।\nShortcut: रोप्पी, बुइया और वांचो लोक नृत्य अरुणाचल प्रदेश से संबंधित हैं।\nNote: उत्तर-पूर्वी राज्यों के लोक नृत्य एसएससी परीक्षाओं में अक्सर पूछे जाते हैं।",
+      "explanationEn": "Step 1: 'Roppi is a traditional folk dance done by Arunachal Pradesh's Audi (ADI) tribe. Step 2: It is presented in the joy of festivals and good crop. Shortcut: Roppi, Buya and Wancho are related to Public Dance Arunachal Pradesh. Note: Folk dance of north-eastern states are often asked in SSC exams.",
+      "explanationHi": "चरण 1: 'Roppi is a traditional folk dance done by Arunachal Pradesh' एस ऑडी ( ADI ) जनजाति। चरण 2: यह त्यौहारों और अच्छी फसल की खुशी में प्रस्तुत किया जाता है। शॉर्टकट: रोपी, बाय और वंचो सार्वजनिक नृत्य अरुणाचल प्रदेश से संबंधित हैं। नोट: उत्तर-पूर्वी राज्यों के लोक नृत्य अक्सर SSC परीक्षा में पूछा जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -747,13 +747,13 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Art and Culture",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_23",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 23,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "How can a high fiscal deficit lead to crowding out in the economy?",
       "questionHi": "उच्च राजकोषीय घाटा अर्थव्यवस्था में क्राउडिंग आउट (निजी निवेश में कमी) का कारण कैसे बन सकता है?",
       "latexFormula": "",
@@ -786,7 +786,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_24",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 24,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Indian badminton team won the Thomas Cup title for the first time in 2022 with a spectacular victory over the team of _____.",
       "questionHi": "भारतीय बैडमिंटन टीम ने 2022 में _____ की टीम पर शानदार जीत के साथ पहली बार थॉमस कप का खिताब जीता।",
       "latexFormula": "",
@@ -819,7 +819,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_25",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 25,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Lanthanides along with which two elements are sometimes called 'rare earth elements'?",
       "questionHi": "लैंथेनाइड्स के साथ किन दो तत्वों को कभी-कभी 'दुर्लभ मृदा तत्व' (rare earth elements) कहा जाता है?",
       "latexFormula": "",
@@ -838,7 +838,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Rare earth elements (REEs) consist of 17 chemical elements in the periodic table. Step 2: These include the 15 lanthanides plus scandium and yttrium, which tend to occur in the same ore deposits and share similar chemical properties. Shortcut: Lanthanides + Scandium (Sc) + Yttrium (Y) = 17 Rare Earth Elements. Note: Despite their name, rare earth elements are relatively abundant in the Earth's crust, but economically exploitable deposits are scarce.",
-      "explanationHi": "चरण 1: दुर्लभ मृदा तत्व (REEs) आवर्त सारणी में 17 रासायनिक तत्वों से मिलकर बने हैं। चरण 2: इनमें 15 लैंथेनाइड्स के साथ-साथ स्कैंडियम और यिट्रियम शामिल हैं, जो एक ही अयस्क निक्षेपों में पाए जाते हैं और समान रासायनिक गुण साझा करते हैं। Shortcut: लैंथेनाइड्स + स्कैंडियम (Sc) + यिट्रियम (Y) = 17 दुर्लभ मृदा तत्व। Note: अपने नाम के बावजूद, दुर्लभ मृदा तत्व पृथ्वी की पपड़ी में अपेक्षाकृत प्रचुर मात्रा में हैं, लेकिन आर्थिक रूप से दोहन योग्य निक्षेप दुर्लभ हैं।",
+      "explanationHi": "चरण 1: दुर्लभ पृथ्वी तत्व (री) आवधिक सारणी में 17 रासायनिक तत्व होते हैं। चरण 2: इनमें 15 लान्थेनेस प्लस स्कैंडियम और यट्ट्रम शामिल हैं, जो एक ही अयस्क जमा में होते हैं और समान रासायनिक गुणों को साझा करते हैं। शॉर्टकट: लान्थेनाइड्स + स्कैंडियम (एससी) + यत्रियम ( Y ) = 17 दुर्लभ पृथ्वी तत्व। नोट: उनके नाम के बावजूद, दुर्लभ पृथ्वी तत्व पृथ्वी की परत में अपेक्षाकृत प्रचुर मात्रा में हैं, लेकिन आर्थिक रूप से शोषण योग्य जमा दुर्लभ हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -852,16 +852,16 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_26",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 26,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Indian leader known as the 'Frontier Gandhi'?",
-      "questionHi": "किस भारतीय नेता को 'सीमांत गांधी' (Frontier Gandhi) के रूप में जाना जाता है?",
+      "questionHi": "किस भारतीय नेता को 'Frontier Gandhi' (Frontier Gandhi) के रूप में जाना जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
         "Liaquat Ali Khan",
         "Khan Abdul Ghaffar Khan",
         "Shaukat Ali",
-        "Maulana Abul Kalam Azad"
+        "Maulanaal Kalam Azad"
       ],
       "optionsHi": [
         "लियाकत अली खान",
@@ -870,8 +870,8 @@
         "मौलाना আবুল कलाम आजाद"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Khan Abdul Ghaffar Khan, also known as Bacha Khan, was a Pashtun independence activist who worked for the end of British rule in India. Step 2: He founded the Khudai Khidmatgar ('Servants of God') movement in 1929 and was given the moniker 'Frontier Gandhi' due to his non-violent opposition to the British. Shortcut: Frontier Gandhi = Khan Abdul Ghaffar Khan. Note: He was the first non-citizen to be awarded the Bharat Ratna in 1987.",
-      "explanationHi": "चरण 1: खान अब्दुल गफ्फार खान, जिन्हें बाचा खान के नाम से भी जाना जाता है, एक पश्तून स्वतंत्रता सेनानी थे जिन्होंने भारत में ब्रिटिश शासन के अंत के लिए काम किया। चरण 2: उन्होंने 1929 में खुदई खिदमतगार ('भगवान के सेवक') आंदोलन की स्थापना की और अंग्रेजों के खिलाफ उनके अहिंसक विरोध के कारण उन्हें 'सीमांत गांधी' की उपाधि दी गई। Shortcut: सीमांत गांधी = खान अब्दुल गफ्फार खान। Note: उन्हें 1987 में भारत रत्न से सम्मानित होने वाले पहले गैर-भारतीय नागरिक थे।",
+      "explanationEn": "Step 1: Khan Abdul Gaffar Khan, who are also known as Bacha Khan, was a Pashtoon Freedom Fighter who worked for the end of British rule in India. Step 2: In 1929, he established the movement of Khudmatpur ('God's servant') and due to his non-violent protest against the British, he was given the title of 'marginal Gandhi'. Shortcut: marginal Gandhi = Khan Abdul Gaffar Khan. Note: They were the first non-Indian citizens to be honored with Bharat Ratna in 1987.",
+      "explanationHi": "चरण 1: खान अब्दुल गफ्फर खान, जिन्हें बचाना खान के नाम से भी जाना जाता है, एक पश्तून स्वतंत्रता सेनानी थी जो भारत में ब्रिटिश शासन के अंत में काम करती थी। चरण 2: 1 9 2 9 में, उन्होंने खुदमतपुर ( 'God' एस दास ') के आंदोलन की स्थापना की और अंग्रेजों के खिलाफ अपने अहिंसक विरोध के कारण, उन्हें 'marginal Gandhi' का खिताब दिया गया। शॉर्टकट: सीमांत गांधी = खान अब्दुल गफ्फर खान। नोट: वे 1 9 87 में भारत रत्न के साथ सम्मानित होने वाले पहले गैर-भारतीय नागरिक थे।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -885,7 +885,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_27",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 27,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Select the INCORRECT statement from the following about mitosis.",
       "questionHi": "माइटोसिस (समसूत्री विभाजन) के बारे में निम्नलिखित में से गलत कथन का चयन करें।",
       "latexFormula": "",
@@ -918,7 +918,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_28",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 28,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Mauryan archaeological site is associated with the remains of a wooden palisade?",
       "questionHi": "कौन सा मौर्य पुरातात्विक स्थल लकड़ी के पालिसेड (घेराबंदी) के अवशेषों से जुड़ा है?",
       "latexFormula": "",
@@ -951,7 +951,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_29",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 29,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following Articles of the Constitution of India provides for Fundamental Rights?",
       "questionHi": "भारत के संविधान का निम्नलिखित में से कौन सा अनुच्छेद मौलिक अधिकार प्रदान करता है?",
       "latexFormula": "",
@@ -984,7 +984,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_30",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 30,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Rangarajan Committee is related to which of the following?",
       "questionHi": "रंगराजन समिति निम्नलिखित में से किससे संबंधित है?",
       "latexFormula": "",
@@ -1017,7 +1017,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_31",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 31,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What was the central objective of planning in India?",
       "questionHi": "भारत में नियोजन (Planning) का केंद्रीय उद्देश्य क्या था?",
       "latexFormula": "",
@@ -1036,7 +1036,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Economic planning in independent India was aimed at rapid economic development, higher standard of living, self-reliance, and growth. Step 2: The Planning Commission was established to initiate a structured process of development. Shortcut: Economic Planning = Process of Development. Note: Five-Year Plans formed the core of India's centralized economic planning from 1951 to 2017.",
-      "explanationHi": "चरण 1: स्वतंत्र भारत में आर्थिक नियोजन का उद्देश्य तीव्र आर्थिक विकास, उच्च जीवन स्तर, आत्मनिर्भरता और विकास था। चरण 2: विकास की एक संरचित प्रक्रिया शुरू करने के लिए योजना आयोग की स्थापना की गई थी। Shortcut: आर्थिक नियोजन = विकास की प्रक्रिया। Note: पंचवर्षीय योजनाएं 1951 से 2017 तक भारत के केंद्रीकृत आर्थिक नियोजन का केंद्र थीं।",
+      "explanationHi": "चरण 1: स्वतंत्र भारत में आर्थिक योजना का उद्देश्य तेजी से आर्थिक विकास, जीवन स्तर के उच्च मानक, आत्मनिर्भरता और विकास के लिए किया गया था। चरण 2: विकास की एक संरचित प्रक्रिया शुरू करने के लिए योजना आयोग की स्थापना की गई थी। शॉर्टकट: आर्थिक योजना = विकास की प्रक्रिया। नोट: पांच साल की योजनाओं ने 1 9 51 से 2017 तक भारत की केंद्रीकृत आर्थिक योजना का मूल बनाया।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1050,7 +1050,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_32",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 32,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Chapchar Kut Festival, which is celebrated in anticipation of a golden harvest, is primarily a festival from ________.",
       "questionHi": "चापचार कूट महोत्सव, जो सुनहरी फसल की प्रत्याशा में मनाया जाता है, मुख्य रूप से ________ का एक त्योहार है।",
       "latexFormula": "",
@@ -1083,7 +1083,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_33",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 33,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which edition of the Khelo India University Games was held in Uttar Pradesh in 2023?",
       "questionHi": "2023 में उत्तर प्रदेश में खेलो इंडिया यूनिवर्सिटी गेम्स का कौन सा संस्करण आयोजित किया गया था?",
       "latexFormula": "",
@@ -1116,7 +1116,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_34",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 34,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following religions is practiced by most people in China?",
       "questionHi": "चीन में अधिकांश लोगों द्वारा निम्नलिखित में से कौन सा धर्म अभ्यास (पालन) किया जाता है?",
       "latexFormula": "",
@@ -1149,7 +1149,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_35",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 35,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Lalrinpuii is the Health & Family Welfare Minister of which of the following states as of October 2024?",
       "questionHi": "अक्टूबर 2024 तक लालरिनपुई निम्नलिखित में से किस राज्य की स्वास्थ्य और परिवार कल्याण मंत्री हैं?",
       "latexFormula": "",
@@ -1182,7 +1182,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_36",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 36,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Ramnad V. Raghavan was associated with which of the following musical instruments?",
       "questionHi": "रामनाड वी. राघवन निम्नलिखित में से किस वाद्ययंत्र से जुड़े थे?",
       "latexFormula": "",
@@ -1215,7 +1215,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_37",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 37,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Five-Year Plan is also known as the 'Mahalanobis Plan'?",
       "questionHi": "किस पंचवर्षीय योजना को 'महालनोबिस योजना' के रूप में भी जाना जाता है?",
       "latexFormula": "",
@@ -1248,7 +1248,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_38",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 38,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following Constitutional Amendment Acts constituted the State Finance Commission?",
       "questionHi": "निम्नलिखित में से किस संविधान संशोधन अधिनियम ने राज्य वित्त आयोग का गठन किया?",
       "latexFormula": "",
@@ -1281,7 +1281,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_39",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 39,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which is the best Indian state for farming in 2024, as per the 15th Agriculture Leadership Awards Committee?",
       "questionHi": "15वीं कृषि लीडरशिप अवार्ड्स समिति के अनुसार 2024 में खेती के लिए सबसे अच्छा भारतीय राज्य कौन सा है?",
       "latexFormula": "",
@@ -1314,7 +1314,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_40",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 40,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The region of the Earth's atmosphere where weather events occur is known as the:",
       "questionHi": "पृथ्वी के वायुमंडल का वह क्षेत्र जहाँ मौसमी घटनाएं घटित होती हैं, कहलाता है:",
       "latexFormula": "",
@@ -1347,7 +1347,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_41",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 41,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The greatest number, which divides 406 and 1388 to leave 1 and 3 respectively as remainders, is:",
       "questionHi": "वह सबसे बड़ी संख्या, जो 406 और 1388 को विभाजित करने पर क्रमशः 1 और 3 शेषफल छोड़ती है, है:",
       "latexFormula": "",
@@ -1380,7 +1380,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_42",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 42,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Ashish has ₹1617 with him. He divided it amongst his sons Arun and Mahesh and asked them to invest it at 10% rate of interest compounded annually. It was seen that Arun and Mahesh got same amount after 14 and 15 years respectively. How much (in ₹) did Ashish give to Arun?",
       "questionHi": "आशीष के पास ₹1617 हैं। उसने इसे अपने बेटों अरुण और महेश के बीच विभाजित किया और उन्हें 10% वार्षिक चक्रवृद्धि ब्याज की दर से निवेश करने के लिए कहा। यह देखा गया कि अरुण और महेश को क्रमशः 14 और 15 वर्ष बाद समान राशि मिली। आशीष ने अरुण को कितना (₹ में) दिया?",
       "latexFormula": "",
@@ -1398,8 +1398,8 @@
         "770"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the amount given to Arun be x and to Mahesh be 1617 - x.\n2. Amount received by Arun after 14 years: A1 = x(1 + 10/100)^14 = x(1.1)^14.\n3. Amount received by Mahesh after 15 years: A2 = (1617 - x)(1 + 10/100)^15 = (1617 - x)(1.1)^15.\n4. Given A1 = A2, so x(1.1)^14 = (1617 - x)(1.1)^15.\n5. Divide both sides by (1.1)^14: x = (1617 - x)(1.1) => x = 1617 × 1.1 - 1.1x.\n6. 2.1x = 1617 × 1.1 => x = (1617 × 1.1) / 2.1 = (1617 × 11) / 21 = 77 × 11 = 847.\nShortcut: The ratio of shares is 1 : (1 + r/100) = 1 : 1.1 = 10 : 11. Arun's share = 1617 × (10 / 21) = 77 × 10 = 770? Wait, let's check: Arun gets amount after 14 years, Mahesh after 15 years. Arun's share : Mahesh's share = 1 : 1.1 = 10 : 11. Arun's amount = 1617 × (11 / 21) = 847.\nNote: The person invested for a shorter period (Arun, 14 years) receives a larger initial principal because it compounds for fewer years to reach the same final amount.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए अरुण को दी गई राशि x है और महेश को दी गई राशि 1617 - x है।\n2. 14 वर्ष बाद अरुण को मिली राशि: A1 = x(1 + 10/100)^14 = x(1.1)^14।\n3. 15 वर्ष बाद महेश को मिली राशि: A2 = (1617 - x)(1 + 10/100)^15 = (1617 - x)(1.1)^15।\n4. चूंकि A1 = A2, अतः x(1.1)^14 = (1617 - x)(1.1)^15।\n5. दोनों पक्षों को (1.1)^14 से भाग देने पर: x = (1617 - x)(1.1) => x = 1617 × 1.1 - 1.1x।\n6. 2.1x = 1617 × 1.1 => x = 1778.7 / 2.1 = 847।\nShortcut: मूलधन का अनुपात = 1 : (1 + r/100) = 1 : 1.1 = 10 : 11 का व्युत्क्रम 1.1 : 1 यानी 11 : 10। अरुण का हिस्सा = 1617 × (11 / 21) = 847।\nNote: कम समय (14 वर्ष) के लिए निवेश करने वाले व्यक्ति (अरुण) का मूलधन अधिक होगा क्योंकि उसे समान मिश्रधन तक पहुँचने के लिए कम वर्षों का ब्याज मिलता है।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the amount given to Arun be x and to Mahesh be 1617 - x.\n2. Amount received by Arun after 14 years: A1 = x(1 + 10\/100)^14 = x(1.1)^14.\n3. Amount received by Mahesh after 15 years: A2 = (1617 - x)(1 + 10\/100)^15 = (1617 - x)(1.1)^15.\n4. Given A1 = A2, so x(1.1)^14 = (1617 - x)(1.1)^15.\n5. Divide both sides by (1.1)^14: x = (1617 - x)(1.1) => x = 1617 × 1.1 - 1.1x.\n6. 2.1x = 1617 × 1.1 => x = (1617 × 1.1) \/ 2.1 = (1617 × 11) \/ 21 = 77 × 11 = 847.\nShortcut: The ratio of shares is 1 : (1 + r\/100) = 1 : 1.1 = 10 : 11. Arun's share = 1617 × (10 \/ 21) = 77 × 10 = 770? Wait, let's check: Arun gets amount after 14 years, Mahesh after 15 years. Arun's share : Mahesh's share = 1 : 1.1 = 10 : 11. Arun's amount = 1617 × (11 \/ 21) = 847.\nNote: The person invested for a shorter period (Arun, 14 years) receives a larger initial principal because it compounds for fewer years to reach the same final amount.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए अरुण को दी गई राशि x है और महेश को दी गई राशि 1617 - x है।\n2. 14 वर्ष बाद अरुण को मिली राशि: A1 = x(1 + 10\/100)^14 = x(1.1)^14।\n3. 15 वर्ष बाद महेश को मिली राशि: A2 = (1617 - x)(1 + 10\/100)^15 = (1617 - x)(1.1)^15।\n4. चूंकि A1 = A2, अतः x(1.1)^14 = (1617 - x)(1.1)^15।\n5. दोनों पक्षों को (1.1)^14 से भाग देने पर: x = (1617 - x)(1.1) => x = 1617 × 1.1 - 1.1x।\n6. 2.1x = 1617 × 1.1 => x = 1778.7 \/ 2.1 = 847।\nShortcut: मूलधन का अनुपात = 1 : (1 + r\/100) = 1 : 1.1 = 10 : 11 का व्युत्क्रम 1.1 : 1 यानी 11 : 10। अरुण का हिस्सा = 1617 × (11 \/ 21) = 847।\nNote: कम समय (14 वर्ष) के लिए निवेश करने वाले व्यक्ति (अरुण) का मूलधन अधिक होगा क्योंकि उसे समान मिश्रधन तक पहुँचने के लिए कम वर्षों का ब्याज मिलता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1413,7 +1413,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_43",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 43,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The average weight of Rupesh, Mandar and Ketan is 45 kg. If the average weight of Rupesh and Mandar be 43 kg and that of Mandar and Ketan be 45 kg, then the weight of Mandar (in kg) is:",
       "questionHi": "रूपेश, मंदर और केतन का औसत वजन 45 kg है। यदि रूपेश और मंदर का औसत वजन 43 kg है और मंदर तथा केतन का औसत वजन 45 kg है, तो मंदर का वजन (kg में) कितना है:",
       "latexFormula": "",
@@ -1446,7 +1446,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_44",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 44,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A sum of ₹x amounts to ₹54571 in 2\\( \\frac{1}{2} \\) years at 12% p.a., interest compounded after every 10 months. What is the value of x?",
       "questionHi": "₹x की राशि 12% वार्षिक ब्याज दर पर 2\\( \\frac{1}{2} \\) वर्षों में ₹54571 हो जाती है, जिसमें ब्याज प्रत्येक 10 महीनों के बाद संयोजित होता है। x का मान क्या है?",
       "latexFormula": "",
@@ -1464,8 +1464,8 @@
         "40000"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Total time = 2\\( \\frac{1}{2} \\) years = 30 months.\n2. Compounding period = every 10 months. Number of conversion periods (n) = 30 / 10 = 3 periods.\n3. Annual rate of interest = 12%. Rate per 10 months (r) = 12% × (10/12) = 10% per 10 months.\n4. Formula for amount: A = P × (1 + r/100)^n => 54571 = x × (1 + 10/100)^3 = x × (1.1)^3.\n5. 54571 = x × 1.331 => x = 54571 / 1.331 = 41000.\nShortcut: Since 1.1^3 = 1.331, directly check 41000 × 1.331 = 54571.\nNote: When interest is compounded every 'k' months, divide the annual rate by (12/k) and multiply the total time in months by (12/k).",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. कुल समय = 2\\( \\frac{1}{2} \\) वर्ष = 30 महीने।\n2. संयोजन अवधि = प्रत्येक 10 महीने। चक्रों की संख्या (n) = 30 / 10 = 3 चक्र।\n3. वार्षिक ब्याज दर = 12%। प्रति 10 महीने की दर (r) = 12% × (10/12) = 10% प्रति 10 महीने।\n4. मिश्रधन का सूत्र: A = P × (1 + r/100)^n => 54571 = x × (1 + 10/100)^3 = x × (1.1)^3।\n5. 54571 = x × 1.331 => x = 54571 / 1.331 = 41000।\nShortcut: चूंकि 1.1^3 = 1.331 होता है, सीधे 41000 × 1.331 = 54571 की जांच करें।\nNote: जब ब्याज हर 'k' महीने में संयोजित होता है, तो वार्षिक दर को (12/k) से विभाजित करें और महीनों में कुल समय को (12/k) से गुणा करें।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Total time = 2\\( \\frac{1}{2} \\) years = 30 months.\n2. Compounding period = every 10 months. Number of conversion periods (n) = 30 \/ 10 = 3 periods.\n3. Annual rate of interest = 12%. Rate per 10 months (r) = 12% × (10\/12) = 10% per 10 months.\n4. Formula for amount: A = P × (1 + r\/100)^n => 54571 = x × (1 + 10\/100)^3 = x × (1.1)^3.\n5. 54571 = x × 1.331 => x = 54571 \/ 1.331 = 41000.\nShortcut: Since 1.1^3 = 1.331, directly check 41000 × 1.331 = 54571.\nNote: When interest is compounded every 'k' months, divide the annual rate by (12\/k) and multiply the total time in months by (12\/k).",
+      "explanationHi": "चरण-दर-चरण विस्तृत समाधान: 1. कुल समय = 2 \\ ( \\फराक{1}{2} \\) वर्ष = 30 महीने। 2. कंपाउंडिंग अवधि = हर 10 महीने। रूपांतरण अवधि की संख्या (एन) = 30\/10 = 3 अवधि। 3. ब्याज की वार्षिक दर = 12%। प्रति 10 महीने (आर) = 12% × (10\/12) = 10% प्रति 10% दर। 4. राशि के लिए सूत्र: A = P × (1 + आर \/ 100) ^ एन => 54571 = एक्स × (1 + 10\/100) ^ 3 = x × (1.1) ^ 3। 5. 54571 = x × 1.331 => x = 54571 \/ 1.331 = 41000. शॉर्टकट: 1.1 ^ 3 = 1.331 के बाद से, सीधे 41000 × 1.331 = 54571 की जांच करें। नोट: ब्याज कब प्रत्येक 'के महीनों को मिश्रित किया जाता है, वार्षिक दर (12 \/ k) से विभाजित करें और महीनों में कुल समय (12 \/ के) गुणा करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1479,9 +1479,9 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_45",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 45,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Zakir travels from City A to City B. If Zakir drives his car at 2/3 of his normal speed, then he reaches City B 10 minutes late. Find the time (in minutes) that Zakir would have taken to travel from City A to City B if he drove at his normal speed.",
-      "questionHi": "ज़ाकिर शहर A से शहर B तक यात्रा करता है। यदि जाकिर अपनी सामान्य गति के 2/3 भाग पर अपनी कार चलाता है, तो वह शहर B 10 मिनट की देरी से पहुंचता है। शहर A से शहर B तक की यात्रा करने में जाकिर द्वारा लिए जाने वाले समय (मिनटों में) ज्ञात कीजिए यदि वह अपनी सामान्य गति से चला होता।",
+      "section": "Maths",
+      "questionEn": "Zakir travels from City A to City B. If Zakir drives his car at 2\/3 of his normal speed, then he reaches City B 10 minutes late. Find the time (in minutes) that Zakir would have taken to travel from City A to City B if he drove at his normal speed.",
+      "questionHi": "ज़ाकिर शहर A से शहर B तक यात्रा करता है। यदि जाकिर अपनी सामान्य गति के 2\/3 भाग पर अपनी कार चलाता है, तो वह शहर B 10 मिनट की देरी से पहुंचता है। शहर A से शहर B तक की यात्रा करने में जाकिर द्वारा लिए जाने वाले समय (मिनटों में) ज्ञात कीजिए यदि वह अपनी सामान्य गति से चला होता।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1497,8 +1497,8 @@
         "30"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Speed is reduced to 2/3 of normal speed. Therefore, the time taken becomes 3/2 of the normal time (since speed is inversely proportional to time).\n2. Let normal time be T minutes. New time = (3/2)T.\n3. Given that he is 10 minutes late: (3/2)T - T = 10 => (1/2)T = 10 => T = 20 minutes.\nShortcut: If speed becomes a/b of normal speed, the delay in time is given by ((b - a)/a) × T = Extra time. Here, ((3 - 2)/2) × T = 10 => (1/2)T = 10 => T = 20 minutes.\nNote: Distance is constant, hence speed and time are inversely proportional.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. गति सामान्य गति की 2/3 हो जाती है। इसलिए, लिया गया समय सामान्य समय का 3/2 हो जाता है (चूंकि चाल समय के व्युत्क्रमानुपाती होती है)।\n2. मान लीजिए सामान्य समय T मिनट है। नया समय = (3/2)T है।\n3. दिया गया है कि वह 10 मिनट की देरी से पहुँचता है: (3/2)T - T = 10 => (1/2)T = 10 => T = 20 मिनट।\nShortcut: यदि चाल a/b हो जाती है, तो समय में अंतर ((b - a)/a) × T = अतिरिक्त समय होता है। यहाँ ((3 - 2)/2) × T = 10 => T = 20 मिनट।\nNote: दूरी नियत होने पर चाल और समय एक-दूसरे के व्युत्क्रमानुपाती होते हैं।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Speed is reduced to 2\/3 of normal speed. Therefore, the time taken becomes 3\/2 of the normal time (since speed is inversely proportional to time).\n2. Let normal time be T minutes. New time = (3\/2)T.\n3. Given that he is 10 minutes late: (3\/2)T - T = 10 => (1\/2)T = 10 => T = 20 minutes.\nShortcut: If speed becomes a\/b of normal speed, the delay in time is given by ((b - a)\/a) × T = Extra time. Here, ((3 - 2)\/2) × T = 10 => (1\/2)T = 10 => T = 20 minutes.\nNote: Distance is constant, hence speed and time are inversely proportional.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. गति सामान्य गति की 2\/3 हो जाती है। इसलिए, लिया गया समय सामान्य समय का 3\/2 हो जाता है (चूंकि चाल समय के व्युत्क्रमानुपाती होती है)।\n2. मान लीजिए सामान्य समय T मिनट है। नया समय = (3\/2)T है।\n3. दिया गया है कि वह 10 मिनट की देरी से पहुँचता है: (3\/2)T - T = 10 => (1\/2)T = 10 => T = 20 मिनट।\nShortcut: यदि चाल a\/b हो जाती है, तो समय में अंतर ((b - a)\/a) × T = अतिरिक्त समय होता है। यहाँ ((3 - 2)\/2) × T = 10 => T = 20 मिनट।\nNote: दूरी नियत होने पर चाल और समय एक-दूसरे के व्युत्क्रमानुपाती होते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1512,7 +1512,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_46",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 46,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Evaluate: (-9) - (-60) ÷ (-15) + (-4) × 6",
       "questionHi": "मूल्यांकन करें: (-9) - (-60) ÷ (-15) + (-4) × 6",
       "latexFormula": "",
@@ -1545,7 +1545,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_47",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 47,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Varun invests a sum of ₹5400 and Ashish invests a sum of ₹9400 at the same rate of simple interest per annum. If, at the end of 3 years, Ashish gets ₹960 more interest than Varun, then find the rate of interest per annum (in percentage).",
       "questionHi": "वरुण ₹5400 की राशि और आशीष ₹9400 की राशि साधारण ब्याज की समान वार्षिक दर पर निवेश करता है। यदि 3 वर्ष के अंत में, आशीष को वरुण से ₹960 अधिक ब्याज मिलता है, तो प्रति वर्ष ब्याज दर (प्रतिशत में) ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1563,8 +1563,8 @@
         "4.6"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Difference in principal amounts = ₹9400 - ₹5400 = ₹4000.\n2. The extra interest of ₹960 is earned on this extra principal of ₹4000 over 3 years.\n3. Simple Interest formula: SI = (P × R × T) / 100\n4. 960 = (4000 × R × 3) / 100\n5. 960 = 120 × R => R = 960 / 120 = 8%.\nShortcut: Rate (R) = (Difference in Interest × 100) / (Difference in Principal × Time) = (960 × 100) / (4000 × 3) = 96000 / 12000 = 8%.\nNote: When the rate and time are the same, the difference in simple interest is directly proportional to the difference in principal amounts.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मूलधन का अंतर = ₹9400 - ₹5400 = ₹4000।\n2. ₹960 का अतिरिक्त ब्याज इस ₹4000 के अतिरिक्त मूलधन पर 3 वर्षों में प्राप्त होता है।\n3. साधारण ब्याज का सूत्र: SI = (P × R × T) / 100\n4. 960 = (4000 × R × 3) / 100\n5. 960 = 120 × R => R = 960 / 120 = 8%।\nShortcut: दर (R) = (ब्याज का अंतर × 100) / (मूलधन का अंतर × समय) = (960 × 100) / (4000 × 3) = 8%।\nNote: जब दर और समय समान हों, तो साधारण ब्याज का अंतर मूलधन के अंतर के सीधे समानुपाती होता है।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Difference in principal amounts = ₹9400 - ₹5400 = ₹4000.\n2. The extra interest of ₹960 is earned on this extra principal of ₹4000 over 3 years.\n3. Simple Interest formula: SI = (P × R × T) \/ 100\n4. 960 = (4000 × R × 3) \/ 100\n5. 960 = 120 × R => R = 960 \/ 120 = 8%.\nShortcut: Rate (R) = (Difference in Interest × 100) \/ (Difference in Principal × Time) = (960 × 100) \/ (4000 × 3) = 96000 \/ 12000 = 8%.\nNote: When the rate and time are the same, the difference in simple interest is directly proportional to the difference in principal amounts.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मूलधन का अंतर = ₹9400 - ₹5400 = ₹4000।\n2. ₹960 का अतिरिक्त ब्याज इस ₹4000 के अतिरिक्त मूलधन पर 3 वर्षों में प्राप्त होता है।\n3. साधारण ब्याज का सूत्र: SI = (P × R × T) \/ 100\n4. 960 = (4000 × R × 3) \/ 100\n5. 960 = 120 × R => R = 960 \/ 120 = 8%।\nShortcut: दर (R) = (ब्याज का अंतर × 100) \/ (मूलधन का अंतर × समय) = (960 × 100) \/ (4000 × 3) = 8%।\nNote: जब दर और समय समान हों, तो साधारण ब्याज का अंतर मूलधन के अंतर के सीधे समानुपाती होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1578,8 +1578,8 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_48",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 48,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Amit bought a piano and sold it to Gopal at a profit of 5%. Gopal sold it to Akshay at a loss of 25%. If Akshay paid ₹1890, then the cost price (in ₹) of the piano Amit bought is",
+      "section": "Maths",
+      "questionEn": "Amit bought a piano and sold it to Gopal on the profit of 5%. Gopal sold it to Akshay on a loss of 25%. If Akshay paid ₹ 1890, how much is the purchase price of piano purchased by Amit?",
       "questionHi": "अमित ने एक पियानो खरीदा और इसे 5% के लाभ पर गोपाल को बेच दिया। गोपाल ने इसे 25% की हानि पर अक्षय को बेच दिया। यदि अक्षय ने ₹1890 का भुगतान किया, तो अमित द्वारा खरीदे गए पियानो का क्रय मूल्य (₹ में) कितना है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1596,8 +1596,8 @@
         "2150"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let Amit's cost price be P.\n2. Selling price to Gopal = P × (105 / 100) = 1.05P.\n3. Gopal sold to Akshay at 25% loss. Selling price to Akshay = 1.05P × (75 / 100).\n4. Given Akshay paid ₹1890: P × (105 / 100) × (75 / 100) = 1890.\n5. P × (21 / 20) × (3 / 4) = 1890 => P × (63 / 80) = 1890.\n6. P = (1890 × 80) / 63 = 30 × 80 = 2400.\nShortcut: P = 1890 × (100 / 75) × (100 / 105) = 1890 × (4 / 3) × (20 / 21) = 630 × (4 / 3) × (20 / 7) = 90 × 4 × 20 / 3 = 30 × 4 × 20 = 2400.\nNote: Always work backwards from the final selling price using successive percentage multipliers.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए अमित का क्रय मूल्य P है।\n2. गोपाल के लिए विक्रय मूल्य = P × (105 / 100) = 1.05P।\n3. गोपाल ने अक्षय को 25% हानि पर बेचा: अक्षय का क्रय मूल्य = 1.05P × (75 / 100)।\n4. दिया गया है कि अक्षय ने ₹1890 भुगतान किया: P × (105 / 100) × (75 / 100) = 1890।\n5. P × (21 / 20) × (3 / 4) = 1890 => P × (63 / 80) = 1890।\n6. P = (1890 × 80) / 63 = 2400।\nShortcut: P = 1890 × (100 / 75) × (100 / 105) = 2400।\nNote: ऐसे क्रमिक लाभ-हानि के प्रश्नों में अंतिम मूल्य से उलटे क्रम में गणना करना सबसे तेज तरीका है।",
+      "explanationEn": "Step-by-step Detailed Solution: 1. Suppose Amit's purchasing value is P . 2. Sales value for Gopal = P (105\/100) = 1.05 P . 3. Gopal sold Akshay on 25% loss: Akshay's purchasing value = 1.05 P × (75\/100). 4. It has been given that Akshay paid ₹ 1890: P (105\/100) × (75\/11) = 1890. 5. P × (21\/20) × (3\/4) = 1890 => P × (63\/80) = 1890. 6. P = (1890 × 80) \/ 63 = 2400. Shortcut: P = 1890 × (100\/75) × (100\/105) = 2400. Note: In the queries of such gradual profit, it is the fastest way to calculate in response to the final value.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए अमित का क्रय मूल्य P है।\n2. गोपाल के लिए विक्रय मूल्य = P × (105 \/ 100) = 1.05P।\n3. गोपाल ने अक्षय को 25% हानि पर बेचा: अक्षय का क्रय मूल्य = 1.05P × (75 \/ 100)।\n4. दिया गया है कि अक्षय ने ₹1890 भुगतान किया: P × (105 \/ 100) × (75 \/ 100) = 1890।\n5. P × (21 \/ 20) × (3 \/ 4) = 1890 => P × (63 \/ 80) = 1890।\n6. P = (1890 × 80) \/ 63 = 2400।\nShortcut: P = 1890 × (100 \/ 75) × (100 \/ 105) = 2400।\nNote: ऐसे क्रमिक लाभ-हानि के प्रश्नों में अंतिम मूल्य से उलटे क्रम में गणना करना सबसे तेज तरीका है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1611,7 +1611,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_49",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 49,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The price (per litre) of petrol increases by 50%. By what percent should its consumption be reduced such that the expenditure on it increases by 14% only?",
       "questionHi": "पेट्रोल की कीमत (प्रति लीटर) में 50% की वृद्धि होती है। इसकी खपत में कितने प्रतिशत की कमी की जानी चाहिए ताकि इस पर होने वाला खर्च केवल 14% ही बढ़े?",
       "latexFormula": "",
@@ -1629,8 +1629,8 @@
         "76%"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let initial price of petrol = ₹100 per litre and initial consumption = 100 litres. Initial Expenditure = 100 × 100 = ₹10000.\n2. New price after 50% increase = ₹150 per litre.\n3. Target expenditure after 14% increase = ₹11400.\n4. Let new consumption be C litres. Then 150 × C = 11400 => C = 11400 / 150 = 76 litres.\n5. Reduction in consumption = Initial - New = 100 - 76 = 24 litres.\n6. Percentage reduction = (24 / 100) × 100 = 24%.\nWait, let's re-verify options: Option 2 is 24%. Let's check calculation: Expenditure = Price × Consumption. Let Price be P1=100, P2=150. Expenditure E1=100, E2=114. Consumption C1 = E1/P1 = 100/100 = 1. C2 = E2/P2 = 114/150 = 0.76. Reduction = (1 - 0.76) = 0.24 = 24%. Correct option is 24% (Option 2). Let me check the correct option tag for Q9 in OCR: Option 2 ID is 6306803742937 which corresponds to 24%. Thus correct option is 2.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए पेट्रोल की प्रारंभिक कीमत ₹100 प्रति लीटर और प्रारंभिक खपत 100 लीटर है। प्रारंभिक कुल खर्च = 100 × 100 = ₹10000।\n2. 50% की वृद्धि के बाद नई कीमत = ₹150 प्रति लीटर।\n3. 14% की वृद्धि के बाद लक्ष्य खर्च = ₹11400।\n4. मान लीजिए नई खपत C लीटर है। तब 150 × C = 11400 => C = 11400 / 150 = 76 लीटर।\n5. खपत में कमी = 100 - 76 = 24 लीटर।\n6. खपत में प्रतिशत कमी = (24 / 100) × 100 = 24%।\nShortcut: खर्च = मूल्य × खपत। C1 = 1, C2 = 1.14 / 1.50 = 0.76। कमी = 1 - 0.76 = 0.24 यानी 24%।\nNote: 'Expenditure = Price × Consumption'relation helps solve such problems using simple base 100 assumptions.",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let initial price of petrol = ₹100 per litre and initial consumption = 100 litres. Initial Expenditure = 100 × 100 = ₹10000.\n2. New price after 50% increase = ₹150 per litre.\n3. Target expenditure after 14% increase = ₹11400.\n4. Let new consumption be C litres. Then 150 × C = 11400 => C = 11400 \/ 150 = 76 litres.\n5. Reduction in consumption = Initial - New = 100 - 76 = 24 litres.\n6. Percentage reduction = (24 \/ 100) × 100 = 24%.\nWait, let's re-verify options: Option 2 is 24%. Let's check calculation: Expenditure = Price × Consumption. Let Price be P1=100, P2=150. Expenditure E1=100, E2=114. Consumption C1 = E1\/P1 = 100\/100 = 1. C2 = E2\/P2 = 114\/150 = 0.76. Reduction = (1 - 0.76) = 0.24 = 24%. Correct option is 24% (Option 2). Let me check the correct option tag for Q9 in OCR: Option 2 ID is 6306803742937 which corresponds to 24%. Thus correct option is 2.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए पेट्रोल की प्रारंभिक कीमत ₹100 प्रति लीटर और प्रारंभिक खपत 100 लीटर है। प्रारंभिक कुल खर्च = 100 × 100 = ₹10000।\n2. 50% की वृद्धि के बाद नई कीमत = ₹150 प्रति लीटर।\n3. 14% की वृद्धि के बाद लक्ष्य खर्च = ₹11400।\n4. मान लीजिए नई खपत C लीटर है। तब 150 × C = 11400 => C = 11400 \/ 150 = 76 लीटर।\n5. खपत में कमी = 100 - 76 = 24 लीटर।\n6. खपत में प्रतिशत कमी = (24 \/ 100) × 100 = 24%।\nShortcut: खर्च = मूल्य × खपत। C1 = 1, C2 = 1.14 \/ 1.50 = 0.76। कमी = 1 - 0.76 = 0.24 यानी 24%।\nNote: 'Expenditure = Price × Consumption'relation helps solve such problems using simple base 100 assumptions.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1644,7 +1644,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_50",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 50,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Gill sold two dogs at the same price. In one, he gets a profit of 22% and in the other, he gets a loss of 22%. What is Gill's profit or loss percentage?",
       "questionHi": "गिल ने दो कुत्तों को एक ही कीमत पर बेचा। एक में, उसे 22% का लाभ मिलता है और दूसरे में, उसे 22% की हानि होती है। गिल का लाभ या हानि प्रतिशत क्या है?",
       "latexFormula": "",
@@ -1656,14 +1656,14 @@
         "4.84% profit"
       ],
       "optionsHi": [
-        "4.4% loss",
-        "4.4% profit",
-        "4.84% loss",
-        "4.84% profit"
+        "4.4% हानि",
+        "4.4% लाभ",
+        "4.84% हानि",
+        "4.84% लाभ"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. When two items are sold at the same selling price, one at a profit of x% and the other at a loss of x%, there is always an overall loss.\n2. The formula for overall loss percentage is always (x / 10)^2%.\n3. Here x = 22.\n4. Loss percentage = (22 / 10)^2 = (2.2)^2 = 4.84% loss.\nShortcut: For equal percentage profit and loss on the same selling price, loss % = x^2 / 100 = 22^2 / 100 = 484 / 100 = 4.84% loss.\nNote: Remember that this rule applies strictly when the **selling prices** of both items are equal, not when the cost prices are equal.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. जब दो वस्तुओं को समान विक्रय मूल्य पर बेचा जाता है, एक पर x% का लाभ और दूसरी पर x% की हानि होती है, तो हमेशा कुल मिलाकर हानि होती है।\n2. कुल हानि प्रतिशत का सीधा सूत्र (x / 10)^2% होता है।\n3. यहाँ x = 22 है।\n4. हानि प्रतिशत = (22 / 10)^2 = (2.2)^2 = 4.84% की हानि।\nShortcut: जब विक्रय मूल्य समान हो और लाभ-हानि प्रतिशत बराबर हो, तो हमेशा हानि होती है जिसका प्रतिशत = x^2 / 100 = 22^2 / 100 = 4.84%।\nNote: यह नियम केवल तभी लागू होता है जब दोनों वस्तुओं के **विक्रय मूल्य** समान हों, क्रय मूल्य नहीं।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. When two items are sold at the same selling price, one at a profit of x% and the other at a loss of x%, there is always an overall loss.\n2. The formula for overall loss percentage is always (x \/ 10)^2%.\n3. Here x = 22.\n4. Loss percentage = (22 \/ 10)^2 = (2.2)^2 = 4.84% loss.\nShortcut: For equal percentage profit and loss on the same selling price, loss % = x^2 \/ 100 = 22^2 \/ 100 = 484 \/ 100 = 4.84% loss.\nNote: Remember that this rule applies strictly when the **selling prices** of both items are equal, not when the cost prices are equal.",
+      "explanationHi": "चरण-दर-चरण विस्तृत समाधान: 1. जब दो आइटम एक ही बिक्री मूल्य पर बेचे जाते हैं, तो x% के लाभ पर और दूसरा x% के नुकसान पर, हमेशा एक समग्र नुकसान होता है। 2. समग्र हानि प्रतिशत के लिए सूत्र हमेशा (x \/ 10) ^ 2% है। 3. यहां एक्स = 22. 4. हानि प्रतिशत = (22\/10) ^ 2 = (2.2) ^ 2 = 4.84% हानि। शॉर्टकट: समान बिक्री मूल्य पर समान प्रतिशत लाभ और हानि के लिए, हानि% = x ^ 2\/100 = 22 ^ 2\/100 = 484\/100 = 4.84% हानि। नोट: याद रखें कि यह नियम सख्ती से लागू होता है जब ** दोनों वस्तुओं की बिक्री की कीमतें ** बराबर होती हैं, न कि जब लागत की कीमतें बराबर होती हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1677,9 +1677,9 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_51",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 51,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Find the value of [(23 × 16) × {3 ÷ 3 × (19 - 13) / 3}]",
-      "questionHi": "[(23 × 16) × {3 ÷ 3 × (19 - 13) / 3}] का मान ज्ञात कीजिए",
+      "section": "Maths",
+      "questionEn": "Find the value of [(23 × 16) × {3 ÷ 3 × (19 - 13) \/ 3}]",
+      "questionHi": "[(23 × 16) × {3 ÷ 3 × (19 - 13) \/ 3}] का मान ज्ञात कीजिए",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1695,8 +1695,8 @@
         "724"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Given expression: [(23 × 16) × {3 ÷ 3 × (19 - 13) / 3}]\n2. First solve inside the innermost parenthesis: (19 - 13) = 6.\n3. The expression inside braces becomes: {3 ÷ 3 × 6 / 3}.\n4. Evaluate {3 ÷ 3 × 6 / 3} from left to right:\n   - 3 ÷ 3 = 1\n   - 1 × 6 = 6\n   - 6 / 3 = 2.\n5. Now calculate the first bracket: 23 × 16 = 368.\n6. Multiply the two parts: 368 × 2 = 736.\nShortcut: 23 × 16 = 368. The inner bracket term simplifies to 2. Thus 368 × 2 = 736.\nNote: Follow BODMAS strictly: Brackets, Orders, Division/Multiplication (left to right), Addition/Subtraction.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. दिया गया व्यंजक: [(23 × 16) × {3 ÷ 3 × (19 - 13) / 3}]\n2. सबसे पहले कोष्ठक को हल करें: (19 - 13) = 6।\n3. सर्पिषा कोष्ठक के अंदर का भाग बनता है: {3 ÷ 3 × 6 / 3}।\n4. इसे बाएं से दाएं हल करें:\n   - 3 ÷ 3 = 1\n   - 1 × 6 = 6\n   - 6 / 3 = 2।\n5. पहले कोष्ठक को हल करें: 23 × 16 = 368।\n6. दोनों भागों को गुणा करें: 368 × 2 = 736।\nShortcut: 23 × 16 = 368 और अंदरूनी भाग का मान 2 है। अतः 368 × 2 = 736।\nNote: BODMAS नियम का सख्ती से पालन करें: कोष्ठक, भाग/गुणा (बाएं से दाएं), जोड़/घटाव।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Given expression: [(23 × 16) × {3 ÷ 3 × (19 - 13) \/ 3}]\n2. First solve inside the innermost parenthesis: (19 - 13) = 6.\n3. The expression inside braces becomes: {3 ÷ 3 × 6 \/ 3}.\n4. Evaluate {3 ÷ 3 × 6 \/ 3} from left to right:\n   - 3 ÷ 3 = 1\n   - 1 × 6 = 6\n   - 6 \/ 3 = 2.\n5. Now calculate the first bracket: 23 × 16 = 368.\n6. Multiply the two parts: 368 × 2 = 736.\nShortcut: 23 × 16 = 368. The inner bracket term simplifies to 2. Thus 368 × 2 = 736.\nNote: Follow BODMAS strictly: Brackets, Orders, Division\/Multiplication (left to right), Addition\/Subtraction.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. दिया गया व्यंजक: [(23 × 16) × {3 ÷ 3 × (19 - 13) \/ 3}]\n2. सबसे पहले कोष्ठक को हल करें: (19 - 13) = 6।\n3. सर्पिषा कोष्ठक के अंदर का भाग बनता है: {3 ÷ 3 × 6 \/ 3}।\n4. इसे बाएं से दाएं हल करें:\n   - 3 ÷ 3 = 1\n   - 1 × 6 = 6\n   - 6 \/ 3 = 2।\n5. पहले कोष्ठक को हल करें: 23 × 16 = 368।\n6. दोनों भागों को गुणा करें: 368 × 2 = 736।\nShortcut: 23 × 16 = 368 और अंदरूनी भाग का मान 2 है। अतः 368 × 2 = 736।\nNote: BODMAS नियम का सख्ती से पालन करें: कोष्ठक, भाग\/गुणा (बाएं से दाएं), जोड़\/घटाव।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1710,9 +1710,9 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_52",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 52,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "If a train runs at 40 km/hr, it reaches its destination late by 10 min, but if it runs by 45 km/hr, it is late by 4 min. The correct time for the train to complete the journey is:",
-      "questionHi": "यदि एक ट्रेन 40 km/hr की चाल से चलती है, तो यह अपने गंतव्य पर 10 मिनट की देरी से पहुंचती है, लेकिन यदि यह 45 km/hr की चाल से चलती है, तो यह 4 मिनट की देरी से पहुंचती है। ट्रेन द्वारा यात्रा पूरी करने का सही समय है:",
+      "section": "Maths",
+      "questionEn": "If a train runs at 40 km\/hr, it reaches its destination late by 10 min, but if it runs by 45 km\/hr, it is late by 4 min. The correct time for the train to complete the journey is:",
+      "questionHi": "यदि एक ट्रेन 40 km\/hr की चाल से चलती है, तो यह अपने गंतव्य पर 10 मिनट की देरी से पहुंचती है, लेकिन यदि यह 45 km\/hr की चाल से चलती है, तो यह 4 मिनट की देरी से पहुंचती है। ट्रेन द्वारा यात्रा पूरी करने का सही समय है:",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1722,14 +1722,14 @@
         "44 min"
       ],
       "optionsHi": [
-        "45 min",
-        "24 min",
-        "34 min",
-        "44 min"
+        "45 मिनट",
+        "24 मिनट",
+        "34 मिनट",
+        "44 मिनट"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the distance be D km.\n2. Time taken at 40 km/hr = D / 40 hours.\n3. Time taken at 45 km/hr = D / 45 hours.\n4. Difference in times = 10 min - 4 min = 6 minutes = 6 / 60 hours = 1 / 10 hours.\n5. (D / 40) - (D / 45) = 1 / 10\n6. Taking LCM of 40 and 45 (which is 360): (9D - 8D) / 360 = 1 / 10 => D / 360 = 1 / 10 => D = 36 km.\n7. Time taken at 40 km/hr = 36 / 40 hours = 9 / 10 hours = (9 / 10) × 60 = 54 minutes.\n8. Since the train is 10 minutes late at this speed, the correct time = 54 - 10 = 44 minutes.\nShortcut: Distance = (Product of Speeds / Difference in Speeds) × Difference in Times = (40 × 45 / (45 - 40)) × (6 / 60) = (1800 / 5) × (1/10) = 360 × (1/10) = 36 km. Correct time = (36 / 40) × 60 - 10 = 54 - 10 = 44 min.\nNote: Pay close attention to late/early conditions when calculating time differences.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए दूरी D km है।\n2. 40 km/hr की चाल से लिया गया समय = D / 40 घंटे।\n3. 45 km/hr की चाल से लिया गया समय = D / 45 घंटे।\n4. समय का अंतर = 10 मिनट - 4 मिनट = 6 मिनट = 6 / 60 घंटे = 1 / 10 घंटे।\n5. (D / 40) - (D / 45) = 1 / 10\n6. 40 और 45 का लघुत्तम (360) लेने पर: (9D - 8D) / 360 = 1 / 10 => D = 36 km।\n7. 40 km/hr की चाल से लिया गया समय = 36 / 40 घंटे = 54 मिनट।\n8. चूंकि इस चाल पर ट्रेन 10 मिनट लेट है, इसलिए सही समय = 54 - 10 = 44 मिनट।\nShortcut: दूरी = (चालों का गुणनफल / चालों का अंतर) × समय का अंतर = (40 × 45 / 5) × (6 / 60) = 36 km। सही समय = (36 / 40) × 60 - 10 = 44 मिनट।\nNote: समय के अंतर की गणना करते समय 'देरी' और 'जल्दी' की स्थितियों का विशेष ध्यान रखें।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the distance be D km.\n2. Time taken at 40 km\/hr = D \/ 40 hours.\n3. Time taken at 45 km\/hr = D \/ 45 hours.\n4. Difference in times = 10 min - 4 min = 6 minutes = 6 \/ 60 hours = 1 \/ 10 hours.\n5. (D \/ 40) - (D \/ 45) = 1 \/ 10\n6. Taking LCM of 40 and 45 (which is 360): (9D - 8D) \/ 360 = 1 \/ 10 => D \/ 360 = 1 \/ 10 => D = 36 km.\n7. Time taken at 40 km\/hr = 36 \/ 40 hours = 9 \/ 10 hours = (9 \/ 10) × 60 = 54 minutes.\n8. Since the train is 10 minutes late at this speed, the correct time = 54 - 10 = 44 minutes.\nShortcut: Distance = (Product of Speeds \/ Difference in Speeds) × Difference in Times = (40 × 45 \/ (45 - 40)) × (6 \/ 60) = (1800 \/ 5) × (1\/10) = 360 × (1\/10) = 36 km. Correct time = (36 \/ 40) × 60 - 10 = 54 - 10 = 44 min.\nNote: Pay close attention to late\/early conditions when calculating time differences.",
+      "explanationHi": "चरण-दर-चरण विस्तृत समाधान: 1. दूरी D km होने दें। 2. 40 किमी \/ घंटा = D \/ 40 घंटे पर लिया गया समय। 3. 45 किमी \/ घंटा = D \/ 45 घंटे पर लिया गया समय। 4. समय में अंतर = 10 मिनट - 4 मिनट = 6 मिनट = 6\/60 घंटे = 1\/10 घंटे। 5. ( D \/ 40) - ( D \/ 45) = 1\/10 6. 40 और 45 के LCM लेना (जो 360 है): (9 D - 8 D ) \/ 360 = 1\/10 => D \/ 360 = 1\/10 => D = 36 किमी। 7. 40 किमी \/ घंटा = 36\/40 घंटे = 9\/10 घंटे = (9\/10) × 60 = 54 मिनट पर लिया गया समय। 8. चूंकि ट्रेन इस गति पर 10 मिनट देर से है, सही समय = 54 - 10 = 44 मिनट। शॉर्टकट: दूरी = (गति में गति \/ अंतर का उत्पाद) × समय में अंतर = (40 × 45 \/ (45 - 40)) × (6\/60) = (1800\/5) × (1\/10) = 360 × (1\/10) = 36 किमी। सही समय = (36\/40) × 60 - 10 = 54 - 10 = 44 मिनट। नोट: समय अंतर की गणना करते समय देर से \/ प्रारंभिक परिस्थितियों पर ध्यान दें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1743,7 +1743,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_53",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 53,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What is a single discount equivalent to the three successive discounts of 30%, 25% and 40%?",
       "questionHi": "30%, 25% और 40% की तीन क्रमिक छूटों के समतुल्य एकल छूट क्या है?",
       "latexFormula": "",
@@ -1761,8 +1761,8 @@
         "60.1%"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the initial marked price be 100.\n2. After 30% discount, price = 100 × (70 / 100) = 70.\n3. After second discount of 25%, price = 70 × (75 / 100) = 70 × (3 / 4) = 52.5.\n4. After third discount of 40%, price = 52.5 × (60 / 100) = 52.5 × (3 / 5) = 31.5.\n5. Single equivalent discount = Initial Price - Final Price = 100 - 31.5 = 68.5%.\nShortcut: Equivalent multiplier = (1 - 0.30) × (1 - 0.25) × (1 - 0.40) = 0.70 × 0.75 × 0.60 = 0.315. Equivalent discount = (1 - 0.315) × 100 = 68.5%.\nNote: Successive percentage multipliers can be chained together quickly to find the final remaining fraction.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए अंकित मूल्य 100 है।\n2. 30% की छूट के बाद मूल्य = 100 × (70 / 100) = 70।\n3. 25% की दूसरी छूट के बाद मूल्य = 70 × (75 / 100) = 52.5।\n4. 40% की तीसरी छूट के बाद मूल्य = 52.5 × (60 / 100) = 31.5।\n5. समतुल्य एकल छूट = 100 - 31.5 = 68.5%।\nShortcut: शेष मूल्य गुणनफल = 0.70 × 0.75 × 0.60 = 0.315। एकल छूट = (1 - 0.315) × 100 = 68.5%।\nNote: क्रमिक छूटों को आपस में गुणा करके अंतिम बचा हुआ हिस्सा निकाला जा सकता है और फिर 100 में से घटाया जाता है।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the initial marked price be 100.\n2. After 30% discount, price = 100 × (70 \/ 100) = 70.\n3. After second discount of 25%, price = 70 × (75 \/ 100) = 70 × (3 \/ 4) = 52.5.\n4. After third discount of 40%, price = 52.5 × (60 \/ 100) = 52.5 × (3 \/ 5) = 31.5.\n5. Single equivalent discount = Initial Price - Final Price = 100 - 31.5 = 68.5%.\nShortcut: Equivalent multiplier = (1 - 0.30) × (1 - 0.25) × (1 - 0.40) = 0.70 × 0.75 × 0.60 = 0.315. Equivalent discount = (1 - 0.315) × 100 = 68.5%.\nNote: Successive percentage multipliers can be chained together quickly to find the final remaining fraction.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए अंकित मूल्य 100 है।\n2. 30% की छूट के बाद मूल्य = 100 × (70 \/ 100) = 70।\n3. 25% की दूसरी छूट के बाद मूल्य = 70 × (75 \/ 100) = 52.5।\n4. 40% की तीसरी छूट के बाद मूल्य = 52.5 × (60 \/ 100) = 31.5।\n5. समतुल्य एकल छूट = 100 - 31.5 = 68.5%।\nShortcut: शेष मूल्य गुणनफल = 0.70 × 0.75 × 0.60 = 0.315। एकल छूट = (1 - 0.315) × 100 = 68.5%।\nNote: क्रमिक छूटों को आपस में गुणा करके अंतिम बचा हुआ हिस्सा निकाला जा सकता है और फिर 100 में से घटाया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1776,26 +1776,26 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_54",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 54,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The mean proportion of \\( \\frac{a^2}{b^3} \\) and \\( \\frac{9b^2}{4a^3} \\) is ________.",
       "questionHi": "\\( \\frac{a^2}{b^3} \\) और \\( \\frac{9b^2}{4a^3} \\) का माध्य समानुपाती ________ है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "3 / (2ab)",
-        "9 / (4ab)",
-        "3 / (2\\sqrt{ab})",
-        "9 / (4\\sqrt{ab})"
+        "3 \/ (2ab)",
+        "9 \/ (4ab)",
+        "3 \/ (2\\sqrt{ab})",
+        "9 \/ (4\\sqrt{ab})"
       ],
       "optionsHi": [
-        "3 / (2ab)",
-        "9 / (4ab)",
-        "3 / (2\\sqrt{ab})",
-        "9 / (4\\sqrt{ab})"
+        "3 \/ (2ab)",
+        "9 \/ (4ab)",
+        "3 \/ (2 \\सकरट{अब} )",
+        "9 \/ (4 \\सकरट{अब} )"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. The mean proportion of two numbers x and y is given by \\( \\sqrt{x \\cdot y} \\).\n2. Let x = \\( \\frac{a^2}{b^3} \\) and y = \\( \\frac{9b^2}{4a^3} \\).\n3. Multiply x and y: \\( \\frac{a^2}{b^3} \\times \\frac{9b^2}{4a^3} = \\frac{9a^2 b^2}{4a^3 b^3} = \\frac{9}{4ab} \\).\n4. Take the square root: \\( \\sqrt{\\frac{9}{4ab}} = \\frac{3}{2\\sqrt{ab}} \\).\nShortcut: Mean proportion = \\( \\sqrt{x \\cdot y} \\). Directly multiply the fractions and simplify variables before taking the square root.\nNote: Be careful with exponent simplification (\\( a^2 / a^3 = 1/a \\) and \\( b^2 / b^3 = 1/b \\)).",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. दो संख्याओं x और y का माध्य समानुपाती \\( \\sqrt{x \\cdot y} \\) होता है।\n2. मान लीजिए x = \\( \\frac{a^2}{b^3} \\) और y = \\( \\frac{9b^2}{4a^3} \\) हैं।\n3. दोनों को गुणा करने पर: \\( \\frac{a^2}{b^3} \\times \\frac{9b^2}{4a^3} = \\frac{9a^2 b^2}{4a^3 b^3} = \\frac{9}{4ab} \\)।\n4. वर्गमूल लेने पर: \\( \\sqrt{\\frac{9}{4ab}} = \\frac{3}{2\\sqrt{ab}} \\)।\nShortcut: माध्य समानुपाती = \\( \\sqrt{x \\cdot y} \\)। सीधे भिन्नों का गुणा करें और वर्गमूल लेने से पहले चरों को सरल करें।\nNote: घातों को सरल करते समय सावधानी बरतें (जैसे \\( a^2 / a^3 = 1/a \\))।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. The mean proportion of two numbers x and y is given by \\( \\sqrt{x \\cdot y} \\).\n2. Let x = \\( \\frac{a^2}{b^3} \\) and y = \\( \\frac{9b^2}{4a^3} \\).\n3. Multiply x and y: \\( \\frac{a^2}{b^3} \\times \\frac{9b^2}{4a^3} = \\frac{9a^2 b^2}{4a^3 b^3} = \\frac{9}{4ab} \\).\n4. Take the square root: \\( \\sqrt{\\frac{9}{4ab}} = \\frac{3}{2\\sqrt{ab}} \\).\nShortcut: Mean proportion = \\( \\sqrt{x \\cdot y} \\). Directly multiply the fractions and simplify variables before taking the square root.\nNote: Be careful with exponent simplification (\\( a^2 \/ a^3 = 1\/a \\) and \\( b^2 \/ b^3 = 1\/b \\)).",
+      "explanationHi": "चरण-दर-चरण विस्तृत समाधान: 1. दो संख्या x और y का औसत अनुपात \\ ( \\सकरट{x \\कडोट y} \\) द्वारा दिया गया है। 2. x = \\ ( \\फराक{a^2}{b^3} \\) और y = \\ ( \\फराक{9b^2}{4a^3} \\) दें। 3. गुणा एक्स और वाई: \\ ( \\फराक{a^2}{b^3} \\समय \\फराक{9b^2}{4a^3} = \\फराक{9a^2 b^2}{4a^3 b^3} = \\फराक{9}{4ab} \\)। 4. वर्ग रूट लें: \\ ( \\सकरट{\\फराक{9}{4ab} } = \\फराक{3}{2\\सकरट{अब} } \\)। शॉर्टकट: मतलब अनुपात = \\ ( \\सकरट{x \\कडोट y} \\)। वर्ग रूट लेने से पहले सीधे भिन्नताओं को गुणा करें और चर को सरल बनाएं। नोट: एक्सपोनेंट सरलीकरण के साथ सावधान रहें (\\ (^ 2 \/ a ^ 3 = a \\) और \\ (b ^ 2 \/ b ^ 3 = 1 \/ b \\))।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1809,7 +1809,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_55",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 55,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If 4% of x = 132, then x is equal to:",
       "questionHi": "यदि x का 4% = 132 है, तो x किसके बराबर है:",
       "latexFormula": "",
@@ -1827,8 +1827,8 @@
         "6700"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Given equation: 4% of x = 132\n2. (4 / 100) × x = 132\n3. x = (132 × 100) / 4\n4. x = 33 × 100 = 3300.\nShortcut: 4% is 1/25th part. Therefore, x = 132 × 25 = 3300.\nNote: Converting common percentages into fractions (e.g., 4% = 1/25) makes calculations extremely fast.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. दिया गया समीकरण: x का 4% = 132\n2. (4 / 100) × x = 132\n3. x = (132 × 100) / 4\n4. x = 33 × 100 = 3300।\nShortcut: 4% का मान 1/25 होता है। अतः x = 132 × 25 = 3300।\nNote: सामान्य प्रतिशत भिन्नों को याद रखने से (जैसे 4% = 1/25) गणनाएं बहुत तेज हो जाती हैं।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Given equation: 4% of x = 132\n2. (4 \/ 100) × x = 132\n3. x = (132 × 100) \/ 4\n4. x = 33 × 100 = 3300.\nShortcut: 4% is 1\/25th part. Therefore, x = 132 × 25 = 3300.\nNote: Converting common percentages into fractions (e.g., 4% = 1\/25) makes calculations extremely fast.",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. दिया गया समीकरण: x का 4% = 132\n2. (4 \/ 100) × x = 132\n3. x = (132 × 100) \/ 4\n4. x = 33 × 100 = 3300।\nShortcut: 4% का मान 1\/25 होता है। अतः x = 132 × 25 = 3300।\nNote: सामान्य प्रतिशत भिन्नों को याद रखने से (जैसे 4% = 1\/25) गणनाएं बहुत तेज हो जाती हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1842,7 +1842,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_56",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 56,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What is the greatest number which when divides 92 and 215, leaves remainders 7 and 11, respectively?",
       "questionHi": "वह सबसे बड़ी संख्या कौन सी है जो 92 और 215 को विभाजित करने पर क्रमशः 7 और 11 शेषफल छोड़ती है?",
       "latexFormula": "",
@@ -1875,9 +1875,9 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_57",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 57,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "A hemispherical bowl has 3.5 cm radius. It is to be painted inside as well as outside. Find the cost of painting it at the rate of ₹15 per 10 cm². (Use π = 22/7.)",
-      "questionHi": "एक अर्द्धगोलाकार कटोरे की त्रिज्या 3.5 cm है। इसे अंदर और बाहर दोनों तरफ से रंगा जाना है। ₹15 प्रति 10 cm² की दर से इसे रंगने की लागत ज्ञात कीजिए। (π = 22/7 का प्रयोग करें।)",
+      "section": "Maths",
+      "questionEn": "A hemispherical bowl has 3.5 cm radius. It is to be painted inside as well as outside. Find the cost of painting it at the rate of ₹15 per 10 cm². (Use π = 22\/7.)",
+      "questionHi": "एक अर्द्धगोलाकार कटोरे की त्रिज्या 3.5 cm है। इसे अंदर और बाहर दोनों तरफ से रंगा जाना है। ₹15 प्रति 10 cm² की दर से इसे रंगने की लागत ज्ञात कीजिए। (π = 22\/7 का प्रयोग करें।)",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1893,8 +1893,8 @@
         "₹331"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Radius (r) = 3.5 cm = 7/2 cm.\n2. Total surface area to be painted = Inner Curved Surface Area + Outer Curved Surface Area = 2 × (2πr²) + 2πr²? Wait, a hemispherical bowl painted inside and outside has surface area = 2 × (2πr²) = 4πr² (since inside curved surface area is 2πr² and outside curved surface area is also 2πr²).\n3. Total Area = 4 × (22/7) × (7/2) × (7/2) = 4 × (22/7) × (49/4) = 22 × 7 = 154 cm².\n4. Cost of painting per 10 cm² = ₹15.\n5. Total Cost = (154 / 10) × 15 = 154 × 1.5 = ₹231.\nShortcut: Area = 4 × (22/7) × 3.5 × 3.5 = 154 cm². Cost = 154 × 1.5 = ₹231.\nNote: For a hemispherical bowl painted both inside and outside, total area is equal to the surface area of a full sphere (4πr²).",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. त्रिज्या (r) = 3.5 cm = 7/2 cm।\n2. अंदर और बाहर दोनों तरफ रंगने का कुल क्षेत्रफल = आंतरिक वक्र पृष्ठ क्षेत्रफल + बाहरी वक्र पृष्ठ क्षेत्रफल = 2πr² + 2πr² = 4πr²।\n3. कुल क्षेत्रफल = 4 × (22/7) × (7/2) × (7/2) = 22 × 7 = 154 cm²।\n4. रंगने की लागत ₹15 प्रति 10 cm² है।\n5. कुल लागत = (154 / 10) × 15 = 154 × 1.5 = ₹231।\nShortcut: क्षेत्र = 4πr² = 154 cm²। लागत = 154 × 1.5 = ₹231।\nNote: अंदर और बाहर दोनों तरफ रंगे जाने वाले अर्द्धगोलाकार कटोरे का कुल क्षेत्रफल पूरे गोले के क्षेत्रफल (4πr²) के बराबर होता है।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Radius (r) = 3.5 cm = 7\/2 cm.\n2. Total surface area to be painted = Inner Curved Surface Area + Outer Curved Surface Area = 2 × (2πr²) + 2πr²? Wait, a hemispherical bowl painted inside and outside has surface area = 2 × (2πr²) = 4πr² (since inside curved surface area is 2πr² and outside curved surface area is also 2πr²).\n3. Total Area = 4 × (22\/7) × (7\/2) × (7\/2) = 4 × (22\/7) × (49\/4) = 22 × 7 = 154 cm².\n4. Cost of painting per 10 cm² = ₹15.\n5. Total Cost = (154 \/ 10) × 15 = 154 × 1.5 = ₹231.\nShortcut: Area = 4 × (22\/7) × 3.5 × 3.5 = 154 cm². Cost = 154 × 1.5 = ₹231.\nNote: For a hemispherical bowl painted both inside and outside, total area is equal to the surface area of a full sphere (4πr²).",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. त्रिज्या (r) = 3.5 cm = 7\/2 cm।\n2. अंदर और बाहर दोनों तरफ रंगने का कुल क्षेत्रफल = आंतरिक वक्र पृष्ठ क्षेत्रफल + बाहरी वक्र पृष्ठ क्षेत्रफल = 2πr² + 2πr² = 4πr²।\n3. कुल क्षेत्रफल = 4 × (22\/7) × (7\/2) × (7\/2) = 22 × 7 = 154 cm²।\n4. रंगने की लागत ₹15 प्रति 10 cm² है।\n5. कुल लागत = (154 \/ 10) × 15 = 154 × 1.5 = ₹231।\nShortcut: क्षेत्र = 4πr² = 154 cm²। लागत = 154 × 1.5 = ₹231।\nNote: अंदर और बाहर दोनों तरफ रंगे जाने वाले अर्द्धगोलाकार कटोरे का कुल क्षेत्रफल पूरे गोले के क्षेत्रफल (4πr²) के बराबर होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1908,7 +1908,7 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_58",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 58,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What is the third proportional to 28 and 112?",
       "questionHi": "28 और 112 का तीसरा समानुपाती क्या है?",
       "latexFormula": "",
@@ -1926,8 +1926,8 @@
         "336"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the third proportional be x.\n2. For three numbers a, b, and x in continued proportion, a : b :: b : x.\n3. This means \\( \\frac{a}{b} = \\frac{b}{x} \\), which implies \\( x = \\frac{b^2}{a} \\).\n4. Here a = 28 and b = 112.\n5. x = (112 × 112) / 28\n6. 112 / 28 = 4.\n7. x = 4 × 112 = 448.\nShortcut: Third proportional = \\( b^2 / a \\) = \\( 112^2 / 28 \\) = 4 × 112 = 448.\nNote: For numbers a and b, the third proportional is always \\( b^2 / a \\).",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए तीसरा समानुपाती x है।\n2. a, b और x के लिए सतत अनुपात a : b :: b : x होता है।\n3. इसका अर्थ है \\( \\frac{a}{b} = \\frac{b}{x} \\), जिससे \\( x = \\frac{b^2}{a} \\) प्राप्त होता है।\n4. यहाँ a = 28 और b = 112 हैं।\n5. x = (112 × 112) / 28\n6. 112 को 28 से भाग देने पर 4 प्राप्त होता है।\n7. x = 4 × 112 = 448।\nShortcut: तीसरा समानुपाती = \\( b^2 / a \\) = \\( 112^2 / 28 \\) = 448।\nNote: दो संख्याओं a और b के लिए तीसरा समानुपाती हमेशा \\( b^2 / a \\) होता है।",
+      "explanationEn": "Step-by-Step Detailed Solution:\n1. Let the third proportional be x.\n2. For three numbers a, b, and x in continued proportion, a : b :: b : x.\n3. This means \\( \\frac{a}{b} = \\frac{b}{x} \\), which implies \\( x = \\frac{b^2}{a} \\).\n4. Here a = 28 and b = 112.\n5. x = (112 × 112) \/ 28\n6. 112 \/ 28 = 4.\n7. x = 4 × 112 = 448.\nShortcut: Third proportional = \\( b^2 \/ a \\) = \\( 112^2 \/ 28 \\) = 4 × 112 = 448.\nNote: For numbers a and b, the third proportional is always \\( b^2 \/ a \\).",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए तीसरा समानुपाती x है।\n2. a, b और x के लिए सतत अनुपात a : b :: b : x होता है।\n3. इसका अर्थ है \\( \\frac{a}{b} = \\frac{b}{x} \\), जिससे \\( x = \\frac{b^2}{a} \\) प्राप्त होता है।\n4. यहाँ a = 28 और b = 112 हैं।\n5. x = (112 × 112) \/ 28\n6. 112 को 28 से भाग देने पर 4 प्राप्त होता है।\n7. x = 4 × 112 = 448।\nShortcut: तीसरा समानुपाती = \\( b^2 \/ a \\) = \\( 112^2 \/ 28 \\) = 448।\nNote: दो संख्याओं a और b के लिए तीसरा समानुपाती हमेशा \\( b^2 \/ a \\) होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1941,26 +1941,26 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_59",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 59,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Ravi can complete one-fourth of the total work in 15 days, Chavi can complete one-third of the total work in 18 days, Dhani can complete half of the total work in 24 days. In how much time can Ravi, Chavi and Dhani complete three-fourth of the work together?",
       "questionHi": "रवि कुल कार्य का एक-चौथाई भाग 15 दिनों में पूरा कर सकता है, चावि कुल कार्य का एक-तिहाई भाग 18 दिनों में पूरा कर सकता है, धानी कुल कार्य का आधा भाग 24 दिनों में पूरा कर सकता है। रवि, चावि और धानी मिलकर कुल कार्य का तीन-चौथाई भाग कितने समय में पूरा कर सकते हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "1119/78 days",
-        "1025/31 days",
-        "1347/121 days",
-        "1223/103 days"
+        "1119\/78 days",
+        "1025\/31 days",
+        "1347\/121 days",
+        "1223\/103 days"
       ],
       "optionsHi": [
-        "1119/78 दिन",
-        "1025/31 दिन",
-        "1347/121 दिन",
-        "1223/103 दिन"
+        "1119\/78 दिन",
+        "1025\/31 दिन",
+        "1347\/121 दिन",
+        "1223\/103 दिन"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Find individual total time.\nRavi completes 1/4 work in 15 days -> Total time for Ravi = 15 \\times 4 = 60 days.\nChavi completes 1/3 work in 18 days -> Total time for Chavi = 18 \\times 3 = 54 days.\nDhani completes 1/2 work in 24 days -> Total time for Dhani = 24 \\times 2 = 48 days.\nStep 2: Take LCM of total times (60, 54, 48) to find total work = 2160 units.\nEfficiency of Ravi = 2160 / 60 = 36 units/day.\nEfficiency of Chavi = 2160 / 54 = 40 units/day.\nEfficiency of Dhani = 2160 / 48 = 45 units/day.\nCombined efficiency of Ravi, Chavi and Dhani = 36 + 40 + 45 = 121 units/day.\nStep 3: Three-fourth of the total work = (3/4) * 2160 = 1620 units.\nTime taken together for three-fourth work = 1620 / 121 = 13\\frac{47}{121} days.\nShortcut: Use LCM and direct fraction formula for work.\nNote: Always calculate total work duration from fractional work carefully.",
-      "explanationHi": "चरण 1: व्यक्तिगत कुल समय निकालें।\nरवि 1/4 काम 15 दिनों में करता है -> रवि का कुल समय = 15 \\times 4 = 60 दिन।\nचावि 1/3 काम 18 दिनों में करती है -> चावि का कुल समय = 18 \\times 3 = 54 दिन।\nधानी 1/2 काम 24 दिनों में करता है -> धानी का कुल समय = 24 \\times 2 = 48 दिन।\nचरण 2: कुल समय (60, 54, 48) का लघुत्तम समापवर्त्य (LCM) = 2160 इकाइयाँ (कुल कार्य)।\nरवि की दक्षता = 2160 / 60 = 36 इकाई/दिन।\nचावि की दक्षता = 2160 / 54 = 40 इकाई/दिन।\nधानी की दक्षता = 2160 / 48 = 45 इकाई/दिन।\nतीनों की संयुक्त दक्षता = 36 + 40 + 45 = 121 इकाई/दिन।\nचरण 3: कुल कार्य का तीन-चौथाई भाग = (3/4) \\times 2160 = 1620 इकाइयाँ।\nलगा कुल समय = 1620 / 121 = 13\\frac{47}{121} दिन।\nShortcut: LCM विधि का उपयोग करके तेजी से गणना करें।\nNote: भिन्न मानों से कुल समय निकालते समय सावधानी बरतें।",
+      "explanationEn": "Step 1: Find individual total time.\nRavi completes 1\/4 work in 15 days -> Total time for Ravi = 15 \\times 4 = 60 days.\nChavi completes 1\/3 work in 18 days -> Total time for Chavi = 18 \\times 3 = 54 days.\nDhani completes 1\/2 work in 24 days -> Total time for Dhani = 24 \\times 2 = 48 days.\nStep 2: Take LCM of total times (60, 54, 48) to find total work = 2160 units.\nEfficiency of Ravi = 2160 \/ 60 = 36 units\/day.\nEfficiency of Chavi = 2160 \/ 54 = 40 units\/day.\nEfficiency of Dhani = 2160 \/ 48 = 45 units\/day.\nCombined efficiency of Ravi, Chavi and Dhani = 36 + 40 + 45 = 121 units\/day.\nStep 3: Three-fourth of the total work = (3\/4) * 2160 = 1620 units.\nTime taken together for three-fourth work = 1620 \/ 121 = 13\\frac{47}{121} days.\nShortcut: Use LCM and direct fraction formula for work.\nNote: Always calculate total work duration from fractional work carefully.",
+      "explanationHi": "चरण 1: व्यक्तिगत कुल समय निकालें।\nरवि 1\/4 काम 15 दिनों में करता है -> रवि का कुल समय = 15 \\times 4 = 60 दिन।\nचावि 1\/3 काम 18 दिनों में करती है -> चावि का कुल समय = 18 \\times 3 = 54 दिन।\nधानी 1\/2 काम 24 दिनों में करता है -> धानी का कुल समय = 24 \\times 2 = 48 दिन।\nचरण 2: कुल समय (60, 54, 48) का लघुत्तम समापवर्त्य (LCM) = 2160 इकाइयाँ (कुल कार्य)।\nरवि की दक्षता = 2160 \/ 60 = 36 इकाई\/दिन।\nचावि की दक्षता = 2160 \/ 54 = 40 इकाई\/दिन।\nधानी की दक्षता = 2160 \/ 48 = 45 इकाई\/दिन।\nतीनों की संयुक्त दक्षता = 36 + 40 + 45 = 121 इकाई\/दिन।\nचरण 3: कुल कार्य का तीन-चौथाई भाग = (3\/4) \\times 2160 = 1620 इकाइयाँ।\nलगा कुल समय = 1620 \/ 121 = 13\\frac{47}{121} दिन।\nShortcut: LCM विधि का उपयोग करके तेजी से गणना करें।\nNote: भिन्न मानों से कुल समय निकालते समय सावधानी बरतें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1974,9 +1974,9 @@
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_60",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 60,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "In a race, there are 100 bikes, consisting of yellow and green bikes. The average speed of all the bikes is 35 km/hr. The average speed of the yellow bikes is 55 km/hr, and the average speed of the green bikes is 30 km/hr. How many of the bikes are green?",
-      "questionHi": "एक रेस में 100 बाइक हैं, जिनमें पीली और हरी बाइक शामिल हैं। सभी बाइकों की औसत गति 35 किमी/घंटा है। पीली बाइकों की औसत गति 55 किमी/घंटा है, और हरी बाइकों की औसत गति 30 किमी/घंटा है। उनमें से कितनी बाइक हरी हैं?",
+      "section": "Maths",
+      "questionEn": "In a race, there are 100 bikes, consisting of yellow and green bikes. The average speed of all the bikes is 35 km\/hr. The average speed of the yellow bikes is 55 km\/hr, and the average speed of the green bikes is 30 km\/hr. How many of the bikes are green?",
+      "questionHi": "एक रेस में 100 बाइक हैं, जिनमें पीली और हरी बाइक शामिल हैं। सभी बाइकों की औसत गति 35 किमी\/घंटा है। पीली बाइकों की औसत गति 55 किमी\/घंटा है, और हरी बाइकों की औसत गति 30 किमी\/घंटा है। उनमें से कितनी बाइक हरी हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1992,8 +1992,8 @@
         "50"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Apply Alligation Rule:\nYellow bikes average speed = 55\nGreen bikes average speed = 30\nOverall average speed = 35\nRatio of Yellow to Green bikes = (35 - 30) : (55 - 35) = 5 : 20 = 1 : 4.\nStep 2: Total parts = 1 + 4 = 5 parts = 100 bikes.\n1 part = 100 / 5 = 20 bikes.\nNumber of green bikes = 4 parts = 4 \\times 20 = 80.\nShortcut: Use allegation method to get the ratio of quantities instantly.\nNote: Verify that the overall average lies between the two individual averages.",
-      "explanationHi": "चरण 1: मिश्रण नियम (Alligation Rule) लागू करें:\nपीली बाइकों की औसत गति = 55\nहरी बाइकों की औसत गति = 30\nकुल औसत गति = 35\nपीली और हरी बाइकों का अनुपात = (35 - 30) : (55 - 35) = 5 : 20 = 1 : 4।\nचरण 2: कुल भाग = 1 + 4 = 5 भाग = 100 बाइक।\n1 भाग = 100 / 5 = 20 बाइक।\nहरी बाइकों की संख्या = 4 भाग = 4 \\times 20 = 80।\nShortcut: एलिगेशन विधि का उपयोग करके सीधे अनुपात निकालें।\nNote: जाँच करें कि कुल औसत दोनों मानों के बीच में है या नहीं।",
+      "explanationEn": "Step 1: Apply Alligation Rule:\nYellow bikes average speed = 55\nGreen bikes average speed = 30\nOverall average speed = 35\nRatio of Yellow to Green bikes = (35 - 30) : (55 - 35) = 5 : 20 = 1 : 4.\nStep 2: Total parts = 1 + 4 = 5 parts = 100 bikes.\n1 part = 100 \/ 5 = 20 bikes.\nNumber of green bikes = 4 parts = 4 \\times 20 = 80.\nShortcut: Use allegation method to get the ratio of quantities instantly.\nNote: Verify that the overall average lies between the two individual averages.",
+      "explanationHi": "चरण 1: मिश्रण नियम (Alligation Rule) लागू करें:\nपीली बाइकों की औसत गति = 55\nहरी बाइकों की औसत गति = 30\nकुल औसत गति = 35\nपीली और हरी बाइकों का अनुपात = (35 - 30) : (55 - 35) = 5 : 20 = 1 : 4।\nचरण 2: कुल भाग = 1 + 4 = 5 भाग = 100 बाइक।\n1 भाग = 100 \/ 5 = 20 बाइक।\nहरी बाइकों की संख्या = 4 भाग = 4 \\times 20 = 80।\nShortcut: एलिगेशन विधि का उपयोग करके सीधे अनुपात निकालें।\nNote: जाँच करें कि कुल औसत दोनों मानों के बीच में है या नहीं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2058,8 +2058,8 @@
         "in"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Analyze the context of the sentence. It refers to a deadline ('the end of the week').\nStep 2: Preposition 'by' is used to indicate a deadline or not later than a certain time.\nShortcut: For deadlines indicating 'not later than', always use 'by'.\nNote: 'on' is used for days/dates, 'at' for precise time, and 'in' for months/years/periods.",
-      "explanationHi": "Step 1: Analyze the context of the sentence. It refers to a deadline ('the end of the week').\nStep 2: Preposition 'by' is used to indicate a deadline or not later than a certain time.\nShortcut: For deadlines indicating 'not later than', always use 'by'.\nNote: 'on' is used for days/dates, 'at' for precise time, and 'in' for months/years/periods.",
+      "explanationEn": "Step 1: Analyze the context of the sentence. It refers to a deadline ('the end of the week').\nStep 2: Preposition 'by' is used to indicate a deadline or not later than a certain time.\nShortcut: For deadlines indicating 'not later than', always use 'by'.\nNote: 'on' is used for days\/dates, 'at' for precise time, and 'in' for months\/years\/periods.",
+      "explanationHi": "Step 1: Analyze the context of the sentence. It refers to a deadline ('the end of the week').\nStep 2: Preposition 'by' is used to indicate a deadline or not later than a certain time.\nShortcut: For deadlines indicating 'not later than', always use 'by'.\nNote: 'on' is used for days\/dates, 'at' for precise time, and 'in' for months\/years\/periods.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2091,8 +2091,8 @@
         "raised"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Read the sentence context carefully: 'gesture of kindness' evokes positive emotional response.\nStep 2: 'touched' means emotionally moved, which fits best with a kind gesture.\nShortcut: Match positive context ('kindness') with positive/emotional adjectives ('touched').\nNote: 'disheartened' is negative, making it contextually incorrect.",
-      "explanationHi": "Step 1: Read the sentence context carefully: 'gesture of kindness' evokes positive emotional response.\nStep 2: 'touched' means emotionally moved, which fits best with a kind gesture.\nShortcut: Match positive context ('kindness') with positive/emotional adjectives ('touched').\nNote: 'disheartened' is negative, making it contextually incorrect.",
+      "explanationEn": "Step 1: Read the sentence context carefully: 'gesture of kindness' evokes positive emotional response.\nStep 2: 'touched' means emotionally moved, which fits best with a kind gesture.\nShortcut: Match positive context ('kindness') with positive\/emotional adjectives ('touched').\nNote: 'disheartened' is negative, making it contextually incorrect.",
+      "explanationHi": "Step 1: Read the sentence context carefully: 'gesture of kindness' evokes positive emotional response.\nStep 2: 'touched' means emotionally moved, which fits best with a kind gesture.\nShortcut: Match positive context ('kindness') with positive\/emotional adjectives ('touched').\nNote: 'disheartened' is negative, making it contextually incorrect.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2132,7 +2132,7 @@
       "shift": "Shift 1",
       "tier": "Constable",
       "examDate": "2025-02-06",
-      "topic": "Sentence Improvement / Antonyms",
+      "topic": "Sentence Improvement \/ Antonyms",
       "difficulty": "Moderate"
     },
     {
@@ -2157,8 +2157,8 @@
         "Counterpart"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Define 'Prostration': complete physical exhaustion or the action of lying stretched out on the ground.\nStep 2: Identify the antonym. 'Refreshment' means the giving of fresh strength or energy, which is the opposite of exhaustion/prostration.\nShortcut: Match exhaustion (prostration) with its energetic opposite (refreshment).\nNote: Prostration can also mean bowing down, but in general vocabulary questions, exhaustion is the primary standard sense tested.",
-      "explanationHi": "Step 1: Define 'Prostration': complete physical exhaustion or the action of lying stretched out on the ground.\nStep 2: Identify the antonym. 'Refreshment' means the giving of fresh strength or energy, which is the opposite of exhaustion/prostration.\nShortcut: Match exhaustion (prostration) with its energetic opposite (refreshment).\nNote: Prostration can also mean bowing down, but in general vocabulary questions, exhaustion is the primary standard sense tested.",
+      "explanationEn": "Step 1: Define 'Prostration': complete physical exhaustion or the action of lying stretched out on the ground.\nStep 2: Identify the antonym. 'Refreshment' means the giving of fresh strength or energy, which is the opposite of exhaustion\/prostration.\nShortcut: Match exhaustion (prostration) with its energetic opposite (refreshment).\nNote: Prostration can also mean bowing down, but in general vocabulary questions, exhaustion is the primary standard sense tested.",
+      "explanationHi": "Step 1: Define 'Prostration': complete physical exhaustion or the action of lying stretched out on the ground.\nStep 2: Identify the antonym. 'Refreshment' means the giving of fresh strength or energy, which is the opposite of exhaustion\/prostration.\nShortcut: Match exhaustion (prostration) with its energetic opposite (refreshment).\nNote: Prostration can also mean bowing down, but in general vocabulary questions, exhaustion is the primary standard sense tested.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2206,8 +2206,8 @@
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 67,
       "section": "English",
-      "questionEn": "The given sentence is divided into four segments. Select the option that has the segment with an adverbial usage error.\nDravid and / his team / beautifully entered / the competition.",
-      "questionHi": "The given sentence is divided into four segments. Select the option that has the segment with an adverbial usage error.\nDravid and / his team / beautifully entered / the competition.",
+      "questionEn": "The given sentence is divided into four segments. Select the option that has the segment with an adverbial usage error.\nDravid and \/ his team \/ beautifully entered \/ the competition.",
+      "questionHi": "The given sentence is divided into four segments. Select the option that has the segment with an adverbial usage error.\nDravid and \/ his team \/ beautifully entered \/ the competition.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2223,8 +2223,8 @@
         "Dravid and"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Analyze the segments of the sentence: 'Dravid and' / 'his team' / 'beautifully entered' / 'the competition'.\nStep 2: The adverb 'beautifully' does not make logical sense when modifying the verb 'entered' in the context of entering a competition. An entry into a competition is not typically described as 'beautifully'.\nShortcut: Check if adverbs correctly modify the corresponding verbs semantically.\nNote: Semantic appropriateness of adverbs is a common grammar testing point.",
-      "explanationHi": "Step 1: Analyze the segments of the sentence: 'Dravid and' / 'his team' / 'beautifully entered' / 'the competition'.\nStep 2: The adverb 'beautifully' does not make logical sense when modifying the verb 'entered' in the context of entering a competition. An entry into a competition is not typically described as 'beautifully'.\nShortcut: Check if adverbs correctly modify the corresponding verbs semantically.\nNote: Semantic appropriateness of adverbs is a common grammar testing point.",
+      "explanationEn": "Step 1: Analyze the segments of the sentence: 'Dravid and' \/ 'his team' \/ 'beautifully entered' \/ 'the competition'.\nStep 2: The adverb 'beautifully' does not make logical sense when modifying the verb 'entered' in the context of entering a competition. An entry into a competition is not typically described as 'beautifully'.\nShortcut: Check if adverbs correctly modify the corresponding verbs semantically.\nNote: Semantic appropriateness of adverbs is a common grammar testing point.",
+      "explanationHi": "Step 1: Analyze the segments of the sentence: 'Dravid and' \/ 'his team' \/ 'beautifully entered' \/ 'the competition'.\nStep 2: The adverb 'beautifully' does not make logical sense when modifying the verb 'entered' in the context of entering a competition. An entry into a competition is not typically described as 'beautifully'.\nShortcut: Check if adverbs correctly modify the corresponding verbs semantically.\nNote: Semantic appropriateness of adverbs is a common grammar testing point.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2256,8 +2256,8 @@
         "determined"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Understand the context: facing obstacles yet continuing quest implies steadfastness/firmness.\nStep 2: 'determined' is the closest synonym of 'firm' in the context of resolve and purpose.\nShortcut: Firm in purpose = Determined.\nNote: 'Firm' has multiple meanings (solid, strict, resolute); context determines the synonym.",
-      "explanationHi": "Step 1: Understand the context: facing obstacles yet continuing quest implies steadfastness/firmness.\nStep 2: 'determined' is the closest synonym of 'firm' in the context of resolve and purpose.\nShortcut: Firm in purpose = Determined.\nNote: 'Firm' has multiple meanings (solid, strict, resolute); context determines the synonym.",
+      "explanationEn": "Step 1: Understand the context: facing obstacles yet continuing quest implies steadfastness\/firmness.\nStep 2: 'determined' is the closest synonym of 'firm' in the context of resolve and purpose.\nShortcut: Firm in purpose = Determined.\nNote: 'Firm' has multiple meanings (solid, strict, resolute); context determines the synonym.",
+      "explanationHi": "Step 1: Understand the context: facing obstacles yet continuing quest implies steadfastness\/firmness.\nStep 2: 'determined' is the closest synonym of 'firm' in the context of resolve and purpose.\nShortcut: Firm in purpose = Determined.\nNote: 'Firm' has multiple meanings (solid, strict, resolute); context determines the synonym.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2322,8 +2322,8 @@
         "Inconsistencies"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Check the options for spelling errors: Numerous (Correct), Critiqued (Correct), Inacuracies (Incorrect), Inconsistencies (Correct).\nStep 2: The correct spelling of 'Inacuracies' is 'Inaccuracies' (double 'c').\nShortcut: Watch out for common prefix/suffix spelling traps like double 'c' in inaccuracies.\nNote: Regular practice of common misspelled words helps solve these quickly.",
-      "explanationHi": "Step 1: Check the options for spelling errors: Numerous (Correct), Critiqued (Correct), Inacuracies (Incorrect), Inconsistencies (Correct).\nStep 2: The correct spelling of 'Inacuracies' is 'Inaccuracies' (double 'c').\nShortcut: Watch out for common prefix/suffix spelling traps like double 'c' in inaccuracies.\nNote: Regular practice of common misspelled words helps solve these quickly.",
+      "explanationEn": "Step 1: Check the options for spelling errors: Numerous (Correct), Critiqued (Correct), Inacuracies (Incorrect), Inconsistencies (Correct).\nStep 2: The correct spelling of 'Inacuracies' is 'Inaccuracies' (double 'c').\nShortcut: Watch out for common prefix\/suffix spelling traps like double 'c' in inaccuracies.\nNote: Regular practice of common misspelled words helps solve these quickly.",
+      "explanationHi": "Step 1: Check the options for spelling errors: Numerous (Correct), Critiqued (Correct), Inacuracies (Incorrect), Inconsistencies (Correct).\nStep 2: The correct spelling of 'Inacuracies' is 'Inaccuracies' (double 'c').\nShortcut: Watch out for common prefix\/suffix spelling traps like double 'c' in inaccuracies.\nNote: Regular practice of common misspelled words helps solve these quickly.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2396,7 +2396,7 @@
       "shift": "Shift 1",
       "tier": "Constable",
       "examDate": "2025-02-06",
-      "topic": "Synonyms / Substitution",
+      "topic": "Synonyms \/ Substitution",
       "difficulty": "Easy"
     },
     {
@@ -2421,8 +2421,8 @@
         "barking about the bush"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Understand the meaning of 'making wrong choices/pursuing a mistaken line of thought'.\nStep 2: The idiom 'barking up the wrong tree' means to be pursuing a mistaken line of thought or accusing the wrong person.\nShortcut: Mistaken pursuit = Barking up the wrong tree.\nNote: Memorize standard idioms related to mistakes and pursuits.",
-      "explanationHi": "Step 1: Understand the meaning of 'making wrong choices/pursuing a mistaken line of thought'.\nStep 2: The idiom 'barking up the wrong tree' means to be pursuing a mistaken line of thought or accusing the wrong person.\nShortcut: Mistaken pursuit = Barking up the wrong tree.\nNote: Memorize standard idioms related to mistakes and pursuits.",
+      "explanationEn": "Step 1: Understand the meaning of 'making wrong choices\/pursuing a mistaken line of thought'.\nStep 2: The idiom 'barking up the wrong tree' means to be pursuing a mistaken line of thought or accusing the wrong person.\nShortcut: Mistaken pursuit = Barking up the wrong tree.\nNote: Memorize standard idioms related to mistakes and pursuits.",
+      "explanationHi": "Step 1: Understand the meaning of 'making wrong choices\/pursuing a mistaken line of thought'.\nStep 2: The idiom 'barking up the wrong tree' means to be pursuing a mistaken line of thought or accusing the wrong person.\nShortcut: Mistaken pursuit = Barking up the wrong tree.\nNote: Memorize standard idioms related to mistakes and pursuits.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2470,8 +2470,8 @@
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 75,
       "section": "English",
-      "questionEn": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nThe elevator / in the mall / is temporary / out of service.",
-      "questionHi": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nThe elevator / in the mall / is temporary / out of service.",
+      "questionEn": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nThe elevator \/ in the mall \/ is temporary \/ out of service.",
+      "questionHi": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nThe elevator \/ in the mall \/ is temporary \/ out of service.",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2487,8 +2487,8 @@
         "out of service"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Analyze the segments: 'The elevator' / 'in the mall' / 'is temporary' / 'out of service'.\nStep 2: The adjective 'temporary' incorrectly modifies the verb/state here. It should be the adverb 'temporarily' to modify the adjective phrase 'out of service' (is temporarily out of service).\nShortcut: Use adverbs (e.g., temporarily) to modify adjectives/phrases, not adjectives (temporary).\nNote: Adjective vs Adverb confusion is a major error type in SSC exams.",
-      "explanationHi": "Step 1: Analyze the segments: 'The elevator' / 'in the mall' / 'is temporary' / 'out of service'.\nStep 2: The adjective 'temporary' incorrectly modifies the verb/state here. It should be the adverb 'temporarily' to modify the adjective phrase 'out of service' (is temporarily out of service).\nShortcut: Use adverbs (e.g., temporarily) to modify adjectives/phrases, not adjectives (temporary).\nNote: Adjective vs Adverb confusion is a major error type in SSC exams.",
+      "explanationEn": "Step 1: Analyze the segments: 'The elevator' \/ 'in the mall' \/ 'is temporary' \/ 'out of service'.\nStep 2: The adjective 'temporary' incorrectly modifies the verb\/state here. It should be the adverb 'temporarily' to modify the adjective phrase 'out of service' (is temporarily out of service).\nShortcut: Use adverbs (e.g., temporarily) to modify adjectives\/phrases, not adjectives (temporary).\nNote: Adjective vs Adverb confusion is a major error type in SSC exams.",
+      "explanationHi": "Step 1: Analyze the segments: 'The elevator' \/ 'in the mall' \/ 'is temporary' \/ 'out of service'.\nStep 2: The adjective 'temporary' incorrectly modifies the verb\/state here. It should be the adverb 'temporarily' to modify the adjective phrase 'out of service' (is temporarily out of service).\nShortcut: Use adverbs (e.g., temporarily) to modify adjectives\/phrases, not adjectives (temporary).\nNote: Adjective vs Adverb confusion is a major error type in SSC exams.",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2694,7 +2694,7 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Sentence Improvement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_82",
@@ -2784,16 +2784,16 @@
         "काग डाली से उड़ गया।"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step-by-Step Detailed Solution: 'कौआ' शब्द का तत्सम रूप 'काक' (या 'काग') होता है। अतः वाक्य में 'काग डाली से उड़ गया' सही रूप होगा।\nShortcut: 'कौआ' का तत्सम 'काक' / 'काग' होता है।\nNote: तत्सम शब्द वे शब्द होते हैं जो संस्कृत से बिना किसी परिवर्तन के हिंदी में प्रयुक्त होते हैं।",
-      "explanationHi": "Step-by-Step Detailed Solution: 'कौआ' शब्द का तत्सम रूप 'काक' (या 'काग') होता है। अतः वाक्य में 'काग डाली से उड़ गया' सही रूप होगा।\nShortcut: 'कौआ' का तत्सम 'काक' / 'काग' होता है।\nNote: तत्सम शब्द वे शब्द होते हैं जो संस्कृत से बिना किसी परिवर्तन के हिंदी में प्रयुक्त होते हैं।",
+      "explanationEn": "Step-by-Step Detailed Solution: 'कौआ' शब्द का तत्सम रूप 'काक' (या 'काग') होता है। अतः वाक्य में 'काग डाली से उड़ गया' सही रूप होगा।\nShortcut: 'कौआ' का तत्सम 'काक' \/ 'काग' होता है।\nNote: तत्सम शब्द वे शब्द होते हैं जो संस्कृत से बिना किसी परिवर्तन के हिंदी में प्रयुक्त होते हैं।",
+      "explanationHi": "Step-by-Step Detailed Solution: 'कौआ' शब्द का तत्सम रूप 'काक' (या 'काग') होता है। अतः वाक्य में 'काग डाली से उड़ गया' सही रूप होगा।\nShortcut: 'कौआ' का तत्सम 'काक' \/ 'काग' होता है।\nNote: तत्सम शब्द वे शब्द होते हैं जो संस्कृत से बिना किसी परिवर्तन के हिंदी में प्रयुक्त होते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
       "shift": "Shift 1",
       "tier": "Constable",
       "examDate": "2025-02-06",
-      "topic": "Vocabulary / Tatsam-Tadbhav",
-      "difficulty": "Medium"
+      "topic": "Vocabulary \/ Tatsam-Tadbhav",
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_85",
@@ -3254,7 +3254,7 @@
       "shift": "Shift 1",
       "tier": "Constable",
       "examDate": "2025-02-06",
-      "topic": "Reading Comprehension / Cloze Test",
+      "topic": "Reading Comprehension \/ Cloze Test",
       "difficulty": "Easy"
     },
     {
@@ -3287,7 +3287,7 @@
       "shift": "Shift 1",
       "tier": "Constable",
       "examDate": "2025-02-06",
-      "topic": "Reading Comprehension / Cloze Test",
+      "topic": "Reading Comprehension \/ Cloze Test",
       "difficulty": "Easy"
     },
     {
@@ -3320,7 +3320,7 @@
       "shift": "Shift 1",
       "tier": "Constable",
       "examDate": "2025-02-06",
-      "topic": "Reading Comprehension / Cloze Test",
+      "topic": "Reading Comprehension \/ Cloze Test",
       "difficulty": "Easy"
     }
   ]
