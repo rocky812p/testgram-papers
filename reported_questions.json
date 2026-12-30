@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_49_da8b75d465f8",
+      "questionId": "ssc_gd_2025_20250207_constable_shift_2_q_49",
+      "testId": "ssc_gd_2025_20250207_constable_shift_2",
+      "questionOrder": 49,
+      "exam": "SSC GD",
+      "subject": "Maths",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #49 में Typo की समस्या",
+      "questionSnippet": "Find the third proportional of (x^2.5 × z^3.5) \/ y^1.5 and (x^0.25 × y^0.25) \/ z^-0.25.",
+      "status": "OPEN",
+      "createdAtMillis": 1798617396942
+    },
+    {
       "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_20_429273850007",
       "questionId": "ssc_gd_2025_20250207_constable_shift_2_q_20",
       "testId": "ssc_gd_2025_20250207_constable_shift_2",
