@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798614421558,
+  "version": 4,
+  "versionTimestamp": 1798614490119,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 2)",
@@ -871,7 +871,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: According to Census 2011, Assam has the highest population among all the northeastern states of India (approx. 3.12 crore). Step 2: Other northeastern states have significantly lower populations in comparison. Shortcut: Assam is the most populous state in Northeast India. Note: Always remember top populated states nationally and regionally.",
-      "explanationHi": "चरण 1: जनगणना 2011 के अनुसार, भारत के सभी उत्तर-पूर्वी राज्यों में असम की जनसंख्या सबसे अधिक (लगभग 3.12 करोड़) है।\nचरण 2: अन्य उत्तर-पूर्वी राज्यों की जनसंख्या इसकी तुलना में काफी कम है।\nShortcut: असम पूर्वोत्तर भारत का सबसे अधिक जनसंख्या वाला राज्य है।\nNote: राष्ट्रीय और क्षेत्रीय स्तर पर सर्वाधिक जनसंख्या वाले राज्यों को याद रखें।",
+      "explanationHi": "चरण 1: जनगणना 2011 के अनुसार, भारत के सभी उत्तर-पूर्वी राज्यों में असम की जनसंख्या सबसे अधिक (लगभग 3.12 करोड़) है।\nचरण 2: अन्य उत्तर-पूर्वी राज्यों की जनसंख्या इसकी तुलना में काफी कम है।\nशॉर्टकट: असम पूर्वोत्तर भारत का सबसे अधिक जनसंख्या वाला राज्य है।\nनोट: राष्ट्रीय और क्षेत्रीय स्तर पर सर्वाधिक जनसंख्या वाले राज्यों को हमेशा याद रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1184,7 +1184,7 @@
       "questionOrder": 36,
       "section": "GK",
       "questionEn": "The 'August Offer' of 1940 was made by which British government official?",
-      "questionHi": "1940 का 'August Offer' (August Offer) किस ब्रिटिश सरकारी अधिकारी द्वारा पेश किया गया था?",
+      "questionHi": "1940 का 'August Offer' किस ब्रिटिश सरकारी अधिकारी द्वारा पेश किया गया था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
