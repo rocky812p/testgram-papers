@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798605230136,
+  "version": 6,
+  "versionTimestamp": 1798605339010,
   "test": {
     "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
     "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
@@ -1447,7 +1447,7 @@
       "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
       "questionOrder": 44,
       "section": "Reasoning",
-      "questionEn": "In a certain code language, 'ear eyes nose chin cheeks' is written as 'si ei ki ri ni' , 'nose legs hands fingers' is written as 'gi fi di ei' , 'eyes ear hands' is written as 'ri si di' and 'legs cheeks eyes' is written as 'ki gi si' . How will 'chin' be coded in that language?",
+      "questionEn": "'gi fi di ei' , 'nose legs hands fingers' to 'gi fi di ei' , 'nose legs hands fingers' to 'gi fi di ei' , 'ri si di' , 'legs cheeks eyes' , 'ri si di' and 'legs cheeks eyes' is. How will 'chin' be coded in that language?",
       "questionHi": "एक निश्चित कूट भाषा में, 'ear eyes nose chin cheeks' को 'si ei ki ri ni', 'nose legs hands fingers' को 'gi fi di ei', 'eyes ear hands' को 'ri si di' और 'legs cheeks eyes' को 'ki gi si' लिखा जाता है। उस भाषा में 'chin' को किस प्रकार कूटबद्ध किया जाएगा?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1811,20 +1811,20 @@
       "questionOrder": 55,
       "section": "Maths",
       "questionEn": "The following table gives the marks obtained by six students in five different subjects in an examination. The numbers in the bracket give the maximum marks in each subject.\nWhat are the average marks obtained by all six students in chemistry?",
-      "questionHi": "निम्नलिखित तालिका एक परीक्षा में छह छात्रों द्वारा पांच अलग-अलग विषयों में प्राप्त अंकों को दर्शाती है। कोष्ठक में दी गई संख्याएँ प्रत्येक विषय के अधिकतम अंक हैं। रसायन विज्ञान (Chemistry) में सभी छह छात्रों द्वारा प्राप्त औसत अंक कितने हैं?",
+      "questionHi": "निम्नलिखित तालिका एक परीक्षा में छह छात्रों द्वारा पांच अलग-अलग विषयों में प्राप्त अंकों को दर्शाती है। कोष्ठक में दी गई संख्याएँ प्रत्येक विषय के अधिकतम अंक हैं। chemistry में सभी छह छात्रों द्वारा प्राप्त औसत अंक कितने हैं?",
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_chsl_2023_20230808_tier_1_shift_1\/cloud_ssc_chsl_2023_20230808_tier_1_shift_1_q55_qEn_83201487.webp?t=v1_1798605073080",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "35",
+        "40",
+        "45",
+        "50"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "35",
+        "40",
+        "45",
+        "50"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Marks in Chemistry for students A, B, C, D, E, F are:\nA = 43, B = 35, C = 22, D = 40, E = 52, F = 48.\nStep 2: Total marks in Chemistry = 43 + 35 + 22 + 40 + 52 + 48 = 240.\nStep 3: Average marks = Total marks \/ Number of students = 240 \/ 6 = 40.\nShortcut: Sum = 240, Average = 240\/6 = 40. Note: Read values carefully from Chemistry column.",
@@ -2554,7 +2554,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "PURA (Provision of Urban Amenities to Rural Areas) concept was propounded by former President Dr. A.P.J. Abdul Kalam to address rural-urban divide and create economic opportunities in rural India.\n\nShortcut: PURA model is directly associated with Dr. A.P.J. Abdul Kalam.\nNote: PURA aimed at physical, electronic, and knowledge connectivity in rural areas.",
-      "explanationHi": "PURA (ग्रामीण क्षेत्रों में शहरी सुविधाओं का प्रावधान) अवधारणा पूर्व राष्ट्रपति डॉ. ए.पी.जे. अब्दुल कलाम द्वारा ग्रामीण-शहरी विभाजन को दूर करने और ग्रामीण भारत में आर्थिक अवसर पैदा करने के लिए प्रतिपादित की गई थी। Shortcut: PURA मॉडल सीधे डॉ. ए.पी.जे. अब्दुल कलाम से जुड़ा हुआ है। Note: PURA का उद्देश्य ग्रामीण क्षेत्रों में भौतिक, इलेक्ट्रॉनिक और ज्ञान कनेक्टिविटी प्रदान करना था।",
+      "explanationHi": "ग्रामीण-शहरी अंतर को पाटने और ग्रामीण भारत में आर्थिक अवसर पैदा करने के लिए पूर्व राष्ट्रपति डॉ. ए.पी.जे. अब्दुल कलाम द्वारा PURA (Provision of Urban Amenities to Rural Areas) की अवधारणा प्रतिपादित की गई थी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -2784,8 +2784,8 @@
         "टी. के. रंगराजन"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "CPI(M)'s ( CPI - M ) former Rajya Sabha MP T.K. Rangarajan was honored with the Dr. APJ Abdul Kalam Lifetime Achievement Award at the 13th Sansad Ratna Awards ceremony in 2023. Shortcut: 13th Parliament Ratna Lifetime = T.K. Rangarajan. Note: Sansad Ratna Awards were started on the suggestion of Dr. APJ Abdul Kalam to honor outstanding performing parliamentarians.",
-      "explanationHi": "माकपा (CPI-M) के पूर्व राज्यसभा सांसद टी. के. रंगराजन को 2023 में 13वें संसद रत्न पुरस्कार समारोह में डॉ. एपीजे अब्दुल कलाम लाइफटाइम अचीवमेंट अवार्ड से सम्मानित किया गया। Shortcut: 13वें संसद रत्न लाइफटाइम = टी. के. रंगराजन। Note: संसद रत्न पुरस्कारों की शुरुआत डॉ. एपीजे अब्दुल कलाम के सुझाव पर उत्कृष्ट प्रदर्शन करने वाले सांसदों को सम्मानित करने के लिए की गई थी।",
+      "explanationEn": "CPI(M) former Rajya Sabha MP T.K. Rangarajan was honored with the Dr. A.P.J. Abdul Kalam Lifetime Achievement Award at the 13th Sansad Ratna Awards ceremony.",
+      "explanationHi": "13वें Sansad Ratna Awards समारोह में CPI(M) के पूर्व राज्यसभा सांसद T.K. Rangarajan को Dr. A.P.J. Abdul Kalam Lifetime Achievement Award से सम्मानित किया गया था।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -2910,10 +2910,10 @@
         "Lien"
       ],
       "optionsHi": [
-        "राजसात\/राजगामी (Escheat)",
-        "मूट (Moot)",
-        "घोर अपराध (Felony)",
-        "पूर्वाधिकार (Lien)"
+        "एसचेाट",
+        "मूट",
+        "फेलोनय",
+        "लिेन"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Escheat refers to the government's right to claim ownerless property or assets when a person dies without a valid legal heir or will.\n\nShortcut: Property without legal heir = Escheat.\nNote: Revenue generated from Escheat is categorized under non-tax revenue.",
@@ -2976,10 +2976,10 @@
         "Rivet popper hypothesis"
       ],
       "optionsHi": [
-        "पोर्टफोलियो परिकल्पना (Portfolio hypothesis)",
-        "रिडंडेंसी परिकल्पना (Redundancy hypothesis)",
-        "प्रेडेसन परिकल्पना (Predation hypothesis)",
-        "रिवेट पॉपर परिकल्पना (Rivet popper hypothesis)"
+        "पोरटफोलिो हयपोथेसिस",
+        "रेडुनडानकय हयपोथेसिस",
+        "परेडाशन हयपोथेसिस",
+        "रिवेट पोपपेर हयपोथेसिस"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Stanford ecologist Paul Ehrlich proposed the 'Rivet popper hypothesis', comparing an ecosystem to an airplane where species are rivets holding it together. Removing rivets (extinction of species) affects the flight safety (ecosystem functioning).\n\nShortcut: Paul Ehrlich = Rivet Popper Hypothesis.\nNote: Key species removal represents removing rivets from critical structural parts like wings.",
@@ -3263,7 +3263,7 @@
       "questionOrder": 99,
       "section": "GK",
       "questionEn": "____________ became the first Indian footballer to play in the UEFA Women's Champions League in 2022.",
-      "questionHi": "कौन सा\/सी भारतीय फुटबॉलर 2022 में UEFA Women's Champions League में खेलने वाला\/वाली पहला\/पहला भारतीय बना\/बनी?",
+      "questionHi": "____________ 2022 में UEFA Women's Champions League में खेलने वाली पहली भारतीय फुटबॉलर बनीं।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
