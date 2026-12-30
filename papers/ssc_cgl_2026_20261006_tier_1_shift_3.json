@@ -1,6 +1,6 @@
 {
   "format": "TGPACK1",
-  "version": 7,
+  "version": 8,
   "versionTimestamp": 1798649867606,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
@@ -196,7 +196,7 @@
       "questionEn": "How many triangles are there in the given figure?",
       "questionHi": "दी गई आकृति में कितने त्रिभुज हैं?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q6_qEn.webp?t=v7",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q6_ss.webp?t=v8",
       "optionsEn": [
         "9",
         "11",
@@ -295,7 +295,7 @@
       "questionEn": "Complete the pattern in fig. (X) by selecting one of the figures from the four alternatives :",
       "questionHi": "चार विकल्पों में से एक आकृति का चयन करके आकृति (X) के पैटर्न को पूरा करें:",
       "latexFormula": "",
-      "imageUrl": "",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q9_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -433,7 +433,7 @@
       "questionEn": "Select the correct mirror image of the given figure when the mirror is placed on the line MN.",
       "questionHi": "दी गई आकृति की सही दर्पण छवि चुनें जब दर्पण रेखा MN पर रखा गया हो।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q13_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q13_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -505,7 +505,7 @@
       "questionEn": "In the following question, there is a specific relationship between the first two figures. Establish a similar relationship between the third and fourth figures by selecting a suitable figure from the given Answer Figures to replace the question mark (?).",
       "questionHi": "निम्नलिखित प्रश्न में पहली दो आकृतियों के बीच एक विशिष्ट संबंध है। प्रश्न चिह्न (?) को बदलने के लिए उत्तर आकृतियों में से एक उपयुक्त आकृति चुनकर तीसरी और चौथी आकृतियों के बीच समान संबंध स्थापित करें।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q15_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q15_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -538,7 +538,7 @@
       "questionEn": "In the following question, there is a specific relationship between the first two figures. Establish a similar relationship between the third and fourth figures by selecting a suitable figure from the given Answer Figures to replace the question mark (?).",
       "questionHi": "निम्नलिखित प्रश्न में पहली दो आकृतियों के बीच एक विशिष्ट संबंध है। प्रश्न चिह्न (?) को बदलने के लिए उत्तर आकृतियों में से एक उपयुक्त आकृति चुनकर तीसरी और चौथी आकृतियों के बीच समान संबंध स्थापित करें।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q16_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q16_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -571,7 +571,7 @@
       "questionEn": "Carefully observe Figure (X) and identify the option figure in which Figure (X) is embedded exactly as shown.",
       "questionHi": "आकृति (X) का ध्यानपूर्वक अवलोकन करें और उस विकल्प आकृति की पहचान करें जिसमें आकृति (X) ठीक उसी रूप में सन्निहित है जैसा कि दिखाया गया है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q17_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -610,7 +610,7 @@
       "questionEn": "Which of the following Venn diagram represents the relationship between “Educated”, “Employed” and “Urban”?",
       "questionHi": "निम्नलिखित में से कौन सा वेन आरेख \"शिक्षित\", \"रोजगारयुक्त\" और \"शहरी\" के बीच संबंध का प्रतिनिधित्व करता है?",
       "latexFormula": "",
-      "imageUrl": "",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q18_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -649,7 +649,7 @@
       "questionEn": "In the following question, out of the five figures marked (a), (b), (c), (d), and (e), four are similar in a certain manner. However, one figure is not like the other four. Choose the figure which is different from the rest.",
       "questionHi": "निम्नलिखित प्रश्न में, (a), (b), (c), (d), और (e) चिह्नित पाँच आकृतियों में से चार एक निश्चित तरीके से समान हैं। हालाँकि, एक आकृति अन्य चार की तरह नहीं है। उस आकृति का चयन करें जो बाकी से भिन्न है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q19_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q19_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -715,7 +715,7 @@
       "questionEn": "Four different positions of the same dice are shown. Select the number that will be on the face opposite to the one showing '3'.",
       "questionHi": "एक ही पासे की चार अलग-अलग स्थितियाँ दिखाई गई हैं। उस संख्या का चयन करें जो '3' दर्शाने वाले फलक के विपरीत फलक पर होगी।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q21_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q21_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -748,7 +748,7 @@
       "questionEn": "In the following question, out of the five figures marked (a), (b), (c), (d), and (e), four are similar in a certain manner. However, one figure is not like the other four. Choose the figure which is different from the rest.",
       "questionHi": "निम्नलिखित प्रश्न में, (a), (b), (c), (d), और (e) चिह्नित पाँच आकृतियों में से चार एक निश्चित तरीके से समान हैं। हालाँकि, एक आकृति अन्य चार की तरह नहीं है। उस आकृति का चयन करें जो बाकी से भिन्न है।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q22_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q22_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -847,7 +847,7 @@
       "questionEn": "Select a figure from among the alternatives that will continue the same series established by the Problem Figures.",
       "questionHi": "विकल्पों में से उस आकृति का चयन करें जो समस्या आकृतियों द्वारा स्थापित श्रृंखला को जारी रखेगी।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q25_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q25_ss.webp?t=v8",
       "optionsEn": [
         "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/cloud_ssc_cgl_2026_20261006_tier_1_shift_3_q25_opt1_123559085.webp?t=v1_1798649850742]]",
         "[[IMG:https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/cloud_ssc_cgl_2026_20261006_tier_1_shift_3_q25_opt2_255927154.webp?t=v1_1798649853090]]",
@@ -2272,7 +2272,7 @@
       "questionEn": "Which interval shows the sharpest decline in number of days compared to the previous interval?",
       "questionHi": "पिछली समयावधि की तुलना में किस अंतराल में दिनों की संख्या में सबसे तेज गिरावट दिखाई देती है?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q68_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q68_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -2371,7 +2371,7 @@
       "questionEn": "Determine the median class of wages.",
       "questionHi": "मजदूरी का मध्यिका वर्ग निर्धारित कीजिए।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q71_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q71_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -2404,7 +2404,7 @@
       "questionEn": "Let us assume that the 'Combined High Growth Zone' is made up of 'Tropical Evergreen' and 'Deciduous' forests, while the 'Sparse Zone' is made up of 'Scrub' and 'Mangrove' forests. By how many percentage points is the 'High Growth Zone' greater than the 'Sparse Zone'?",
       "questionHi": "मान लें कि 'संयुक्त उच्च संवृद्धि क्षेत्र' 'उष्णकटिबंधीय सदाबहार' और 'पर्णपाती' वनों से बना है, जबकि 'विरल क्षेत्र' 'झाड़ी' और 'मैंग्रोव' वनों से बना है। 'उच्च संवृद्धि क्षेत्र' 'विरल क्षेत्र' से कितने प्रतिशत अंक अधिक है?",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q72_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q72_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
@@ -2503,7 +2503,7 @@
       "questionEn": "Find the absolute difference between the mode and the median of this distribution.",
       "questionHi": "इस बंटन के बहुलक और मध्यिका के बीच का निरपेक्ष अंतर ज्ञात कीजिए।",
       "latexFormula": "",
-      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q75_qEn.webp?t=v2",
+      "imageUrl": "https://raw.githubusercontent.com/rocky812p/testgram-papers/main/diagrams/ssc_cgl_2026_20261006_tier_1_shift_3/ssc_cgl_2026_20261006_tier_1_shift_3_q75_ss.webp?t=v8",
       "optionsEn": [
         "",
         "",
