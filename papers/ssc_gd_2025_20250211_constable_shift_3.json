@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798618837111,
+  "version": 6,
+  "versionTimestamp": 1798618856725,
   "test": {
     "testId": "ssc_gd_2025_20250211_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (11 Feb, Shift 3)",
@@ -552,7 +552,7 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "ssc_gd_2025_20250211_constable_shift_3_q_17",
+      "id": "ssc_gd_2025_20250211_constable_shift_3_q17",
       "testId": "ssc_gd_2025_20250211_constable_shift_3",
       "questionOrder": 17,
       "section": "Reasoning",
@@ -561,16 +561,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250211_constable_shift_3\/cloud_ssc_gd_2025_20250211_constable_shift_3_q17_qEn_591483956.webp?t=v1_1798617943530",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "E",
+        "H",
+        "R",
+        "F"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "E",
+        "H",
+        "R",
+        "F"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Compare faces on position 1 (H, R, E) and position 2 (E, T, F).\nStep 2: Face E is common to both positions.\nStep 3: Adjacent faces to E are H, R, T, F.\nStep 4: The only remaining face that is not adjacent to E is A.\nTherefore, face A is opposite to face E.\nShortcut: The face missing from adjacent positions of the common letter (E) is its opposite (A).\nNote: Two faces shown together on the same dice view can never be opposite to each other.",
