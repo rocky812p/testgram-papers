@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798647019919,
+  "version": 6,
+  "versionTimestamp": 1798647154904,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
@@ -29,7 +29,7 @@
       "questionOrder": 1,
       "section": "Reasoning",
       "questionEn": "Point a girl, Rohan Sade, \"She is the daughter of the only child of my father.\" How was the girl redded to Rohan?",
-      "questionHi": "बिंदु को a लड़की, रोहान सैड, \"She is the daughter of the only child of my father.\" कैसे है थे लड़की रेलाटेड को रोहान?",
+      "questionHi": "एक लड़की की ओर इशारा करते हुए रोहन ने कहा, 'वह मेरे पिता की इकलौती संतान की बेटी है।' उस लड़की का रोहन से क्या संबंध है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
