@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798615927333,
+  "version": 6,
+  "versionTimestamp": 1798616003363,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 2)",
@@ -651,12 +651,12 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_gd_2025_20250207_constable_shift_2_q_20",
+      "id": "ssc_gd_2025_20250207_constable_shift_2_q20",
       "testId": "ssc_gd_2025_20250207_constable_shift_2",
       "questionOrder": 20,
       "section": "Reasoning",
-      "questionEn": "In a certain code language,\n'A + B' means 'A is the daughter of B',\n'A - B' means 'A is the brother of B',\n'A x B' means 'A is the sister of B' and\n'A ÷ B' means 'A is the son of B'.\nHow is G related to E if 'E + F x G - H ÷ I'?",
-      "questionHi": "एक निश्चित कूट भाषा में,\n'A + B' का अर्थ है 'A, B की पुत्री है',\n'A - B' का अर्थ है 'A, B का भाई है',\n'A x B' का अर्थ है 'A, B की बहन है' और\n'A ÷ B' का अर्थ है 'A, B का पुत्र है'।\nयदि 'E + F x G - H ÷ I' है, तो G, E से किस प्रकार संबंधित है?",
+      "questionEn": "In a certain code language, 'A + B' means 'A is the daughter of B', 'A - B' means 'A is the brother of B', 'A x B' means 'A is the sister of B' and 'A ÷ B' means 'A is the son of B'.\nHow is G related to E if 'E + F x G - H ÷ I'?",
+      "questionHi": "एक निश्चित कूट भाषा में, 'A + B' का अर्थ है 'A, B की पुत्री है', 'A - B' का अर्थ है 'A, B का भाई है', 'A x B' का अर्थ है 'A, B की बहन है' और 'A ÷ B' का अर्थ है 'A, B का पुत्र है'।\nयदि 'E + F x G - H ÷ I' है, तो G, E से किस प्रकार संबंधित है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -666,14 +666,14 @@
         "Sister’s daughter"
       ],
       "optionsHi": [
-        "मोथेर’s बरोथेर",
-        "बरोथेर’s डौघटेर",
-        "मोथेर’s सिसटेर",
-        "सिसटेर’s डौघटेर"
+        "माता का भाई",
+        "भाई की पुत्री",
+        "माता की बहन",
+        "बहन की पुत्री"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Decode the expression 'E + F x G - H ÷ I' from left to right. Step 2: E + F means E is the daughter of F. Step 3: F x G means F is the sister of G. Step 4: G - H means G is the brother of H. Step 5: H ÷ I means H is the son of I. Step 6: From steps 2 and 3, E's mother is F, and F is the sister of G. Therefore, G is the brother of F, which makes G the maternal uncle (mother's brother) of E. Shortcut: Draw a family tree diagram to trace relationships clearly. Note: Pay close attention to the direction of relation.",
-      "explanationHi": "चरण 1: व्यंजक 'E + F x G - H ÷ I' को बाएं से दाएं डिकोड करें।\nचरण 2: E + F का अर्थ है E, F की पुत्री है।\nचरण 3: F x G का अर्थ है F, G की बहन है।\nचरण 4: G - H का अर्थ है G, H का भाई है।\nचरण 5: H ÷ I का अर्थ है H, I का पुत्र है।\nचरण 6: चरणों 2 और 3 से, E की माता F है, और F, G की बहन है। अतः G, F का भाई है, जिससे G, E का मामा (माता का भाई) हुआ।\nShortcut: संबंधों को स्पष्ट रूप से समझने के लिए पारिवारिक वृक्ष (family tree) बनाएं।\nNote: संबंध की दिशा पर विशेष ध्यान दें।",
+      "explanationHi": "चरण 1: व्यंजक 'E + F x G - H ÷ I' को बाएं से दाएं डिकोड करें। चरण 2: E + F का अर्थ है E, F की पुत्री है। चरण 3: F x G का अर्थ है F, G की बहन है। चरण 4: G - H का अर्थ है G, H का भाई है। चरण 5: H ÷ I का अर्थ है H, I का पुत्र है। चरण 6: चरणों 2 और 3 से, E की माता F है, और F, G की बहन है। अतः G, F का भाई है, जिससे G, E का मामा (माता का भाई) हुआ।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
