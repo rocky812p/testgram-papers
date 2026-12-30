@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798628511770,
+  "version": 4,
+  "versionTimestamp": 1798631786310,
   "test": {
     "testId": "ssc_gd_2025_20250213_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (13 Feb, Shift 3)",
@@ -986,7 +986,7 @@
       "questionOrder": 30,
       "section": "GK",
       "questionEn": "Basal bodies and centrioles display almost identical fine structure. Which of the following statements distinguishes them from each other?",
-      "questionHi": "Basal bodies और centrioles लगभग एक जैसी सूक्ष्म संरचना को दर्शाते है। निम्नलिखित में से कौन-सा कथन उन्हें एक दूसरे से अलग करता है?",
+      "questionHi": "Basal bodies और centrioles लगभग एक जैसी सूक्ष्म संरचना को दर्शाते हैं। निम्नलिखित में से कौन-सा कथन उन्हें एक-दूसरे से अलग करता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1316,7 +1316,7 @@
       "questionOrder": 40,
       "section": "GK",
       "questionEn": "Which of the following is a benefit of e-commerce?",
-      "questionHi": "निम्नलिखित में से कौन सा ई-कॉमर्स (e-commerce) का एक लाभ है?",
+      "questionHi": "निम्नलिखित में से कौन-सा e-commerce का एक लाभ है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
