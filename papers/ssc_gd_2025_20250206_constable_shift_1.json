@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798613060434,
+  "version": 5,
+  "versionTimestamp": 1798613074831,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -15,7 +15,7 @@
     "statusBadge": "LIVE",
     "examTargetDate": "",
     "durationMinutes": 60,
-    "totalMarks": 200,
+    "totalMarks": 240,
     "positiveMarks": 2,
     "negativeMarks": 0.25,
     "negativeMarkingRatio": 0.12,
@@ -552,7 +552,7 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "ssc_gd_2025_20250206_constable_shift_1_q_17",
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q17",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 17,
       "section": "Reasoning",
@@ -561,16 +561,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250206_constable_shift_1\/cloud_ssc_gd_2025_20250206_constable_shift_1_q17_qEn_589082791.webp?t=v1_1798612849856",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "G",
+        "E",
+        "I",
+        "N"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "G",
+        "E",
+        "I",
+        "N"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Observe common face in both dice positions: Face 'E' is common.\nStep 2: Adjacent faces to E in Position 1 = L, G. Adjacent faces to E in Position 2 = I, N.\nStep 3: Since E is adjacent to L, G, I, N, the only remaining face that must be opposite to E is B.\nTherefore, the face opposite to B is E.\nShortcut: The face visible in neither position adjacent list (or common face rule) opposite to the hidden letter B is E.\nNote: A face cannot be opposite to any of its adjacent faces.",
