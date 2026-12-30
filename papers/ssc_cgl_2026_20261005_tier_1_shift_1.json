@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798639493590,
+  "version": 3,
+  "versionTimestamp": 1798639503073,
   "test": {
     "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 1)",
@@ -244,7 +244,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step: Compare each component (Name, Building, Floor, Area, City, PIN) with alternatives A and D. Both are exact matches. \nShortcut: Scan for exact PIN code '110017' and '10th Floor'. \nNote: Punctuation differences like commas do not invalidate the text match if specified alternatives duplicate it.",
-      "explanationHi": "चरण: प्रत्येक घटक (नाम, भवन, मंजिल, क्षेत्र, शहर, पिन) की तुलना विकल्प A और D से करें। दोनों सटीक मिलान हैं। Shortcut: सटीक पिन कोड '110017' और '10th Floor' देखें। Note: अल्पविराम जैसे विराम चिह्न अंतर पाठ मिलान को अमान्य नहीं करते हैं यदि निर्दिष्ट विकल्प इसे डुप्लिकेट करते हैं।",
+      "explanationHi": "चरण: प्रत्येक घटक (नाम, भवन, मंजिल, क्षेत्र, शहर, पिन) की तुलना विकल्प A और D से करें। दोनों सटीक मिलान हैं। \nशॉर्टकट: सटीक पिन कोड '110017' और '10th Floor' देखें। \nनोट: अल्पविराम जैसे विराम चिह्न अंतर पाठ मिलान को अमान्य नहीं करते हैं यदि निर्दिष्ट विकल्प इसे डुप्लिकेट करते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -343,7 +343,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step: Check for spelling, numbers, and spacing. Option 4 matches every character identically without typos. \nShortcut: Verify zip code '11217', tower '14', and spacing in 'New York'. \nNote: Small typos like missing spaces or transposed digits invalidate other choices.",
-      "explanationHi": "चरण: वर्तनी, संख्याओं और रिक्ति की जाँच करें। विकल्प 4 बिना किसी टाइपो के प्रत्येक वर्ण से बिल्कुल मेल खाता है। Shortcut: पिन कोड '11217', टॉवर '14', और 'New York' में रिक्ति सत्यापित करें। Note: गायब रिक्त स्थान या स्थानांतरित अंकों जैसे छोटे टाइपो अन्य विकल्पों को अमान्य करते हैं।",
+      "explanationHi": "चरण: वर्तनी, संख्याओं और रिक्ति की जाँच करें। विकल्प 4 बिना किसी टाइपो के प्रत्येक वर्ण से बिल्कुल मेल खाता है। \nशॉर्टकट: पिन कोड '11217', टॉवर '14', और 'New York' में रिक्ति सत्यापित करें। \nनोट: गायब रिक्त स्थान या स्थानांतरित अंकों जैसे छोटे टाइपो अन्य विकल्पों को अमान्य करते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -541,7 +541,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step: Compare text character by character. Option 1 is an identical match. \nShortcut: Check flat numbers, city names, and punctuation marks simultaneously. \nNote: Even a single altered character makes an option incorrect.",
-      "explanationHi": "चरण: अक्षर दर अक्षर पाठ की तुलना करें। विकल्प 1 एक समान मिलान है। Shortcut: फ्लैट नंबर, शहर के नाम और विराम चिह्नों की एक साथ जांच करें। Note: एक भी बदला हुआ वर्ण विकल्प को गलत बनाता है।",
+      "explanationHi": "चरण: अक्षर दर अक्षर पाठ की तुलना करें। विकल्प 1 एक समान मिलान है। \nशॉर्टकट: फ्लैट नंबर, शहर के नाम और विराम चिह्नों की एक साथ जांच करें। \nनोट: एक भी बदला हुआ वर्ण विकल्प को गलत बनाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -963,10 +963,10 @@
         "Ace"
       ],
       "optionsHi": [
-        "लोवे",
-        "डेुके",
-        "अडवानटागे",
-        "अके"
+        "लव (लोवे)",
+        "ड्यूस (Deuce)",
+        "एडवांटेज (Advantage)",
+        "ऐस (अके)"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step: Identify tennis terminology for scores. \nShortcut: 'Love' represents a score of zero. \nNote: Derived from the French word 'l’œuf' meaning egg (shape of zero).",
@@ -1019,7 +1019,7 @@
       "questionOrder": 31,
       "section": "GK",
       "questionEn": "What is \"En Passant\" in chess?",
-      "questionHi": "शतरंज में \"En Passant\" क्या है?",
+      "questionHi": "शतरंज में \"En Passant\" (En Passant) क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1844,7 +1844,7 @@
       "questionOrder": 56,
       "section": "Maths",
       "questionEn": "If tanx=cot(3x-30°), and x is an acute angle, find the value of x",
-      "questionHi": "यदि tan x = cot(3x - 30°), और x एक न्यून कोण है, तो x का मान ज्ञात कीजिए।",
+      "questionHi": "यदि tan x = cot(3x - 30°) है, और x एक न्यून कोण है, तो x का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2125,7 +2125,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step: Since A + B = C, tan(A + B) = tan C. Using formula: (tan A + tan B) \/ (1 − tan A tan B) = tan C. Cross-multiplying: tan A + tan B = tan C − tan A tan B tan C. Rearranging: tan A tan B tan C = tan C − tan A − tan B. Shortcut: Standard identity for angles where A + B = C. Note: If A + B + C = 180°, then tan A + tan B + tan C = tan A tan B tan C.",
-      "explanationHi": "Step: दिया है A + B = C, अतः tan(A + B) = tan C। सूत्र से: (tan A + tan B) \/ (1 - tan A tan B) = tan C। तिर्यक गुणा करने पर: tan A + tan B = tan C - tan A tan B tan C। पक्षांतरण करने पर: tan A tan B tan C = tan C - tan A - tan B। Shortcut: जब A + B = C हो, तो यह एक मानक त्रिकोणमितीय सर्वसमिका है। Note: यदि A + B + C = 180° हो, तो tan A + tan B + tan C = tan A tan B tan C होता है।",
+      "explanationHi": "चरण: दिया है A + B = C, अतः tan(A + B) = tan C। सूत्र से: (tan A + tan B) \/ (1 − tan A tan B) = tan C। तिर्यक गुणा करने पर: tan A + tan B = tan C − tan A tan B tan C। पक्षांतरण करने पर: tan A tan B tan C = tan C − tan A − tan B। Shortcut: जब A + B = C हो, तो यह एक मानक त्रिकोणमितीय सर्वसमिका है। Note: यदि A + B + C = 180° हो, तो tan A + tan B + tan C = tan A tan B tan C होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2257,7 +2257,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC. In ΔADE and ΔABC, ∠A is common and sides are proportional, so ΔADE ~ ΔABC (SAS similarity). Hence, ∠ADE = ∠ABC = 65°. Given ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° − 15° = 50°. In ΔABC, ∠A = 180° − (65° + 50°) = 65°. Shortcut: Direct similarity gives ∠ADE = ∠B = 65°, so ∠C = 50°, thus ∠A = 180° − (65° + 50°) = 65°. Note: Corresponding angles of similar triangles are equal.",
-      "explanationHi": "Step: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC। कोण A उभयनिष्ठ है, इसलिए ΔADE ~ ΔABC (SAS समरूपता)। अतः ∠ADE = ∠ABC = 65°। दिया है ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° - 15° = 50°। ΔABC में, ∠A = 180° - (65° + 50°) = 65°। Shortcut: समरूपता से ∠ADE = ∠B = 65°, जिससे ∠C = 50° प्राप्त होता है, अतः ∠A = 180° - 115° = 65°। Note: समरूप त्रिभुजों के संगत कोण बराबर होते हैं।",
+      "explanationHi": "चरण: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC। कोण A उभयनिष्ठ है, इसलिए ΔADE ~ ΔABC (SAS समरूपता)। अतः ∠ADE = ∠ABC = 65°। दिया है ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° − 15° = 50°। ΔABC में, ∠A = 180° − (65° + 50°) = 65°। Shortcut: समरूपता से ∠ADE = ∠B = 65°, जिससे ∠C = 50° प्राप्त होता है, अतः ∠A = 180° − 115° = 65°। Note: समरूप त्रिभुजों के संगत कोण बराबर होते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
