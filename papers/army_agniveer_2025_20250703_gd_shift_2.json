@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798639729109,
+  "version": 4,
+  "versionTimestamp": 1798647196511,
   "test": {
     "testId": "army_agniveer_2025_20250703_gd_shift_2",
     "titleEn": "Army Agniveer 2025 - GD (03 Jul, Shift 2)",
@@ -363,7 +363,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Himachal Pradesh",
+        "Himachal pradesh",
         "Odisha",
         "Rajasthan",
         "Maharashtra"
@@ -699,10 +699,10 @@
         "14 µ"
       ],
       "optionsHi": [
-        "32 µ",
+        "32 μ",
         "40 μ",
-        "35.5 µ",
-        "14 µ"
+        "35.5 μ",
+        "14 μ"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step-by-step solution:\n1. Calcium has an atomic number of 20.\n2. Its standard atomic mass is approximately 40.078 u, which rounds off to 40 u.\n3. Hence, 40 µ is the correct choice.\n\nShortcut\/Trick:\nAtomic Mass of Ca ≈ 2 x Atomic Number (2 x 20 = 40 u).\n\nKey Note:\n32 u is Sulfur, 35.5 u is Chlorine, 14 u is Nitrogen.",
