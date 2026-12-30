@@ -12,7 +12,7 @@
       "issueType": "Typo",
       "comment": "प्रश्न #20 में Typo की समस्या",
       "questionSnippet": "In a certain code language,\n'A + B' means 'A is the daughter of B',\n'A - B' means 'A is the brother of B',\n'A x B' means 'A is the sister of B' and\n'A ÷ B' means 'A is the son of B'.\nHow is G related to E if 'E + F x G - H ÷ I'?",
-      "status": "OPEN",
+      "status": "RESOLVED",
       "createdAtMillis": 1798615968796
     },
     {
