@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798618808358,
+  "version": 5,
+  "versionTimestamp": 1798618837111,
   "test": {
     "testId": "ssc_gd_2025_20250211_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (11 Feb, Shift 3)",
@@ -123,7 +123,7 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_gd_2025_20250211_constable_shift_3_q4",
+      "id": "ssc_gd_2025_20250211_constable_shift_3_q_4",
       "testId": "ssc_gd_2025_20250211_constable_shift_3",
       "questionOrder": 4,
       "section": "Reasoning",
@@ -132,16 +132,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250211_constable_shift_3\/cloud_ssc_gd_2025_20250211_constable_shift_3_q4_qEn_671934699.webp?t=v1_1798617941644",
       "optionsEn": [
-        "D",
-        "G",
-        "A",
-        "N"
+        "",
+        "",
+        "",
+        ""
       ],
       "optionsHi": [
-        "D",
-        "G",
-        "A",
-        "N"
+        "",
+        "",
+        "",
+        ""
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Identify the common face in both given positions of the dice. Here, face 'A' is common.\nStep 2: Note the adjacent faces of 'A' in both figures:\n- In figure 1, faces adjacent to 'A' are N and R.\n- In figure 2, faces adjacent to 'A' are D and G.\nStep 3: Since 'A' is adjacent to N, R, D, and G, the only remaining face that must be directly opposite to 'A' is E.\nConversely, the face opposite to E is A.\n\nShortcut: The common face ('A') is adjacent to 4 other faces (N, R, D, G). Thus, the missing face 'E' must be opposite to 'A'.\nNote: The face adjacent to 4 faces is always opposite to the remaining 6th face.",
@@ -1711,7 +1711,7 @@
       "testId": "ssc_gd_2025_20250211_constable_shift_3",
       "questionOrder": 52,
       "section": "Maths",
-      "questionEn": "Akshay has ₹ 1218. He divided it between his sons Arjun and Karthik and asked him to invest it at 10% annual compound interest rate. It was seen that Arjun and Karthik got the same amount after 12 and 13 years respectively. How much did Akshay gave Kartik in (₹)?",
+      "questionEn": "Akshay has ₹1218. He divided it between his sons Arjun and Karthik and asked them to invest it at 10% compound interest rate annually. It was observed that Arjun and Karthik received the same amount after 12 and 13 years respectively. How much amount (in ₹) did Akshay give to Karthik?",
       "questionHi": "अक्षय के पास ₹1218 हैं। उसने इसे अपने बेटों अर्जुन और कार्तिक के बीच विभाजित किया और उनसे इसे 10% वार्षिक चक्रवृद्धि ब्याज दर पर निवेश करने के लिए कहा। यह देखा गया कि अर्जुन और कार्तिक को क्रमशः 12 और 13 वर्षों के बाद समान राशि मिली। अक्षय ने कार्तिक को कितनी राशि (₹ में) दी थी?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1729,7 +1729,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Let Arjun's share = A, Kartik's share = K. Step 2: A(1.10)^12 = K(1.10)^13 => A = 1.10 K => A\/K = 11\/10. Step 3: Total ratio = 11 + 10 = 21 parts. Step 4: 21 parts = ₹1218 => 1 part = 1218 \/ 21 = ₹58. Step 5: Kartik's share = 10 × 58 = ₹580. Shortcut: Ratio = 11:10; Kartik's share = 10\/21 × 1218 = 580. Note: The one with longer investment time receives smaller principal.",
-      "explanationHi": "चरण 1: माना अर्जुन का हिस्सा = A, कार्तिक का हिस्सा = K। चरण 2: A(1.10)^12 = K(1.10)^13 => A = 1.10 K => A\/K = 11\/10। चरण 3: कुल अनुपात भाग = 11 + 10 = 21 भाग। चरण 4: 21 भाग = ₹1218 => 1 भाग = 1218 \/ 21 = ₹58। चरण 5: कार्तिक का हिस्सा = 10 × 58 = ₹580। Shortcut: अनुपात = 11:10; कार्तिक का हिस्सा = (10\/21) × 1218 = 580। Note: अधिक समय वाले निवेशकर्ता को कम मूलधन मिलता है।",
+      "explanationHi": "चरण 1: माना अर्जुन का हिस्सा = A, कार्तिक का हिस्सा = K है। चरण 2: A(1.10)^12 = K(1.10)^13 => A = 1.10 K => A \/ K = 11 \/ 10। चरण 3: कुल अनुपात = 11 + 10 = 21 भाग। चरण 4: 21 भाग = ₹1218 => 1 भाग = 1218 \/ 21 = ₹58। चरण 5: कार्तिक का हिस्सा = 10 × 58 = ₹580। शॉर्टकट: अनुपात = 11 : 10; कार्तिक का हिस्सा = 10 \/ 21 × 1218 = 580। नोट: अधिक निवेश समय वाले व्यक्ति को कम मूलधन प्राप्त होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
