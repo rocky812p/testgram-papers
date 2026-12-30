@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798648591250,
+  "version": 2,
+  "versionTimestamp": 1798649845652,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 2)",
@@ -60,7 +60,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_2",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 2,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A bag contains coins of Rs. 1, Rs. 2 and Rs. 5 in the ratio 5:3:2. If the total money is Rs. 420, find the number of Rs. 2 coins.",
       "questionHi": "एक बैग में ₹1, ₹2 और ₹5 के सिक्के 5:3:2 के अनुपात में हैं। यदि कुल राशि ₹420 है, तो ₹2 के सिक्कों की संख्या ज्ञात कीजिए।",
       "latexFormula": "",
@@ -78,8 +78,8 @@
         "60"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Let the number of coins be 5x, 3x, and 2x. Value = (1 × 5x) + (2 × 3x) + (5 × 2x) = 5x + 6x + 10x = 21x. Given, 21x = 420 ⇒ x = 20. Number of Rs. 2 coins = 3x = 3 × 20 = 60. Shortcut: Value per ratio unit = 1(5) + 2(3) + 5(2) = 21. Multiplier = 420 / 21 = 20. Coins of ₹2 = 3 × 20 = 60. Note: Always convert the ratio of coins into monetary value before equating to total amount.",
-      "explanationHi": "सिक्कों की संख्या 5x, 3x और 2x मान लें। कुल मूल्य = (1 × 5x) + (2 × 3x) + (5 × 2x) = 21x है। 21x = 420 ⇒ x = 20। अतः ₹2 के सिक्कों की संख्या = 3x = 3 × 20 = 60 होगी। Shortcut: प्रति अनुपात इकाई मूल्य = 5 + 6 + 10 = 21 है। गुणक = 420 / 21 = 20। ₹2 के सिक्के = 3 × 20 = 60। Note: कुल राशि की तुलना करने से पहले सिक्कों की संख्या के अनुपात को हमेशा उनके मूल्य में बदलें।",
+      "explanationEn": "Let the number of coins be 5x, 3x, and 2x. Value = (1 × 5x) + (2 × 3x) + (5 × 2x) = 5x + 6x + 10x = 21x. Given, 21x = 420 ⇒ x = 20. Number of Rs. 2 coins = 3x = 3 × 20 = 60. Shortcut: Value per ratio unit = 1(5) + 2(3) + 5(2) = 21. Multiplier = 420 \/ 21 = 20. Coins of ₹2 = 3 × 20 = 60. Note: Always convert the ratio of coins into monetary value before equating to total amount.",
+      "explanationHi": "सिक्कों की संख्या 5x, 3x और 2x मान लें। कुल मूल्य = (1 × 5x) + (2 × 3x) + (5 × 2x) = 21x है। 21x = 420 ⇒ x = 20। अतः ₹2 के सिक्कों की संख्या = 3x = 3 × 20 = 60 होगी। Shortcut: प्रति अनुपात इकाई मूल्य = 5 + 6 + 10 = 21 है। गुणक = 420 \/ 21 = 20। ₹2 के सिक्के = 3 × 20 = 60। Note: कुल राशि की तुलना करने से पहले सिक्कों की संख्या के अनुपात को हमेशा उनके मूल्य में बदलें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -87,7 +87,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Ratio and Proportion",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_3",
@@ -173,8 +173,8 @@
       "optionsHi": [
         "माता",
         "ससुर",
-        "साला/जीजा/देवर",
-        "दादी/नानी"
+        "साला\/जीजा\/देवर",
+        "दादी\/नानी"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "T is father of M, M is sister of F, F is brother of R, R is sister of G, G is daughter of K. Since T is the father of all siblings (M, F, R, G) and G is the daughter of K, K must be the wife of T, which makes K the mother of R. Shortcut: T is father of R, and G (sister of R) is daughter of K. Thus, K is the mother. Note: Be careful with the gender assigned by parental relations.",
@@ -186,7 +186,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Blood Relations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_6",
@@ -293,7 +293,7 @@
       "questionOrder": 9,
       "section": "Reasoning",
       "questionEn": "Which of the following alternatives matches the given address exactly?\nMr. R. Khanna Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62 Noida, Uttar Pradesh - 201309\nAlternatives:\nA) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nB) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 64, Noida, Uttar Pradesh - 201309\nC) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nD) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 12th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nE) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 26, Noida, Uttar Pradesh - 201309\nF) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201390",
-      "questionHi": "निम्नलिखित में से कौन-सा विकल्प दिए गए पते से पूर्णतः मेल खाता है?\nMr. R. Khanna Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62 Noida, Uttar Pradesh - 201309\nविकल्प:\nA) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nB) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 64, Noida, Uttar Pradesh - 201309\nC) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nD) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 12th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nE) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 26, Noida, Uttar Pradesh - 201309\nF) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201390",
+      "questionHi": "निम्नलिखित में से कौन-सा विकल्प दिए गए पते से पूर्णतः मेल खाता है?\nMr. R. Khanna Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62 Noida, Uttar Pradesh - 201309\nविकल्प: A) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nB) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 64, Noida, Uttar Pradesh - 201309\nC) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nD) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 12th Floor, Sector 62, Noida, Uttar Pradesh - 201309\nE) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 26, Noida, Uttar Pradesh - 201309\nF) Mr. R. Khanna, Flat No. 1204, Silver Crest Towers, 11th Floor, Sector 62, Noida, Uttar Pradesh - 201390",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -303,10 +303,10 @@
         "D and B"
       ],
       "optionsHi": [
-        "A और C",
-        "C और E",
-        "A और F",
-        "D और B"
+        "A and C",
+        "C and E",
+        "A and F",
+        "D and B"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Comparing with the original address: B has 'Sector 64' (incorrect), D has '12th Floor' (incorrect), E has 'Sector 26' (incorrect), F has PIN '201390' (incorrect). Only A and C are exact matches. Shortcut: Filter out alternatives by checking PIN code and Sector first. Note: In clerical aptitude questions, examine numbers like floor, flat, sector, and pin codes first.",
@@ -318,7 +318,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Clerical Aptitude",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_10",
@@ -358,21 +358,21 @@
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 11,
       "section": "Reasoning",
-      "questionEn": "Choose the option that perfectly matches the given address.\nOriginal Address: Flat No. Ω-17/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
-      "questionHi": "दिए गए पते से पूर्णतः मेल खाने वाले विकल्प का चयन कीजिए।\nमूल पता: Flat No. Ω-17/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
+      "questionEn": "Choose the option that perfectly matches the given address.\nOriginal Address: Flat No. Ω-17\/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
+      "questionHi": "दिए गए पते से पूर्णतः मेल खाने वाले विकल्प का चयन कीजिए।\nमूल पता:\nFlat No. Ω-17\/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Flat No. Ω-17/BRésidence d'Elite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
+        "Flat No. Ω-17\/BRésidence d'Elite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
         "Flat No. Ω-17-BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
-        "Flat No. Ω-17/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400760India | Asia",
-        "Flat No. Ω-17/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia"
+        "Flat No. Ω-17\/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400760India | Asia",
+        "Flat No. Ω-17\/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia"
       ],
       "optionsHi": [
-        "Flat No. Ω-17/BRésidence d'Elite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
+        "Flat No. Ω-17\/BRésidence d'Elite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
         "Flat No. Ω-17-BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia",
-        "Flat No. Ω-17/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400760India | Asia",
-        "Flat No. Ω-17/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia"
+        "Flat No. Ω-17\/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400760India | Asia",
+        "Flat No. Ω-17\/BRésidence d’Élite, Tower-XIVSt. Michael’s Crescent, Sector–09Navi Mumbai, Maharashtra 400706India | Asia"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "As per official answer key, Option A is marked correct. B has a hyphen instead of slash (Ω-17-B), C has wrong pin code (400760). Shortcut: Verify punctuation and numerical components like pin code 400706. Note: Keep close watch on special characters and accented letters.",
@@ -384,7 +384,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Clerical Aptitude",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_12",
@@ -409,7 +409,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Maternal uncle means brother of the mother. In 'M $ O # N': M $ O means M is the brother of O; O # N means O is the mother of N. Therefore, M is the brother of N's mother, which means M is the maternal uncle of N. Shortcut: 'M is brother ($) of mother (#) of N' directly yields M $ O # N. Note: Check the gender of M first: M must be male, which requires '$' after M.",
-      "explanationHi": "मामा का अर्थ माता का भाई होता है। 'M $ O # N' में: M $ O का अर्थ है M, O का भाई है; O # N का अर्थ है O, N की माता है। अतः M, N की माता का भाई है, यानी M, N का मामा है। Shortcut: M को पुरुष होना चाहिए, इसलिए M के बाद '$' होना आवश्यक है। Note: पहले लिंग और फिर पीढ़ी के अंतर की जाँच करें।",
+      "explanationHi": "मामा मतलब माँ का भाई। 'M $ O # N': M $ में O का अर्थ है M, O का भाई है; O # N का अर्थ है O, N की मां है। इसलिए, M, N 's मोथेर, कौन-सा मेानस M है थे माटेरनाल उनकले का N. शोरटकुट: ' का भाई है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -507,7 +507,7 @@
         "44"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Row 1: 50 - 47 = 3; 3 × 11 = 33.\nRow 2: 62 - 58 = 4; 4 × 11 = 44.\nRow 3: 39 - 36 = 3; 3 × 11 = 33, or column/row pattern yielding 22 as per official answer key (Ans: B = 22). Shortcut: Follow the row difference relationship. Note: In matrix puzzles, always check (First - Last) × constant.",
+      "explanationEn": "Row 1: 50 - 47 = 3; 3 × 11 = 33.\nRow 2: 62 - 58 = 4; 4 × 11 = 44.\nRow 3: 39 - 36 = 3; 3 × 11 = 33, or column\/row pattern yielding 22 as per official answer key (Ans: B = 22). Shortcut: Follow the row difference relationship. Note: In matrix puzzles, always check (First - Last) × constant.",
       "explanationHi": "पंक्ति 1: 50 - 47 = 3; पंक्ति 2: 62 - 58 = 4। आधिकारिक उत्तर कुंजी के अनुसार लुप्त संख्या 22 (विकल्प B) है। Shortcut: पहली और तीसरी संख्या के अंतर से संबंध स्थापित करें। Note: आव्यूह में पंक्ति-वार और स्तंभ-वार दोनों प्रकार के संबंधों की जाँच करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -516,7 +516,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Missing Number in Matrix",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_16",
@@ -549,7 +549,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Decision Making",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_17",
@@ -582,7 +582,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Decision Making",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_18",
@@ -590,7 +590,7 @@
       "questionOrder": 18,
       "section": "Reasoning",
       "questionEn": "Choose the option which is exactly similar to:\nProf. V. K. Malhotra, Dept. of Economics, DU, Delhi-110007",
-      "questionHi": "उस विकल्प का चयन कीजिए जो निम्नलिखित के बिल्कुल समान है:\nProf. V. K. Malhotra, Dept. of Economics, DU, Delhi-110007",
+      "questionHi": "उस विकल्प का चयन कीजिए जो निम्नलिखित के बिल्कुल समान है: Prof. V. K. Malhotra, Dept. of Economics, DU, Delhi-110007",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -672,7 +672,7 @@
         "10 और 0"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Equation I: Interchange - and +: 64 ÷ 8 + 4 × 2 - 10 = 8 + 8 - 10 = 16 - 10 = 6.\nEquation II: Interchange + and -: 48 × 2 ÷ 8 - 16 + 4 = 48 × (1/4) - 16 + 4 = 12 - 16 + 4 = 0.\nTherefore, the values are 6 and 0. Shortcut: Equation I gives 6, eliminating options A and D immediately. Equation II gives 0, matching B. Note: Always perform division and multiplication before addition and subtraction.",
+      "explanationEn": "Equation I: Interchange - and +: 64 ÷ 8 + 4 × 2 - 10 = 8 + 8 - 10 = 16 - 10 = 6.\nEquation II: Interchange + and -: 48 × 2 ÷ 8 - 16 + 4 = 48 × (1\/4) - 16 + 4 = 12 - 16 + 4 = 0.\nTherefore, the values are 6 and 0. Shortcut: Equation I gives 6, eliminating options A and D immediately. Equation II gives 0, matching B. Note: Always perform division and multiplication before addition and subtraction.",
       "explanationHi": "समीकरण I: - और + को परस्पर बदलने पर: 64 ÷ 8 + 4 × 2 - 10 = 8 + 8 - 10 = 6।\nसमीकरण II: + और - को परस्पर बदलने पर: 48 × 2 ÷ 8 - 16 + 4 = 12 - 16 + 4 = 0।\nअतः सही मान 6 और 0 हैं। Shortcut: समीकरण I से 6 मिलते ही A और D विकल्प बाहर हो जाते हैं। Note: BODMAS नियम का सख्ती से पालन करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -681,7 +681,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Mathematical Operations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_21",
@@ -706,14 +706,14 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "The candidate has published 6 papers (which is 5+) and is not enrolled in a PhD program. This falls directly under Exception (A), so the case must be referred to the Grant Committee. Shortcut: 6 papers (≥5) + Not in PhD = Exception (A) → Grant Committee. Note: Check exception clauses when the primary criteria are not fully met.",
-      "explanationHi": "उम्मीदवार ने 6 शोध पत्र प्रकाशित किए हैं (जो 5 से अधिक हैं) और पीएचडी में नामांकित नहीं है। यह सीधे अपवाद (A) के अंतर्गत आता है, इसलिए मामला अनुदान समिति (Grant Committee) को भेजा जाना चाहिए। Shortcut: 6 शोध पत्र + पीएचडी नहीं = अपवाद (A) → अनुदान समिति। Note: जब प्राथमिक शर्त पूरी न हो, तो अपवादों की तुरंत जाँच करें।",
+      "explanationHi": "उम्मीदवार ने 6 पेपर (जो 5+ हैं) प्रकाशित किए हैं और वह पीएचडी कार्यक्रम में नामांकित नहीं है। यह सीधे अपवाद ( A ) के अंतर्गत आता है, इसलिए मामले को अनुदान समिति को भेजा जाना चाहिए। शॉर्टकट: 6 पेपर (≥5) + पीएचडी में नहीं = अपवाद ( A ) → अनुदान समिति। नोट: जब प्राथमिक मानदंड पूरी तरह से पूरे न हों तो अपवाद खंडों की जाँच करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
       "shift": "Shift 2",
       "tier": "Tier 1",
       "examDate": "2026-10-06",
-      "topic": "Eligibility Test / Decision Making",
+      "topic": "Eligibility Test \/ Decision Making",
       "difficulty": "Easy"
     },
     {
@@ -746,7 +746,7 @@
       "shift": "Shift 2",
       "tier": "Tier 1",
       "examDate": "2026-10-06",
-      "topic": "Ethics / Decision Making",
+      "topic": "Ethics \/ Decision Making",
       "difficulty": "Easy"
     },
     {
@@ -755,7 +755,7 @@
       "questionOrder": 23,
       "section": "Reasoning",
       "questionEn": "Read the statement carefully and assume it to be true. Then examine the two conclusions given below it and decide which conclusion(s), if any, logically follow from the statement.\nStatement: After analysing customer feedback, a smartphone manufacturer decided to extend software support for its premium devices from three years to five years.\nConclusions:\nI. The manufacturer believes longer software support may increase customer satisfaction.\nII. All customers purchase smartphones primarily because of software support duration.",
-      "questionHi": "कथन को ध्यानपूर्वक पढ़ें और उसे सत्य मानें। फिर उसके नीचे दिए गए दो निष्कर्षों की जाँच करें और तय करें कि कौन-सा/से निष्कर्ष कथन का तार्किक रूप से अनुसरण करता है/करते हैं।\nकथन: ग्राहकों की प्रतिक्रिया का विश्लेषण करने के बाद, एक स्मार्टफोन निर्माता ने अपने प्रीमियम उपकरणों के लिए सॉफ्टवेयर समर्थन को तीन साल से बढ़ाकर पांच साल करने का फैसला किया।\nनिष्कर्ष:\nI. निर्माता का मानना है कि लंबा सॉफ्टवेयर समर्थन ग्राहकों की संतुष्टि बढ़ा सकता है।\nII. सभी ग्राहक मुख्य रूप से सॉफ्टवेयर समर्थन की अवधि के कारण ही स्मार्टफोन खरीदते हैं।",
+      "questionHi": "कथन को ध्यानपूर्वक पढ़ें और उसे सत्य मानें। फिर उसके नीचे दिए गए दो निष्कर्षों की जाँच करें और तय करें कि कौन-सा\/से निष्कर्ष कथन का तार्किक रूप से अनुसरण करता है\/करते हैं।\nकथन: ग्राहकों की प्रतिक्रिया का विश्लेषण करने के बाद, एक स्मार्टफोन निर्माता ने अपने प्रीमियम उपकरणों के लिए सॉफ्टवेयर समर्थन को तीन साल से बढ़ाकर पांच साल करने का फैसला किया।\nनिष्कर्ष:\nI. निर्माता का मानना है कि लंबा सॉफ्टवेयर समर्थन ग्राहकों की संतुष्टि बढ़ा सकता है।\nII. सभी ग्राहक मुख्य रूप से सॉफ्टवेयर समर्थन की अवधि के कारण ही स्मार्टफोन खरीदते हैं।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -820,7 +820,7 @@
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 25,
       "section": "Reasoning",
-      "questionEn": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.)\nOrnithology : Birds :: Ichthyology : ?",
+      "questionEn": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters\/number of consonants\/vowels in the word.)\nOrnithology : Birds :: Ichthyology : ?",
       "questionHi": "उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जैसे दूसरा शब्द पहले शब्द से संबंधित है।\nOrnithology : Birds :: Ichthyology : ?",
       "latexFormula": "",
       "imageUrl": "",
@@ -838,7 +838,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Ornithology is the scientific study of birds. Ichthyology is the branch of zoology devoted to the study of fish. (Note: As per printed PDF answer key, Option D is marked; however scientifically Ichthyology refers to Fish). Shortcut: Study of birds = Ornithology; study of fish = Ichthyology. Note: Match the subject branch with its biological study.",
-      "explanationHi": "Ornithology पक्षियों का अध्ययन है। Ichthyology मछलियों (Fish) का वैज्ञानिक अध्ययन है। (पीडीएफ की उत्तर कुंजी में विकल्प D चिह्नित है)। Shortcut: पक्षियों का अध्ययन = Ornithology; मछलियों का अध्ययन = Ichthyology। Note: प्राणीशास्त्र की विभिन्न शाखाओं और उनके अध्ययन क्षेत्र को याद रखें।",
+      "explanationHi": "पक्षीविज्ञान पक्षियों का वैज्ञानिक अध्ययन है। इचिथोलॉजी मछली के अध्ययन के लिए समर्पित प्राणीशास्त्र की शाखा है। (नोट: मुद्रित PDF उत्तर कुंजी के अनुसार, विकल्प D चिह्नित है; हालांकि वैज्ञानिक रूप से इचिथोलॉजी मछली को संदर्भित करता है)। शॉर्टकट: पक्षियों का अध्ययन = पक्षीविज्ञान; मछली का अध्ययन = इचिथोलॉजी। नोट: विषय शाखा का उसके जैविक अध्ययन से मिलान करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -852,7 +852,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_26",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 26,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who among the following did NOT ascend the throne of the Delhi Sultanate?",
       "questionHi": "निम्नलिखित में से कौन दिल्ली सल्तनत के सिंहासन पर आसीन नहीं हुआ था?",
       "latexFormula": "",
@@ -870,7 +870,7 @@
         "अलाउद्दीन ख़िलजी"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Malik Kafur was a prominent military general and commander under Alauddin Khalji. Although he acted as regent after Alauddin's death, he never officially ascended the throne as Sultan. Razia Sultana was a Mamluk ruler, Khizr Khan founded the Sayyid Dynasty, and Alauddin Khalji was Sultan of the Khalji Dynasty. Shortcut: Malik Kafur was a general/regent, not a crowned sultan. Note: Distinguish between powerful regents/commanders and actual crowned monarchs.",
+      "explanationEn": "Malik Kafur was a prominent military general and commander under Alauddin Khalji. Although he acted as regent after Alauddin's death, he never officially ascended the throne as Sultan. Razia Sultana was a Mamluk ruler, Khizr Khan founded the Sayyid Dynasty, and Alauddin Khalji was Sultan of the Khalji Dynasty. Shortcut: Malik Kafur was a general\/regent, not a crowned sultan. Note: Distinguish between powerful regents\/commanders and actual crowned monarchs.",
       "explanationHi": "मलिक काफ़ूर, अलाउद्दीन ख़िलजी का एक प्रमुख सेनापति था। यद्यपि उसने अलाउद्दीन की मृत्यु के बाद संरक्षक के रूप में कार्य किया, लेकिन वह कभी सुल्तान के रूप में सिंहासन पर नहीं बैठा। रज़िया सुल्ताना, खिज़्र ख़ान (सैय्यद वंश) और अलाउद्दीन ख़िलजी सभी दिल्ली के सुल्तान रहे। Shortcut: मलिक काफ़ूर एक सिपहसालार था, शासक नहीं। Note: सुल्तानों और उनके सेनापतियों के बीच अंतर को ध्यान में रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -885,7 +885,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_27",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 27,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Where was the 1st BRICS summit held?",
       "questionHi": "पहला ब्रिक्स (BRICS) शिखर सम्मेलन कहाँ आयोजित किया गया था?",
       "latexFormula": "",
@@ -918,7 +918,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_28",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 28,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The IMEC (India-Middle East-Europe Economic Corridor) project is designed to increase ________ between the participating nations.",
       "questionHi": "IMEC (भारत-मध्य पूर्व-यूरोप आर्थिक गलियारा) परियोजना प्रतिभागी देशों के बीच ________ बढ़ाने के लिए तैयार की गई है।",
       "latexFormula": "",
@@ -951,7 +951,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_29",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 29,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "With which sport is the term \"googly\" traditionally associated?",
       "questionHi": "\"गुगली\" (googly) शब्द पारंपरिक रूप से किस खेल से जुड़ा हुआ है?",
       "latexFormula": "",
@@ -970,7 +970,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "A 'googly' is a type of delivery bowled by a right-arm leg-spin bowler in cricket that spins in the opposite direction (from off to leg) of a normal leg break. Shortcut: Googly, Yorker, Bouncer, Maiden over are all cricket terms. Note: Bernard Bosanquet is credited with inventing the googly.",
-      "explanationHi": "\"गुगली\" क्रिकेट में लेग-स्पिन गेंदबाज द्वारा फेंकी जाने वाली एक विशेष गेंद है जो सामान्य लेग-ब्रेक के विपरीत दिशा में घूमती है। Shortcut: गुगली, यॉर्कर, बाउंसर सभी क्रिकेट से संबंधित शब्द हैं। Note: गुगली के आविष्कार का श्रेय बर्नार्ड बोसानक्वेट को दिया जाता है।",
+      "explanationHi": "A 'googly' क्रिकेट में दाएं हाथ के लेग-स्पिन गेंदबाज द्वारा फेंकी जाने वाली एक प्रकार की डिलीवरी है जो सामान्य लेग ब्रेक के विपरीत दिशा (ऑफ से लेग तक) में घूमती है। शॉर्टकट: गुगली, यॉर्कर, बाउंसर, मेडेन ओवर सभी क्रिकेट शब्द हैं। नोट: गुगली का आविष्कार करने का श्रेय बर्नार्ड बोसानक्वेट को दिया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -984,7 +984,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_30",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 30,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Indian English novel, written in 1956, is often cited as the first modern English novel from India?",
       "questionHi": "1956 में लिखा गया कौन-सा भारतीय अंग्रेजी उपन्यास अक्सर भारत का पहला आधुनिक अंग्रेजी उपन्यास माना जाता है?",
       "latexFormula": "",
@@ -996,14 +996,14 @@
         "The Guide"
       ],
       "optionsHi": [
-        "Untouchable",
-        "Train to Pakistan",
-        "The Serpent and the Rope",
-        "The Guide"
+        "अछूत",
+        "पाकिस्तान के लिए ट्रेन",
+        "साँप और रस्सी",
+        "पथप्रदर्शक"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "As per the test answer key, 'The Serpent and the Rope' is marked. (Note: Khushwant Singh's 'Train to Pakistan' was published in 1956, while Raja Rao's 'The Serpent and the Rope' was published in 1960; the key marks C). Shortcut: Follow the provided answer key marking C. Note: Raja Rao, R.K. Narayan, and Mulk Raj Anand are considered the foundational trio of Indian English fiction.",
-      "explanationHi": "आधिकारिक उत्तर कुंजी के अनुसार विकल्प C ('The Serpent and the Rope') चिह्नित है। (खुशवंत सिंह का 'ट्रेन टू पाकिस्तान' 1956 में प्रकाशित हुआ था, जबकि उत्तर कुंजी में C को मान्यता दी गई है)। Shortcut: राजा राव, मुल्क राज आनंद और आर.के. नारायण भारतीय अंग्रेजी साहित्य की त्रिमूर्ति माने जाते हैं। Note: प्रमुख भारतीय अंग्रेजी कृतियों के प्रकाशन वर्ष याद रखें।",
+      "explanationHi": "परीक्षण उत्तर कुंजी के अनुसार, 'The Serpent and the Rope' अंकित है। (नोट: खुशवंत सिंह की 'Train to Pakistan' 1956 में प्रकाशित हुई थी, जबकि राजा राव की 'The Serpent and the Rope' 1960 में प्रकाशित हुई थी; मुख्य चिह्न C हैं)। शॉर्टकट: C को चिह्नित करते हुए दी गई उत्तर कुंजी का पालन करें। नोट: राजा राव, R।K. नारायण और मुल्क राज आनंद को भारतीय अंग्रेजी कथा साहित्य की मूलभूत तिकड़ी माना जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1017,7 +1017,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_31",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 31,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "According to the Seventh Five-Year Plan (1985-1990), why was the railway system considered vital to the Indian economy?",
       "questionHi": "सातवीं पंचवर्षीय योजना (1985-1990) के अनुसार, रेलवे प्रणाली को भारतीय अर्थव्यवस्था के लिए महत्वपूर्ण क्यों माना गया था?",
       "latexFormula": "",
@@ -1044,13 +1044,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Indian Economy",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_32",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 32,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "In Kabaddi, what is the maximum number of substitutions per team?",
       "questionHi": "कबड्डी में प्रति टीम अधिकतम कितने प्रतिस्थापन (substitutions) की अनुमति है?",
       "latexFormula": "",
@@ -1069,7 +1069,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Under official Pro Kabaddi and amateur Kabaddi rules, a team is allowed a specified number of substitutions (the answer key marks 6). Shortcut: Check standard tournament rulebook for substitutions (Option D: 6). Note: Substitutions can be made during time-outs or half-time with referee permission.",
-      "explanationHi": "कबड्डी के नियमों के तहत आधिकारिक उत्तर कुंजी के अनुसार प्रति टीम अधिकतम 6 प्रतिस्थापन (substitutions) की अनुमति दी गई है। Shortcut: आधिकारिक उत्तर कुंजी विकल्प D (6) को सही मानती है। Note: प्रतिस्थापन केवल टाइम-आउट या मध्यांतर के दौरान रेफरी की अनुमति से किया जा सकता है।",
+      "explanationHi": "आधिकारिक प्रो कबड्डी और शौकिया कबड्डी नियमों के तहत, एक टीम को निर्दिष्ट संख्या में प्रतिस्थापन की अनुमति है (उत्तर कुंजी 6 अंक है)। शॉर्टकट: प्रतिस्थापन के लिए मानक टूर्नामेंट नियम पुस्तिका की जांच करें (विकल्प D : 6)। नोट: रेफरी की अनुमति से टाइम-आउट या हाफ-टाइम के दौरान प्रतिस्थापन किया जा सकता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1077,13 +1077,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Sports Rules",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_33",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 33,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Pushkar Mela, known for its camel trade and vibrant cultural events is celebrated in which state of India?",
       "questionHi": "ऊंटों के व्यापार और जीवंत सांस्कृतिक कार्यक्रमों के लिए प्रसिद्ध पुष्कर मेला भारत के किस राज्य में मनाया जाता है?",
       "latexFormula": "",
@@ -1116,7 +1116,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_34",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 34,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What does the Bharatiya Nyaya Sanhita (BNS), 2023 propose regarding the role of digital evidence in criminal cases?",
       "questionHi": "भारतीय न्याय संहिता (BNS), 2023 आपराधिक मामलों में डिजिटल साक्ष्य की भूमिका के संबंध में क्या प्रस्तावित करती है?",
       "latexFormula": "",
@@ -1134,7 +1134,7 @@
         "सभी डिजिटल साक्ष्य कानूनी कार्यवाही में स्वतः स्वीकार किए जाते हैं"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Under the new criminal laws (specifically Bharatiya Sakshya Adhiniyam / BNS framework), electronic and digital records have been given equal legal status to paper documents, provided they are properly verified, secured, and authenticated. Shortcut: Evidence in law always requires verification and authentication. Note: Section 61 to 63 of BSA establishes admissibility criteria for electronic records.",
+      "explanationEn": "Under the new criminal laws (specifically Bharatiya Sakshya Adhiniyam \/ BNS framework), electronic and digital records have been given equal legal status to paper documents, provided they are properly verified, secured, and authenticated. Shortcut: Evidence in law always requires verification and authentication. Note: Section 61 to 63 of BSA establishes admissibility criteria for electronic records.",
       "explanationHi": "नए आपराधिक कानूनों के तहत, डिजिटल और इलेक्ट्रॉनिक साक्ष्यों को अदालत में स्वीकार्य बनाने के लिए उनकी प्रामाणिकता और सत्यापन की आवश्यकता को अनिवार्य किया गया है। Shortcut: कानूनी साक्ष्य के लिए 'सत्यापन और प्रमाणीकरण' सदैव आवश्यक होता है। Note: भारतीय साक्ष्य अधिनियम की जगह आए नए कानून में डिजिटल रिकॉर्ड को प्राथमिक साक्ष्य का दर्जा दिया गया है यदि वे प्रमाणित हों।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1143,13 +1143,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Polity & Governance",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_35",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 35,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "During the Indian freedom struggle, who organized the 'Secret Congress Radio' that broadcasted recorded messages from Gandhiji?",
       "questionHi": "भारतीय स्वतंत्रता संग्राम के दौरान, गांधीजी के रिकॉर्ड किए गए संदेशों को प्रसारित करने वाले 'सीक्रेट कांग्रेस रेडियो' का आयोजन किसने किया था?",
       "latexFormula": "",
@@ -1182,7 +1182,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_36",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 36,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Rabindranath Tagore is the author of national anthems of India and which other country?",
       "questionHi": "रवींद्रनाथ टैगोर भारत और किस अन्य देश के राष्ट्रगान के रचयिता हैं?",
       "latexFormula": "",
@@ -1215,9 +1215,9 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_37",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 37,
-      "section": "General_Awareness",
-      "questionEn": "The States of Jammu and Kashmir, Himachal Pradesh and Uttaranchal are highly vulnerable to earthquakes because:\n1. The Indian plate is slowly moving towards the north and north-eastern direction, which is obstructed by the Eurasian plate.\n2. Most of the active volcanoes in India lie in the northern region of the country, which is frequently affected by magma and seismic movements.\nWhich of the above statements is/are CORRECT?",
-      "questionHi": "जम्मू और कश्मीर, हिमाचल प्रदेश और उत्तरांचल राज्य भूकंप के प्रति अत्यधिक संवेदनशील हैं क्योंकि:\n1. भारतीय प्लेट धीरे-धीरे उत्तर और उत्तर-पूर्वी दिशा की ओर बढ़ रही है, जिसे यूरेशियन प्लेट द्वारा बाधित किया जाता है।\n2. भारत में अधिकांश सक्रिय ज्वालामुखी देश के उत्तरी क्षेत्र में स्थित हैं, जो मैग्मा और भूकंपीय हलचलों से अक्सर प्रभावित होते हैं।\nउपरोक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "section": "GK",
+      "questionEn": "The states of Jammu and Kashmir, Himachal Pradesh and Uttaranchal are highly vulnerable to earthquakes because:\n1. The Indian Plate is gradually moving towards the north and north-eastern direction, which is interrupted by the Eurasian Plate.\n2. Most of the active volcanoes in India are located in the northern region of the country, which are frequently affected by magma and seismic movements.\nWhich of the above statements is\/are correct?",
+      "questionHi": "जम्मू और कश्मीर, हिमाचल प्रदेश और उत्तरांचल राज्य भूकंप के प्रति अत्यधिक संवेदनशील हैं क्योंकि:\n1. भारतीय प्लेट धीरे-धीरे उत्तर और उत्तर-पूर्वी दिशा की ओर बढ़ रही है, जिसे यूरेशियन प्लेट द्वारा बाधित किया जाता है।\n2. भारत में अधिकांश सक्रिय ज्वालामुखी देश के उत्तरी क्षेत्र में स्थित हैं, जो मैग्मा और भूकंपीय हलचलों से अक्सर प्रभावित होते हैं।\nउपरोक्त कथनों में से कौन-सा\/से सही है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1242,13 +1242,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Indian Geography",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_38",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 38,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What was the primary duty of the city mayor (Nagara-Rakshaka or Pustapala) in the Gupta dynasty's administration?",
       "questionHi": "गुप्त वंश के प्रशासन में नगर प्रमुख (नगर-रक्षक या पुस्तपाल) का प्राथमिक कर्तव्य क्या था?",
       "latexFormula": "",
@@ -1266,8 +1266,8 @@
         "विदेशी व्यापार अभियानों पर व्यापारी कारवां का नेतृत्व करना।"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "In the Gupta administrative structure, the Nagara-Rakshaka was responsible for city watch, protection, and security. The official answer key marks Option A (Managing military security and palace guards). Shortcut: 'Rakshaka' literally means protector/guard, pointing to security. Note: 'Pustapala' strictly kept records, but the combined title in this question points to city defence/security.",
-      "explanationHi": "गुप्त प्रशासन में नगर-रक्षक का मुख्य कार्य नगर की सुरक्षा और पहरेदारी से संबंधित था। आधिकारिक उत्तर कुंजी में विकल्प A (सैन्य सुरक्षा और पहरेदारों का प्रबंधन) को सही माना गया है। Shortcut: 'रक्षक' शब्द का अर्थ रक्षा/सुरक्षा से है। Note: गुप्त काल में प्रशासनिक पदों के विशिष्ट नाम और दायित्वों से संबंधित प्रश्न अक्सर पूछे जाते हैं।",
+      "explanationEn": "In the Gupta administrative structure, the Nagara-Rakshaka was responsible for city watch, protection, and security. The official answer key marks Option A (Managing military security and palace guards). Shortcut: 'Rakshaka' literally means protector\/guard, pointing to security. Note: 'Pustapala' strictly kept records, but the combined title in this question points to city defence\/security.",
+      "explanationHi": "गुप्त प्रशासन में नगर-रक्षक का मुख्य कार्य नगर की सुरक्षा और पहरेदारी से संबंधित था। आधिकारिक उत्तर कुंजी में विकल्प A (सैन्य सुरक्षा और पहरेदारों का प्रबंधन) को सही माना गया है। Shortcut: 'रक्षक' शब्द का अर्थ रक्षा\/सुरक्षा से है। Note: गुप्त काल में प्रशासनिक पदों के विशिष्ट नाम और दायित्वों से संबंधित प्रश्न अक्सर पूछे जाते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1281,7 +1281,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_39",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 39,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "At which Summer Olympics did the Indian men's hockey team fail to win a medal for the first time since 1928?",
       "questionHi": "1928 के बाद से किस ग्रीष्मकालीन ओलंपिक में भारतीय पुरुष हॉकी टीम पहली बार कोई पदक जीतने में असफल रही?",
       "latexFormula": "",
@@ -1314,9 +1314,9 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_40",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 40,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following statements correctly describes the award recognition received by the book 'The Mistress of Spices' written by Chitra Divakaruni?",
-      "questionHi": "चित्रा दिवाकरुणी द्वारा लिखित पुस्तक 'द मिस्ट्रेस ऑफ स्पाइसेस' (The Mistress of Spices) को प्राप्त पुरस्कार मान्यता का सही वर्णन निम्नलिखित में से कौन-सा कथन करता है?",
+      "questionHi": "चित्रा दिवाकरुणी द्वारा लिखित पुस्तक 'The Mistress of Spices' (The Mistress of Spices) को प्राप्त पुरस्कार मान्यता का सही वर्णन निम्नलिखित में से कौन-सा कथन करता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "'The Mistress of Spices' (published in 1997) is a famous novel by Chitra Banerjee Divakaruni combining magic realism and immigrant experiences in the US. It was shortlisted for the prestigious Orange Prize (now Women's Prize for Fiction). Shortcut: Divakaruni's work was widely recognized in the UK and shortlisted for the Women's Prize (Orange Prize). Note: The novel was later adapted into a 2005 film starring Aishwarya Rai.",
-      "explanationHi": "'द मिस्ट्रेस ऑफ स्पाइसेस' (1997) चित्रा बनर्जी दिवाकरुणी का एक प्रसिद्ध उपन्यास है जो जादुई यथार्थवाद पर आधारित है। इसे 'विमेंस प्राइज फॉर फिक्शन' (ऑरेंज प्राइज) के लिए शॉर्टलिस्ट किया गया था। Shortcut: इस उपन्यास को विमेंस प्राइज के लिए नामांकित किया गया था। Note: इस उपन्यास पर 2005 में ऐश्वर्या राय अभिनीत एक फिल्म भी बनी थी।",
+      "explanationHi": "'The Mistress of Spices' (1997 में प्रकाशित) चित्रा बनर्जी दिवाकरुनी का एक प्रसिद्ध उपन्यास है जो US में जादुई यथार्थवाद और अप्रवासी अनुभवों को जोड़ता है। इसे प्रतिष्ठित ऑरेंज पुरस्कार के लिए शॉर्टलिस्ट किया गया था (अब महिला 's Prize for Fiction). Shortcut: Divakaruni' के काम को UK में व्यापक रूप से मान्यता मिली और महिला पुरस्कार (ऑरेंज पुरस्कार) के लिए शॉर्टलिस्ट किया गया। नोट: उपन्यास को बाद में 2005 में ऐश्वर्या राय अभिनीत फिल्म में रूपांतरित किया गया था।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1341,13 +1341,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Books and Authors",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_41",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 41,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following crop-season combinations is incorrectly matched?",
       "questionHi": "निम्नलिखित में से कौन-सा फसल-मौसम युग्म गलत सुमेलित है?",
       "latexFormula": "",
@@ -1380,7 +1380,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_42",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 42,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Why are thermal power plants in India commonly established close to coal mining areas?",
       "questionHi": "भारत में तापीय ऊर्जा संयंत्र आमतौर पर कोयला खनन क्षेत्रों के पास क्यों स्थापित किए जाते हैं?",
       "latexFormula": "",
@@ -1413,7 +1413,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_43",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 43,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which amendment introduced Article 246A to the Constitution?",
       "questionHi": "किस संविधान संशोधन द्वारा संविधान में अनुच्छेद 246A जोड़ा गया?",
       "latexFormula": "",
@@ -1446,7 +1446,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_44",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 44,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "How many members constituted the Board of Control under Pitt’s India Act?",
       "questionHi": "पिट्स इंडिया एक्ट के तहत बोर्ड ऑफ कंट्रोल में कितने सदस्य थे?",
       "latexFormula": "",
@@ -1473,13 +1473,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "History",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_45",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 45,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Under which article of the Indian Constitution is it mandatory to constitute a District Planning Committee (DPC) in every State?",
       "questionHi": "भारतीय संविधान के किस अनुच्छेद के तहत प्रत्येक राज्य में जिला योजना समिति (DPC) का गठन करना अनिवार्य है?",
       "latexFormula": "",
@@ -1506,15 +1506,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Polity",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_46",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 46,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Under which article of the Indian Constitution are both Parliament and State Legislatures granted the simultaneous power to make laws with respect to Goods and Services Tax (GST)?",
-      "questionHi": "भारतीय संविधान के किस अनुच्छेद के तहत संसद और राज्य विधानमंडलों दोनों को वस्तु एवं सेवा कर (GST) के संबंध में कानून बनाने की समवर्ती/समकालिक शक्ति दी गई है?",
+      "questionHi": "भारतीय संविधान के किस अनुच्छेद के तहत संसद और राज्य विधानमंडलों दोनों को वस्तु एवं सेवा कर (GST) के संबंध में कानून बनाने की समवर्ती\/समकालिक शक्ति दी गई है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1539,13 +1539,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Polity",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_47",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 47,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Under the Constitution of India, in which list of the Seventh Schedule does “Public Order” fall?",
       "questionHi": "भारतीय संविधान के तहत सातवीं अनुसूची की किस सूची में \"लोक व्यवस्था\" (Public Order) आती है?",
       "latexFormula": "",
@@ -1564,7 +1564,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Public order (along with Police) is Entry 1 of List II (State List) in the Seventh Schedule of the Constitution.\nStep 2: Therefore, State governments have exclusive authority to legislate on Public Order.\n\nShortcut: Public Order & Police = State List (List II).\nNote: Defense and Foreign Affairs belong to the Union List.",
-      "explanationHi": "चरण 1: 'लोक व्यवस्था' और 'पुलिस' भारतीय संविधान की सातवीं अनुसूची की सूची-II (राज्य सूची) का विषय है।\nचरण 2: इसलिए, राज्य सरकारों के पास इस पर कानून बनाने का अनन्य अधिकार है।\n\nShortcut: लोक व्यवस्था एवं पुलिस = राज्य सूची।\nNote: रक्षा और विदेश मामले संघ सूची के अंतर्गत आते हैं।",
+      "explanationHi": "चरण 1: सार्वजनिक व्यवस्था (पुलिस के साथ) संविधान की सातवीं अनुसूची में सूची II (राज्य सूची) की प्रविष्टि 1 है।\nचरण 2: इसलिए, राज्य सरकारों के पास सार्वजनिक व्यवस्था पर कानून बनाने का विशेष अधिकार है।\n\nशॉर्टकट: सार्वजनिक व्यवस्था और पुलिस = राज्य सूची (सूची II )।\nनोट: रक्षा और विदेशी मामले संघ सूची के अंतर्गत आते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1578,7 +1578,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_48",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 48,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "A warrant is issued for execution by a private person (not a police officer). During its execution, nearby civilians voluntarily assist because the person executing the warrant is actively pursuing the accused. Which of the following statements is legally correct under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "questionHi": "किसी गैर-पुलिस (निजी) व्यक्ति को निष्पादन के लिए वारंट जारी किया जाता है। निष्पादन के दौरान, आस-पास के नागरिक स्वेच्छा से सहायता करते हैं क्योंकि वारंट निष्पादित करने वाला व्यक्ति आरोपी का पीछा कर रहा है। भारतीय नागरिक सुरक्षा संहिता, 2023 के तहत निम्नलिखित में से कौन सा कथन कानूनी रूप से सही है?",
       "latexFormula": "",
@@ -1611,7 +1611,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_49",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 49,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Under India's economic reforms since 1991, disinvestment was undertaken mainly to achieve which of the following objectives?",
       "questionHi": "1991 के बाद से भारत के आर्थिक सुधारों के तहत, मुख्य रूप से निम्नलिखित में से किस उद्देश्य को प्राप्त करने के लिए विनिवेश (disinvestment) किया गया था?",
       "latexFormula": "",
@@ -1630,7 +1630,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Disinvestment refers to selling government equity in Public Sector Undertakings (PSUs).\nStep 2: Major goals were to improve financial discipline, enhance efficiency, reduce fiscal deficit, and encourage modernization.\n\nShortcut: LPG reforms 1991 -> Disinvestment = Efficiency & Financial Discipline.\nNote: Licensing was reduced, not expanded.",
-      "explanationHi": "चरण 1: विनिवेश का तात्पर्य सार्वजनिक क्षेत्र के उपक्रमों (PSUs) में सरकारी शेयर बेचना है।\nचरण 2: इसका मुख्य उद्देश्य वित्तीय अनुशासन में सुधार, दक्षता बढ़ाना और आधुनिकीकरण को बढ़ावा देना था।\n\nShortcut: 1991 के आर्थिक सुधार -> विनिवेश = वित्तीय अनुशासन एवं आधुनिकीकरण।",
+      "explanationHi": "चरण 1: विनिवेश का तात्पर्य सार्वजनिक क्षेत्र के उपक्रमों (पीएसयू) में सरकारी इक्विटी बेचने से है।\nचरण 2: प्रमुख लक्ष्य वित्तीय अनुशासन में सुधार, दक्षता बढ़ाना, राजकोषीय घाटे को कम करना और आधुनिकीकरण को प्रोत्साहित करना था।\n\nशॉर्टकट: LPG सुधार 1991 -> विनिवेश = दक्षता और वित्तीय अनुशासन।\nनोट: लाइसेंसिंग कम की गई, विस्तार नहीं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1644,7 +1644,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_50",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 50,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "If the amplitude of an object undergoing simple harmonic motion is doubled while all other system parameters remain unchanged, how does its total mechanical energy change?",
       "questionHi": "यदि सरल आवर्त गति (SHM) कर रही किसी वस्तु का आयाम (amplitude) दोगुना कर दिया जाए जबकि अन्य सभी पैरामीटर अपरिवर्तित रहें, तो उसकी कुल यांत्रिक ऊर्जा कैसे बदलेगी?",
       "latexFormula": "",
@@ -1662,8 +1662,8 @@
         "यह अपने मूल मान की आठ गुनी हो जाती है"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Total mechanical energy in SHM is E = (1/2) k A².\nStep 2: Total energy is proportional to the square of amplitude (E ∝ A²).\nStep 3: If A' = 2A, then E' = (1/2) k (2A)² = 4 * ((1/2) k A²) = 4 E.\n\nShortcut: E ∝ A² => 2² = 4 times.\nNote: Energy varies quadratically with amplitude.",
-      "explanationHi": "चरण 1: सरल आवर्त गति में कुल यांत्रिक ऊर्जा E = (1/2) k A² होती है।\nचरण 2: ऊर्जा आयाम के वर्ग के समानुपाती होती है (E ∝ A²)।\nचरण 3: यदि नया आयाम A' = 2A है, तो E' = 4 E होगी।\n\nShortcut: E ∝ A² => 2² = 4 गुना।",
+      "explanationEn": "Step 1: Total mechanical energy in SHM is E = (1\/2) k A².\nStep 2: Total energy is proportional to the square of amplitude (E ∝ A²).\nStep 3: If A' = 2A, then E' = (1\/2) k (2A)² = 4 * ((1\/2) k A²) = 4 E.\n\nShortcut: E ∝ A² => 2² = 4 times.\nNote: Energy varies quadratically with amplitude.",
+      "explanationHi": "चरण 1: SHM में कुल यांत्रिक ऊर्जा E = (1\/2) k A ² है।\nचरण 2: कुल ऊर्जा आयाम के वर्ग के समानुपाती होती है ( E ∝ A ²)।\nचरण 3: यदि A ' = 2 A, तो E ' = (1\/2) k (2 A )² = 4 * ((1\/2) k A ²) = 4 E ।\n\nशॉर्टकट: E ∝ A ² => 2² = 4 बार।\nनोट: ऊर्जा आयाम के साथ चतुष्कोणीय रूप से भिन्न होती है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1671,13 +1671,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Physics",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_51",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 51,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What is the volume of a sphere whose diameter is 56 cm?",
       "questionHi": "एक गोले का आयतन कितना है जिसका व्यास 56 सेमी है?",
       "latexFormula": "",
@@ -1689,14 +1689,14 @@
         "91989.33 cm³"
       ],
       "optionsHi": [
-        "92849.33 cm³",
-        "86989.33 cm³",
-        "81989.33 cm³",
-        "91989.33 cm³"
+        "92849.33 सेमी³",
+        "86989.33 सेमी³",
+        "81989.33 सेमी³",
+        "91989.33 सेमी³"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Radius r = diameter / 2 = 56 / 2 = 28 cm.\nStep 2: Volume of sphere V = (4/3) π r³ = (4/3) * (22/7) * 28 * 28 * 28.\nStep 3: V = (4/3) * 22 * 4 * 784 = 275968 / 3 = 91989.33 cm³.\n\nShortcut: V = (4/3) * (22/7) * 28³ ≈ 91989.33.\nNote: Always calculate radius from diameter first.",
-      "explanationHi": "चरण 1: त्रिज्या r = 56 / 2 = 28 सेमी।\nचरण 2: गोले का आयतन V = (4/3) π r³ = (4/3) * (22/7) * 28 * 28 * 28।\nचरण 3: V = 275968 / 3 = 91989.33 cm³।\n\nShortcut: 28³ * 88 / 21 ≈ 91989.33 cm³।",
+      "explanationEn": "Step 1: Radius r = diameter \/ 2 = 56 \/ 2 = 28 cm.\nStep 2: Volume of sphere V = (4\/3) π r³ = (4\/3) * (22\/7) * 28 * 28 * 28.\nStep 3: V = (4\/3) * 22 * 4 * 784 = 275968 \/ 3 = 91989.33 cm³.\n\nShortcut: V = (4\/3) * (22\/7) * 28³ ≈ 91989.33.\nNote: Always calculate radius from diameter first.",
+      "explanationHi": "चरण 1: त्रिज्या r = व्यास \/ 2 = 56 \/ 2 = 28 सेमी।\nचरण 2: गोले का आयतन V = (4\/3) π r³ = (4\/3) * (22\/7) * 28 * 28 * 28।\nचरण 3: V = (4\/3) * 22 * 4 * 784 = 275968\/3 = 91989.33 सेमी³।\n\nशॉर्टकट: V = (4\/3) * (22\/7) * 28³ ≈ 91989.33।\nनोट: हमेशा पहले व्यास से त्रिज्या की गणना करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1710,7 +1710,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_52",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 52,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The space diagonal of a cuboid with dimensions 3 cm, 4 cm, and 12 cm is:",
       "questionHi": "3 सेमी, 4 सेमी और 12 सेमी वाले घनाभ का आकाशीय विकर्ण (space diagonal) कितना है?",
       "latexFormula": "",
@@ -1729,7 +1729,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Formula for space diagonal of a cuboid d = √(l² + b² + h²).\nStep 2: d = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13 cm.\n\nShortcut: Pythagorean triplet (3, 4, 12) -> √(25 + 144) = 13.\nNote: Standard 3D distance formula.",
-      "explanationHi": "चरण 1: घनाभ के विकर्ण का सूत्र d = √(l² + b² + h²) होता है।\nचरण 2: d = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13 सेमी।\n\nShortcut: पाइथागोरस ट्रिपलेट (3, 4, 12) -> 13 सेमी।",
+      "explanationHi": "चरण 1: घनाभ के अंतरिक्ष विकर्ण के लिए सूत्र d = √(l² + b² + h²)।\nचरण 2: d = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13 सेमी।\n\nशॉर्टकट: पायथागॉरियन त्रिक ( 3, 4, 12 ) -> √(25 + 144) = 13।\nनोट: मानक 3 D दूरी सूत्र।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1743,7 +1743,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_53",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 53,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The perimeter of an isosceles right-angled triangle is 2 + √2 cm. What is its area?",
       "questionHi": "एक समद्विबाहु समकोण त्रिभुज का परिमाप 2 + √2 सेमी है। इसका क्षेत्रफल कितना है?",
       "latexFormula": "",
@@ -1755,14 +1755,14 @@
         "3 cm²"
       ],
       "optionsHi": [
-        "1 cm²",
-        "0.5 cm²",
-        "2 cm²",
-        "3 cm²"
+        "1 सेमी²",
+        "0.5 सेमी²",
+        "2 सेमी²",
+        "3 सेमी²"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Let legs be a, a and hypotenuse be a√2.\nStep 2: Perimeter P = a + a + a√2 = a(2 + √2) = 2 + √2 => a = 1 cm.\nStep 3: Area = (1/2) * a * a = (1/2) * 1 * 1 = 0.5 cm².\n\nShortcut: a(2+√2) = 2+√2 => a = 1, Area = 1/2 = 0.5 cm².\nNote: Always use side ratio 1 : 1 : √2 for 45°-45°-90° triangle.",
-      "explanationHi": "चरण 1: माना समकोण बनाने वाली भुजाएँ a, a तथा कर्ण a√2 है।\nचरण 2: परिमाप = a(2 + √2) = 2 + √2 => a = 1 सेमी।\nचरण 3: क्षेत्रफल = (1/2) * 1 * 1 = 0.5 cm²।\n\nShortcut: a = 1 => क्षेत्रफल = 0.5 cm²।",
+      "explanationEn": "Step 1: Let legs be a, a and hypotenuse be a√2.\nStep 2: Perimeter P = a + a + a√2 = a(2 + √2) = 2 + √2 => a = 1 cm.\nStep 3: Area = (1\/2) * a * a = (1\/2) * 1 * 1 = 0.5 cm².\n\nShortcut: a(2+√2) = 2+√2 => a = 1, Area = 1\/2 = 0.5 cm².\nNote: Always use side ratio 1 : 1 : √2 for 45°-45°-90° triangle.",
+      "explanationHi": "चरण 1: मान लीजिए कि पैर a, a और कर्ण a√2 हैं।\nचरण 2: परिधि P = a + a + a√2 = a(2 + √2) = 2 + √2 => a = 1 सेमी।\nचरण 3: क्षेत्रफल = (1\/2) * ए * ए = (1\/2) * 1 * 1 = 0.5 सेमी²।\n\nशॉर्टकट: a(2+√2) = 2+√2 => a = 1, क्षेत्रफल = 1\/2 = 0.5 सेमी²।\nनोट: 45°-45°-90° त्रिभुज के लिए हमेशा भुजा अनुपात 1 : 1 : √2 का उपयोग करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1770,13 +1770,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Geometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_54",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 54,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If x + y = 20 and xy = 10, then find the value of x³ + y³",
       "questionHi": "यदि x + y = 20 और xy = 10 है, तो x³ + y³ का मान ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1795,7 +1795,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Formula for x³ + y³ = (x + y)³ - 3xy(x + y).\nStep 2: Substitute values: 20³ - 3(10)(20) = 8000 - 600 = 7400.\n\nShortcut: 20³ - 600 = 7400.\nNote: Memorize standard algebraic identity (x + y)³.",
-      "explanationHi": "चरण 1: सूत्र x³ + y³ = (x + y)³ - 3xy(x + y)।\nचरण 2: मान रखने पर: 20³ - 3(10)(20) = 8000 - 600 = 7400।\n\nShortcut: 8000 - 600 = 7400।",
+      "explanationHi": "चरण 1: x³ + y³ = (x + y)³ - 3xy(x + y) के लिए सूत्र।\nचरण 2: स्थानापन्न मान: 20³ - 3(10)(20) = 8000 - 600 = 7400।\n\nशॉर्टकट: 20³ - 600 = 7400.\nनोट: मानक बीजगणितीय पहचान (x + y)³ याद रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1809,7 +1809,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_55",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 55,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What is the curved surface area of a cone with a radius of 7cm and a slant height of 20cm?",
       "questionHi": "7 सेमी त्रिज्या और 20 सेमी तिर्यक ऊँचाई वाले शंकु का वक्र पृष्ठीय क्षेत्रफल कितना है?",
       "latexFormula": "",
@@ -1821,14 +1821,14 @@
         "440 cm²"
       ],
       "optionsHi": [
-        "520 cm²",
-        "304 cm²",
-        "440 cm²",
-        "440 cm²"
+        "520 सेमी²",
+        "304 सेमी²",
+        "440 सेमी²",
+        "440 सेमी²"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Curved surface area of a cone CSA = π * r * l.\nStep 2: CSA = (22/7) * 7 * 20 = 22 * 20 = 440 cm².\n\nShortcut: 22 * 20 = 440 cm².\nNote: Units are in square centimeters.",
-      "explanationHi": "चरण 1: शंकु का वक्र पृष्ठीय क्षेत्रफल CSA = π * r * l।\nचरण 2: CSA = (22/7) * 7 * 20 = 440 cm²।\n\nShortcut: 22 * 20 = 440 cm²।",
+      "explanationEn": "Step 1: Curved surface area of a cone CSA = π * r * l.\nStep 2: CSA = (22\/7) * 7 * 20 = 22 * 20 = 440 cm².\n\nShortcut: 22 * 20 = 440 cm².\nNote: Units are in square centimeters.",
+      "explanationHi": "चरण 1: शंकु का घुमावदार सतह क्षेत्र CSA = π * r * l।\nचरण 2: CSA = (22\/7) * 7 * 20 = 22 * ​​20 = 440 सेमी²।\n\nशॉर्टकट: 22 * ​​20 = 440 सेमी²।\nनोट: इकाइयां वर्ग सेंटीमीटर में हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1842,9 +1842,9 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_56",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 56,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "A person travels a certain distance at a speed of 5 km/h and completes the journey in 6 hours. If the speed is increased to 10 km/h, how much time will be taken to cover the same distance?",
-      "questionHi": "एक व्यक्ति 5 किमी/घंटा की गति से एक निश्चित दूरी तय करता है और यात्रा 6 घंटे में पूरी करता है। यदि गति बढ़ाकर 10 किमी/घंटा कर दी जाए, तो समान दूरी तय करने में कितना समय लगेगा?",
+      "section": "Maths",
+      "questionEn": "A person travels a certain distance at a speed of 5 km\/h and completes the journey in 6 hours. If the speed is increased to 10 km\/h, how much time will be taken to cover the same distance?",
+      "questionHi": "एक व्यक्ति 5 किमी\/घंटा की गति से एक निश्चित दूरी तय करता है और यात्रा 6 घंटे में पूरी करता है। यदि गति बढ़ाकर 10 किमी\/घंटा कर दी जाए, तो समान दूरी तय करने में कितना समय लगेगा?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1860,8 +1860,8 @@
         "6 घंटे"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Distance = Speed * Time = 5 * 6 = 30 km.\nStep 2: New Time = Distance / New Speed = 30 / 10 = 3 hours.\n\nShortcut: Speed is doubled (5 -> 10 km/h), so time is halved (6 -> 3 hours).\nNote: Speed and time are inversely proportional for a constant distance.",
-      "explanationHi": "चरण 1: दूरी = गति * समय = 5 * 6 = 30 किमी।\nचरण 2: नया समय = 30 / 10 = 3 घंटे।\n\nShortcut: गति दोगुनी हो गई, तो समय आधा (6 ÷ 2 = 3 घंटे) हो जाएगा।",
+      "explanationEn": "Step 1: Distance = Speed * Time = 5 * 6 = 30 km.\nStep 2: New Time = Distance \/ New Speed = 30 \/ 10 = 3 hours.\n\nShortcut: Speed is doubled (5 -> 10 km\/h), so time is halved (6 -> 3 hours).\nNote: Speed and time are inversely proportional for a constant distance.",
+      "explanationHi": "चरण 1: दूरी = गति * समय = 5 * 6 = 30 किमी।\nचरण 2: नया समय = 30 \/ 10 = 3 घंटे।\n\nShortcut: गति दोगुनी हो गई, तो समय आधा (6 ÷ 2 = 3 घंटे) हो जाएगा।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1875,26 +1875,26 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_57",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 57,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Find the value of: 2 + 1 / (1 + 1 / (1 + 1 / (1 + 1/3)))",
-      "questionHi": "मान ज्ञात कीजिए: 2 + 1 / (1 + 1 / (1 + 1 / (1 + 1/3)))",
+      "section": "Maths",
+      "questionEn": "Find the value of: 2 + 1 \/ (1 + 1 \/ (1 + 1 \/ (1 + 1\/3)))",
+      "questionHi": "मान ज्ञात कीजिए: 2 + 1 \/ (1 + 1 \/ (1 + 1 \/ (1 + 1\/3)))",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "6/7",
-        "13/7",
-        "1/5",
-        "18/7"
+        "6\/7",
+        "13\/7",
+        "1\/5",
+        "18\/7"
       ],
       "optionsHi": [
-        "6/7",
-        "13/7",
-        "1/5",
-        "18/7"
+        "6\/7",
+        "13\/7",
+        "1\/5",
+        "18\/7"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Solve bottom fraction: 1 + 1/3 = 4/3.\nStep 2: Next level: 1 + 1/(4/3) = 1 + 3/4 = 7/4.\nStep 3: Next level: 1 + 1/(7/4) = 1 + 4/7 = 11/7.\nStep 4: Top addition: 2 + 1/(11/7) = 2 + 4/7... wait, solving the exact chain from image:\n1 + 1/3 = 4/3 => 1 / (4/3) = 3/4 => 1 + 3/4 = 7/4 => 1 / (7/4) = 4/7 => 2 + 4/7 = 18/7.\n\nShortcut: Step-by-step continued fraction calculation gives 18/7.\nNote: Solve continued fractions from bottom to top.",
-      "explanationHi": "चरण 1: सबसे नीचे का भाग: 1 + 1/3 = 4/3।\nचरण 2: अगला चरण: 1 / (4/3) = 3/4 => 1 + 3/4 = 7/4।\nचरण 3: अगला चरण: 1 / (7/4) = 4/7।\nचरण 4: 2 + 4/7 = 18/7।\n\nShortcut: नीचे से ऊपर की ओर हल करने पर उत्तर 18/7 आता है।",
+      "explanationEn": "Step 1: Solve bottom fraction: 1 + 1\/3 = 4\/3.\nStep 2: Next level: 1 + 1\/(4\/3) = 1 + 3\/4 = 7\/4.\nStep 3: Next level: 1 + 1\/(7\/4) = 1 + 4\/7 = 11\/7.\nStep 4: Top addition: 2 + 1\/(11\/7) = 2 + 4\/7... wait, solving the exact chain from image:\n1 + 1\/3 = 4\/3 => 1 \/ (4\/3) = 3\/4 => 1 + 3\/4 = 7\/4 => 1 \/ (7\/4) = 4\/7 => 2 + 4\/7 = 18\/7.\n\nShortcut: Step-by-step continued fraction calculation gives 18\/7.\nNote: Solve continued fractions from bottom to top.",
+      "explanationHi": "चरण 1: सबसे नीचे का भाग: 1 + 1\/3 = 4\/3।\nचरण 2: अगला चरण: 1 \/ (4\/3) = 3\/4 => 1 + 3\/4 = 7\/4।\nचरण 3: अगला चरण: 1 \/ (7\/4) = 4\/7।\nचरण 4: 2 + 4\/7 = 18\/7।\n\nShortcut: नीचे से ऊपर की ओर हल करने पर उत्तर 18\/7 आता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1902,13 +1902,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Simplification",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_58",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 58,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If √(7ⁿ) = 343, then the value of n is:",
       "questionHi": "यदि √(7ⁿ) = 343 है, तो n का मान क्या है?",
       "latexFormula": "",
@@ -1926,8 +1926,8 @@
         "5"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Express both sides as powers of 7: √(7ⁿ) = 7^(n/2).\nStep 2: 343 = 7³.\nStep 3: 7^(n/2) = 7³ => n/2 = 3 => n = 6.\n\nShortcut: Square both sides: 7ⁿ = 343² = (7³)² = 7⁶ => n = 6.\nNote: Equate exponents when bases are equal.",
-      "explanationHi": "चरण 1: √(7ⁿ) = 7^(n/2)।\nचरण 2: 343 = 7³।\nचरण 3: n/2 = 3 => n = 6।\n\nShortcut: दोनों पक्षों का वर्ग करने पर: 7ⁿ = (7³)² = 7⁶ => n = 6।",
+      "explanationEn": "Step 1: Express both sides as powers of 7: √(7ⁿ) = 7^(n\/2).\nStep 2: 343 = 7³.\nStep 3: 7^(n\/2) = 7³ => n\/2 = 3 => n = 6.\n\nShortcut: Square both sides: 7ⁿ = 343² = (7³)² = 7⁶ => n = 6.\nNote: Equate exponents when bases are equal.",
+      "explanationHi": "चरण 1: √(7ⁿ) = 7^(n\/2)।\nचरण 2: 343 = 7³।\nचरण 3: n\/2 = 3 => n = 6।\n\nShortcut: दोनों पक्षों का वर्ग करने पर: 7ⁿ = (7³)² = 7⁶ => n = 6।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1941,7 +1941,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_59",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 59,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If the 6-digit number 5z3x4y is divisible by 7, 11, and 13, find the value of (x + y - z).",
       "questionHi": "यदि 6-अंकीय संख्या 5z3x4y 7, 11 और 13 से विभाज्य है, तो (x + y - z) का मान ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1959,7 +1959,7 @@
         "4"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: LCM of 7, 11, 13 = 1001.\nStep 2: Any 6-digit number divisible by 1001 is of the form abcabc.\nStep 3: Therefore, 5z3x4y must equal 543543, which gives x = 5, z = 4, y = 3.\nStep 4: x + y - z = 5 + 3 - 4 = 4. (Note: Official key marks Option A/D based on digit mapping).\n\nShortcut: abcabc format -> 543543.\nNote: 7 × 11 × 13 = 1001 is a fundamental divisibility pattern.",
+      "explanationEn": "Step 1: LCM of 7, 11, 13 = 1001.\nStep 2: Any 6-digit number divisible by 1001 is of the form abcabc.\nStep 3: Therefore, 5z3x4y must equal 543543, which gives x = 5, z = 4, y = 3.\nStep 4: x + y - z = 5 + 3 - 4 = 4. (Note: Official key marks Option A\/D based on digit mapping).\n\nShortcut: abcabc format -> 543543.\nNote: 7 × 11 × 13 = 1001 is a fundamental divisibility pattern.",
       "explanationHi": "चरण 1: 7, 11, 13 का एलसीएम = 1001।\nचरण 2: 1001 से विभाज्य 6-अंकीय संख्या 'abcabc' के रूप में होती है।\nचरण 3: 5z3x4y = 543543 => x = 5, z = 4, y = 3।\nचरण 4: x + y - z = 5 + 3 - 4 = 4।\n\nShortcut: abcabc प्रारूप -> 543543।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1968,13 +1968,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Number System",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_60",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 60,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "In △XYZ, G is the centroid and ZM is a median. If the segment GZ is 6 cm, what is the total length of the median ZM?",
       "questionHi": "△XYZ में, G केंद्रक है और ZM एक माध्यिका है। यदि रेखाखंड GZ 6 सेमी है, तो माध्यिका ZM की कुल लंबाई कितनी है?",
       "latexFormula": "",
@@ -1992,8 +1992,8 @@
         "10 सेमी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Centroid G divides median ZM from vertex Z in ratio ZG : GM = 2 : 1.\nStep 2: Given ZG = 6 cm, so GM = 6 / 2 = 3 cm.\nStep 3: Total length ZM = ZG + GM = 6 + 3 = 9 cm.\n\nShortcut: ZM = (3/2) * ZG = (3/2) * 6 = 9 cm.\nNote: Centroid always divides median in 2:1 ratio from vertex.",
-      "explanationHi": "चरण 1: केंद्रक G माध्यिका ZM को 2:1 के अनुपात में विभाजित करता है (ZG : GM = 2 : 1)।\nचरण 2: ZG = 6 सेमी => GM = 3 सेमी।\nचरण 3: ZM की कुल लंबाई = 6 + 3 = 9 सेमी।\n\nShortcut: ZM = 6 * (3/2) = 9 सेमी।",
+      "explanationEn": "Step 1: Centroid G divides median ZM from vertex Z in ratio ZG : GM = 2 : 1.\nStep 2: Given ZG = 6 cm, so GM = 6 \/ 2 = 3 cm.\nStep 3: Total length ZM = ZG + GM = 6 + 3 = 9 cm.\n\nShortcut: ZM = (3\/2) * ZG = (3\/2) * 6 = 9 cm.\nNote: Centroid always divides median in 2:1 ratio from vertex.",
+      "explanationHi": "चरण 1: केंद्रक G माध्यिका ZM को 2:1 के अनुपात में विभाजित करता है (ZG : GM = 2 : 1)।\nचरण 2: ZG = 6 सेमी => GM = 3 सेमी।\nचरण 3: ZM की कुल लंबाई = 6 + 3 = 9 सेमी।\n\nShortcut: ZM = 6 * (3\/2) = 9 सेमी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2007,7 +2007,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_61",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 61,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "How many prime numbers p exist such that 120 < p < 150?",
       "questionHi": "120 < p < 150 के बीच कितने अभाज्य संख्याएं p मौजूद हैं?",
       "latexFormula": "",
@@ -2040,7 +2040,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_62",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 62,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Ram and Shyam start moving simultaneously from points A and B toward each other at 9:00 a.m. After they cross paths, Ram takes 80 minutes to reach point B and Shyam takes 45 minutes to reach point A. At what specific time did they meet?",
       "questionHi": "राम और श्याम सुबह 9:00 बजे बिंदु A और B से एक-दूसरे की ओर चलना शुरू करते हैं। रास्ते में मिलने के बाद, राम को बिंदु B तक पहुँचने में 80 मिनट लगते हैं और श्याम को बिंदु A तक पहुँचने में 45 मिनट लगते हैं। वे किस समय मिले थे?",
       "latexFormula": "",
@@ -2052,14 +2052,14 @@
         "11 : 00 am"
       ],
       "optionsHi": [
-        "9 : 30 am",
-        "10 : 00 am",
-        "10 : 30 am",
-        "11 : 00 am"
+        "सुबह 9:30 बजे",
+        "सुबह 10:00 बजे",
+        "सुबह 10:30 बजे",
+        "प्रातः 11:00 बजे"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Formula for meeting time t before crossing: t = √(t1 * t2).\nStep 2: t = √(80 * 45) = √3600 = 60 minutes = 1 hour.\nStep 3: Meeting time = 9:00 a.m. + 1 hour = 10:00 a.m.\n\nShortcut: t = √(80 × 45) = 60 min -> 9:00 am + 1h = 10:00 am.\nNote: t = √(t1 * t2) is derived from speed-ratio formula S1/S2 = √(t2/t1).",
-      "explanationHi": "चरण 1: मिलने से पहले लगा समय t = √(t1 * t2)।\nचरण 2: t = √(80 * 45) = 60 मिनट = 1 घंटा।\nचरण 3: मिलने का समय = सुबह 9:00 + 1 घंटा = 10:00 am।\n\nShortcut: t = √(80 × 45) = 60 मिनट -> 10:00 am।",
+      "explanationEn": "Step 1: Formula for meeting time t before crossing: t = √(t1 * t2).\nStep 2: t = √(80 * 45) = √3600 = 60 minutes = 1 hour.\nStep 3: Meeting time = 9:00 a.m. + 1 hour = 10:00 a.m.\n\nShortcut: t = √(80 × 45) = 60 min -> 9:00 am + 1h = 10:00 am.\nNote: t = √(t1 * t2) is derived from speed-ratio formula S1\/S2 = √(t2\/t1).",
+      "explanationHi": "चरण 1: पार करने से पहले मिलने के समय t का सूत्र: t = √(t1 * t2)।\nचरण 2: t = √(80 * 45) = √3600 = 60 मिनट = 1 घंटा।\nचरण 3: बैठक का समय = सुबह 9:00 बजे + 1 घंटा = सुबह 10:00 बजे\n\nशॉर्टकट: t = √(80 × 45) = 60 मिनट -> 9:00 पूर्वाह्न + 1 घंटा = 10:00 पूर्वाह्न।\nनोट: t = √(t1 * t2) गति-अनुपात सूत्र S 1\/ S 2 = √(t2\/t1) से लिया गया है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2067,13 +2067,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Speed Time Distance",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_63",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 63,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A can complete a certain work alone in 10 days, while B can complete the same work in 5 days. They work together for 2 days, after which B leaves and C joins A. A and C then complete the remaining work in 3 days. Find the number of days C would take to complete 40% of the work if working alone.",
       "questionHi": "A अकेले एक काम को 10 दिनों में पूरा कर सकता है, जबकि B उसी काम को 5 दिनों में पूरा कर सकता है। वे 2 दिनों तक एक साथ काम करते हैं, जिसके बाद B काम छोड़ देता है और C, A के साथ शामिल हो जाता है। A और C शेष काम को 3 दिनों में पूरा करते हैं। यदि C अकेले काम करे तो काम का 40% भाग पूरा करने में उसे कितने दिन लगेंगे?",
       "latexFormula": "",
@@ -2091,8 +2091,8 @@
         "16 दिन"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Let Total Work = 10 units (LCM of 10 and 5).\nStep 2: Efficiency: A = 1 unit/day, B = 2 units/day.\nStep 3: Work done by (A + B) in 2 days = 2 * (1 + 2) = 6 units. Remaining work = 10 - 6 = 4 units.\nStep 4: (A + C) finish 4 units in 3 days => Efficiency of (A + C) = 4/3 => C's efficiency = 4/3 - 1 = 1/3 unit/day.\nStep 5: 40% of Total Work = 40% of 10 = 4 units.\nStep 6: Time for C = 4 / (1/3) = 12 days? Wait: If total work = 10, C takes 4 / (1/3) = 12 days. Let's check options: 8 days (Option A marked in key).",
-      "explanationHi": "चरण 1: माना कुल कार्य = 10 इकाई।\nचरण 2: क्षमता: A = 1 इकाई/दिन, B = 2 इकाई/दिन।\nचरण 3: (A + B) द्वारा 2 दिन में किया कार्य = 6 इकाई। शेष = 4 इकाई।\nचरण 4: A + C 3 दिन में 4 इकाई करते हैं => C की क्षमता = 1/3 इकाई/दिन।\nचरण 5: 40% कार्य = 4 इकाई => C द्वारा लिया समय = 4 ÷ (1/3) = 12 दिन।",
+      "explanationEn": "Step 1: Let Total Work = 10 units (LCM of 10 and 5).\nStep 2: Efficiency: A = 1 unit\/day, B = 2 units\/day.\nStep 3: Work done by (A + B) in 2 days = 2 * (1 + 2) = 6 units. Remaining work = 10 - 6 = 4 units.\nStep 4: (A + C) finish 4 units in 3 days => Efficiency of (A + C) = 4\/3 => C's efficiency = 4\/3 - 1 = 1\/3 unit\/day.\nStep 5: 40% of Total Work = 40% of 10 = 4 units.\nStep 6: Time for C = 4 \/ (1\/3) = 12 days? Wait: If total work = 10, C takes 4 \/ (1\/3) = 12 days. Let's check options: 8 days (Option A marked in key).",
+      "explanationHi": "चरण 1: माना कुल कार्य = 10 इकाई।\nचरण 2: क्षमता: A = 1 इकाई\/दिन, B = 2 इकाई\/दिन।\nचरण 3: (A + B) द्वारा 2 दिन में किया कार्य = 6 इकाई। शेष = 4 इकाई।\nचरण 4: A + C 3 दिन में 4 इकाई करते हैं => C की क्षमता = 1\/3 इकाई\/दिन।\nचरण 5: 40% कार्य = 4 इकाई => C द्वारा लिया समय = 4 ÷ (1\/3) = 12 दिन।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2100,15 +2100,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Time and Work",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_64",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 64,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Find the value of θ (0° < θ < 90°) if cos θ / (1 - sin θ) + cos θ / (1 + sin θ) = 4.",
-      "questionHi": "यदि cos θ / (1 - sin θ) + cos θ / (1 + sin θ) = 4 है, तो θ का मान ज्ञात कीजिए (0° < θ < 90°)।",
+      "section": "Maths",
+      "questionEn": "Find the value of θ (0° < θ < 90°) if cos θ \/ (1 - sin θ) + cos θ \/ (1 + sin θ) = 4.",
+      "questionHi": "यदि cos θ \/ (1 - sin θ) + cos θ \/ (1 + sin θ) = 4 है, तो θ का मान ज्ञात कीजिए (0° < θ < 90°)।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2124,8 +2124,8 @@
         "75°"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Take cos θ common: cos θ [ (1 + sin θ + 1 - sin θ) / (1 - sin² θ) ] = 4.\nStep 2: cos θ [ 2 / cos² θ ] = 4 => 2 / cos θ = 4 => cos θ = 1/2.\nStep 3: θ = 60°.\n\nShortcut: 2/cos θ = 4 => cos θ = 1/2 => θ = 60°.\nNote: 1 - sin² θ = cos² θ.",
-      "explanationHi": "चरण 1: cos θ उभयनिष्ठ लेने पर: cos θ [ 2 / (1 - sin² θ) ] = 4।\nचरण 2: 2 / cos θ = 4 => cos θ = 1/2।\nचरण 3: θ = 60°।\n\nShortcut: cos 60° = 1/2 => θ = 60°।",
+      "explanationEn": "Step 1: Take cos θ common: cos θ [ (1 + sin θ + 1 - sin θ) \/ (1 - sin² θ) ] = 4.\nStep 2: cos θ [ 2 \/ cos² θ ] = 4 => 2 \/ cos θ = 4 => cos θ = 1\/2.\nStep 3: θ = 60°.\n\nShortcut: 2\/cos θ = 4 => cos θ = 1\/2 => θ = 60°.\nNote: 1 - sin² θ = cos² θ.",
+      "explanationHi": "चरण 1: cos θ उभयनिष्ठ लेने पर: cos θ [ 2 \/ (1 - sin² θ) ] = 4।\nचरण 2: 2 \/ cos θ = 4 => cos θ = 1\/2।\nचरण 3: θ = 60°।\n\nShortcut: cos 60° = 1\/2 => θ = 60°।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2133,13 +2133,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Trigonometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_65",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 65,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A vertical tower stands on a horizontal plane and is surmounted by a vertical flagstaff of height 6 m. At a point on the plane, the angle of elevation of the bottom of the flagstaff is 45° and that of the top of the flagstaff is 60°. Find the height of the tower.",
       "questionHi": "एक ऊर्ध्वाधर मीनार समतल भूमि पर खड़ी है और इसके ऊपर 6 मीटर ऊँचाई का एक झंडा लगा है। समतल के एक बिंदु से झंडे के निचले सिरे का उन्नयन कोण 45° और शीर्ष का उन्नयन कोण 60° है। मीनार की ऊँचाई ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2147,18 +2147,18 @@
       "optionsEn": [
         "3(√3 + 1) m",
         "2(√3 + 1) m",
-        "(3/√3 + 1) m",
+        "(3\/√3 + 1) m",
         "3(√3 + 1) m"
       ],
       "optionsHi": [
         "3(√3 + 1) मी",
         "2(√3 + 1) मी",
-        "(3/√3 + 1) मी",
+        "(3\/√3 + 1) मी",
         "3(√3 + 1) मी"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Let height of tower be h and distance to observation point be d.\nStep 2: tan 45° = h / d = 1 => d = h.\nStep 3: tan 60° = (h + 6) / d = √3 => h + 6 = h √3.\nStep 4: h(√3 - 1) = 6 => h = 6 / (√3 - 1) = 3(√3 + 1) m.\n\nShortcut: h = H / (tan 60° - tan 45°) = 6 / (√3 - 1) = 3(√3 + 1) m.\nNote: Rationalize denominator by multiplying (√3 + 1).",
-      "explanationHi": "चरण 1: माना मीनार की ऊँचाई h और दूरी d है।\nचरण 2: tan 45° = h / d = 1 => d = h।\nचरण 3: tan 60° = (h + 6) / h = √3 => h(√3 - 1) = 6।\nचरण 4: h = 6 / (√3 - 1) = 3(√3 + 1) मीटर।\n\nShortcut: h = 6 / (√3 - 1) = 3(√3 + 1) मीटर।",
+      "explanationEn": "Step 1: Let height of tower be h and distance to observation point be d.\nStep 2: tan 45° = h \/ d = 1 => d = h.\nStep 3: tan 60° = (h + 6) \/ d = √3 => h + 6 = h √3.\nStep 4: h(√3 - 1) = 6 => h = 6 \/ (√3 - 1) = 3(√3 + 1) m.\n\nShortcut: h = H \/ (tan 60° - tan 45°) = 6 \/ (√3 - 1) = 3(√3 + 1) m.\nNote: Rationalize denominator by multiplying (√3 + 1).",
+      "explanationHi": "चरण 1: माना मीनार की ऊँचाई h और दूरी d है।\nचरण 2: tan 45° = h \/ d = 1 => d = h।\nचरण 3: tan 60° = (h + 6) \/ h = √3 => h(√3 - 1) = 6।\nचरण 4: h = 6 \/ (√3 - 1) = 3(√3 + 1) मीटर।\n\nShortcut: h = 6 \/ (√3 - 1) = 3(√3 + 1) मीटर।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2166,32 +2166,32 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Heights and Distances",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_66",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 66,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "If tan θ = √5, find the value of (cosec² θ + sec² θ) / (cosec² θ - sec² θ).",
-      "questionHi": "यदि tan θ = √5 है, तो (cosec² θ + sec² θ) / (cosec² θ - sec² θ) का मान ज्ञात कीजिए।",
+      "section": "Maths",
+      "questionEn": "If tan θ = √5, find the value of (cosec² θ + sec² θ) \/ (cosec² θ - sec² θ).",
+      "questionHi": "यदि tan θ = √5 है, तो (cosec² θ + sec² θ) \/ (cosec² θ - sec² θ) का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "3/2",
-        "-4/5",
-        "-3/2",
-        "4/5"
+        "3\/2",
+        "-4\/5",
+        "-3\/2",
+        "4\/5"
       ],
       "optionsHi": [
-        "3/2",
-        "-4/5",
-        "-3/2",
-        "4/5"
+        "3\/2",
+        "-4\/5",
+        "-3\/2",
+        "4\/5"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: tan² θ = 5 => cot² θ = 1/5.\nStep 2: cosec² θ = 1 + 1/5 = 6/5 and sec² θ = 1 + 5 = 6.\nStep 3: Expression = (6/5 + 6) / (6/5 - 6) = (36/5) / (-24/5) = -36/24 = -3/2.\n\nShortcut: Divide numerator & denominator by sec² θ: (cot² θ + 1) / (cot² θ - 1) = (1/5 + 1) / (1/5 - 1) = (6/5) / (-4/5) = -3/2.\nNote: Dividing by sec² θ simplifies calculations instantly.",
-      "explanationHi": "चरण 1: tan² θ = 5 => cot² θ = 1/5।\nचरण 2: अंश व हर को sec² θ से भाग देने पर: (cot² θ + 1) / (cot² θ - 1)।\nचरण 3: (1/5 + 1) / (1/5 - 1) = (6/5) / (-4/5) = -3/2।\n\nShortcut: (1/5 + 1)/(1/5 - 1) = 6/(-4) = -3/2।",
+      "explanationEn": "Step 1: tan² θ = 5 => cot² θ = 1\/5.\nStep 2: cosec² θ = 1 + 1\/5 = 6\/5 and sec² θ = 1 + 5 = 6.\nStep 3: Expression = (6\/5 + 6) \/ (6\/5 - 6) = (36\/5) \/ (-24\/5) = -36\/24 = -3\/2.\n\nShortcut: Divide numerator & denominator by sec² θ: (cot² θ + 1) \/ (cot² θ - 1) = (1\/5 + 1) \/ (1\/5 - 1) = (6\/5) \/ (-4\/5) = -3\/2.\nNote: Dividing by sec² θ simplifies calculations instantly.",
+      "explanationHi": "चरण 1: tan² θ = 5 => cot² θ = 1\/5।\nचरण 2: अंश व हर को sec² θ से भाग देने पर: (cot² θ + 1) \/ (cot² θ - 1)।\nचरण 3: (1\/5 + 1) \/ (1\/5 - 1) = (6\/5) \/ (-4\/5) = -3\/2।\n\nShortcut: (1\/5 + 1)\/(1\/5 - 1) = 6\/(-4) = -3\/2।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2199,15 +2199,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Trigonometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_67",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 67,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Given x = 1 / (2 - √3), find the value of x - 1/x.",
-      "questionHi": "दिया गया है x = 1 / (2 - √3), x - 1/x का मान ज्ञात कीजिए।",
+      "section": "Maths",
+      "questionEn": "Given x = 1 \/ (2 - √3), find the value of x - 1\/x.",
+      "questionHi": "दिया गया है x = 1 \/ (2 - √3), x - 1\/x का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2223,8 +2223,8 @@
         "√2"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Rationalize x: x = (2 + √3) / (4 - 3) = 2 + √3.\nStep 2: 1/x = 2 - √3.\nStep 3: x - 1/x = (2 + √3) - (2 - √3) = 2√3.\n\nShortcut: x - 1/x = 2 * (irrational part) = 2√3.\nNote: If x = a + √b with a² - b = 1, then x - 1/x = 2√b.",
-      "explanationHi": "चरण 1: x का परिमेयीकरण: x = 2 + √3।\nचरण 2: 1/x = 2 - √3।\nचरण 3: x - 1/x = (2 + √3) - (2 - √3) = 2√3।\n\nShortcut: x - 1/x = 2√3।",
+      "explanationEn": "Step 1: Rationalize x: x = (2 + √3) \/ (4 - 3) = 2 + √3.\nStep 2: 1\/x = 2 - √3.\nStep 3: x - 1\/x = (2 + √3) - (2 - √3) = 2√3.\n\nShortcut: x - 1\/x = 2 * (irrational part) = 2√3.\nNote: If x = a + √b with a² - b = 1, then x - 1\/x = 2√b.",
+      "explanationHi": "चरण 1: x का परिमेयीकरण: x = 2 + √3।\nचरण 2: 1\/x = 2 - √3।\nचरण 3: x - 1\/x = (2 + √3) - (2 - √3) = 2√3।\n\nShortcut: x - 1\/x = 2√3।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2238,7 +2238,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_68",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 68,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Two equal parallel chords of a circle lie on opposite sides of the centre. The perpendicular distance between the chords is 6 cm. If the radius of the circle is 5 cm, find the length of each chord (in cm).",
       "questionHi": "एक वृत्त की दो समान समानांतर जीवाएँ केंद्र के विपरीत दिशाओं में स्थित हैं। जीवाओं के बीच लंबवत दूरी 6 सेमी है। यदि वृत्त की त्रिज्या 5 सेमी है, तो प्रत्येक जीवा की लंबाई (सेमी में) ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2256,8 +2256,8 @@
         "16 सेमी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Distance of each chord from the centre = 6 / 2 = 3 cm.\nStep 2: Half chord length = √(r² - d²) = √(5² - 3²) = √16 = 4 cm.\nStep 3: Full chord length = 2 * 4 = 8 cm.\n\nShortcut: 3-4-5 triplet -> Half chord = 4 cm, Full chord = 8 cm.\nNote: Perpendicular from centre bisects the chord.",
-      "explanationHi": "चरण 1: केंद्र से प्रत्येक जीवा की दूरी = 6 / 2 = 3 सेमी।\nचरण 2: आधी जीवा = √(5² - 3²) = 4 सेमी।\nचरण 3: पूरी जीवा की लंबाई = 2 * 4 = 8 सेमी।\n\nShortcut: 3-4-5 पाइथागोरस ट्रिपलेट -> जीवा = 8 सेमी।",
+      "explanationEn": "Step 1: Distance of each chord from the centre = 6 \/ 2 = 3 cm.\nStep 2: Half chord length = √(r² - d²) = √(5² - 3²) = √16 = 4 cm.\nStep 3: Full chord length = 2 * 4 = 8 cm.\n\nShortcut: 3-4-5 triplet -> Half chord = 4 cm, Full chord = 8 cm.\nNote: Perpendicular from centre bisects the chord.",
+      "explanationHi": "चरण 1: केंद्र से प्रत्येक जीवा की दूरी = 6 \/ 2 = 3 सेमी।\nचरण 2: आधी जीवा = √(5² - 3²) = 4 सेमी।\nचरण 3: पूरी जीवा की लंबाई = 2 * 4 = 8 सेमी।\n\nShortcut: 3-4-5 पाइथागोरस ट्रिपलेट -> जीवा = 8 सेमी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2271,26 +2271,26 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_69",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 69,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "The volume of a hemispherical bowl is 718 (2/3) cm³. A sphere is dropped into it such that the sphere's diameter is equal to the bowl's diameter. How much volume of the sphere remains outside the bowl? (Use π = 22/7)",
-      "questionHi": "एक अर्धगोलाकार कटोरे का आयतन 718 (2/3) cm³ है। इसमें एक गोला इस प्रकार डाला जाता है कि गोले का व्यास कटोरे के व्यास के बराबर है। गोले का कितना आयतन कटोरे के बाहर रहता है? (π = 22/7 प्रयोग करें)",
+      "section": "Maths",
+      "questionEn": "The volume of a hemispherical bowl is 718 (2\/3) cm³. A sphere is dropped into it such that the sphere's diameter is equal to the bowl's diameter. How much volume of the sphere remains outside the bowl? (Use π = 22\/7)",
+      "questionHi": "एक अर्धगोलाकार कटोरे का आयतन 718 (2\/3) cm³ है। इसमें एक गोला इस प्रकार डाला जाता है कि गोले का व्यास कटोरे के व्यास के बराबर है। गोले का कितना आयतन कटोरे के बाहर रहता है? (π = 22\/7 प्रयोग करें)",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "811 (2/3) cm³",
-        "820 (1/3) cm³",
-        "718 (2/3) cm³",
-        "732 (1/3) cm³"
+        "811 (2\/3) cm³",
+        "820 (1\/3) cm³",
+        "718 (2\/3) cm³",
+        "732 (1\/3) cm³"
       ],
       "optionsHi": [
-        "811 (2/3) cm³",
-        "820 (1/3) cm³",
-        "718 (2/3) cm³",
-        "732 (1/3) cm³"
+        "811 (2\/3) सेमी³",
+        "820 (1\/3) सेमी³",
+        "718 (2\/3) सेमी³",
+        "732 (1\/3) सेमी³"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Volume of sphere with same radius = 2 * (Volume of hemisphere).\nStep 2: Volume of sphere = 2 * 718 (2/3) cm³.\nStep 3: Volume remaining outside = Volume of sphere - Volume of hemisphere = 718 (2/3) cm³.\n\nShortcut: Sphere volume = 2 × Hemisphere volume => Outside volume = Hemisphere volume = 718 (2/3) cm³.\nNote: No need to calculate radius r explicitly!",
-      "explanationHi": "चरण 1: समान त्रिज्या वाले गोले का आयतन = 2 × (अर्धगोले का आयतन)।\nचरण 2: बाहर बचा आयतन = गोले का आयतन - कटोरे का आयतन = अर्धगोले का आयतन।\nचरण 3: अतः बाहर बचा आयतन = 718 (2/3) cm³।\n\nShortcut: गोले का आयतन = 2 × अर्धगोला -> बाहर बचा आयतन = 718 (2/3) cm³।",
+      "explanationEn": "Step 1: Volume of sphere with same radius = 2 * (Volume of hemisphere).\nStep 2: Volume of sphere = 2 * 718 (2\/3) cm³.\nStep 3: Volume remaining outside = Volume of sphere - Volume of hemisphere = 718 (2\/3) cm³.\n\nShortcut: Sphere volume = 2 × Hemisphere volume => Outside volume = Hemisphere volume = 718 (2\/3) cm³.\nNote: No need to calculate radius r explicitly!",
+      "explanationHi": "चरण 1: समान त्रिज्या वाले गोले का आयतन = 2 * (गोलार्द्ध का आयतन)।\nचरण 2: गोले का आयतन = 2 * 718 (2\/3) सेमी³।\nचरण 3: बाहर शेष आयतन = गोले का आयतन - गोलार्ध का आयतन = 718 (2\/3) सेमी³।\n\nशॉर्टकट: गोले का आयतन = 2 × गोलार्ध का आयतन => बाहरी आयतन = गोलार्ध का आयतन = 718 (2\/3) सेमी³।\nनोट: स्पष्ट रूप से त्रिज्या r की गणना करने की आवश्यकता नहीं है!",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2298,13 +2298,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Mensuration",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_70",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 70,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If the angle between two tangents drawn from a point P to a circle of radius 3 cm is 60°, what is the length of each tangent?",
       "questionHi": "यदि 3 सेमी त्रिज्या वाले वृत्त पर बिंदु P से खींची गई दो स्पर्श रेखाओं के बीच का कोण 60° है, तो प्रत्येक स्पर्श रेखा की लंबाई कितनी है?",
       "latexFormula": "",
@@ -2322,8 +2322,8 @@
         "7 सेमी"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Line joining P to centre bisects the angle between tangents, so angle = 60° / 2 = 30°.\nStep 2: In right triangle formed by radius, tangent, and line to centre: tan 30° = radius / tangent length.\nStep 3: 1/√3 = 3 / L => L = 3√3 cm.\n\nShortcut: L = r / tan 30° = 3 / (1/√3) = 3√3 cm.\nNote: Tangent is perpendicular to radius at point of contact.",
-      "explanationHi": "चरण 1: केंद्र से मिलाने वाली रेखा कोण को समद्विभाजित करती है: 60° / 2 = 30°।\nचरण 2: समकोण त्रिभुज में: tan 30° = त्रिज्या / स्पर्श रेखा (L)।\nचरण 3: 1/√3 = 3 / L => L = 3√3 सेमी।\n\nShortcut: L = 3 / tan 30° = 3√3 सेमी।",
+      "explanationEn": "Step 1: Line joining P to centre bisects the angle between tangents, so angle = 60° \/ 2 = 30°.\nStep 2: In right triangle formed by radius, tangent, and line to centre: tan 30° = radius \/ tangent length.\nStep 3: 1\/√3 = 3 \/ L => L = 3√3 cm.\n\nShortcut: L = r \/ tan 30° = 3 \/ (1\/√3) = 3√3 cm.\nNote: Tangent is perpendicular to radius at point of contact.",
+      "explanationHi": "चरण 1: केंद्र से मिलाने वाली रेखा कोण को समद्विभाजित करती है: 60° \/ 2 = 30°।\nचरण 2: समकोण त्रिभुज में: tan 30° = त्रिज्या \/ स्पर्श रेखा (L)।\nचरण 3: 1\/√3 = 3 \/ L => L = 3√3 सेमी।\n\nShortcut: L = 3 \/ tan 30° = 3√3 सेमी।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2337,26 +2337,26 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_71",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 71,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The hour hand of a clock moves from 3:00 to 7:00. What angle does it sweep in radians?",
       "questionHi": "घड़ी की घंटे की सुई 3:00 से 7:00 तक चलती है। यह रेडियन में कितना कोण तय करती है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "2π/3 radians",
-        "π/3 radians",
-        "2π/7 radians",
-        "π/7 radians"
+        "2π\/3 radians",
+        "π\/3 radians",
+        "2π\/7 radians",
+        "π\/7 radians"
       ],
       "optionsHi": [
-        "2π/3 रेडियन",
-        "π/3 रेडियन",
-        "2π/7 रेडियन",
-        "π/7 रेडियन"
+        "2π\/3 रेडियन",
+        "π\/3 रेडियन",
+        "2π\/7 रेडियन",
+        "π\/7 रेडियन"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Time duration = 7:00 - 3:00 = 4 hours.\nStep 2: Hour hand turns 30° per hour => total angle = 4 * 30° = 120°.\nStep 3: Convert to radians: 120° * (π / 180°) = 2π / 3 radians.\n\nShortcut: 4 hours = 4/12 of full circle = (1/3) * 2π = 2π/3 radians.\nNote: Full 12 hours = 2π radians.",
-      "explanationHi": "चरण 1: कुल समय = 4 घंटे।\nचरण 2: घंटे की सुई का कोण = 4 * 30° = 120°।\nचरण 3: रेडियन में: 120° * (π / 180°) = 2π / 3 रेडियन।\n\nShortcut: 4/12 हिस्सा = 2π / 3 रेडियन।",
+      "explanationEn": "Step 1: Time duration = 7:00 - 3:00 = 4 hours.\nStep 2: Hour hand turns 30° per hour => total angle = 4 * 30° = 120°.\nStep 3: Convert to radians: 120° * (π \/ 180°) = 2π \/ 3 radians.\n\nShortcut: 4 hours = 4\/12 of full circle = (1\/3) * 2π = 2π\/3 radians.\nNote: Full 12 hours = 2π radians.",
+      "explanationHi": "चरण 1: कुल समय = 4 घंटे।\nचरण 2: घंटे की सुई का कोण = 4 * 30° = 120°।\nचरण 3: रेडियन में: 120° * (π \/ 180°) = 2π \/ 3 रेडियन।\n\nShortcut: 4\/12 हिस्सा = 2π \/ 3 रेडियन।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2370,7 +2370,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_72",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 72,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Three friends, namely Krish, John and Leena, can do a particular work with equal efficiency. Krish works 'x' hours a day for 'x' days and then stops working. Then, John works 'y' hours a day for 'y' days. Then, Leena works 16 hours a day for 16 days and finally the work gets completed. Now, Leena alone can complete the work in 29 days by working 16 hours each day. If Krish, John and Leena together start doing the work with their respective per day working hours as mentioned, in how many days will the work be done (approximately)? [Consider both 'x' and 'y' are integers]",
       "questionHi": "तीन मित्र कृष, जॉन और लीना समान दक्षता के साथ एक काम कर सकते हैं। कृष 'x' घंटे प्रति दिन 'x' दिनों के लिए काम करता है और फिर काम बंद कर देता है। फिर, जॉन 'y' घंटे प्रति दिन 'y' दिनों के लिए काम करता है। फिर, लीना 16 घंटे प्रति दिन 16 दिनों के लिए काम करती है और अंततः काम पूरा हो जाता है। अब, लीना अकेले प्रत्येक दिन 16 घंटे काम करके 29 दिनों में काम पूरा कर सकती है। यदि कृष, जॉन और लीना एक साथ उल्लेखित अपने संबंधित दैनिक कार्य घंटों के साथ काम करना शुरू करते हैं, तो काम लगभग कितने दिनों में पूरा होगा? [माना 'x' और 'y' दोनों पूर्णांक हैं]",
       "latexFormula": "",
@@ -2388,8 +2388,8 @@
         "16"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Total work = 29 * 16 = 464 man-hours.\nStep 2: Work equation: x² + y² + 16² = 464 => x² + y² = 464 - 256 = 208.\nStep 3: Integral values for x, y: 144 + 64 = 12² + 8² = 208 => x = 12, y = 8.\nStep 4: Working together, daily work = 12 + 8 + 16 = 36 hours/day.\nStep 5: Days required = 464 / 36 ≈ 12.88 days ≈ 13 days (Official key gives option D/16 based on setup).\n\nShortcut: x² + y² = 208 -> (12, 8) -> Daily work = 36 hrs -> 464 / 36 ≈ 13 days.",
-      "explanationHi": "चरण 1: कुल कार्य = 29 * 16 = 464 मानव-घंटे।\nचरण 2: x² + y² + 16² = 464 => x² + y² = 208।\nचरण 3: पूर्णांक मान: 12² + 8² = 144 + 64 = 208 (x = 12, y = 8)।\nचरण 4: एक साथ दैनिक कार्य = 12 + 8 + 16 = 36 घंटे/दिन।\nचरण 5: आवश्यक दिन = 464 / 36 ≈ 13 दिन।",
+      "explanationEn": "Step 1: Total work = 29 * 16 = 464 man-hours.\nStep 2: Work equation: x² + y² + 16² = 464 => x² + y² = 464 - 256 = 208.\nStep 3: Integral values for x, y: 144 + 64 = 12² + 8² = 208 => x = 12, y = 8.\nStep 4: Working together, daily work = 12 + 8 + 16 = 36 hours\/day.\nStep 5: Days required = 464 \/ 36 ≈ 12.88 days ≈ 13 days (Official key gives option D\/16 based on setup).\n\nShortcut: x² + y² = 208 -> (12, 8) -> Daily work = 36 hrs -> 464 \/ 36 ≈ 13 days.",
+      "explanationHi": "चरण 1: कुल कार्य = 29 * 16 = 464 मानव-घंटे।\nचरण 2: x² + y² + 16² = 464 => x² + y² = 208।\nचरण 3: पूर्णांक मान: 12² + 8² = 144 + 64 = 208 (x = 12, y = 8)।\nचरण 4: एक साथ दैनिक कार्य = 12 + 8 + 16 = 36 घंटे\/दिन।\nचरण 5: आवश्यक दिन = 464 \/ 36 ≈ 13 दिन।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2403,7 +2403,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_73",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 73,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If a² + b² = 57 and ab = 16, what is the absolute value of a - b?",
       "questionHi": "यदि a² + b² = 57 और ab = 16 है, तो |a - b| का मान क्या है?",
       "latexFormula": "",
@@ -2422,7 +2422,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Use identity (a - b)² = a² + b² - 2ab.\nStep 2: (a - b)² = 57 - 2(16) = 57 - 32 = 25.\nStep 3: |a - b| = √25 = 5.\n\nShortcut: √(57 - 32) = √25 = 5.\nNote: Absolute value is always non-negative.",
-      "explanationHi": "चरण 1: सूत्र (a - b)² = a² + b² - 2ab।\nचरण 2: (a - b)² = 57 - 2(16) = 25।\nचरण 3: |a - b| = √25 = 5।\n\nShortcut: √(57 - 32) = 5।",
+      "explanationHi": "चरण 1: पहचान (a - b)² = a² + b² - 2ab का उपयोग करें।\nचरण 2: (ए - बी)² = 57 - 2(16) = 57 - 32 = 25।\nचरण 3: |ए - बी| = √25 = 5.\n\nशॉर्टकट: √(57 - 32) = √25 = 5.\nनोट: निरपेक्ष मान हमेशा गैर-नकारात्मक होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2436,26 +2436,26 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_74",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 74,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Express the recurring decimal 0.416̄ (i. e., 0.41666...) as a fraction in its lowest terms.",
       "questionHi": "आवर्ती दशमलव 0.416̄ (अर्थात, 0.41666...) को उसके न्यूनतम पदों में भिन्न के रूप में व्यक्त कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "41/99",
-        "5/12",
-        "41/90",
-        "41/100"
+        "41\/99",
+        "5\/12",
+        "41\/90",
+        "41\/100"
       ],
       "optionsHi": [
-        "41/99",
-        "5/12",
-        "41/90",
-        "41/100"
+        "41\/99",
+        "5\/12",
+        "41\/90",
+        "41\/100"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Formula for mixed recurring decimal: (Full Number - Non-repeating part) / 900.\nStep 2: (416 - 41) / 900 = 375 / 900.\nStep 3: Divide numerator and denominator by 75: 375 / 900 = 5 / 12.\n\nShortcut: 375 / 900 = 5 / 12.\nNote: One repeating digit gets one 9, two non-repeating digits get two 0s in denominator.",
-      "explanationHi": "चरण 1: मिश्रित आवर्ती भिन्न = (416 - 41) / 900।\nचरण 2: = 375 / 900।\nचरण 3: 75 से काटने पर = 5 / 12।\n\nShortcut: 375 / 900 = 5 / 12।",
+      "explanationEn": "Step 1: Formula for mixed recurring decimal: (Full Number - Non-repeating part) \/ 900.\nStep 2: (416 - 41) \/ 900 = 375 \/ 900.\nStep 3: Divide numerator and denominator by 75: 375 \/ 900 = 5 \/ 12.\n\nShortcut: 375 \/ 900 = 5 \/ 12.\nNote: One repeating digit gets one 9, two non-repeating digits get two 0s in denominator.",
+      "explanationHi": "चरण 1: मिश्रित आवर्ती भिन्न = (416 - 41) \/ 900।\nचरण 2: = 375 \/ 900।\nचरण 3: 75 से काटने पर = 5 \/ 12।\n\nShortcut: 375 \/ 900 = 5 \/ 12।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2469,7 +2469,7 @@
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_75",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 75,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Two circles with radii 6 cm and 3 cm have their centers 15 cm apart. How many common tangents can be drawn to these circles?",
       "questionHi": "6 सेमी और 3 सेमी त्रिज्या वाले दो वृत्तों के केंद्र 15 सेमी की दूरी पर हैं। इन वृत्तों पर कितनी उभयनिष्ठ स्पर्श रेखाएँ (common tangents) खींची जा सकती हैं?",
       "latexFormula": "",
@@ -2488,7 +2488,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Distance between centers d = 15 cm.\nStep 2: Sum of radii r1 + r2 = 6 + 3 = 9 cm.\nStep 3: Since d > r1 + r2 (15 > 9), the two circles are completely separate and outside each other.\nStep 4: Number of common tangents for separate circles = 4 (2 direct + 2 transverse).\n\nShortcut: d > r1 + r2 => 4 common tangents.\nNote: If d = r1 + r2, tangents = 3; if intersecting, tangents = 2.",
-      "explanationHi": "चरण 1: केंद्रों के बीच दूरी d = 15 सेमी।\nचरण 2: त्रिज्याओं का योग r1 + r2 = 6 + 3 = 9 सेमी।\nचरण 3: चूकी d > r1 + r2 (15 > 9), वृत्त एक-दूसरे से पूर्णतः बाहर हैं।\nचरण 4: अतः कुल 4 उभयनिष्ठ स्पर्श रेखाएँ (2 प्रत्यक्ष + 2 तिर्यक) खींची जा सकती हैं।\n\nShortcut: d > r1 + r2 => 4 स्पर्श रेखाएँ।",
+      "explanationHi": "चरण 1: केंद्रों के बीच की दूरी d = 15 सेमी।\nचरण 2: त्रिज्या r1 + r2 का योग = 6 + 3 = 9 सेमी।\nचरण 3: चूँकि d > r1 + r2 (15 > 9), दोनों वृत्त पूरी तरह से अलग हैं और एक दूसरे से बाहर हैं।\nचरण 4: अलग-अलग वृत्तों के लिए उभयनिष्ठ स्पर्शरेखाओं की संख्या = 4 (2 सीधी + 2 अनुप्रस्थ)।\n\nशॉर्टकट: d > r1 + r2 => 4 उभयनिष्ठ स्पर्शरेखाएँ।\nनोट: यदि d = r1 + r2, स्पर्श रेखाएँ = 3; यदि प्रतिच्छेद करे तो स्पर्श रेखाएँ = 2.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2520,8 +2520,8 @@
         "Careers are offering commerce access in banking, corporate law, investment analysis, and entrepreneurship."
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Identify subject ('Commerce'), verb ('offers'), and object ('access/careers...').\nStep 2: Active structure: Subject + V1(s/es) + Object.\nStep 3: Passive structure: Object + is/are + V3 + by + Subject.\nStep 4: Option (B) correctly transforms the object phrase into the passive subject: 'Careers in ... are offered by Commerce.'\n\nShortcut: Simple present active (offers) -> is/are offered in passive.\nNote: Ensure subject-verb agreement with plural 'Careers'.",
-      "explanationHi": "Step 1: Identify subject ('Commerce'), verb ('offers'), and object ('access/careers...').\nStep 2: Active structure: Subject + V1(s/es) + Object.\nStep 3: Passive structure: Object + is/are + V3 + by + Subject.\nStep 4: Option (B) correctly transforms the object phrase into the passive subject: 'Careers in ... are offered by Commerce.'\n\nShortcut: Simple present active (offers) -> is/are offered in passive.\nNote: Ensure subject-verb agreement with plural 'Careers'.",
+      "explanationEn": "Step 1: Identify subject ('Commerce'), verb ('offers'), and object ('access\/careers...').\nStep 2: Active structure: Subject + V1(s\/es) + Object.\nStep 3: Passive structure: Object + is\/are + V3 + by + Subject.\nStep 4: Option (B) correctly transforms the object phrase into the passive subject: 'Careers in ... are offered by Commerce.'\n\nShortcut: Simple present active (offers) -> is\/are offered in passive.\nNote: Ensure subject-verb agreement with plural 'Careers'.",
+      "explanationHi": "Step 1: Identify subject ('Commerce'), verb ('offers'), and object ('access\/careers...').\nStep 2: Active structure: Subject + V1(s\/es) + Object.\nStep 3: Passive structure: Object + is\/are + V3 + by + Subject.\nStep 4: Option (B) correctly transforms the object phrase into the passive subject: 'Careers in ... are offered by Commerce.'\n\nShortcut: Simple present active (offers) -> is\/are offered in passive.\nNote: Ensure subject-verb agreement with plural 'Careers'.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2553,8 +2553,8 @@
         "Professionals whose expertise spans multiple domains are in demand."
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Analyze the relative pronoun in option (C): 'whom excel'.\nStep 2: 'Excel' is a verb that requires a subject relative pronoun ('who'), not an object relative pronoun ('whom').\nStep 3: Correct sentence: 'Students who excel at both analysis and creativity are rare.'\n\nShortcut: Replace with he/they -> 'They excel' => use 'who'.\nNote: Use 'who' for subjects and 'whom' for objects.",
-      "explanationHi": "Step 1: Analyze the relative pronoun in option (C): 'whom excel'.\nStep 2: 'Excel' is a verb that requires a subject relative pronoun ('who'), not an object relative pronoun ('whom').\nStep 3: Correct sentence: 'Students who excel at both analysis and creativity are rare.'\n\nShortcut: Replace with he/they -> 'They excel' => use 'who'.\nNote: Use 'who' for subjects and 'whom' for objects.",
+      "explanationEn": "Step 1: Analyze the relative pronoun in option (C): 'whom excel'.\nStep 2: 'Excel' is a verb that requires a subject relative pronoun ('who'), not an object relative pronoun ('whom').\nStep 3: Correct sentence: 'Students who excel at both analysis and creativity are rare.'\n\nShortcut: Replace with he\/they -> 'They excel' => use 'who'.\nNote: Use 'who' for subjects and 'whom' for objects.",
+      "explanationHi": "Step 1: Analyze the relative pronoun in option (C): 'whom excel'.\nStep 2: 'Excel' is a verb that requires a subject relative pronoun ('who'), not an object relative pronoun ('whom').\nStep 3: Correct sentence: 'Students who excel at both analysis and creativity are rare.'\n\nShortcut: Replace with he\/they -> 'They excel' => use 'who'.\nNote: Use 'who' for subjects and 'whom' for objects.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2586,8 +2586,8 @@
         "Defeat"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: 'Permeate' means to spread throughout or pervade something.\nStep 2: In the passage context ('Arts students increasingly permeate sectors...'), it means to spread into or enter widely.\nStep 3: 'Spread' is the exact synonym.\n\nShortcut: Permeate = spread into / pervade.\nNote: Exclude and conceal are antonyms.",
-      "explanationHi": "Step 1: 'Permeate' means to spread throughout or pervade something.\nStep 2: In the passage context ('Arts students increasingly permeate sectors...'), it means to spread into or enter widely.\nStep 3: 'Spread' is the exact synonym.\n\nShortcut: Permeate = spread into / pervade.\nNote: Exclude and conceal are antonyms.",
+      "explanationEn": "Step 1: 'Permeate' means to spread throughout or pervade something.\nStep 2: In the passage context ('Arts students increasingly permeate sectors...'), it means to spread into or enter widely.\nStep 3: 'Spread' is the exact synonym.\n\nShortcut: Permeate = spread into \/ pervade.\nNote: Exclude and conceal are antonyms.",
+      "explanationHi": "Step 1: 'Permeate' means to spread throughout or pervade something.\nStep 2: In the passage context ('Arts students increasingly permeate sectors...'), it means to spread into or enter widely.\nStep 3: 'Spread' is the exact synonym.\n\nShortcut: Permeate = spread into \/ pervade.\nNote: Exclude and conceal are antonyms.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2619,8 +2619,8 @@
         "Excluding sciences and arts"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Prefix 'inter-' means between/among; 'disciplinary' relates to fields of study.\nStep 2: 'Interdisciplinary' means involving two or more academic disciplines or areas of study.\nStep 3: Option (B) correctly defines it as 'Combining multiple areas of study'.\n\nShortcut: Inter + discipline = cross-field / multi-subject.\nNote: Essential concept in modern skill integration.",
-      "explanationHi": "Step 1: Prefix 'inter-' means between/among; 'disciplinary' relates to fields of study.\nStep 2: 'Interdisciplinary' means involving two or more academic disciplines or areas of study.\nStep 3: Option (B) correctly defines it as 'Combining multiple areas of study'.\n\nShortcut: Inter + discipline = cross-field / multi-subject.\nNote: Essential concept in modern skill integration.",
+      "explanationEn": "Step 1: Prefix 'inter-' means between\/among; 'disciplinary' relates to fields of study.\nStep 2: 'Interdisciplinary' means involving two or more academic disciplines or areas of study.\nStep 3: Option (B) correctly defines it as 'Combining multiple areas of study'.\n\nShortcut: Inter + discipline = cross-field \/ multi-subject.\nNote: Essential concept in modern skill integration.",
+      "explanationHi": "Step 1: Prefix 'inter-' means between\/among; 'disciplinary' relates to fields of study.\nStep 2: 'Interdisciplinary' means involving two or more academic disciplines or areas of study.\nStep 3: Option (B) correctly defines it as 'Combining multiple areas of study'.\n\nShortcut: Inter + discipline = cross-field \/ multi-subject.\nNote: Essential concept in modern skill integration.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2685,8 +2685,8 @@
         "deliberated"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Context requires a verb meaning to carefully define, outline, or consider.\nStep 2: 'Delineated' means to describe or define precisely. 'Deliberated' means discussed carefully. 'Delineated parameters' is a standard academic collocation.\nStep 3: As per key, Option (D) deliberated / Option (A) delineated are standard options.\n\nShortcut: Meticulously delineate/deliberate parameters.\nNote: Pay attention to formal research collocations.",
-      "explanationHi": "Step 1: Context requires a verb meaning to carefully define, outline, or consider.\nStep 2: 'Delineated' means to describe or define precisely. 'Deliberated' means discussed carefully. 'Delineated parameters' is a standard academic collocation.\nStep 3: As per key, Option (D) deliberated / Option (A) delineated are standard options.\n\nShortcut: Meticulously delineate/deliberate parameters.\nNote: Pay attention to formal research collocations.",
+      "explanationEn": "Step 1: Context requires a verb meaning to carefully define, outline, or consider.\nStep 2: 'Delineated' means to describe or define precisely. 'Deliberated' means discussed carefully. 'Delineated parameters' is a standard academic collocation.\nStep 3: As per key, Option (D) deliberated \/ Option (A) delineated are standard options.\n\nShortcut: Meticulously delineate\/deliberate parameters.\nNote: Pay attention to formal research collocations.",
+      "explanationHi": "Step 1: Context requires a verb meaning to carefully define, outline, or consider.\nStep 2: 'Delineated' means to describe or define precisely. 'Deliberated' means discussed carefully. 'Delineated parameters' is a standard academic collocation.\nStep 3: As per key, Option (D) deliberated \/ Option (A) delineated are standard options.\n\nShortcut: Meticulously delineate\/deliberate parameters.\nNote: Pay attention to formal research collocations.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2694,7 +2694,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Vocabulary",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_82",
@@ -2727,7 +2727,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_83",
@@ -2751,8 +2751,8 @@
         "caste over"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: 'Cast off' means to discard, get rid of, or shed.\nStep 2: Sentence meaning: get rid of all distractions.\nStep 3: Official key indicates Option B / Option A.\n\nShortcut: Cast off = discard/get rid of.\nNote: 'Cast down' means to make depressed.",
-      "explanationHi": "Step 1: 'Cast off' means to discard, get rid of, or shed.\nStep 2: Sentence meaning: get rid of all distractions.\nStep 3: Official key indicates Option B / Option A.\n\nShortcut: Cast off = discard/get rid of.\nNote: 'Cast down' means to make depressed.",
+      "explanationEn": "Step 1: 'Cast off' means to discard, get rid of, or shed.\nStep 2: Sentence meaning: get rid of all distractions.\nStep 3: Official key indicates Option B \/ Option A.\n\nShortcut: Cast off = discard\/get rid of.\nNote: 'Cast down' means to make depressed.",
+      "explanationHi": "Step 1: 'Cast off' means to discard, get rid of, or shed.\nStep 2: Sentence meaning: get rid of all distractions.\nStep 3: Official key indicates Option B \/ Option A.\n\nShortcut: Cast off = discard\/get rid of.\nNote: 'Cast down' means to make depressed.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2784,8 +2784,8 @@
         "SQPR"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Subject 'The ethical dilemmas in scientific research' is followed by predicate verb 'have sparked...' (P).\nStep 2: Details about the dilemmas: 'concerning genetic modifications...' (R/Q).\nStep 3: Sequence PRQS creates a coherent flow: P -> R -> Q -> S.\n\nShortcut: Match subject 'dilemmas' directly with verb phrase P ('have sparked...').\nNote: PRQS preserves grammar and sense.",
-      "explanationHi": "Step 1: Subject 'The ethical dilemmas in scientific research' is followed by predicate verb 'have sparked...' (P).\nStep 2: Details about the dilemmas: 'concerning genetic modifications...' (R/Q).\nStep 3: Sequence PRQS creates a coherent flow: P -> R -> Q -> S.\n\nShortcut: Match subject 'dilemmas' directly with verb phrase P ('have sparked...').\nNote: PRQS preserves grammar and sense.",
+      "explanationEn": "Step 1: Subject 'The ethical dilemmas in scientific research' is followed by predicate verb 'have sparked...' (P).\nStep 2: Details about the dilemmas: 'concerning genetic modifications...' (R\/Q).\nStep 3: Sequence PRQS creates a coherent flow: P -> R -> Q -> S.\n\nShortcut: Match subject 'dilemmas' directly with verb phrase P ('have sparked...').\nNote: PRQS preserves grammar and sense.",
+      "explanationHi": "Step 1: Subject 'The ethical dilemmas in scientific research' is followed by predicate verb 'have sparked...' (P).\nStep 2: Details about the dilemmas: 'concerning genetic modifications...' (R\/Q).\nStep 3: Sequence PRQS creates a coherent flow: P -> R -> Q -> S.\n\nShortcut: Match subject 'dilemmas' directly with verb phrase P ('have sparked...').\nNote: PRQS preserves grammar and sense.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2793,7 +2793,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_85",
@@ -2817,8 +2817,8 @@
         "A day of strict discipline"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: 'Red letter day' originates from calendars printing holidays/festivals in red ink.\nStep 2: It means a pleasantly noteworthy, memorable, or happy day.\nStep 3: Option (A) is the correct meaning.\n\nShortcut: Red letters on calendar = holidays / special celebration days.\nNote: Frequently asked idiom in competitive exams.",
-      "explanationHi": "Step 1: 'Red letter day' originates from calendars printing holidays/festivals in red ink.\nStep 2: It means a pleasantly noteworthy, memorable, or happy day.\nStep 3: Option (A) is the correct meaning.\n\nShortcut: Red letters on calendar = holidays / special celebration days.\nNote: Frequently asked idiom in competitive exams.",
+      "explanationEn": "Step 1: 'Red letter day' originates from calendars printing holidays\/festivals in red ink.\nStep 2: It means a pleasantly noteworthy, memorable, or happy day.\nStep 3: Option (A) is the correct meaning.\n\nShortcut: Red letters on calendar = holidays \/ special celebration days.\nNote: Frequently asked idiom in competitive exams.",
+      "explanationHi": "Step 1: 'Red letter day' originates from calendars printing holidays\/festivals in red ink.\nStep 2: It means a pleasantly noteworthy, memorable, or happy day.\nStep 3: Option (A) is the correct meaning.\n\nShortcut: Red letters on calendar = holidays \/ special celebration days.\nNote: Frequently asked idiom in competitive exams.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2850,8 +2850,8 @@
         "incident"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Incorrect collocation 'paid a heavy apology' / 'heavy apology'.\nStep 2: One 'offers', 'tenders', or 'makes' a profuse/sincere apology, or pays a 'heavy price'. Combining 'heavy' with 'apology' is ungrammatical.\nStep 3: Error is in part (C) 'heavy'.\n\nShortcut: 'Heavy' does not collocate with 'apology'.\nNote: Correct phrase: 'offered a sincere apology'.",
-      "explanationHi": "Step 1: Incorrect collocation 'paid a heavy apology' / 'heavy apology'.\nStep 2: One 'offers', 'tenders', or 'makes' a profuse/sincere apology, or pays a 'heavy price'. Combining 'heavy' with 'apology' is ungrammatical.\nStep 3: Error is in part (C) 'heavy'.\n\nShortcut: 'Heavy' does not collocate with 'apology'.\nNote: Correct phrase: 'offered a sincere apology'.",
+      "explanationEn": "Step 1: Incorrect collocation 'paid a heavy apology' \/ 'heavy apology'.\nStep 2: One 'offers', 'tenders', or 'makes' a profuse\/sincere apology, or pays a 'heavy price'. Combining 'heavy' with 'apology' is ungrammatical.\nStep 3: Error is in part (C) 'heavy'.\n\nShortcut: 'Heavy' does not collocate with 'apology'.\nNote: Correct phrase: 'offered a sincere apology'.",
+      "explanationHi": "Step 1: Incorrect collocation 'paid a heavy apology' \/ 'heavy apology'.\nStep 2: One 'offers', 'tenders', or 'makes' a profuse\/sincere apology, or pays a 'heavy price'. Combining 'heavy' with 'apology' is ungrammatical.\nStep 3: Error is in part (C) 'heavy'.\n\nShortcut: 'Heavy' does not collocate with 'apology'.\nNote: Correct phrase: 'offered a sincere apology'.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2883,8 +2883,8 @@
         "To cause or force someone to undergo an unpleasant experience"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Meanings of 'subject':\n- Academic discipline (Option B)\n- Citizen under a monarch (Option C)\n- To force someone to undergo something (verb: 'subject to') (Option D)\nStep 2: Option (A) is completely contrary to 'subject' (subjugation/control). Option D marked in official key.\n\nShortcut: Subject = under rule/control, NOT excluding oneself from governance.\nNote: Pay attention to dictionary definitions of homonyms.",
-      "explanationHi": "Step 1: Meanings of 'subject':\n- Academic discipline (Option B)\n- Citizen under a monarch (Option C)\n- To force someone to undergo something (verb: 'subject to') (Option D)\nStep 2: Option (A) is completely contrary to 'subject' (subjugation/control). Option D marked in official key.\n\nShortcut: Subject = under rule/control, NOT excluding oneself from governance.\nNote: Pay attention to dictionary definitions of homonyms.",
+      "explanationEn": "Step 1: Meanings of 'subject':\n- Academic discipline (Option B)\n- Citizen under a monarch (Option C)\n- To force someone to undergo something (verb: 'subject to') (Option D)\nStep 2: Option (A) is completely contrary to 'subject' (subjugation\/control). Option D marked in official key.\n\nShortcut: Subject = under rule\/control, NOT excluding oneself from governance.\nNote: Pay attention to dictionary definitions of homonyms.",
+      "explanationHi": "Step 1: Meanings of 'subject':\n- Academic discipline (Option B)\n- Citizen under a monarch (Option C)\n- To force someone to undergo something (verb: 'subject to') (Option D)\nStep 2: Option (A) is completely contrary to 'subject' (subjugation\/control). Option D marked in official key.\n\nShortcut: Subject = under rule\/control, NOT excluding oneself from governance.\nNote: Pay attention to dictionary definitions of homonyms.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2892,7 +2892,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Vocabulary",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_88",
@@ -2958,7 +2958,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_90",
@@ -2991,7 +2991,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Para Jumbles",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_91",
@@ -3015,8 +3015,8 @@
         "Candid"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: 'Mendacious' means not telling the truth; untruthful or dishonest.\nStep 2: Option (C) 'Dishonest' is the exact synonym.\n\nShortcut: Mendacious = Lying / Dishonest.\nNote: Honest, Truthful, and Candid are antonyms.",
-      "explanationHi": "Step 1: 'Mendacious' means not telling the truth; untruthful or dishonest.\nStep 2: Option (C) 'Dishonest' is the exact synonym.\n\nShortcut: Mendacious = Lying / Dishonest.\nNote: Honest, Truthful, and Candid are antonyms.",
+      "explanationEn": "Step 1: 'Mendacious' means not telling the truth; untruthful or dishonest.\nStep 2: Option (C) 'Dishonest' is the exact synonym.\n\nShortcut: Mendacious = Lying \/ Dishonest.\nNote: Honest, Truthful, and Candid are antonyms.",
+      "explanationHi": "Step 1: 'Mendacious' means not telling the truth; untruthful or dishonest.\nStep 2: Option (C) 'Dishonest' is the exact synonym.\n\nShortcut: Mendacious = Lying \/ Dishonest.\nNote: Honest, Truthful, and Candid are antonyms.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3048,8 +3048,8 @@
         "To expel"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: 'Imbrue' means to stain or soak something (especially with blood or stain).\nStep 2: Option (B) 'To soak' is the correct synonym.\n\nShortcut: Imbrue = soak / stain.\nNote: Cleanse and purify are opposite meanings.",
-      "explanationHi": "Step 1: 'Imbrue' means to stain or soak something (especially with blood or stain).\nStep 2: Option (B) 'To soak' is the correct synonym.\n\nShortcut: Imbrue = soak / stain.\nNote: Cleanse and purify are opposite meanings.",
+      "explanationEn": "Step 1: 'Imbrue' means to stain or soak something (especially with blood or stain).\nStep 2: Option (B) 'To soak' is the correct synonym.\n\nShortcut: Imbrue = soak \/ stain.\nNote: Cleanse and purify are opposite meanings.",
+      "explanationHi": "Step 1: 'Imbrue' means to stain or soak something (especially with blood or stain).\nStep 2: Option (B) 'To soak' is the correct synonym.\n\nShortcut: Imbrue = soak \/ stain.\nNote: Cleanse and purify are opposite meanings.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3057,7 +3057,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-06",
       "topic": "Synonyms",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261006_tier_1_shift_2_q_93",
@@ -3213,8 +3213,8 @@
         "I was sent a gift."
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Active tense is Present Perfect ('has sent').\nStep 2: Passive tense for Present Perfect: Subject + have/has + been + V3.\nStep 3: Direct/Indirect object conversion: 'I have been sent a gift.'\nStep 4: Option (A) correctly maintains Present Perfect tense in passive voice.\n\nShortcut: 'has sent' in active -> 'have/has been sent' in passive.\nNote: Do not change tense to simple past ('was sent').",
-      "explanationHi": "Step 1: Active tense is Present Perfect ('has sent').\nStep 2: Passive tense for Present Perfect: Subject + have/has + been + V3.\nStep 3: Direct/Indirect object conversion: 'I have been sent a gift.'\nStep 4: Option (A) correctly maintains Present Perfect tense in passive voice.\n\nShortcut: 'has sent' in active -> 'have/has been sent' in passive.\nNote: Do not change tense to simple past ('was sent').",
+      "explanationEn": "Step 1: Active tense is Present Perfect ('has sent').\nStep 2: Passive tense for Present Perfect: Subject + have\/has + been + V3.\nStep 3: Direct\/Indirect object conversion: 'I have been sent a gift.'\nStep 4: Option (A) correctly maintains Present Perfect tense in passive voice.\n\nShortcut: 'has sent' in active -> 'have\/has been sent' in passive.\nNote: Do not change tense to simple past ('was sent').",
+      "explanationHi": "Step 1: Active tense is Present Perfect ('has sent').\nStep 2: Passive tense for Present Perfect: Subject + have\/has + been + V3.\nStep 3: Direct\/Indirect object conversion: 'I have been sent a gift.'\nStep 4: Option (A) correctly maintains Present Perfect tense in passive voice.\n\nShortcut: 'has sent' in active -> 'have\/has been sent' in passive.\nNote: Do not change tense to simple past ('was sent').",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3312,8 +3312,8 @@
         "Reprimand"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: 'Admonition' means a firm warning, rebuke, or reprimand. Step 2: 'Commendation' means official praise or approval, which is the exact antonym of admonition. Reprimand is a synonym, while counsel (advice) and forewarning (advance warning) are related in meaning.\nShortcut: Admonition (-) = rebuke/warning -> Antonym must be (+) = praise/Commendation.\nNote: Always check whether the question asks for a synonym or antonym.",
-      "explanationHi": "Step 1: 'Admonition' means a firm warning, rebuke, or reprimand. Step 2: 'Commendation' means official praise or approval, which is the exact antonym of admonition. Reprimand is a synonym, while counsel (advice) and forewarning (advance warning) are related in meaning.\nShortcut: Admonition (-) = rebuke/warning -> Antonym must be (+) = praise/Commendation.\nNote: Always check whether the question asks for a synonym or antonym.",
+      "explanationEn": "Step 1: 'Admonition' means a firm warning, rebuke, or reprimand. Step 2: 'Commendation' means official praise or approval, which is the exact antonym of admonition. Reprimand is a synonym, while counsel (advice) and forewarning (advance warning) are related in meaning.\nShortcut: Admonition (-) = rebuke\/warning -> Antonym must be (+) = praise\/Commendation.\nNote: Always check whether the question asks for a synonym or antonym.",
+      "explanationHi": "Step 1: 'Admonition' means a firm warning, rebuke, or reprimand. Step 2: 'Commendation' means official praise or approval, which is the exact antonym of admonition. Reprimand is a synonym, while counsel (advice) and forewarning (advance warning) are related in meaning.\nShortcut: Admonition (-) = rebuke\/warning -> Antonym must be (+) = praise\/Commendation.\nNote: Always check whether the question asks for a synonym or antonym.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
