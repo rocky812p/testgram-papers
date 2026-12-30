@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1798611945885,
+  "version": 10,
+  "versionTimestamp": 1798626290631,
   "test": {
     "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
     "titleEn": "SSC GD Constable 2024 (20 Feb, Shift 4)",
@@ -276,7 +276,7 @@
         "हेमा"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Clockwise order towards the center: Hema, Geeta, Emotion, Pooja, Churu So the Gita is sitting on the right right side of the spirit.",
+      "explanationEn": "Arranging them facing the center, Geeta is sitting to the immediate right of Bhavna.",
       "explanationHi": "केंद्र की ओर मुख करके दक्षिणावर्त क्रम: हेमा, गीता, भावना, पूजा, चारु। अतः गीता, भावना के ठीक दाईं ओर बैठी है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -672,7 +672,7 @@
         "सुनील"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "The clockwise order is towards the outside: Chinu, Rahul, Abhishek, Tanu, Koyal, Sunil, Face, Mohit. Cuckoo is sitting in the second place on the left.",
+      "explanationEn": "Facing outward, Mohit is sitting second to the left of Koyal.",
       "explanationHi": "बाहर की ओर मुख करके दक्षिणावर्त क्रम है: चीनू, राहुल, अभिषेक, तनु, कोयल, सुनील, अंकित, मोहित। कोयल के बाईं ओर दूसरे स्थान पर मोहित बैठा है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
