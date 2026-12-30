@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 15,
-  "versionTimestamp": 1798611928250,
+  "version": 16,
+  "versionTimestamp": 1798634959567,
   "test": {
     "testId": "ssc_gd_2025_20250212_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (12 Feb, Shift 3)",
@@ -897,10 +897,10 @@
         "organism"
       ],
       "optionsHi": [
-        "जीवोम (biome)",
-        "जीवमंडल (biosphere)",
-        "पारिस्थितिकी तंत्र (ecosystem)",
-        "जीव (organism)"
+        "बिोमे",
+        "बिोसफेरे",
+        "एकोसयसटेम",
+        "ओरगानिसम"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Ecological hierarchy progresses from Organism -> Population -> Community -> Ecosystem -> Biome -> Biosphere. Step 2: A Biome is a large regional ecological unit characterized by a specific climate and dominant flora\/fauna (e.g., Tropical Rainforest, Tundra, Desert), encompassing multiple similar ecosystems. Shortcut: 'Large region + specific climate + multiple ecosystems' = Biome. Note: Biosphere is the sum of all biomes on Earth.",
