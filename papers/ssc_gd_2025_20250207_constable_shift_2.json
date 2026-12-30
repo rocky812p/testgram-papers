@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798616003363,
+  "version": 7,
+  "versionTimestamp": 1798617750142,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 2)",
@@ -1608,12 +1608,12 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_gd_2025_20250207_constable_shift_2_q_49",
+      "id": "ssc_gd_2025_20250207_constable_shift_2_q49",
       "testId": "ssc_gd_2025_20250207_constable_shift_2",
       "questionOrder": 49,
       "section": "Maths",
-      "questionEn": "Find the third proportional of (x^2.5 × z^3.5) \/ y^1.5 and (x^0.25 × y^0.25) \/ z^-0.25.",
-      "questionHi": "(x^2.5 × z^3.5) \/ y^1.5 और (x^0.25 × y^0.25) \/ z^-0.25 का तीसरा आनुपातिक (तृतीयानुपाती) ज्ञात कीजिए।",
+      "questionEn": "Find the third proportional to (x^{2.5} × z^{3.5}) \/ (y^{1.5}) and (x^{0.25} × y^{0.25}) \/ (z^{-0.25}).",
+      "questionHi": "(x^{2.5}× z^{3.5}) \/ (y^{1.5}) और (x^{0.25}× y^{0.25}) \/ (z^{-0.25}) का तृतीयानुपाती (तीसरा आनुपातिक) ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1629,8 +1629,8 @@
         "y² \/ (x² z²)"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Third proportional of A and B is C = B² \/ A. Step 2: Simplify B = (x^0.25 × y^0.25) \/ z^-0.25 = x^0.25 × y^0.25 × z^0.25. Step 3: B² = x^0.5 × y^0.5 × z^0.5. Step 4: C = B² \/ A = (x^0.5 × y^0.5 × z^0.5) \/ (x^2.5 × z^3.5 \/ y^1.5) = (x^0.5 × y^0.5 × z^0.5 × y^1.5) \/ (x^2.5 × z^3.5) = y² \/ (x² × z³). Shortcut: Track powers: y^(0.5+1.5) = y²; x^(0.5-2.5) = x^-2; z^(0.5-3.5) = z^-3 => y² \/ (x² z³). Note: z^-0.25 in denominator becomes z^0.25 in numerator.",
-      "explanationHi": "चरण 1: A और B का तृतीयानुपाती C = B² \/ A होता है। चरण 2: B को सरल करें: B = x^0.25 × y^0.25 × z^0.25। चरण 3: B² = x^0.5 × y^0.5 × z^0.5। चरण 4: C = B² \/ A = (x^0.5 × y^0.5 × z^0.5 × y^1.5) \/ (x^2.5 × z^3.5) = y² \/ (x² z³)। Shortcut: घातों को जोड़ें\/घटाएं: y की घात = 2, x की हर में घात = 2, z की हर में घात = 3 => y² \/ (x² z³)। Note: हर में ऋणात्मक घात अंश में जाकर धनात्मक हो जाती है।",
+      "explanationEn": "Step 1: Third proportional of A and B is C = B² \/ A. Step 2: Simplify B = (x⁰.25 × y⁰.25) \/ z^-0.25 = x⁰.25 × y⁰.25 × z⁰.25. Step 3: B² = x⁰.5 × y⁰.5 × z⁰.5. Step 4: C = B² \/ A = (x⁰.5 × y⁰.5 × z⁰.5) \/ (x².5 × z³.5 \/ y¹.5) = (x⁰.5 × y⁰.5 × z⁰.5 × y¹.5) \/ (x².5 × z³.5) = y² \/ (x² × z³). Shortcut: Track powers: y^(0.5+1.5) = y²; x^(0.5-2.5) = x^-2; z^(0.5-3.5) = z^-3 => y² \/ (x² z³). Note: z^-0.25 in denominator becomes z⁰.25 in numerator.",
+      "explanationHi": "चरण 1: A और B का तृतीयानुपाती C = B² \/ A होता है। चरण 2: B को सरल करें: B = x⁰.25 × y⁰.25 × z⁰.25। चरण 3: B² = x⁰.5 × y⁰.5 × z⁰.5। चरण 4: C = B² \/ A = (x⁰.5 × y⁰.5 × z⁰.5 × y¹.5) \/ (x².5 × z³.5) = y² \/ (x² z³)। Shortcut: घातों को जोड़ें\/घटाएं: y की घात = 2, x की हर में घात = 2, z की हर में घात = 3 => y² \/ (x² z³)। Note: हर में ऋणात्मक घात अंश में जाकर धनात्मक हो जाती है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
