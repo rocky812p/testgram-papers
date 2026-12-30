@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798617750142,
+  "version": 8,
+  "versionTimestamp": 1798617806809,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 2)",
@@ -1118,7 +1118,7 @@
       "questionOrder": 34,
       "section": "GK",
       "questionEn": "What role do MNCs play in the globalisation process?",
-      "questionHi": "बहुराष्ट्रीय कंपनियां (MNCs) वैश्वीकरण की प्रक्रिया में क्या भूमिका निभाती हैं?",
+      "questionHi": "वैश्वीकरण की प्रक्रिया में MNCs क्या भूमिका निभाती हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
