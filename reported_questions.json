@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_gd_2025_20250213_constable_shift_2_q_17_80d55521c30d",
+      "questionId": "ssc_gd_2025_20250213_constable_shift_2_q_17",
+      "testId": "ssc_gd_2025_20250213_constable_shift_2",
+      "questionOrder": 17,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "Wcmbkoe0WFgbBJFIwpSRAWhMIlr1",
+      "reporterName": "Stickworld Naresh",
+      "issueType": "Typo",
+      "comment": "प्रश्न #17 में Typo की समस्या",
+      "questionSnippet": "A dice has its faces marked by letters S, O, V, E, L and C. Two positions of the same dice are shown in the given figures. Which face is opposite to face V?",
+      "status": "OPEN",
+      "createdAtMillis": 1798623214438
+    },
+    {
       "reportId": "rep_ssc_gd_2025_20250211_constable_shift_3_q_17_8ad64711b9bd",
       "questionId": "ssc_gd_2025_20250211_constable_shift_3_q_17",
       "testId": "ssc_gd_2025_20250211_constable_shift_3",
