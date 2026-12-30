@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798639336206,
+  "version": 2,
+  "versionTimestamp": 1798639486417,
   "test": {
     "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 1)",
@@ -123,42 +123,9 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_4",
-      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 4,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "What is the simple interest earned on an investment of ₹5,000 for a period of 3 years at an annual interest rate of 5%?",
-      "questionHi": "5% की वार्षिक ब्याज दर पर 3 वर्ष की अवधि के लिए ₹5,000 के निवेश पर अर्जित साधारण ब्याज क्या है?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "₹750",
-        "₹800",
-        "₹850",
-        "₹900"
-      ],
-      "optionsHi": [
-        "₹750",
-        "₹800",
-        "₹850",
-        "₹900"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Step: SI = (P * R * T) / 100 = (5000 * 5 * 3) / 100 = 750. \nShortcut: SI = Principal * (Rate * Time) / 100 = 5000 * 15 / 100 = 750. \nNote: Ensure time is in years and rate is annual.",
-      "explanationHi": "Step: SI = (P * R * T) / 100 = (5000 * 5 * 3) / 100 = 750। \nShortcut: SI = मूलधन * (दर * समय) / 100 = 5000 * 15 / 100 = 750। \nNote: सुनिश्चित करें कि समय वर्षों में है और दर वार्षिक है।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC CGL",
-      "year": 2026,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2026-10-05",
-      "topic": "Simple Interest",
-      "difficulty": "Easy"
-    },
-    {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_5",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 5,
+      "questionOrder": 4,
       "section": "Reasoning",
       "questionEn": "Instruction: Choose the inference that are clearly supported by the statement.\nStatement: All applicants accepted into the highly competitive Master's program scored in the top 5% on the entrance examination, and submitted a strong letter of recommendation from a university professor.\nInferences:\nInference I: An applicant who did not score in the top 5% on the entrance examination was not accepted into the Master's program.\nInference II: A strong letter of recommendation from a university professor is the sole factor determining acceptance into the Master's program.",
       "questionHi": "निर्देश: वह निष्कर्ष चुनें जो कथन द्वारा स्पष्ट रूप से समर्थित हो।\nकथन: अत्यधिक प्रतिस्पर्धी मास्टर कार्यक्रम में स्वीकार किए गए सभी आवेदक प्रवेश परीक्षा में शीर्ष 5% में रहे, और एक विश्वविद्यालय के प्रोफेसर से अनुशंसा का एक मजबूत पत्र प्रस्तुत किया।\nनिष्कर्ष:\nनिष्कर्ष I: प्रवेश परीक्षा में शीर्ष 5% में स्कोर नहीं करने वाले आवेदक को मास्टर कार्यक्रम में स्वीकार नहीं किया गया था।\nनिष्कर्ष II: मास्टर कार्यक्रम में स्वीकृति निर्धारित करने वाला एकमात्र कारक विश्वविद्यालय के प्रोफेसर से अनुशंसा का एक मजबूत पत्र है।",
@@ -191,7 +158,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_6",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 6,
+      "questionOrder": 5,
       "section": "Reasoning",
       "questionEn": "If DOCTOR is coded as EPDUPS, how is EPDUPS coded?",
       "questionHi": "यदि DOCTOR को EPDUPS के रूप में कोडित किया जाता है, तो EPDUPS को कैसे कोडित किया जाता है?",
@@ -224,10 +191,10 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_7",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 7,
+      "questionOrder": 6,
       "section": "Reasoning",
       "questionEn": "Carefully examine the address below and identify which of the following alternatives matches the given address.\nMs. A. Mishra 8902 Crescent View, 10th Floor, Malviya Nagar Delhi - 110017\nAlternatives:\nA) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017\nB) Ms. A. Mishra, 8902 Crescent View, 9th Floor, Malviya Nagar, Delhi - 110018\nC) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110016\nD) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017",
-      "questionHi": "नीचे दिए गए पते की सावधानीपूर्वक जांच करें और पहचानें कि निम्नलिखित में से कौन सा विकल्प दिए गए पते से मेल खाता है।\nMs. A. Mishra 8902 Crescent View, 10th Floor, Malviya Nagar Delhi - 110017\nविकल्प:\nA) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017\nB) Ms. A. Mishra, 8902 Crescent View, 9th Floor, Malviya Nagar, Delhi - 110018\nC) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110016\nD) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017",
+      "questionHi": "नीचे दिए गए पते की सावधानीपूर्वक जांच करें और पहचानें कि निम्नलिखित में से कौन सा विकल्प दिए गए पते से मेल खाता है।\nMs. A. Mishra 8902 Crescent View, 10th Floor, Malviya Nagar Delhi - 110017\nविकल्प: A) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017\nB) Ms. A. Mishra, 8902 Crescent View, 9th Floor, Malviya Nagar, Delhi - 110018\nC) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110016\nD) Ms. A. Mishra, 8902 Crescent View, 10th Floor, Malviya Nagar, Delhi - 110017",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -237,10 +204,10 @@
         "C and A"
       ],
       "optionsHi": [
-        "D और B",
-        "B और C",
-        "A और D",
-        "C और A"
+        "D and B",
+        "B and C",
+        "A and D",
+        "C and A"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step: Compare each component (Name, Building, Floor, Area, City, PIN) with alternatives A and D. Both are exact matches. \nShortcut: Scan for exact PIN code '110017' and '10th Floor'. \nNote: Punctuation differences like commas do not invalidate the text match if specified alternatives duplicate it.",
@@ -257,7 +224,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_8",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 8,
+      "questionOrder": 7,
       "section": "Reasoning",
       "questionEn": "In a certain code language, \"WORLD\" is written as \"DLROW.\" How will \"CHAIR\" be written in the same code language?",
       "questionHi": "एक निश्चित कूट भाषा में, \"WORLD\" को \"DLROW\" लिखा जाता है। उसी कूट भाषा में \"CHAIR\" को कैसे लिखा जाएगा?",
@@ -288,45 +255,12 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_9",
-      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 9,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Two pipes can fill a tank in 16 hours and 24 hours, respectively, while a third pipe can empty it in 48 hours. If all three pipes are opened together, what fraction of the tank will be filled in 8 hours?",
-      "questionHi": "दो पाइप एक टैंक को क्रमशः 16 घंटे और 24 घंटे में भर सकते हैं, जबकि तीसरा पाइप इसे 48 घंटे में खाली कर सकता है। यदि तीनों पाइपों को एक साथ खोल दिया जाए, तो 8 घंटे में टैंक का कितना भाग भर जाएगा?",
-      "latexFormula": "",
-      "imageUrl": "",
-      "optionsEn": [
-        "2/3",
-        "3/4",
-        "5/6",
-        "7/8"
-      ],
-      "optionsHi": [
-        "2/3",
-        "3/4",
-        "5/6",
-        "7/8"
-      ],
-      "correctOptionIndex": 0,
-      "explanationEn": "Step: LCM of 16, 24, 48 = 48 units. Efficiencies: Pipe 1 = +3, Pipe 2 = +2, Pipe 3 = -1. Net = 4 units/hr. \nShortcut: In 8 hours, work done = 8 * 4 = 32 units. Fraction = 32/48 = 2/3. \nNote: Outlet pipe efficiency is subtracted from inlet efficiencies.",
-      "explanationHi": "Step: 16, 24, 48 का लघुत्तम समापवर्त्य = 48 इकाइयाँ। दक्षता: पाइप 1 = +3, पाइप 2 = +2, पाइप 3 = -1। शुद्ध = 4 यूनिट/घंटा। \nShortcut: 8 घंटे में, किया गया कार्य = 8 * 4 = 32 यूनिट। अंश = 32/48 = 2/3। \nNote: आउटलेट पाइप की दक्षता को इनलेट दक्षता से घटाया जाता है।",
-      "topperAvgTimeSec": 25,
-      "exam": "SSC CGL",
-      "year": 2026,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2026-10-05",
-      "topic": "Time and Work",
-      "difficulty": "Moderate"
-    },
-    {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_10",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 10,
+      "questionOrder": 8,
       "section": "Reasoning",
       "questionEn": "Choose the option that perfectly matches the given address.\n\nOriginal Address:\n\nSuite No 18B7Grand Royal Residency Tower 14Saint Patrick Avenue Sector 9Brooklyn New York NY 11217United States of America",
-      "questionHi": "दिए गए पते से बिल्कुल मेल खाने वाले विकल्प को चुनें।\n\nमूल पता:\n\nSuite No 18B7Grand Royal Residency Tower 14Saint Patrick Avenue Sector 9Brooklyn New York NY 11217United States of America",
+      "questionHi": "दिए गए पते से बिल्कुल मेल खाने वाले विकल्प को चुनें।\n\nमूल पता:\nSuite No 18B7Grand Royal Residency Tower 14Saint Patrick Avenue Sector 9Brooklyn New York NY 11217United States of America",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -356,7 +290,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_11",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 11,
+      "questionOrder": 9,
       "section": "Reasoning",
       "questionEn": "Directions: Use the following definitions to answer the question that follows.\n1. P # Q means P is the father of Q.\n2. P $ Q means P is the sister of Q.\n3. P * Q means P is the son of Q.\n4. P ^ Q means P is the wife of Q.\n5. P ! Q means P is the mother of Q.\nQuestion: If 'M ! N * O # P ^ Q', how is Q related to M?",
       "questionHi": "दिशा-निर्देश: निम्नलिखित प्रश्न का उत्तर देने के लिए निम्नलिखित परिभाषाओं का उपयोग करें।\n1. P # Q का अर्थ है P, Q का पिता है।\n2. P $ Q का अर्थ है P, Q की बहन है।\n3. P * Q का अर्थ है P, Q का पुत्र है।\n4. P ^ Q का अर्थ है P, Q की पत्नी है।\n5. P ! Q का अर्थ है P, Q की माता है।\nप्रश्न: यदि 'M ! N * O # P ^ Q' है, तो Q, M से किस प्रकार संबंधित है?",
@@ -389,7 +323,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_12",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 12,
+      "questionOrder": 10,
       "section": "Reasoning",
       "questionEn": "Study the pattern in the given series and find the next set of letters in the series.\nHAB, DBX, ZCT, ?",
       "questionHi": "दी गई श्रृंखला में पैटर्न का अध्ययन करें और श्रृंखला में अक्षरों का अगला सेट ज्ञात करें।\nHAB, DBX, ZCT, ?",
@@ -422,7 +356,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_13",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 13,
+      "questionOrder": 11,
       "section": "Reasoning",
       "questionEn": "Which of the following centre code does not follow the pattern of \"two consonants followed by the sum of their positions in the alphabet\"?",
       "questionHi": "निम्नलिखित में से कौन सा केंद्र कोड \"वर्णमाला में उनके पदों के योग के बाद दो व्यंजन\" के पैटर्न का पालन नहीं करता है?",
@@ -455,7 +389,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_14",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 14,
+      "questionOrder": 12,
       "section": "Reasoning",
       "questionEn": "During a high-stakes client meeting, two of your coworkers suddenly engage in a heated argument. The client becomes visibly uncomfortable and stressed by the unprofessional display. What is the most effective and professional action for you to take to manage the situation?",
       "questionHi": "एक उच्च-दांव वाली ग्राहक बैठक के दौरान, आपके दो सहकर्मी अचानक गरما-गरम बहस में उलझ जाते हैं। अव्यवसायिक प्रदर्शन से ग्राहक स्पष्ट रूप से असहज और तनावग्रस्त हो जाता है। स्थिति को प्रबंधित करने के लिए आपके लिए सबसे प्रभावी और पेशेवर कार्रवाई क्या है?",
@@ -488,7 +422,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_15",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 15,
+      "questionOrder": 13,
       "section": "Reasoning",
       "questionEn": "Read the question carefully and choose the most appropriate option.\nYou are a district officer. A new road project requires the relocation of several street vendors who depend on the area for their livelihood. What would you do?",
       "questionHi": "प्रश्न को ध्यान से पढ़ें और सबसे उपयुक्त विकल्प चुनें।\nआप एक जिला अधिकारी हैं। एक नई सड़क परियोजना के लिए कई सड़क विक्रेताओं के पुनर्स्थापन की आवश्यकता है जो अपनी आजीविका के लिए क्षेत्र पर निर्भर हैं। आप क्या करेंगे?",
@@ -521,7 +455,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_16",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 16,
+      "questionOrder": 14,
       "section": "Reasoning",
       "questionEn": "Choose the option which is exactly similar to: Flat 302, Anant Residency, Dhole Patil Road, Pune-411001",
       "questionHi": "उस विकल्प को चुनें जो इसके बिल्कुल समान है: Flat 302, Anant Residency, Dhole Patil Road, Pune-411001",
@@ -554,7 +488,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_17",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 17,
+      "questionOrder": 15,
       "section": "Reasoning",
       "questionEn": "What should come in place of question mark (?) in the following analogy?\n\nZXV : YWU :: TRP : ?",
       "questionHi": "निम्नलिखित सादृश्य में प्रश्न चिह्न (?) के स्थान पर क्या आना चाहिए?\n\nZXV : YWU :: TRP : ?",
@@ -587,7 +521,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_18",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 18,
+      "questionOrder": 16,
       "section": "Reasoning",
       "questionEn": "In the given question, a few statements have been given followed by conclusions based on them. Consider the statements to be true and answer which of the given conclusions logically follow the statement.\n\nStatements\n1. Some journalists are activists.\n2. No activist is impartial.\n3. All impartial persons are trusted.\n\nConclusions\nI. Some journalists are not impartial.\nII. No journalist is trusted.\nIII. Some activists are not trusted.\nIV. All trusted persons are impartial.",
       "questionHi": "दिए गए प्रश्न में, कुछ कथन दिए गए हैं जिनके बाद उन पर आधारित निष्कर्ष दिए गए हैं। कथनों को सत्य मानिए और उत्तर दीजिए कि दिए गए निष्कर्षों में से कौन सा कथन का तार्किक रूप से अनुसरण करता है।\n\nकथन\n1. कुछ पत्रकार कार्यकर्ता हैं।\n2. कोई भी कार्यकर्ता निष्पक्ष नहीं है।\n3. सभी निष्पक्ष व्यक्ति भरोसेमंद हैं।\n\nनिष्कर्ष\nI. कुछ पत्रकार निष्पक्ष नहीं हैं।\nII. किसी भी पत्रकार पर भरोसा नहीं किया जाता है।\nIII. कुछ कार्यकर्ताओं पर भरोसा नहीं किया जाता है।\nIV. सभी भरोसेमंद व्यक्ति निष्पक्ष हैं।",
@@ -620,7 +554,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_19",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 19,
+      "questionOrder": 17,
       "section": "Reasoning",
       "questionEn": "A department manager must deliver bad news about a high-stakes, rejected project proposal to a team that invested months of hard work and late nights into its development.\n\nWhich of the following approaches demonstrates the highest level of emotional intelligence (EQ)?",
       "questionHi": "एक विभाग प्रबंधक को एक उच्च-दांव वाले, अस्वीकृत परियोजना प्रस्ताव के बारे में एक ऐसी टीम को बुरी खबर देनी चाहिए जिसने इसके विकास में महीनों की कड़ी मेहनत और देर रातें निवेश की हैं।\n\nनिम्नलिखित में से कौन सा दृष्टिकोण उच्चतम स्तर की भावनात्मक बुद्धिमत्ता (EQ) को प्रदर्शित करता है?",
@@ -653,7 +587,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_20",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 20,
+      "questionOrder": 18,
       "section": "Reasoning",
       "questionEn": "Urban traffic congestion is leading to massive loss of productivity. What is the most effective solution the government should implement?",
       "questionHi": "शहरी यातायात भीड़भाड़ से उत्पादकता का भारी नुकसान हो रहा है। सरकार को कौन सा सबसे प्रभावी समाधान लागू करना चाहिए?",
@@ -686,7 +620,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_21",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 21,
+      "questionOrder": 19,
       "section": "Reasoning",
       "questionEn": "A regular client frequently calls you after working hours to discuss personal issues that are unrelated to your business contract. These calls are starting to affect your work-life balance. What should you do?",
       "questionHi": "एक नियमित ग्राहक व्यावसायिक अनुबंध से संबंधित व्यक्तिगत मुद्दों पर चर्चा करने के लिए अक्सर काम के घंटों के बाद आपको फोन करता है। ये कॉल आपके कार्य-जीवन संतुलन को प्रभावित करने लगे हैं। आपको क्या करना चाहिए?",
@@ -719,10 +653,10 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_22",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 22,
+      "questionOrder": 20,
       "section": "Reasoning",
       "questionEn": "Read the statement carefully and assume it to be true. Then examine the two conclusions given below it and decide which conclusion(s), if any, logically follow from the statement.\nStatement:\nA national health mission has expanded telemedicine services to rural regions to improve accessibility to specialist medical consultations.\nConclusions:\nI. Rural areas face limitations in accessing healthcare specialists.\nII. The initiative aims to improve healthcare accessibility.",
-      "questionHi": "कथन को ध्यान से पढ़ें और इसे सत्य मानें। फिर इसके नीचे दिए गए दो निष्कर्षों की जाँच करें और तय करें कि कौन सा/से निष्कर्ष तार्किक रूप से कथन का अनुसरण करता है/हैं।\nकथन:\nएक राष्ट्रीय स्वास्थ्य मिशन ने विशेषज्ञ चिकित्सा परामर्श तक पहुंच में सुधार के लिए ग्रामीण क्षेत्रों में टेलीमेडिसिन सेवाओं का विस्तार किया है।\nनिष्कर्ष:\nI. ग्रामीण क्षेत्रों को स्वास्थ्य सेवा विशेषज्ञों तक पहुँचने में सीमाओं का सामना करना पड़ता है।\nII. इस पहल का उद्देश्य स्वास्थ्य सेवा की पहुँच में सुधार करना है।",
+      "questionHi": "कथन को ध्यान से पढ़ें और इसे सत्य मानें। फिर इसके नीचे दिए गए दो निष्कर्षों की जाँच करें और तय करें कि कौन सा\/से निष्कर्ष तार्किक रूप से कथन का अनुसरण करता है\/हैं।\nकथन:\nएक राष्ट्रीय स्वास्थ्य मिशन ने विशेषज्ञ चिकित्सा परामर्श तक पहुंच में सुधार के लिए ग्रामीण क्षेत्रों में टेलीमेडिसिन सेवाओं का विस्तार किया है।\nनिष्कर्ष:\nI. ग्रामीण क्षेत्रों को स्वास्थ्य सेवा विशेषज्ञों तक पहुँचने में सीमाओं का सामना करना पड़ता है।\nII. इस पहल का उद्देश्य स्वास्थ्य सेवा की पहुँच में सुधार करना है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -752,7 +686,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_23",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 23,
+      "questionOrder": 21,
       "section": "Reasoning",
       "questionEn": "In a certain code language, \"THINGS\" is written as \"TiIoGt\". How will \"BRIGHT\" be written in the same code language?",
       "questionHi": "एक निश्चित कूट भाषा में, \"THINGS\" को \"TiIoGt\" लिखा जाता है। उसी कूट भाषा में \"BRIGHT\" को कैसे लिखा जाएगा?",
@@ -785,7 +719,7 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_24",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 24,
+      "questionOrder": 22,
       "section": "Reasoning",
       "questionEn": "The plant manager has introduced a mandatory virtual reality (VR) safety training program for all employees handling high-voltage machinery to reduce workplace accidents. Which assumption underlies this program?",
       "questionHi": "प्लांट मैनेजर ने कार्यस्थल की दुर्घटनाओं को कम करने के लिए उच्च-वोल्टेज मशीनरी को संभालने वाले सभी कर्मचारियों के लिए एक अनिवार्य वर्चुअल रियलिटी (वीआर) सुरक्षा प्रशिक्षण कार्यक्रम शुरू किया है। इस कार्यक्रम के पीछे कौन सी धारणा निहित है?",
@@ -813,15 +747,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Statement and Assumptions",
-      "difficulty": "Difficult"
+      "difficulty": "Hard"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_25",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 25,
+      "questionOrder": 23,
       "section": "Reasoning",
-      "questionEn": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.)\nSimmer : Boil :: Chill : ?",
-      "questionHi": "उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है। (शब्दों को सार्थक अंग्रेजी शब्दों के रूप में माना जाना चाहिए और शब्द में अक्षरों की संख्या/व्यंजनों/स्वरों की संख्या के आधार पर एक दूसरे से संबंधित नहीं होना चाहिए।)\nSimmer : Boil :: Chill : ?",
+      "questionEn": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters\/number of consonants\/vowels in the word.)\nSimmer : Boil :: Chill : ?",
+      "questionHi": "उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है। (शब्दों को सार्थक अंग्रेजी शब्दों के रूप में माना जाना चाहिए और शब्द में अक्षरों की संख्या\/व्यंजनों\/स्वरों की संख्या के आधार पर एक दूसरे से संबंधित नहीं होना चाहिए।)\nSimmer : Boil :: Chill : ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -831,14 +765,14 @@
         "Melt"
       ],
       "optionsHi": [
-        "Cool",
-        "Freeze",
-        "Warm",
-        "Melt"
+        "ठंडा",
+        "जमाना",
+        "गरम",
+        "पिघलना"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step: Determine the semantic relationship of degree of intensity between the words. \nShortcut: Boil is an intense form of simmer; Freeze is an intense form of chill. \nNote: Intensity scale analogies are common in verbal reasoning.",
-      "explanationHi": "चरण: शब्दों के बीच तीव्रता की डिग्री के तार्किक संबंध को निर्धारित करें। \nशॉर्टकट: उबालना (Boil) सिमर का एक तीव्र रूप है; फ्रीज करना (Freeze) चिल का एक तीव्र रूप है। \nनोट: मौखिक तर्क में तीव्रता के पैमाने की सादृश्यताएं आम हैं।",
+      "explanationHi": "चरण: शब्दों के बीच तीव्रता की डिग्री का अर्थ संबंधी संबंध निर्धारित करें। \nशॉर्टकट: उबाल उबाल का एक तीव्र रूप है; फ्रीज ठंड का एक तीव्र रूप है। \nध्यान दें: मौखिक तर्क में तीव्रता पैमाने की उपमाएँ आम हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -851,8 +785,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_26",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 26,
-      "section": "General_Awareness",
+      "questionOrder": 24,
+      "section": "GK",
       "questionEn": "The concept of a socialist economy was propounded by:",
       "questionHi": "समाजवादी अर्थव्यवस्था की अवधारणा किसके द्वारा प्रतिपादित की गई थी:",
       "latexFormula": "",
@@ -878,14 +812,14 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Economics / History",
+      "topic": "Economics \/ History",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_27",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 27,
-      "section": "General_Awareness",
+      "questionOrder": 25,
+      "section": "GK",
       "questionEn": "Which of the following factors does NOT determine demand?",
       "questionHi": "निम्नलिखित में से कौन सा कारक मांग निर्धारित नहीं करता है?",
       "latexFormula": "",
@@ -917,8 +851,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_28",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 28,
-      "section": "General_Awareness",
+      "questionOrder": 26,
+      "section": "GK",
       "questionEn": "Which BRICS nation uses the Ruble as its official currency?",
       "questionHi": "कौन सा ब्रिक्स राष्ट्र रूबल को अपनी आधिकारिक मुद्रा के रूप में उपयोग करता है?",
       "latexFormula": "",
@@ -944,14 +878,14 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Geography / Currencies",
+      "topic": "Geography \/ Currencies",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_29",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 29,
-      "section": "General_Awareness",
+      "questionOrder": 27,
+      "section": "GK",
       "questionEn": "What is the term for a score of zero in tennis?",
       "questionHi": "टेनिस में शून्य के स्कोर के लिए किस शब्द का उपयोग किया जाता है?",
       "latexFormula": "",
@@ -963,10 +897,10 @@
         "Ace"
       ],
       "optionsHi": [
-        "लव (Love)",
+        "लव (लोवे)",
         "ड्यूस (Deuce)",
         "एडवांटेज (Advantage)",
-        "ऐस (Ace)"
+        "ऐस (अके)"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step: Identify tennis terminology for scores. \nShortcut: 'Love' represents a score of zero. \nNote: Derived from the French word 'l’œuf' meaning egg (shape of zero).",
@@ -983,8 +917,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_30",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 30,
-      "section": "General_Awareness",
+      "questionOrder": 28,
+      "section": "GK",
       "questionEn": "The final of the 2017 FIFA U-17 World Cup was held in Kolkata. Which stadium hosted the final match?",
       "questionHi": "2017 फीफा अंडर-17 विश्व कप का फाइनल कोलकाता में आयोजित किया गया था। किस स्टेडियम ने फाइनल मैच की मेजबानी की थी?",
       "latexFormula": "",
@@ -1010,16 +944,16 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Sports / Current Affairs",
+      "topic": "Sports \/ Current Affairs",
       "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_31",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 31,
-      "section": "General_Awareness",
+      "questionOrder": 29,
+      "section": "GK",
       "questionEn": "What is \"En Passant\" in chess?",
-      "questionHi": "शतरंज में \"एन पासेंट\" (En Passant) क्या है?",
+      "questionHi": "शतरंज में \"En Passant\" (En Passant) क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1043,14 +977,14 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Sports / Chess",
+      "topic": "Sports \/ Chess",
       "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_32",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 32,
-      "section": "General_Awareness",
+      "questionOrder": 30,
+      "section": "GK",
       "questionEn": "In September 2021, who was appointed Tamil Nadu's Governor by then President of India Ram Nath Kovind?",
       "questionHi": "सितंबर 2021 में, तत्कालीन भारत के राष्ट्रपति राम नाथ कोविंद द्वारा तमिलनाडु का राज्यपाल किसे नियुक्त किया गया था?",
       "latexFormula": "",
@@ -1076,14 +1010,14 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Polity / Appointments",
+      "topic": "Polity \/ Appointments",
       "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_33",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 33,
-      "section": "General_Awareness",
+      "questionOrder": 31,
+      "section": "GK",
       "questionEn": "Who among the following was the last ruler of the Pallava dynasty?",
       "questionHi": "निम्नलिखित में से कौन पल्लव वंश का अंतिम शासक था?",
       "latexFormula": "",
@@ -1115,8 +1049,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_34",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 34,
-      "section": "General_Awareness",
+      "questionOrder": 32,
+      "section": "GK",
       "questionEn": "Which of the following statements is INCORRECT with reference to the development of ports in India?",
       "questionHi": "भारत में बंदरगाहों के विकास के संदर्भ में निम्नलिखित में से कौन सा कथन गलत है?",
       "latexFormula": "",
@@ -1142,14 +1076,14 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Geography / Infrastructure",
-      "difficulty": "Difficult"
+      "topic": "Geography \/ Infrastructure",
+      "difficulty": "Hard"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_35",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 35,
-      "section": "General_Awareness",
+      "questionOrder": 33,
+      "section": "GK",
       "questionEn": "What is the 'gharana' system in Hindustani music?",
       "questionHi": "हिन्दुस्तानी संगीत में 'घराना' प्रणाली क्या है?",
       "latexFormula": "",
@@ -1181,10 +1115,10 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_36",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 36,
-      "section": "General_Awareness",
-      "questionEn": "Consider the following statements about the international comparisons of human development:\n1. The territorial area of a country and per capita income are directly related to human development.\n2. Generally, countries with low levels of human development tend to spend more on defence rather than social sectors.\n3. Countries with high levels of human development invest more in the social sectors.\nWhich of the statements given above is/are CORRECT?",
-      "questionHi": "मानव विकास की अंतरराष्ट्रीय तुलना के बारे में निम्नलिखित कथनों पर विचार करें:\n1. किसी देश का क्षेत्रीय क्षेत्रफल और प्रति व्यक्ति आय सीधे मानव विकास से संबंधित हैं।\n2. आम तौर पर, निम्न मानव विकास स्तर वाले देश सामाजिक क्षेत्रों के बजाय रक्षा पर अधिक खर्च करते हैं।\n3. उच्च मानव विकास स्तर वाले देश सामाजिक क्षेत्रों में अधिक निवेश करते हैं।\nउपर्युक्त में से कौन सा/से कथन सही है/हैं?",
+      "questionOrder": 34,
+      "section": "GK",
+      "questionEn": "Consider the following statements about the international comparisons of human development:\n1. The territorial area of a country and per capita income are directly related to human development.\n2. Generally, countries with low levels of human development tend to spend more on defence rather than social sectors.\n3. Countries with high levels of human development invest more in the social sectors.\nWhich of the statements given above is\/are CORRECT?",
+      "questionHi": "मानव विकास की अंतरराष्ट्रीय तुलना के बारे में निम्नलिखित कथनों पर विचार करें:\n1. किसी देश का क्षेत्रीय क्षेत्रफल और प्रति व्यक्ति आय सीधे मानव विकास से संबंधित हैं।\n2. आम तौर पर, निम्न मानव विकास स्तर वाले देश सामाजिक क्षेत्रों के बजाय रक्षा पर अधिक खर्च करते हैं।\n3. उच्च मानव विकास स्तर वाले देश सामाजिक क्षेत्रों में अधिक निवेश करते हैं।\nउपर्युक्त में से कौन सा\/से कथन सही है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1200,7 +1134,7 @@
         "1, 2 और 3"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Evaluate statements on Human Development Index factors. \nShortcut: Statement 1 is false because area and per capita income do not have a direct correlation with HDI rank (smaller/poorer nations often rank higher). Statements 2 and 3 are standard observations in development economics. \nNote: Focus on socio-economic realities.",
+      "explanationEn": "Step: Evaluate statements on Human Development Index factors. \nShortcut: Statement 1 is false because area and per capita income do not have a direct correlation with HDI rank (smaller\/poorer nations often rank higher). Statements 2 and 3 are standard observations in development economics. \nNote: Focus on socio-economic realities.",
       "explanationHi": "चरण: मानव विकास सूचकांक कारकों पर कथनों का मूल्यांकन करें। \nशॉर्टकट: कथन 1 गलत है क्योंकि क्षेत्रफल और प्रति व्यक्ति आय का एचडीआई रैंक के साथ सीधा सहसंबंध नहीं है। कथन 2 और 3 विकास अर्थशास्त्र में मानक अवलोकन हैं। \nनोट: सामाजिक-आर्थिक वास्तविकताओं पर ध्यान दें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1209,13 +1143,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Human Development",
-      "difficulty": "Difficult"
+      "difficulty": "Hard"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_37",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 37,
-      "section": "General_Awareness",
+      "questionOrder": 35,
+      "section": "GK",
       "questionEn": "Which is correct about the long jump runway and take-off board?",
       "questionHi": "लंबी कूद रनवे और टेक-ऑफ बोर्ड के बारे में कौन सा सही है?",
       "latexFormula": "",
@@ -1247,8 +1181,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_38",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 38,
-      "section": "General_Awareness",
+      "questionOrder": 36,
+      "section": "GK",
       "questionEn": "Bara Pani Lake is located in which Indian state?",
       "questionHi": "बड़ा पानी झील किस भारतीय राज्य में स्थित है?",
       "latexFormula": "",
@@ -1274,14 +1208,14 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Geography / Lakes",
+      "topic": "Geography \/ Lakes",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_39",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 39,
-      "section": "General_Awareness",
+      "questionOrder": 37,
+      "section": "GK",
       "questionEn": "Indian planning was inspired by",
       "questionHi": "भारतीय योजना किससे प्रेरित थी",
       "latexFormula": "",
@@ -1307,16 +1241,16 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Indian Economy / History",
+      "topic": "Indian Economy \/ History",
       "difficulty": "Easy"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_40",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 40,
-      "section": "General_Awareness",
-      "questionEn": "With reference to the 'Indian Ocean Dipole (IOD)', which of the following statements is/are correct?\n1. IOD phenomenon is characterized by a difference in sea surface temperature between the tropical Western Indian Ocean and the tropical Eastern Pacific Ocean.\n2. An IOD phenomenon can influence an El Niño's impact on the monsoon.",
-      "questionHi": "'हिंद महासागर द्विध्रुव (IOD)' के संदर्भ में, निम्नलिखित में से कौन सा/से कथन सही है/हैं?\n1. IOD घटना को उष्णकटिबंधीय पश्चिमी हिंद महासागर और उष्णकटिबंधीय पूर्वी प्रशांत महासागर के बीच समुद्र की सतह के तापमान में अंतर की विशेषता है।\n2. एक IOD घटना मानसून पर अल नीनो के प्रभाव को प्रभावित कर सकती है।",
+      "questionOrder": 38,
+      "section": "GK",
+      "questionEn": "With reference to the 'Indian Ocean Dipole (IOD)', which of the following statements is\/are correct?\n1. IOD phenomenon is characterized by a difference in sea surface temperature between the tropical Western Indian Ocean and the tropical Eastern Pacific Ocean.\n2. An IOD phenomenon can influence an El Niño's impact on the monsoon.",
+      "questionHi": "'हिंद महासागर द्विध्रुव (IOD)' के संदर्भ में, निम्नलिखित में से कौन सा\/से कथन सही है\/हैं?\n1. IOD घटना को उष्णकटिबंधीय पश्चिमी हिंद महासागर और उष्णकटिबंधीय पूर्वी प्रशांत महासागर के बीच समुद्र की सतह के तापमान में अंतर की विशेषता है।\n2. एक IOD घटना मानसून पर अल नीनो के प्रभाव को प्रभावित कर सकती है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1340,14 +1274,14 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Geography / Climatology",
-      "difficulty": "Difficult"
+      "topic": "Geography \/ Climatology",
+      "difficulty": "Hard"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_41",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 41,
-      "section": "General_Awareness",
+      "questionOrder": 39,
+      "section": "GK",
       "questionEn": "Which Mahajanapada was located at the modern location of Rajori & Hajra (Kashmir) with its capital at Pooncha?",
       "questionHi": "कौन सा महाजनपद आधुनिक राजोरी और हाजरा (कश्मीर) के स्थान पर स्थित था जिसकी राजधानी पुंछ में थी?",
       "latexFormula": "",
@@ -1379,8 +1313,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_42",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 42,
-      "section": "General_Awareness",
+      "questionOrder": 40,
+      "section": "GK",
       "questionEn": "Under which article of the Indian Constitution is the office of the President of India established?",
       "questionHi": "भारतीय संविधान के किस अनुच्छेद के तहत भारत के राष्ट्रपति का पद स्थापित किया गया है?",
       "latexFormula": "",
@@ -1412,8 +1346,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_43",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 43,
-      "section": "General_Awareness",
+      "questionOrder": 41,
+      "section": "GK",
       "questionEn": "What specific restriction is placed on a Minister or the Advocate-General when they participate in the proceedings of a House under Article 177 of the Indian Constitution?",
       "questionHi": "भारतीय संविधान के अनुच्छेद 177 के तहत जब कोई मंत्री या महाधिवक्ता सदन की कार्यवाही में भाग लेता है, तो उस पर क्या विशेष प्रतिबंध लगाया जाता है?",
       "latexFormula": "",
@@ -1431,8 +1365,8 @@
         "वे सदन को अपनी मातृभाषा में संबोधित नहीं कर सकते"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Read provisions of Article 177 regarding rights of Ministers and Advocate-General. \nShortcut: They can speak and participate in proceedings/committees, but cannot vote by virtue of Article 177 alone. \nNote: Voting is restricted only to elected members of that specific House.",
-      "explanationHi": "चरण: मंत्रियों और महाधिवक्ता के अधिकारों से संबंधित अनुच्छेद 177 के प्रावधानों को पढ़ें।\nशॉर्टकट: वे कार्यवाही/समितियों में बोल सकते हैं और भाग ले सकते हैं, लेकिन केवल अनुच्छेद 177 के आधार पर मतदान नहीं कर सकते।\nनोट: मतदान का अधिकार केवल उस विशिष्ट सदन के निर्वाचित सदस्यों तक सीमित है।",
+      "explanationEn": "Step: Read provisions of Article 177 regarding rights of Ministers and Advocate-General. \nShortcut: They can speak and participate in proceedings\/committees, but cannot vote by virtue of Article 177 alone. \nNote: Voting is restricted only to elected members of that specific House.",
+      "explanationHi": "चरण: मंत्रियों और महाधिवक्ता के अधिकारों से संबंधित अनुच्छेद 177 के प्रावधानों को पढ़ें।\nशॉर्टकट: वे कार्यवाही\/समितियों में बोल सकते हैं और भाग ले सकते हैं, लेकिन केवल अनुच्छेद 177 के आधार पर मतदान नहीं कर सकते।\nनोट: मतदान का अधिकार केवल उस विशिष्ट सदन के निर्वाचित सदस्यों तक सीमित है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1445,8 +1379,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_44",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 44,
-      "section": "General_Awareness",
+      "questionOrder": 42,
+      "section": "GK",
       "questionEn": "Aus', 'Aman', and 'Boro' are varieties of:",
       "questionHi": "'औस', 'अमन' और 'बोरो' किसकी किस्में हैं?",
       "latexFormula": "",
@@ -1478,8 +1412,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_45",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 45,
-      "section": "General_Awareness",
+      "questionOrder": 43,
+      "section": "GK",
       "questionEn": "In the Indian parliamentary system, which statement best describes the doctrine of collective responsibility?",
       "questionHi": "भारतीय संसदीय प्रणाली में, कौन सा कथन सामूहिक उत्तरदायित्व के सिद्धांत का सबसे अच्छा वर्णन करता है?",
       "latexFormula": "",
@@ -1511,10 +1445,10 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_46",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 46,
-      "section": "General_Awareness",
-      "questionEn": "Consider the following statements:\n1. Five products from Tamil Nadu were awarded the Geographical Indication (GI) tag in December 2025.\n2. Thooyamalli, a traditional rice variety, was among the products that received the GI tag in December 2025.\nWhich of the statements given above is/are correct?",
-      "questionHi": "निम्नलिखित कथनों पर विचार करें:\n1. दिसंबर 2025 में तमिलनाडु के पांच उत्पादों को भौगोलिक संकेत (GI) टैग प्रदान किया गया।\n2. पारंपरिक चावल की किस्म थूयामल्ली, दिसंबर 2025 में GI टैग प्राप्त करने वाले उत्पादों में शामिल थी।\nउपरोक्त में से कौन सा/से कथन सही है/हैं?",
+      "questionOrder": 44,
+      "section": "GK",
+      "questionEn": "Consider the following statements:\n1. Five products from Tamil Nadu were awarded the Geographical Indication (GI) tag in December 2025.\n2. Thooyamalli, a traditional rice variety, was among the products that received the GI tag in December 2025.\nWhich of the statements given above is\/are correct?",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\n1. दिसंबर 2025 में तमिलनाडु के पांच उत्पादों को भौगोलिक संकेत (GI) टैग प्रदान किया गया।\n2. पारंपरिक चावल की किस्म थूयामल्ली, दिसंबर 2025 में GI टैग प्राप्त करने वाले उत्पादों में शामिल थी।\nउपरोक्त में से कौन सा\/से कथन सही है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1544,8 +1478,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_47",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 47,
-      "section": "General_Awareness",
+      "questionOrder": 45,
+      "section": "GK",
       "questionEn": "In which year did India face a balance-of-payments crisis that led to the introduction of economic reforms?",
       "questionHi": "भारत को किस वर्ष भुगतान संतुलन संकट का सामना करना पड़ा जिसके कारण आर्थिक सुधारों की शुरुआत हुई?",
       "latexFormula": "",
@@ -1577,8 +1511,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_48",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 48,
-      "section": "General_Awareness",
+      "questionOrder": 46,
+      "section": "GK",
       "questionEn": "Who is the author of the grammar text Ashtadhyayi?",
       "questionHi": "व्याकरण ग्रंथ 'अष्टाध्यायी' के लेखक कौन हैं?",
       "latexFormula": "",
@@ -1610,8 +1544,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_49",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 49,
-      "section": "General_Awareness",
+      "questionOrder": 47,
+      "section": "GK",
       "questionEn": "Which international Institutions provided financial assistance to India to overcome the severe balance of payments crisis in 1991?",
       "questionHi": "1991 में गंभीर भुगतान संतुलन संकट से उबरने के लिए किस अंतरराष्ट्रीय संस्थान ने भारत को वित्तीय सहायता प्रदान की थी?",
       "latexFormula": "",
@@ -1643,8 +1577,8 @@
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_50",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
-      "questionOrder": 50,
-      "section": "General_Awareness",
+      "questionOrder": 48,
+      "section": "GK",
       "questionEn": "A wire of length L and diameter d extends under a tensile force F. If both its length and diameter are doubled while the same force is applied, what will be its new extension relative to the original extension? Assume that the material remains unchanged and the wire is within its elastic limit.",
       "questionHi": "लंबाई L और व्यास d का एक तार एक तन्य बल F के तहत खिंचता है। यदि समान बल लागू करते समय इसकी लंबाई और व्यास दोनों को दोगुना कर दिया जाए, तो मूल विस्तार के सापेक्ष इसका नया विस्तार क्या होगा? मान लीजिए कि सामग्री अपरिवर्तित रहती है और तार अपनी लोचदार सीमा के भीतर है।",
       "latexFormula": "",
@@ -1662,8 +1596,8 @@
         "एक आठवां"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Use formula ΔL = 4FL / (πd²Y). \nShortcut: ΔL is directly proportional to L and inversely proportional to d². Doubling L doubles the numerator; doubling d multiplies denominator by 4. Net change = 2/4 = 1/2. \nNote: The new extension becomes half of the original.",
-      "explanationHi": "चरण: सूत्र ΔL = 4FL / (πd²Y) का उपयोग करें।\nशॉर्टकट: ΔL लंबाई के समानुपाती और d² के व्युत्क्रमानुपाती होती है। L को दोगुना करने पर अंश दोगुना हो जाता है; d को दोगुना करने पर हर 4 गुना हो जाता है। शुद्ध परिवर्तन = 2/4 = 1/2।\nनोट: नया विस्तार मूल का आधा हो जाता है।",
+      "explanationEn": "Step: Use formula ΔL = 4FL \/ (πd²Y). \nShortcut: ΔL is directly proportional to L and inversely proportional to d². Doubling L doubles the numerator; doubling d multiplies denominator by 4. Net change = 2\/4 = 1\/2. \nNote: The new extension becomes half of the original.",
+      "explanationHi": "चरण: सूत्र ΔL = 4FL \/ (πd²Y) का उपयोग करें।\nशॉर्टकट: ΔL लंबाई के समानुपाती और d² के व्युत्क्रमानुपाती होती है। L को दोगुना करने पर अंश दोगुना हो जाता है; d को दोगुना करने पर हर 4 गुना हो जाता है। शुद्ध परिवर्तन = 2\/4 = 1\/2।\nनोट: नया विस्तार मूल का आधा हो जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1674,10 +1608,76 @@
       "difficulty": "Hard"
     },
     {
+      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_4",
+      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
+      "questionOrder": 49,
+      "section": "Maths",
+      "questionEn": "What is the simple interest earned on an investment of ₹5,000 for a period of 3 years at an annual interest rate of 5%?",
+      "questionHi": "5% की वार्षिक ब्याज दर पर 3 वर्ष की अवधि के लिए ₹5,000 के निवेश पर अर्जित साधारण ब्याज क्या है?",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "₹750",
+        "₹800",
+        "₹850",
+        "₹900"
+      ],
+      "optionsHi": [
+        "₹750",
+        "₹800",
+        "₹850",
+        "₹900"
+      ],
+      "correctOptionIndex": 0,
+      "explanationEn": "Step: SI = (P * R * T) \/ 100 = (5000 * 5 * 3) \/ 100 = 750. \nShortcut: SI = Principal * (Rate * Time) \/ 100 = 5000 * 15 \/ 100 = 750. \nNote: Ensure time is in years and rate is annual.",
+      "explanationHi": "Step: SI = (P * R * T) \/ 100 = (5000 * 5 * 3) \/ 100 = 750। \nShortcut: SI = मूलधन * (दर * समय) \/ 100 = 5000 * 15 \/ 100 = 750। \nNote: सुनिश्चित करें कि समय वर्षों में है और दर वार्षिक है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2026-10-05",
+      "topic": "Simple Interest",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_9",
+      "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
+      "questionOrder": 50,
+      "section": "Maths",
+      "questionEn": "Two pipes can fill a tank in 16 hours and 24 hours, respectively, while a third pipe can empty it in 48 hours. If all three pipes are opened together, what fraction of the tank will be filled in 8 hours?",
+      "questionHi": "दो पाइप एक टैंक को क्रमशः 16 घंटे और 24 घंटे में भर सकते हैं, जबकि तीसरा पाइप इसे 48 घंटे में खाली कर सकता है। यदि तीनों पाइपों को एक साथ खोल दिया जाए, तो 8 घंटे में टैंक का कितना भाग भर जाएगा?",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "2\/3",
+        "3\/4",
+        "5\/6",
+        "7\/8"
+      ],
+      "optionsHi": [
+        "2\/3",
+        "3\/4",
+        "5\/6",
+        "7\/8"
+      ],
+      "correctOptionIndex": 0,
+      "explanationEn": "Step: LCM of 16, 24, 48 = 48 units. Efficiencies: Pipe 1 = +3, Pipe 2 = +2, Pipe 3 = -1. Net = 4 units\/hr. \nShortcut: In 8 hours, work done = 8 * 4 = 32 units. Fraction = 32\/48 = 2\/3. \nNote: Outlet pipe efficiency is subtracted from inlet efficiencies.",
+      "explanationHi": "Step: 16, 24, 48 का लघुत्तम समापवर्त्य = 48 इकाइयाँ। दक्षता: पाइप 1 = +3, पाइप 2 = +2, पाइप 3 = -1। शुद्ध = 4 यूनिट\/घंटा। \nShortcut: 8 घंटे में, किया गया कार्य = 8 * 4 = 32 यूनिट। अंश = 32\/48 = 2\/3। \nNote: आउटलेट पाइप की दक्षता को इनलेट दक्षता से घटाया जाता है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2026-10-05",
+      "topic": "Time and Work",
+      "difficulty": "Moderate"
+    },
+    {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_51",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 51,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A right prism has a base perimeter of 20 cm and height 7 cm. Find the lateral surface area.",
       "questionHi": "एक सम प्रिज्म का आधार परिमाप 20 सेमी और ऊँचाई 7 सेमी है। इसका पार्श्व पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1710,7 +1710,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_52",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 52,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What is the total surface area of a hemisphere whose curved surface area is 536 cm²?",
       "questionHi": "उस अर्धगोले का कुल पृष्ठीय क्षेत्रफल क्या है जिसका वक्र पृष्ठीय क्षेत्रफल 536 सेमी² है?",
       "latexFormula": "",
@@ -1728,8 +1728,8 @@
         "804 सेमी^(2)"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: Relate CSA (2πr²) and TSA (3πr²) of a hemisphere. \nShortcut: TSA = (3/2) × CSA = (3/2) × 536 = 3 × 268 = 804 cm². \nNote: The extra πr² comes from the flat circular base.",
-      "explanationHi": "चरण: अर्धगोले के CSA (2πr²) और TSA (3πr²) को संबंधित करें।\nशॉर्टकट: TSA = (3/2) × CSA = (3/2) × 536 = 3 × 268 = 804 सेमी²।\nनोट: अतिरिक्त πr² समतल वृत्ताकार आधार से आता है।",
+      "explanationEn": "Step: Relate CSA (2πr²) and TSA (3πr²) of a hemisphere. \nShortcut: TSA = (3\/2) × CSA = (3\/2) × 536 = 3 × 268 = 804 cm². \nNote: The extra πr² comes from the flat circular base.",
+      "explanationHi": "चरण: अर्धगोले के CSA (2πr²) और TSA (3πr²) को संबंधित करें।\nशॉर्टकट: TSA = (3\/2) × CSA = (3\/2) × 536 = 3 × 268 = 804 सेमी²।\nनोट: अतिरिक्त πr² समतल वृत्ताकार आधार से आता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1743,7 +1743,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_53",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 53,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The area of a triangle is 180 cm², and its base is 15 cm. What is the corresponding height?",
       "questionHi": "एक त्रिभुज का क्षेत्रफल 180 सेमी² है, और इसका आधार 15 सेमी है। संगत ऊँचाई क्या है?",
       "latexFormula": "",
@@ -1761,8 +1761,8 @@
         "24 सेमी"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: Use area of triangle formula: Area = (1/2) × Base × Height. \nShortcut: Height = (2 × Area) / Base = (2 × 180) / 15 = 360 / 15 = 24 cm. \nNote: Standard formula for triangle dimensions.",
-      "explanationHi": "चरण: त्रिभुज के क्षेत्रफल के सूत्र का उपयोग करें: क्षेत्रफल = (1/2) × आधार × ऊँचाई।\nशॉर्टकट: ऊँचाई = (2 × क्षेत्रफल) / आधार = (2 × 180) / 15 = 360 / 15 = 24 सेमी।\nनोट: त्रिभुज के आयामों के लिए मानक सूत्र।",
+      "explanationEn": "Step: Use area of triangle formula: Area = (1\/2) × Base × Height. \nShortcut: Height = (2 × Area) \/ Base = (2 × 180) \/ 15 = 360 \/ 15 = 24 cm. \nNote: Standard formula for triangle dimensions.",
+      "explanationHi": "चरण: त्रिभुज के क्षेत्रफल के सूत्र का उपयोग करें: क्षेत्रफल = (1\/2) × आधार × ऊँचाई।\nशॉर्टकट: ऊँचाई = (2 × क्षेत्रफल) \/ आधार = (2 × 180) \/ 15 = 360 \/ 15 = 24 सेमी।\nनोट: त्रिभुज के आयामों के लिए मानक सूत्र।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1776,7 +1776,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_54",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 54,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A cylinder has a base diameter of 20 cm and a height of 14 cm. What is its volume?",
       "questionHi": "एक बेलन का आधार व्यास 20 सेमी और ऊँचाई 14 सेमी है। इसका आयतन क्या है?",
       "latexFormula": "",
@@ -1794,8 +1794,8 @@
         "1400π सेमी^3"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: Find radius r = 20 / 2 = 10 cm. \nShortcut: Volume = πr²h = π × (10)² × 14 = 1400π cm³. \nNote: Keep π in terms of the options provided.",
-      "explanationHi": "चरण: त्रिज्या r = 20 / 2 = 10 सेमी ज्ञात करें।\nशॉर्टकट: आयतन = πr²h = π × (10)² × 14 = 1400π सेमी³।\nनोट: दिए गए विकल्पों के अनुसार π को वैसे ही रखें।",
+      "explanationEn": "Step: Find radius r = 20 \/ 2 = 10 cm. \nShortcut: Volume = πr²h = π × (10)² × 14 = 1400π cm³. \nNote: Keep π in terms of the options provided.",
+      "explanationHi": "चरण: त्रिज्या r = 20 \/ 2 = 10 सेमी ज्ञात करें।\nशॉर्टकट: आयतन = πr²h = π × (10)² × 14 = 1400π सेमी³।\nनोट: दिए गए विकल्पों के अनुसार π को वैसे ही रखें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1809,7 +1809,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_55",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 55,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A man observes the top of a tower at an angle of elevation of 30°. If the distance between the man and the tower is 100 meters, find the height of the tower",
       "questionHi": "एक व्यक्ति 30° के उन्नयन कोण पर एक टावर के शीर्ष का निरीक्षण करता है। यदि व्यक्ति और टावर के बीच की दूरी 100 मीटर है, तो टावर की ऊँचाई ज्ञात कीजिए",
       "latexFormula": "",
@@ -1827,8 +1827,8 @@
         "86.6 मी"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Use tan(30°) = Height / Base. \nShortcut: Height = 100 / √3 = 100 / 1.732 ≈ 57.7 m. \nNote: Side ratio in 30°-60°-90° triangle is 1 : √3 : 2.",
-      "explanationHi": "चरण: tan(30°) = ऊँचाई / आधार का उपयोग करें।\nशॉर्टकट: ऊँचाई = 100 / √3 = 100 / 1.732 ≈ 57.7 मी।\nनोट: 30°-60°-90° त्रिभुज में भुजाओं का अनुपात 1 : √3 : 2 होता है।",
+      "explanationEn": "Step: Use tan(30°) = Height \/ Base. \nShortcut: Height = 100 \/ √3 = 100 \/ 1.732 ≈ 57.7 m. \nNote: Side ratio in 30°-60°-90° triangle is 1 : √3 : 2.",
+      "explanationHi": "चरण: tan(30°) = ऊँचाई \/ आधार का उपयोग करें।\nशॉर्टकट: ऊँचाई = 100 \/ √3 = 100 \/ 1.732 ≈ 57.7 मी।\nनोट: 30°-60°-90° त्रिभुज में भुजाओं का अनुपात 1 : √3 : 2 होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1842,9 +1842,9 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_56",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 56,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If tanx=cot(3x-30°), and x is an acute angle, find the value of x",
-      "questionHi": "यदि tanx=cot(3x-30°), और x एक न्यून कोण है, तो x का मान ज्ञात कीजिए",
+      "questionHi": "यदि tanx=cot(3x-30°), और x एक न्यून कोण है, तो x का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1875,7 +1875,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_57",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 57,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The sum of cubes of first n natural number is 1296. Find the value of n",
       "questionHi": "प्रथम n प्राकृतिक संख्याओं के घनों का योग 1296 है। n का मान ज्ञात कीजिए",
       "latexFormula": "",
@@ -1893,8 +1893,8 @@
         "9"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Sum of cubes = [n(n+1)/2]² = 1296. \nShortcut: n(n+1)/2 = √1296 = 36 ⇒ n(n+1) = 72 ⇒ n = 8. \nNote: 8 × 9 / 2 = 36, and 36² = 1296.",
-      "explanationHi": "चरण: घनों का योग = [n(n+1)/2]² = 1296।\nशॉर्टकट: n(n+1)/2 = √1296 = 36 ⇒ n(n+1) = 72 ⇒ n = 8।\nनोट: 8 × 9 / 2 = 36, और 36² = 1296।",
+      "explanationEn": "Step: Sum of cubes = [n(n+1)\/2]² = 1296. \nShortcut: n(n+1)\/2 = √1296 = 36 ⇒ n(n+1) = 72 ⇒ n = 8. \nNote: 8 × 9 \/ 2 = 36, and 36² = 1296.",
+      "explanationHi": "चरण: घनों का योग = [n(n+1)\/2]² = 1296।\nशॉर्टकट: n(n+1)\/2 = √1296 = 36 ⇒ n(n+1) = 72 ⇒ n = 8।\nनोट: 8 × 9 \/ 2 = 36, और 36² = 1296।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1908,7 +1908,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_58",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 58,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "P and Q enter into a partnership. P invests ₹8,000 for the whole year. Q invests ₹12,000 initially but withdraws his entire amount after some months. If the profit at the end of the year is divided in the ratio 4 : 3, for how many months was Q's money invested?",
       "questionHi": "P और Q एक साझेदारी में प्रवेश करते हैं। P पूरे वर्ष के लिए ₹8,000 का निवेश करता है। Q शुरू में ₹12,000 का निवेश करता है लेकिन कुछ महीनों के बाद अपनी पूरी राशि निकाल लेता है। यदि वर्ष के अंत में लाभ 4 : 3 के अनुपात में विभाजित किया जाता है, तो Q का पैसा कितने महीनों के लिए निवेश किया गया था?",
       "latexFormula": "",
@@ -1926,8 +1926,8 @@
         "8 महीने"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Profit ratio = (Investment × Time) ratio. \nShortcut: 4 / 3 = (8000 × 12) / (12000 × T_Q) ⇒ 4/3 = 8 / T_Q ⇒ T_Q = 6 months. \nNote: Time period for P is 12 months.",
-      "explanationHi": "चरण: लाभ अनुपात = (निवेश × समय) अनुपात।\nशॉर्टकट: 4 / 3 = (8000 × 12) / (12000 × T_Q) ⇒ 4/3 = 8 / T_Q ⇒ T_Q = 6 महीने।\nनोट: P की समयावधि 12 महीने है।",
+      "explanationEn": "Step: Profit ratio = (Investment × Time) ratio. \nShortcut: 4 \/ 3 = (8000 × 12) \/ (12000 × T_Q) ⇒ 4\/3 = 8 \/ T_Q ⇒ T_Q = 6 months. \nNote: Time period for P is 12 months.",
+      "explanationHi": "चरण: लाभ अनुपात = (निवेश × समय) अनुपात।\nशॉर्टकट: 4 \/ 3 = (8000 × 12) \/ (12000 × T_Q) ⇒ 4\/3 = 8 \/ T_Q ⇒ T_Q = 6 महीने।\nनोट: P की समयावधि 12 महीने है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1941,7 +1941,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_59",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 59,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The average age of a group consisting of 10 students and their teacher is 15 years. When the teacher's age is excluded, the average age of the students decreases by 1 year. Determine the age of the teacher.",
       "questionHi": "10 छात्रों और उनके शिक्षक वाले एक समूह की औसत आयु 15 वर्ष है। जब शिक्षक की आयु को शामिल नहीं किया जाता है, तो छात्रों की औसत आयु 1 वर्ष कम हो जाती है। शिक्षक की आयु ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1974,7 +1974,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_60",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 60,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The amounts at the end of the 3rd and 4th years on a certain sum are ₹13,310 and ₹14,641 respectively at compound interest. Find the principal.",
       "questionHi": "चक्रवृद्धि ब्याज पर एक निश्चित राशि पर तीसरे और चौथे वर्ष के अंत में मिश्रधन क्रमशः ₹13,310 और ₹14,641 है। मूलधन ज्ञात कीजिए।",
       "latexFormula": "",
@@ -1992,8 +1992,8 @@
         "₹12000"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Find rate R = [(14641 - 13310) / 13310] × 100 = 10%. \nShortcut: P × (1 + 10/100)³ = 13310 ⇒ P × (11/10)³ = 13310 ⇒ P = ₹10,000. \nNote: Consecutive amounts in CI grow by a constant multiplier.",
-      "explanationHi": "चरण: दर R = [(14641 - 13310) / 13310] × 100 = 10% ज्ञात करें।\nशॉर्टकट: P × (1 + 10/100)³ = 13310 ⇒ P × (11/10)³ = 13310 ⇒ P = ₹10,000।\nनोट: CI में लगातार मिश्रधन एक स्थिर गुणक से बढ़ते हैं।",
+      "explanationEn": "Step: Find rate R = [(14641 - 13310) \/ 13310] × 100 = 10%. \nShortcut: P × (1 + 10\/100)³ = 13310 ⇒ P × (11\/10)³ = 13310 ⇒ P = ₹10,000. \nNote: Consecutive amounts in CI grow by a constant multiplier.",
+      "explanationHi": "चरण: दर R = [(14641 - 13310) \/ 13310] × 100 = 10% ज्ञात करें।\nशॉर्टकट: P × (1 + 10\/100)³ = 13310 ⇒ P × (11\/10)³ = 13310 ⇒ P = ₹10,000।\nनोट: CI में लगातार मिश्रधन एक स्थिर गुणक से बढ़ते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2007,7 +2007,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_61",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 61,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A regular hexagon has side 20 m. Find the cost of fencing it at ₹50 per meter.",
       "questionHi": "एक समषट्भुज की भुजा 20 मीटर है। ₹50 प्रति मीटर की दर से इसकी बाड़ लगाने की लागत ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2026,7 +2026,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step: Perimeter of a regular hexagon = 6 × side = 6 × 20 = 120 m. Cost of fencing = Perimeter × Rate = 120 × ₹50 = ₹6000. Shortcut: Directly multiply total sides by rate: 6 × 20 × 50 = ₹6000. Note: Fencing is always done along the outer boundary (perimeter).",
-      "explanationHi": "Step: समषट्भुज का परिमाप = 6 × भुजा = 6 × 20 = 120 मीटर। बाड़ लगाने की कुल लागत = परिमाप × दर = 120 × ₹50 = ₹6000। Shortcut: सीधे भुजाओं की संख्या, लंबाई और दर का गुणा करें: 6 × 20 × 50 = ₹6000। Note: बाड़ हमेशा परिधि/परिमाप पर लगाई जाती है।",
+      "explanationHi": "Step: समषट्भुज का परिमाप = 6 × भुजा = 6 × 20 = 120 मीटर। बाड़ लगाने की कुल लागत = परिमाप × दर = 120 × ₹50 = ₹6000। Shortcut: सीधे भुजाओं की संख्या, लंबाई और दर का गुणा करें: 6 × 20 × 50 = ₹6000। Note: बाड़ हमेशा परिधि\/परिमाप पर लगाई जाती है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2040,9 +2040,9 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_62",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 62,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "In a circle of radius 28 cm, an arc subtends an angle of 45 degrees at the centre. Find the length of the arc. (Take π=22/7 )",
-      "questionHi": "28 सेमी त्रिज्या वाले एक वृत्त में, एक चाप केंद्र पर 45 डिग्री का कोण अंतरित करता है। चाप की लंबाई ज्ञात कीजिए। (π = 22/7 लें)",
+      "section": "Maths",
+      "questionEn": "In a circle of radius 28 cm, an arc subtends an angle of 45 degrees at the centre. Find the length of the arc. (Take π=22\/7 )",
+      "questionHi": "28 सेमी त्रिज्या वाले एक वृत्त में, एक चाप केंद्र पर 45 डिग्री का कोण अंतरित करता है। चाप की लंबाई ज्ञात कीजिए। (π = 22\/7 लें)",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2058,8 +2058,8 @@
         "18 सेमी"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Arc length l = (θ / 360°) × 2πr = (45° / 360°) × 2 × (22/7) × 28 = (1/8) × 176 = 22 cm. Shortcut: 45° is 1/8th of 360°. Total circumference = 2 × (22/7) × 28 = 176 cm. Arc length = 176 / 8 = 22 cm. Note: Arc length is directly proportional to the central angle subtended.",
-      "explanationHi": "Step: चाप की लंबाई l = (θ / 360°) × 2πr = (45° / 360°) × 2 × (22/7) × 28 = (1/8) × 176 = 22 सेमी। Shortcut: 45° पूरे वृत्त (360°) का 1/8 भाग है। कुल परिधि = 176 सेमी। चाप = 176 / 8 = 22 सेमी। Note: चाप की लंबाई केंद्र पर बने कोण के समानुपाती होती है।",
+      "explanationEn": "Step: Arc length l = (θ \/ 360°) × 2πr = (45° \/ 360°) × 2 × (22\/7) × 28 = (1\/8) × 176 = 22 cm. Shortcut: 45° is 1\/8th of 360°. Total circumference = 2 × (22\/7) × 28 = 176 cm. Arc length = 176 \/ 8 = 22 cm. Note: Arc length is directly proportional to the central angle subtended.",
+      "explanationHi": "Step: चाप की लंबाई l = (θ \/ 360°) × 2πr = (45° \/ 360°) × 2 × (22\/7) × 28 = (1\/8) × 176 = 22 सेमी। Shortcut: 45° पूरे वृत्त (360°) का 1\/8 भाग है। कुल परिधि = 176 सेमी। चाप = 176 \/ 8 = 22 सेमी। Note: चाप की लंबाई केंद्र पर बने कोण के समानुपाती होती है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2073,7 +2073,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_63",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 63,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The height of a right circular cone is 9 cm and its slant height is 15 cm. Find its curved surface area.",
       "questionHi": "एक लम्ब वृत्तीय शंकु की ऊंचाई 9 सेमी है और इसकी तिर्यक ऊंचाई 15 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2106,7 +2106,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_64",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 64,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "If A + B = C, then find the value of tanAtanBtanC .",
       "questionHi": "यदि A + B = C है, तो tanAtanBtanC का मान ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2124,8 +2124,8 @@
         "tanC−tanA−tanB"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: Since A + B = C, tan(A + B) = tan C. Using formula: (tan A + tan B) / (1 − tan A tan B) = tan C. Cross-multiplying: tan A + tan B = tan C − tan A tan B tan C. Rearranging: tan A tan B tan C = tan C − tan A − tan B. Shortcut: Standard identity for angles where A + B = C. Note: If A + B + C = 180°, then tan A + tan B + tan C = tan A tan B tan C.",
-      "explanationHi": "Step: दिया है A + B = C, अतः tan(A + B) = tan C। सूत्र से: (tan A + tan B) / (1 − tan A tan B) = tan C। तिर्यक गुणा करने पर: tan A + tan B = tan C − tan A tan B tan C। पक्षांतरण करने पर: tan A tan B tan C = tan C − tan A − tan B। Shortcut: जब A + B = C हो, तो यह एक मानक त्रिकोणमितीय सर्वसमिका है। Note: यदि A + B + C = 180° हो, तो tan A + tan B + tan C = tan A tan B tan C होता है।",
+      "explanationEn": "Step: Since A + B = C, tan(A + B) = tan C. Using formula: (tan A + tan B) \/ (1 − tan A tan B) = tan C. Cross-multiplying: tan A + tan B = tan C − tan A tan B tan C. Rearranging: tan A tan B tan C = tan C − tan A − tan B. Shortcut: Standard identity for angles where A + B = C. Note: If A + B + C = 180°, then tan A + tan B + tan C = tan A tan B tan C.",
+      "explanationHi": "Step: दिया है A + B = C, अतः tan(A + B) = tan C। सूत्र से: (tan A + tan B) \/ (1 − tan A tan B) = tan C। तिर्यक गुणा करने पर: tan A + tan B = tan C − tan A tan B tan C। पक्षांतरण करने पर: tan A tan B tan C = tan C − tan A − tan B। Shortcut: जब A + B = C हो, तो यह एक मानक त्रिकोणमितीय सर्वसमिका है। Note: यदि A + B + C = 180° हो, तो tan A + tan B + tan C = tan A tan B tan C होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2133,15 +2133,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Trigonometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_65",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 65,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Solve: 1/(1+√(2))+1/(√(2)+√(3))+⋯+1/(√(8)+√(9))",
-      "questionHi": "हल कीजिए: 1/(1+√(2))+1/(√(2)+√(3))+⋯+1/(√(8)+√(9))",
+      "section": "Maths",
+      "questionEn": "Solve: 1\/(1+√(2))+1\/(√(2)+√(3))+⋯+1\/(√(8)+√(9))",
+      "questionHi": "हल कीजिए: 1\/(1+√(2))+1\/(√(2)+√(3))+⋯+1\/(√(8)+√(9))",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2157,8 +2157,8 @@
         "3"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Rationalize each term: 1/(√n + √(n+1)) = √(n+1) − √n. Thus, the series becomes: (√2 − 1) + (√3 − √2) + (√4 − √3) + ... + (√9 − √8). All intermediate terms cancel out, leaving −1 + √9 = −1 + 3 = 2. Shortcut: Telescoping series simplifies to (last term − first term) = √9 − 1 = 3 − 1 = 2. Note: Rationalization eliminates radicals from denominators.",
-      "explanationHi": "Step: प्रत्येक पद का परिमेयकरण करने पर: 1/(√n + √(n+1)) = √(n+1) − √n। अतः श्रेणी बनती है: (√2 − 1) + (√3 − √2) + ... + (√9 − √8)। बीच के सभी पद कट जाते हैं, शेष बचता है: −1 + √9 = −1 + 3 = 2। Shortcut: टेलिस्कोपिक श्रेणी का मान = (अंतिम पद − प्रथम पद) = √9 − 1 = 3 − 1 = 2। Note: हर का परिमेयकरण करने पर पद परस्पर कट जाते हैं।",
+      "explanationEn": "Step: Rationalize each term: 1\/(√n + √(n+1)) = √(n+1) − √n. Thus, the series becomes: (√2 − 1) + (√3 − √2) + (√4 − √3) + ... + (√9 − √8). All intermediate terms cancel out, leaving −1 + √9 = −1 + 3 = 2. Shortcut: Telescoping series simplifies to (last term − first term) = √9 − 1 = 3 − 1 = 2. Note: Rationalization eliminates radicals from denominators.",
+      "explanationHi": "Step: प्रत्येक पद का परिमेयकरण करने पर: 1\/(√n + √(n+1)) = √(n+1) − √n। अतः श्रेणी बनती है: (√2 − 1) + (√3 − √2) + ... + (√9 − √8)। बीच के सभी पद कट जाते हैं, शेष बचता है: −1 + √9 = −1 + 3 = 2। Shortcut: टेलिस्कोपिक श्रेणी का मान = (अंतिम पद − प्रथम पद) = √9 − 1 = 3 − 1 = 2। Note: हर का परिमेयकरण करने पर पद परस्पर कट जाते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2172,9 +2172,9 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_66",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 66,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "If √(5)=2.236 , then find the value of (15+5√(5))/√(5).",
-      "questionHi": "यदि √(5)=2.236 है, तो (15+5√(5))/√(5) का मान ज्ञात कीजिए।",
+      "section": "Maths",
+      "questionEn": "If √(5)=2.236 , then find the value of (15+5√(5))\/√(5).",
+      "questionHi": "यदि √(5)=2.236 है, तो (15+5√(5))\/√(5) का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2190,8 +2190,8 @@
         "14.564"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: (15 + 5√5) / √5 = (15 / √5) + (5√5 / √5) = 3√5 + 5. Substitute √5 = 2.236: 3(2.236) + 5 = 6.708 + 5 = 11.708. Shortcut: Divide numerator directly by √5: 15/√5 = 3√5, so 3(2.236) + 5 = 11.708. Note: 15 / √5 = (15 × √5) / 5 = 3√5.",
-      "explanationHi": "Step: (15 + 5√5) / √5 = (15 / √5) + (5√5 / √5) = 3√5 + 5। √5 = 2.236 रखने पर: 3(2.236) + 5 = 6.708 + 5 = 11.708। Shortcut: सीधे √5 से भाग दें: 15/√5 = 3√5, अतः 3(2.236) + 5 = 11.708। Note: 15 / √5 = (15 × √5) / 5 = 3√5 होता है।",
+      "explanationEn": "Step: (15 + 5√5) \/ √5 = (15 \/ √5) + (5√5 \/ √5) = 3√5 + 5. Substitute √5 = 2.236: 3(2.236) + 5 = 6.708 + 5 = 11.708. Shortcut: Divide numerator directly by √5: 15\/√5 = 3√5, so 3(2.236) + 5 = 11.708. Note: 15 \/ √5 = (15 × √5) \/ 5 = 3√5.",
+      "explanationHi": "Step: (15 + 5√5) \/ √5 = (15 \/ √5) + (5√5 \/ √5) = 3√5 + 5। √5 = 2.236 रखने पर: 3(2.236) + 5 = 6.708 + 5 = 11.708। Shortcut: सीधे √5 से भाग दें: 15\/√5 = 3√5, अतः 3(2.236) + 5 = 11.708। Note: 15 \/ √5 = (15 × √5) \/ 5 = 3√5 होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2205,7 +2205,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_67",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 67,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "P, S, and Q are three points on a circle such that the angles subtended by the chords PS and SQ at the centre O are 85° and 115°, respectively. Determine ∠PSQ.",
       "questionHi": "P, S और Q एक वृत्त पर स्थित तीन बिंदु इस प्रकार हैं कि जीवाओं PS और SQ द्वारा केंद्र O पर अंतरित कोण क्रमशः 85° और 115° हैं। ∠PSQ का मान ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2223,8 +2223,8 @@
         "120°"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: In ΔOPS, OP = OS (radii), so ∠OSP = (180° − 85°) / 2 = 47.5°. In ΔOQS, OQ = OS (radii), so ∠OSQ = (180° − 115°) / 2 = 32.5°. Therefore, ∠PSQ = ∠OSP + ∠OSQ = 47.5° + 32.5° = 80°. Shortcut: ∠POQ = 360° − (85° + 115°) = 160°. The angle subtended at the circumference ∠PSQ = ∠POQ / 2 = 160° / 2 = 80°. Note: Angle subtended by an arc at the centre is twice the angle subtended by it at the circumference.",
-      "explanationHi": "Step: ΔOPS में, OP = OS (त्रिज्याएं), अतः ∠OSP = (180° − 85°) / 2 = 47.5°। ΔOQS में, OQ = OS, अतः ∠OSQ = (180° − 115°) / 2 = 32.5°। इसलिए, ∠PSQ = 47.5° + 32.5° = 80°। Shortcut: केंद्र पर शेष कोण ∠POQ = 360° − (85° + 115°) = 160°। परिधि पर बना कोण ∠PSQ = ∠POQ / 2 = 160° / 2 = 80°। Note: वृत्त के केंद्र पर बना कोण परिधि पर बने कोण का दोगुना होता है।",
+      "explanationEn": "Step: In ΔOPS, OP = OS (radii), so ∠OSP = (180° − 85°) \/ 2 = 47.5°. In ΔOQS, OQ = OS (radii), so ∠OSQ = (180° − 115°) \/ 2 = 32.5°. Therefore, ∠PSQ = ∠OSP + ∠OSQ = 47.5° + 32.5° = 80°. Shortcut: ∠POQ = 360° − (85° + 115°) = 160°. The angle subtended at the circumference ∠PSQ = ∠POQ \/ 2 = 160° \/ 2 = 80°. Note: Angle subtended by an arc at the centre is twice the angle subtended by it at the circumference.",
+      "explanationHi": "Step: ΔOPS में, OP = OS (त्रिज्याएं), अतः ∠OSP = (180° − 85°) \/ 2 = 47.5°। ΔOQS में, OQ = OS, अतः ∠OSQ = (180° − 115°) \/ 2 = 32.5°। इसलिए, ∠PSQ = 47.5° + 32.5° = 80°। Shortcut: केंद्र पर शेष कोण ∠POQ = 360° − (85° + 115°) = 160°। परिधि पर बना कोण ∠PSQ = ∠POQ \/ 2 = 160° \/ 2 = 80°। Note: वृत्त के केंद्र पर बना कोण परिधि पर बने कोण का दोगुना होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2232,13 +2232,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Geometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_68",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 68,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "In triangle ABC, points D and E lie on AB and AC, respectively, such that AD × AC = AB × AE. If ∠ADE = ∠ACB + 15° and ∠ABC = 65°, find ∠A.",
       "questionHi": "त्रिभुज ABC में, बिंदु D और E क्रमशः AB और AC पर इस प्रकार स्थित हैं कि AD × AC = AB × AE है। यदि ∠ADE = ∠ACB + 15° और ∠ABC = 65° है, तो ∠A ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2256,8 +2256,8 @@
         "60^(∘)"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: AD × AC = AB × AE ⇒ AD / AB = AE / AC. In ΔADE and ΔABC, ∠A is common and sides are proportional, so ΔADE ~ ΔABC (SAS similarity). Hence, ∠ADE = ∠ABC = 65°. Given ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° − 15° = 50°. In ΔABC, ∠A = 180° − (65° + 50°) = 65°. Shortcut: Direct similarity gives ∠ADE = ∠B = 65°, so ∠C = 50°, thus ∠A = 180° − (65° + 50°) = 65°. Note: Corresponding angles of similar triangles are equal.",
-      "explanationHi": "Step: AD × AC = AB × AE ⇒ AD / AB = AE / AC। कोण A उभयनिष्ठ है, इसलिए ΔADE ~ ΔABC (SAS समरूपता)। अतः ∠ADE = ∠ABC = 65°। दिया है ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° − 15° = 50°। ΔABC में, ∠A = 180° − (65° + 50°) = 65°। Shortcut: समरूपता से ∠ADE = ∠B = 65°, जिससे ∠C = 50° प्राप्त होता है, अतः ∠A = 180° − 115° = 65°। Note: समरूप त्रिभुजों के संगत कोण बराबर होते हैं।",
+      "explanationEn": "Step: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC. In ΔADE and ΔABC, ∠A is common and sides are proportional, so ΔADE ~ ΔABC (SAS similarity). Hence, ∠ADE = ∠ABC = 65°. Given ∠ADE = ∠ACB + 15° ⇒ ∠ACB = 65° − 15° = 50°. In ΔABC, ∠A = 180° − (65° + 50°) = 65°. Shortcut: Direct similarity gives ∠ADE = ∠B = 65°, so ∠C = 50°, thus ∠A = 180° − (65° + 50°) = 65°. Note: Corresponding angles of similar triangles are equal.",
+      "explanationHi": "चरण: AD × AC = AB × AE ⇒ AD \/ AB = AE \/ AC। ΔADE और ΔABC में, ∠ A उभयनिष्ठ है और भुजाएँ आनुपातिक हैं, इसलिए ΔADE ~ ΔABC ( SAS समानता)। अतः, ∠ ADE = ∠ ABC = 65°. दिया गया है ∠ ADE = ∠ ACB + 15° ⇒ ∠ ACB = 65° − 15° = 50°. ΔABC में, ∠ A = 180° - (65° + 50°) = 65°. शॉर्टकट: सीधी समानता ∠ ADE = ∠ B = 65° देती है, इसलिए ∠ C = 50°, इस प्रकार ∠ A = 180° - (65° + 50°) = 65°। नोट: समरूप त्रिभुजों के संगत कोण बराबर होते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2265,13 +2265,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Geometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_69",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 69,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "During an industrial quality audit, a software-driven flowmeter is found to have two independent calibration defects. First, the automated sensor over-reports the base volume of fluid by 12%. Second, the digital processing unit adds an additional error that over-reports the displayed sensor value by another 5%. If the digital output screen prints a metric reading of \"235.2 Litres\" for a test tank, what is the actual, true volume of fluid inside?",
       "questionHi": "एक औद्योगिक गुणवत्ता ऑडिट के दौरान, एक सॉफ्टवेयर-संचालित फ्लोमीटर में दो स्वतंत्र अंशांकन दोष पाए जाते हैं। पहला, स्वचालित सेंसर द्रव के मूल आयतन को 12% अधिक बताता है। दूसरा, डिजिटल प्रोसेसिंग इकाई एक अतिरिक्त त्रुटि जोड़ती है जो प्रदर्शित सेंसर मान को 5% और अधिक बताती है। यदि डिजिटल स्क्रीन एक परीक्षण टैंक के लिए \"235.2 लीटर\" दर्शाती है, तो अंदर द्रव का वास्तविक आयतन क्या है?",
       "latexFormula": "",
@@ -2289,8 +2289,8 @@
         "220 लीटर"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step: Total over-reporting = 12 + 5 + (12 × 5 / 100) = 17.6%. Displayed volume = 117.6% of True Volume. 1.176 × V = 235.2 ⇒ V = 235.2 / 1.176 = 200 litres. Shortcut: Net percentage increase = 1.12 × 1.05 = 1.176. Actual volume = 235.2 / 1.176 = 200 litres. Note: Two successive percentage increases follow the effective rate formula x + y + xy/100.",
-      "explanationHi": "Step: कुल त्रुटि प्रतिशत = 12 + 5 + (12 × 5 / 100) = 17.6%। प्रदर्शित आयतन = वास्तविक आयतन का 117.6%। 1.176 × V = 235.2 ⇒ V = 235.2 / 1.176 = 200 लीटर। Shortcut: प्रभावी गुणन कारक = 1.12 × 1.05 = 1.176। वास्तविक आयतन = 235.2 / 1.176 = 200 लीटर। Note: दो क्रमागत वृद्धियों के लिए प्रभावी दर x + y + xy/100 होती है।",
+      "explanationEn": "Step: Total over-reporting = 12 + 5 + (12 × 5 \/ 100) = 17.6%. Displayed volume = 117.6% of True Volume. 1.176 × V = 235.2 ⇒ V = 235.2 \/ 1.176 = 200 litres. Shortcut: Net percentage increase = 1.12 × 1.05 = 1.176. Actual volume = 235.2 \/ 1.176 = 200 litres. Note: Two successive percentage increases follow the effective rate formula x + y + xy\/100.",
+      "explanationHi": "Step: कुल त्रुटि प्रतिशत = 12 + 5 + (12 × 5 \/ 100) = 17.6%। प्रदर्शित आयतन = वास्तविक आयतन का 117.6%। 1.176 × V = 235.2 ⇒ V = 235.2 \/ 1.176 = 200 लीटर। Shortcut: प्रभावी गुणन कारक = 1.12 × 1.05 = 1.176। वास्तविक आयतन = 235.2 \/ 1.176 = 200 लीटर। Note: दो क्रमागत वृद्धियों के लिए प्रभावी दर x + y + xy\/100 होती है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2298,13 +2298,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Percentage",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_70",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 70,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Pranay and Manisha are creating arithmetic sequences. They construct an arithmetic progression where the ratio of the first term to the common difference is 1:\n2. If they calculate the ratio of the sum of the first 4 terms (S₄) to the sum of the first 9 terms (S₉), what will be this ratio in its simplest form?",
       "questionHi": "प्रणय और मनीषा समांतर श्रेढ़ी बना रहे हैं। वे एक समांतर श्रेढ़ी का निर्माण करते हैं जहां पहले पद और सार्व अंतर का अनुपात 1:2 है। यदि वे पहले 4 पदों के योग (S₄) और पहले 9 पदों के योग (S₉) के अनुपात की गणना करते हैं, तो सरलतम रूप में यह अनुपात क्या होगा?",
       "latexFormula": "",
@@ -2322,8 +2322,8 @@
         "4:9"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Let a = 1, d = 2. The sum formula is S_n = (n/2)[2a + (n−1)d] = (n/2)[2(1) + (n−1)2] = (n/2)[2n] = n². Therefore, S₄ = 4² = 16, and S₉ = 9² = 81. Thus, S₄ : S₉ = 16 : 81. Shortcut: When a : d = 1 : 2, S_n = n², so S_4 : S_9 = 4² : 9² = 16 : 81. Note: This corresponds to the sum of the first n odd numbers.",
-      "explanationHi": "Step: माना a = 1 और d = 2 है। योग सूत्र: S_n = (n/2)[2a + (n−1)d] = (n/2)[2(1) + (n−1)2] = n²। अतः S₄ = 4² = 16 तथा S₉ = 9² = 81। इसलिए, S₄ : S₉ = 16 : 81। Shortcut: यदि a : d = 1 : 2 हो, तो S_n = n² होता है, अतः अनुपात 4² : 9² = 16 : 81 होगा। Note: यह प्रथम n विषम संख्याओं के योग के बराबर होता है।",
+      "explanationEn": "Step: Let a = 1, d = 2. The sum formula is S_n = (n\/2)[2a + (n−1)d] = (n\/2)[2(1) + (n−1)2] = (n\/2)[2n] = n². Therefore, S₄ = 4² = 16, and S₉ = 9² = 81. Thus, S₄ : S₉ = 16 : 81. Shortcut: When a : d = 1 : 2, S_n = n², so S_4 : S_9 = 4² : 9² = 16 : 81. Note: This corresponds to the sum of the first n odd numbers.",
+      "explanationHi": "Step: माना a = 1 और d = 2 है। योग सूत्र: S_n = (n\/2)[2a + (n−1)d] = (n\/2)[2(1) + (n−1)2] = n²। अतः S₄ = 4² = 16 तथा S₉ = 9² = 81। इसलिए, S₄ : S₉ = 16 : 81। Shortcut: यदि a : d = 1 : 2 हो, तो S_n = n² होता है, अतः अनुपात 4² : 9² = 16 : 81 होगा। Note: यह प्रथम n विषम संख्याओं के योग के बराबर होता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2331,15 +2331,15 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Arithmetic Progression",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_71",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 71,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Sonia can do 1/3rd of a work in 5 days, Tuktuk can do 2/5th of the same work in 10 days and Pamela can do 3/4th of the work in 15 days. They all start working together. After 3 days, Sonia leaves. Tuktuk and Pamela work together for another 2 days before Tuktuk leaves. Pamela then finishes the remaining work alone. For how many total days did Pamela work on the project?",
-      "questionHi": "सोनिया एक कार्य का 1/3 भाग 5 दिनों में कर सकती है, टुकटुक उसी कार्य का 2/5 भाग 10 दिनों में कर सकती है और पामेला कार्य का 3/4 भाग 15 दिनों में कर सकती है। वे सभी एक साथ कार्य करना शुरू करते हैं। 3 दिनों के बाद, सोनिया कार्य छोड़ देती है। टुकटुक और पामेला अगले 2 दिनों तक एक साथ कार्य करते हैं, जिसके बाद टुकटुक भी छोड़ देती है। पामेला शेष कार्य को अकेले पूरा करती है। पामेला ने परियोजना पर कुल कितने दिन कार्य किया?",
+      "section": "Maths",
+      "questionEn": "Sonia can do 1\/3rd of a work in 5 days, Tuktuk can do 2\/5th of the same work in 10 days and Pamela can do 3\/4th of the work in 15 days. They all start working together. After 3 days, Sonia leaves. Tuktuk and Pamela work together for another 2 days before Tuktuk leaves. Pamela then finishes the remaining work alone. For how many total days did Pamela work on the project?",
+      "questionHi": "सोनिया एक कार्य का 1\/3 भाग 5 दिनों में कर सकती है, टुकटुक उसी कार्य का 2\/5 भाग 10 दिनों में कर सकती है और पामेला कार्य का 3\/4 भाग 15 दिनों में कर सकती है। वे सभी एक साथ कार्य करना शुरू करते हैं। 3 दिनों के बाद, सोनिया कार्य छोड़ देती है। टुकटुक और पामेला अगले 2 दिनों तक एक साथ कार्य करते हैं, जिसके बाद टुकटुक भी छोड़ देती है। पामेला शेष कार्य को अकेले पूरा करती है। पामेला ने परियोजना पर कुल कितने दिन कार्य किया?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2355,8 +2355,8 @@
         "12"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step: Full work time: Sonia = 15 days, Tuktuk = 25 days, Pamela = 20 days. Let total work = LCM(15, 25, 20) = 300 units. Daily efficiencies: Sonia = 20, Tuktuk = 12, Pamela = 15. Work in first 3 days = 3 × (20 + 12 + 15) = 141 units. Work in next 2 days = 2 × (12 + 15) = 54 units. Remaining work = 300 − (141 + 54) = 105 units. Pamela finishes this in 105 / 15 = 7 days. Total days Pamela worked = 3 + 2 + 7 = 12 days. Shortcut: Direct efficiency sum approach leads quickly to 105 remaining units, 105/15 = 7; total days = 3 + 2 + 7 = 12. Note: Pamela worked throughout all stages of the project.",
-      "explanationHi": "Step: पूरा कार्य करने में समय: सोनिया = 15 दिन, टुकटुक = 25 दिन, पामेला = 20 दिन। कुल कार्य = ल.स.(15, 25, 20) = 300 इकाई। दैनिक क्षमता: सोनिया = 20, टुकटुक = 12, पामेला = 15 इकाई/दिन। पहले 3 दिनों का कार्य = 3 × 47 = 141 इकाई। अगले 2 दिनों का कार्य = 2 × 27 = 54 इकाई। शेष कार्य = 300 − 195 = 105 इकाई। पामेला द्वारा शेष कार्य पूरा करने में लगे दिन = 105 / 15 = 7 दिन। पामेला द्वारा किए गए कुल दिन = 3 + 2 + 7 = 12 दिन। Shortcut: 300 − (141 + 54) = 105; 105/15 = 7 दिन; कुल दिन = 3 + 2 + 7 = 12 दिन। Note: पामेला ने परियोजना की शुरुआत से अंत तक कार्य किया।",
+      "explanationEn": "Step: Full work time: Sonia = 15 days, Tuktuk = 25 days, Pamela = 20 days. Let total work = LCM(15, 25, 20) = 300 units. Daily efficiencies: Sonia = 20, Tuktuk = 12, Pamela = 15. Work in first 3 days = 3 × (20 + 12 + 15) = 141 units. Work in next 2 days = 2 × (12 + 15) = 54 units. Remaining work = 300 − (141 + 54) = 105 units. Pamela finishes this in 105 \/ 15 = 7 days. Total days Pamela worked = 3 + 2 + 7 = 12 days. Shortcut: Direct efficiency sum approach leads quickly to 105 remaining units, 105\/15 = 7; total days = 3 + 2 + 7 = 12. Note: Pamela worked throughout all stages of the project.",
+      "explanationHi": "Step: पूरा कार्य करने में समय: सोनिया = 15 दिन, टुकटुक = 25 दिन, पामेला = 20 दिन। कुल कार्य = ल.स.(15, 25, 20) = 300 इकाई। दैनिक क्षमता: सोनिया = 20, टुकटुक = 12, पामेला = 15 इकाई\/दिन। पहले 3 दिनों का कार्य = 3 × 47 = 141 इकाई। अगले 2 दिनों का कार्य = 2 × 27 = 54 इकाई। शेष कार्य = 300 − 195 = 105 इकाई। पामेला द्वारा शेष कार्य पूरा करने में लगे दिन = 105 \/ 15 = 7 दिन। पामेला द्वारा किए गए कुल दिन = 3 + 2 + 7 = 12 दिन। Shortcut: 300 − (141 + 54) = 105; 105\/15 = 7 दिन; कुल दिन = 3 + 2 + 7 = 12 दिन। Note: पामेला ने परियोजना की शुरुआत से अंत तक कार्य किया।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2364,13 +2364,13 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Time and Work",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_72",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 72,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Simplify: tan(90^(∘)−2θ)⋅tanθ⋅tan(90^(∘)−θ)⋅tan2θ , where 2θ is an acute angle.",
       "questionHi": "सरल कीजिए: tan(90^(∘)−2θ)⋅tanθ⋅tan(90^(∘)−θ)⋅tan2θ , जहाँ 2θ एक न्यून कोण है।",
       "latexFormula": "",
@@ -2403,7 +2403,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_73",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 73,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The product (x - 1)(x + 1)(x^(2) + 1)(x^(4) + 1) simplifies to which of the following expressions?",
       "questionHi": "गुणनफल (x - 1)(x + 1)(x^(2) + 1)(x^(4) + 1) को सरल करने पर निम्नलिखित में से कौन सा व्यंजक प्राप्त होता है?",
       "latexFormula": "",
@@ -2436,7 +2436,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_74",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 74,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A container has 160 litres of a mixture of milk and water in the ratio 5:3. First, 32 litres of the mixture are removed and replaced with an equal volume of pure water. Then, 24 litres of the resulting mixture are removed and replaced with an equal volume of pure milk. Find the final ratio of milk to water in the container.",
       "questionHi": "एक बर्तन में 160 लीटर दूध और पानी का मिश्रण 5:3 के अनुपात में है। पहले, मिश्रण का 32 लीटर निकाला जाता है और उतनी ही मात्रा में शुद्ध पानी मिला दिया जाता है। फिर, परिणामी मिश्रण का 24 लीटर निकाला जाता है और उतनी ही मात्रा में शुद्ध दूध मिला दिया जाता है। बर्तन में दूध और पानी का अंतिम अनुपात ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2469,7 +2469,7 @@
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_75",
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
       "questionOrder": 75,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Two circles are positioned such that the distance between their centers is 41 cm. The length of their transverse common tangent segment is 40 cm. If the radius of one circle is 6 cm, find the radius of the other circle.",
       "questionHi": "दो वृत्त इस प्रकार स्थित हैं कि उनके केंद्रों के बीच की दूरी 41 सेमी है। उनकी अनुप्रस्थ उभयनिष्ठ स्पर्श रेखा (TCT) खंड की लंबाई 40 सेमी है। यदि एक वृत्त की त्रिज्या 6 सेमी है, तो दूसरे वृत्त की त्रिज्या ज्ञात कीजिए।",
       "latexFormula": "",
@@ -2496,7 +2496,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Geometry",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_76",
@@ -2562,7 +2562,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Direct and Indirect Speech",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_78",
@@ -2619,8 +2619,8 @@
         "Ignored my mistake"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: The idiom 'take someone to task' means to rebuke, reprimand, or scold someone severely for doing something wrong. Shortcut: 'Take to task' directly equates to reprimanding/scolding. Note: Context of incomplete homework naturally attracts reprimand, confirming Option 2.",
-      "explanationHi": "Step: The idiom 'take someone to task' means to rebuke, reprimand, or scold someone severely for doing something wrong. Shortcut: 'Take to task' directly equates to reprimanding/scolding. Note: Context of incomplete homework naturally attracts reprimand, confirming Option 2.",
+      "explanationEn": "Step: The idiom 'take someone to task' means to rebuke, reprimand, or scold someone severely for doing something wrong. Shortcut: 'Take to task' directly equates to reprimanding\/scolding. Note: Context of incomplete homework naturally attracts reprimand, confirming Option 2.",
+      "explanationHi": "Step: The idiom 'take someone to task' means to rebuke, reprimand, or scold someone severely for doing something wrong. Shortcut: 'Take to task' directly equates to reprimanding\/scolding. Note: Context of incomplete homework naturally attracts reprimand, confirming Option 2.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2694,7 +2694,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Spotting Error",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_82",
@@ -2760,7 +2760,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Sentence Rearrangement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_84",
@@ -2784,8 +2784,8 @@
         "Beneficial"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Define 'Baneful', which means causing great harm or destruction.\nShortcut: Match with options having similar negative/destructive connotations.\nNote: 'Deadly' is a direct synonym of baneful.",
-      "explanationHi": "Step: Define 'Baneful', which means causing great harm or destruction.\nShortcut: Match with options having similar negative/destructive connotations.\nNote: 'Deadly' is a direct synonym of baneful.",
+      "explanationEn": "Step: Define 'Baneful', which means causing great harm or destruction.\nShortcut: Match with options having similar negative\/destructive connotations.\nNote: 'Deadly' is a direct synonym of baneful.",
+      "explanationHi": "Step: Define 'Baneful', which means causing great harm or destruction.\nShortcut: Match with options having similar negative\/destructive connotations.\nNote: 'Deadly' is a direct synonym of baneful.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2991,7 +2991,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Collocations",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_91",
@@ -3024,7 +3024,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Active and Passive Voice",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_92",
@@ -3048,8 +3048,8 @@
         "The postman had been bitten by the dog."
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Identify simple past tense ('bit').\nShortcut: Change to 'was/were + V3' ('was bitten').\nNote: Make the object ('the postman') the new subject.",
-      "explanationHi": "Step: Identify simple past tense ('bit').\nShortcut: Change to 'was/were + V3' ('was bitten').\nNote: Make the object ('the postman') the new subject.",
+      "explanationEn": "Step: Identify simple past tense ('bit').\nShortcut: Change to 'was\/were + V3' ('was bitten').\nNote: Make the object ('the postman') the new subject.",
+      "explanationHi": "Step: Identify simple past tense ('bit').\nShortcut: Change to 'was\/were + V3' ('was bitten').\nNote: Make the object ('the postman') the new subject.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3114,8 +3114,8 @@
         "The director was told that he should submit the team's plan."
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step: Provide an active subject ('Someone') to perform the action.\nShortcut: Change 'was informed' to active 'informed' with 'the director' as object.\nNote: Maintain the conditional/modal obligation in the subordinate clause.",
-      "explanationHi": "Step: Provide an active subject ('Someone') to perform the action.\nShortcut: Change 'was informed' to active 'informed' with 'the director' as object.\nNote: Maintain the conditional/modal obligation in the subordinate clause.",
+      "explanationEn": "Step: Provide an active subject ('Someone') to perform the action.\nShortcut: Change 'was informed' to active 'informed' with 'the director' as object.\nNote: Maintain the conditional\/modal obligation in the subordinate clause.",
+      "explanationHi": "Step: Provide an active subject ('Someone') to perform the action.\nShortcut: Change 'was informed' to active 'informed' with 'the director' as object.\nNote: Maintain the conditional\/modal obligation in the subordinate clause.",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -3155,7 +3155,7 @@
       "shift": "Shift 1",
       "tier": "Tier 1",
       "examDate": "2026-10-05",
-      "topic": "Grammar / Verb Forms",
+      "topic": "Grammar \/ Verb Forms",
       "difficulty": "Easy"
     },
     {
@@ -3189,7 +3189,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Sentence Rearrangement",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_97",
@@ -3222,7 +3222,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Direct and Indirect Speech",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_98",
@@ -3255,7 +3255,7 @@
       "tier": "Tier 1",
       "examDate": "2026-10-05",
       "topic": "Direct and Indirect Speech",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "ssc_cgl_2026_20261005_tier_1_shift_1_q_99",
