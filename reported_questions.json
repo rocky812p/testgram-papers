@@ -46,21 +46,6 @@
       "createdAtMillis": 1798618785594
     },
     {
-      "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_49_ee666bf13510",
-      "questionId": "ssc_gd_2025_20250207_constable_shift_2_q_49",
-      "testId": "ssc_gd_2025_20250207_constable_shift_2",
-      "questionOrder": 49,
-      "exam": "SSC GD",
-      "subject": "Maths",
-      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
-      "reporterName": "Shiv Kumar",
-      "issueType": "Typo",
-      "comment": "प्रश्न #49 में Typo की समस्या",
-      "questionSnippet": "The third proportional of (x²·⁵ \/ y¹·⁵) × z³·⁵ and x⁰·²⁵ × (y⁰·²⁵ \/ z⁻⁰·²⁵) is:",
-      "status": "OPEN",
-      "createdAtMillis": 1798618488962
-    },
-    {
       "reportId": "rep_ssc_gd_2025_20250207_constable_shift_2_q_49_da8b75d465f8",
       "questionId": "ssc_gd_2025_20250207_constable_shift_2_q_49",
       "testId": "ssc_gd_2025_20250207_constable_shift_2",
