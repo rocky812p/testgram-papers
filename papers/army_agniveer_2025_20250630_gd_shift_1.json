@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798612930697,
+  "version": 7,
+  "versionTimestamp": 1798617768913,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
@@ -603,7 +603,7 @@
         "अपकेंद्रीकरण (Centrifugation)",
         "ऊर्ध्वपातन (Sublimation)",
         "वाष्पीकरण (Evaporation)",
-        "निस्पंदन\/छानना (Filtration)"
+        "निस्पंदन (Filtration)"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Centrifugation is a method used to separate lighter particles from denser ones in a mixture by high-speed spinning. Butter (lighter component) separates from curd\/milk using this technique.\n\nShortcut: Separation of butter\/cream = Centrifugation.\n\nNote: Sublimation separates a solid that converts directly to gas.",
@@ -722,7 +722,7 @@
       "questionOrder": 22,
       "section": "GK",
       "questionEn": "Which of the following is not a component of an electric circuit?",
-      "questionHi": "निम्नलिखित में से कौन सा एक विद्युत परिपथ (Electric circuit) का घटक नहीं है?",
+      "questionHi": "निम्नलिखित में से कौन सा विद्युत परिपथ (Electric circuit) का घटक नहीं है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1085,7 +1085,7 @@
       "questionOrder": 33,
       "section": "Maths",
       "questionEn": "7982 + 93 = ?",
-      "questionHi": "7982 + 93 = ?",
+      "questionHi": "7982 + 93 =?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1316,7 +1316,7 @@
       "questionOrder": 40,
       "section": "Maths",
       "questionEn": "12 × 18 - 12 = ?",
-      "questionHi": "12 × 18 - 12 = ?",
+      "questionHi": "12 × 18 - 12 =?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1447,8 +1447,8 @@
       "testId": "army_agniveer_2025_20250630_gd_shift_1",
       "questionOrder": 44,
       "section": "Maths",
-      "questionEn": "(81\/3) × (27\/3) = ?",
-      "questionHi": "(81\/3) × (27\/3) = ?",
+      "questionEn": "(81 \/ 3) × (27 \/ 3) = ?",
+      "questionHi": "(81\/3) × (27\/3) =?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
