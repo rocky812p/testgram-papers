@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798626826918,
+  "version": 3,
+  "versionTimestamp": 1798626905099,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 3)",
@@ -309,8 +309,8 @@
         "डॉ. नरेश त्रेहन"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step 1: Overseas Indian Honor Award ( PBSA ) is the highest honor to be given to NRIs and Indian origin. Step 2: In the year 2025, Dr. Kaushik Lakshmidas Ramaiya of Tanzania was awarded this prestigious award in the field of medicine for his excellent contribution to medical and diabetic care. Shortcut: Overseas Indian Award 2025 (Medicine) = Dr. Kaushik Laxmidas Ramayana. Note: This award was provided at the 18th Overseas Bharatiya Day Conference held in Bhubaneswar, Odisha.",
-      "explanationHi": "चरण 1: प्रवासी भारतीय सम्मान पुरस्कार (PBSA) अनिवासी भारतीयों और भारतीय मूल के व्यक्तियों को दिया जाने वाला सर्वोच्च सम्मान है।\nचरण 2: वर्ष 2025 में, तंजानिया के डॉ. कौशिक लक्ष्मीदास रमैया को चिकित्सा और मधुमेह देखभाल में उनके उत्कृष्ट योगदान के लिए चिकित्सा के क्षेत्र में इस प्रतिष्ठित पुरस्कार से सम्मानित किया गया।\nShortcut: प्रवासी भारतीय पुरस्कार 2025 (चिकित्सा) = डॉ. कौशिक लक्ष्मीदास रमैया।\nNote: यह पुरस्कार भुवनेश्वर, ओडिशा में आयोजित 18वें प्रवासी भारतीय दिवस सम्मेलन में प्रदान किया गया।",
+      "explanationEn": "Step 1: Overseas Indian Honor Award ( PBSA ) is the highest honor to be given to NRIs and Indian origin. Step 2: In the year 2025, Dr. Kaushik Lakshmidas Ramaiya of Tanzania was awarded this prestigious award in the field of medicine for his excellent contribution to medical and diabetic care. Shortcuts: Overseas Indian Award 2025 (Medicine) = Dr. Kaushik Laxmidas Ramayana. Note: This award was provided at the 18th Overseas Bharatiya Day Conference held in Bhubaneswar, Odisha.",
+      "explanationHi": "चरण 1: प्रवासी भारतीय सम्मान पुरस्कार (PBSA) अनिवासी भारतीयों और भारतीय मूल के व्यक्तियों को दिया जाने वाला सर्वोच्च सम्मान है। चरण 2: वर्ष 2025 में, तंजानिया के डॉ. कौशिक लक्ष्मीदास रमैया को चिकित्सा और मधुमेह देखभाल में उनके उत्कृष्ट योगदान के लिए चिकित्सा के क्षेत्र में इस प्रतिष्ठित पुरस्कार से सम्मानित किया गया। शॉर्टकट: प्रवासी भारतीय पुरस्कार 2025 (चिकित्सा) = डॉ. कौशिक लक्ष्मीदास रमैया। नोट: यह पुरस्कार भुवनेश्वर, ओडिशा में आयोजित 18वें प्रवासी भारतीय दिवस सम्मेलन में प्रदान किया गया।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -722,7 +722,7 @@
       "questionOrder": 22,
       "section": "GK",
       "questionEn": "The Xylem in plant are responsible for",
-      "questionHi": "पौधों में Xylem किसके लिए उत्तरदायी हैं?",
+      "questionHi": "पौधों में Xylem किसके लिए उत्तरदायी है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -738,7 +738,7 @@
         "भोजन का परिवहन"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Xylem and phloem are the two primary vascular tissues in plants.\nStep 2: Xylem is specialized for transporting water and dissolved minerals upwards from the roots to the rest of the plant.\nShortcut: Xylem = Water (जल), Phloem = Food (फल\/भोजन).\nNote: Water movement in xylem is driven predominantly by transpiration pull.",
+      "explanationEn": "Step 1: Xylem and phloem are the two primary vascular tissues in plants. Step 2: Xylem is specialized for transporting water and dissolved minerals upwards from the roots to the rest of the plant. Shortcut: Xylem = Water, Phloem = Food. Note: Water movement in xylem is driven predominantly by transpiration pull.",
       "explanationHi": "चरण 1: क्सयलेम और फलोेम पौधों में दो प्राथमिक संवहनी ऊतक हैं। चरण 2: क्सयलेम पानी के परिवहन के लिए विशिष्ट है और जड़ों से ऊपर के पौधे के लिए खनिजों को भंग करने के लिए विशिष्ट है। शॉर्टकट: क्सयलेम = पानी (जल), फलम = भोजन (फल \/ भोज)। नोट: क्सयलेम में जल आंदोलन मुख्य रूप से ट्रांसपिरेशन पुल द्वारा संचालित होता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -897,10 +897,10 @@
         "Stomach"
       ],
       "optionsHi": [
-        "मस्तिष्क (Brain)",
-        "त्वचा (Skin)",
-        "यकृत (Liver)",
-        "अमाशय (Stomach)"
+        "मस्तिष्क",
+        "त्वचा",
+        "यकृत",
+        "अमाशय"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Skin is the largest external organ of the human body as it covers the entire body and protects it from environmental stressors.\nShortcut: External organ covering full body = Skin.\nNote: Liver is the largest solid\/internal organ of the body.",
@@ -1646,7 +1646,7 @@
       "questionOrder": 50,
       "section": "Reasoning",
       "questionEn": "Refer to the letter and symbol series, and answer the question that follows.\n\n(Left) G H T % K & L M # S T * Q @ N U (Right)\n\nHow many symbols are there between the seventh element from the right end and the fifth element from the left end of the given series?",
-      "questionHi": "अक्षर और प्रतीक श्रृंखला को देखिए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\n(बायां) G H T % K & L M # S T * Q @ N U (दायां)\n\nदी गई श्रृंखला में दाएं छोर से सातवें तत्व और बाएं छोर से पांचवें तत्व के बीच कितने प्रतीक (symbols) हैं?",
+      "questionHi": "अक्षर और प्रतीक श्रृंखला को देखिए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए। (बायां) G H T % K & L M # S T * Q @ N U (दायां) दी गई श्रृंखला में दाएं छोर से सातवें तत्व और बाएं छोर से पांचवें तत्व के बीच कितने प्रतीक (symbols) हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
