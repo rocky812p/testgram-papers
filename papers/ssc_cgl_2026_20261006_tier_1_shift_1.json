@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798649866884,
+  "version": 8,
+  "versionTimestamp": 1798650524362,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
@@ -1058,7 +1058,7 @@
       "optionsEn": [
         "Droupadi Murmu",
         "Ram Nath Kovind",
-        "Dr. A. P.J. abdul kalam",
+        "Dr. A. P. J. Abdul Kalam",
         "Pratibha Patil"
       ],
       "optionsHi": [
@@ -1156,7 +1156,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Uttar Pradesh",
-        "Himachal Pradesh",
+        "Himachal pradesh",
         "Punjab",
         "Haryana"
       ],
