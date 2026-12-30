@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798646884734,
+  "version": 4,
+  "versionTimestamp": 1798646925086,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
@@ -24,12 +24,12 @@
   },
   "questions": [
     {
-      "id": "ssc_cgl_2026_20261006_tier_1_shift_1_q_1",
+      "id": "ssc_cgl_2026_20261006_tier_1_shift_1_q1",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
       "questionOrder": 1,
       "section": "Reasoning",
-      "questionEn": "Pointing to a girl, Rohan said, \"She is the daughter of the only child of my father.\" How is the girl related to Rohan?",
-      "questionHi": "एक लड़की की ओर इशारा करते हुए, रोहन ने कहा, \"वह मेरे पिता की इकलौती संतान की बेटी है।\" वह लड़की रोहन से किस प्रकार संबंधित है?",
+      "questionEn": "Point a girl, Rohan Sade, \"She is the daughter of the only child of my father.\" How was the girl redded to Rohan?",
+      "questionHi": "बिंदु को a लड़की, रोहान सैड, \"She is the daughter of the only child of my father.\" कैसे है थे लड़की रेलाटेड को रोहान?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -46,7 +46,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Detailed Solution: The only child of Rohan's father is Rohan himself. So, the girl is the daughter of Rohan. Thus, the girl is Rohan's daughter. Shortcut: \"Only child of my father\" = Rohan himself. Therefore, daughter of Rohan = Daughter. Note: Pay attention to phrases like 'only child' which directly refer to the speaker if the speaker's gender matches.",
-      "explanationHi": "विस्तृत समाधान: रोहन के पिता की इकलौती संतान स्वयं रोहन है। अतः वह लड़की रोहन की बेटी है। Shortcut: \"मेरे पिता की इकलौती संतान\" = स्वयं रोहन। अतः, रोहन की बेटी = बेटी। Note: 'इकलौती संतान' जैसे शब्दों पर ध्यान दें जो सीधे वक्ता को संदर्भित करते हैं।",
+      "explanationHi": "विस्तृत समाधान: रोहन के पिता का एकमात्र बच्चा रोहन स्वयं है। तो, लड़की रोहन की बेटी है। इस प्रकार, लड़की रोहन की बेटी है। शॉर्टकट: \"Only child of my father\" = रोहन खुद। इसलिए, रोहन की बेटी = बेटी। नोट: 'only child' जैसे वाक्यांशों पर ध्यान दें जो स्पीकर का लिंग मैच अगर सीधे स्पीकर को संदर्भित करता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
