@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798628730342,
+  "version": 3,
+  "versionTimestamp": 1798628846161,
   "test": {
     "testId": "army_agniveer_2025_20250703_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (03 Jul, Shift 3)",
@@ -1547,7 +1547,7 @@
       "questionOrder": 47,
       "section": "Reasoning",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q2] Statements: All Officers are Graduates. Some Graduates are Athletes. Conclusion I: Some Officers are Athletes. Conclusion II: Some Athletes are Graduates.",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.2] कथन: सभी अधिकारी, स्नातक हैं। कुछ स्नातक, खिलाड़ी हैं। निष्कर्ष I: कुछ अधिकारी, खिलाड़ी हैं। निष्कर्ष II: कुछ खिलाड़ी, स्नातक हैं।",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.2] कथन: सभी Officers, Graduates हैं। कुछ Graduates, Athletes हैं। निष्कर्ष I: कुछ Officers, Athletes हैं। निष्कर्ष II: कुछ Athletes, Graduates हैं।",
       "latexFormula": "",
       "imageUrl": "diagram:\/\/venn_reasoning",
       "optionsEn": [
