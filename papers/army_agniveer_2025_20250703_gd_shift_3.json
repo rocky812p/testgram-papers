@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798629080740,
+  "version": 5,
+  "versionTimestamp": 1798629370228,
   "test": {
     "testId": "army_agniveer_2025_20250703_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (03 Jul, Shift 3)",
@@ -986,7 +986,7 @@
       "questionOrder": 30,
       "section": "GK",
       "questionEn": "Superconductors are substances which",
-      "questionHi": "Superconductors वे पदार्थ हैं जो।",
+      "questionHi": "अतिचालक वे पदार्थ हैं जो।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
