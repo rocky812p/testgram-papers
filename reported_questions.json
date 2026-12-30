@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_gd_2025_20250206_constable_shift_1_q_20_f2494487ac0f",
+      "questionId": "ssc_gd_2025_20250206_constable_shift_1_q_20",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 20,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #20 में Typo की समस्या",
+      "questionSnippet": "Two different positions of the same dice are given below. Which is the number on the face opposite to the face containing 11?",
+      "status": "OPEN",
+      "createdAtMillis": 1798613085274
+    },
+    {
       "reportId": "rep_ssc_gd_2025_20250206_constable_shift_1_q_17_4926a64a0d22",
       "questionId": "ssc_gd_2025_20250206_constable_shift_1_q_17",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
