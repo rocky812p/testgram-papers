@@ -1,3 +1,19 @@
 {
-  "reports": []
+  "reports": [
+    {
+      "reportId": "rep_ssc_gd_2025_20250206_constable_shift_1_q_17_4926a64a0d22",
+      "questionId": "ssc_gd_2025_20250206_constable_shift_1_q_17",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 17,
+      "exam": "SSC GD",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #17 में Typo की समस्या",
+      "questionSnippet": "A dice has its faces marked by letters B, G, N, E, I and L. Two positions of the same dice are shown in the given figures. Which face is opposite to face B?",
+      "status": "OPEN",
+      "createdAtMillis": 1798613031472
+    }
+  ]
 }
