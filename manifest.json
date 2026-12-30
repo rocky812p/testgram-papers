@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 886,
-  "updatedAtMillis": 1798639592487,
+  "manifestVersion": 887,
+  "updatedAtMillis": 1798639603122,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -768,6 +768,29 @@
       "packPath": "papers\/army_agniveer_2025_20250701_gd_shift_2.json"
     },
     {
+      "testId": "army_agniveer_2025_20250630_gd_shift_1",
+      "version": 8,
+      "versionTimestamp": 1798639603061,
+      "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
+      "titleHi": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
+      "exam": "Army Agniveer",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "GD",
+      "examDate": "2025-06-30",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 50,
+      "isActive": true,
+      "packPath": "papers\/army_agniveer_2025_20250630_gd_shift_1.json"
+    },
+    {
       "testId": "army_agniveer_2025_20250630_gd_shift_3",
       "version": 9,
       "versionTimestamp": 1798638253247,
@@ -812,29 +835,6 @@
       "questionCount": 50,
       "isActive": true,
       "packPath": "papers\/army_agniveer_2025_20250630_gd_shift_2.json"
-    },
-    {
-      "testId": "army_agniveer_2025_20250630_gd_shift_1",
-      "version": 7,
-      "versionTimestamp": 1798617772458,
-      "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
-      "titleHi": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
-      "exam": "Army Agniveer",
-      "year": 2025,
-      "shift": "Shift 1",
-      "tier": "GD",
-      "examDate": "2025-06-30",
-      "formatMode": "PYQ",
-      "statusBadge": "LIVE",
-      "examTargetDate": "",
-      "durationMinutes": 60,
-      "totalMarks": 100,
-      "positiveMarks": 2,
-      "negativeMarks": 0.5,
-      "negativeMarkingRatio": 0.25,
-      "questionCount": 50,
-      "isActive": true,
-      "packPath": "papers\/army_agniveer_2025_20250630_gd_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_3",
