@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 1,
-  "versionTimestamp": 1798623821196,
+  "version": 2,
+  "versionTimestamp": 1798628483512,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_2",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 2)",
@@ -27,7 +27,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_1",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 1,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which fighter jet is known as the backbone of India?",
       "questionHi": "किस लड़ाकू विमान को भारतीय वायु सेना की रीढ़ के रूप में जाना जाता है?",
       "latexFormula": "",
@@ -60,7 +60,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_2",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 2,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What is the name of the recently launched autobiography of Nobel Peace Laureate Kailash Satyarthi?",
       "questionHi": "नोबेल शांति पुरस्कार विजेता कैलाश सत्यार्थी की हाल ही में जारी आत्मकथा का नाम क्या है?",
       "latexFormula": "",
@@ -87,13 +87,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Books and Authors",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_3",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 3,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Who led the revolt of 1857 in Jhansi?",
       "questionHi": "झांसी में 1857 के विद्रोह का नेतृत्व किसने किया था?",
       "latexFormula": "",
@@ -126,7 +126,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_4",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 4,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following Bollywood stars attended the Met Gala 2025?",
       "questionHi": "निम्नलिखित में से किस बॉलीवुड स्टार ने मेट गाला 2025 में भाग लिया?",
       "latexFormula": "",
@@ -159,7 +159,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_5",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 5,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Gond tribes are spread in great numbers across present day states of _________",
       "questionHi": "गोंड जनजातियां वर्तमान समय के _________ राज्यों में बड़ी संख्या में फैली हुई हैं।",
       "latexFormula": "",
@@ -186,13 +186,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Tribes of India",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_6",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 6,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Where is the headquarters of the Western Naval Command located?",
       "questionHi": "पश्चिमी नौसेना कमान का मुख्यालय कहाँ स्थित है?",
       "latexFormula": "",
@@ -225,7 +225,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_7",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 7,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Identify the classical dance form that is the principal dance of Northern India.",
       "questionHi": "उस शास्त्रीय नृत्य रूप की पहचान करें जो उत्तरी भारत का प्रमुख नृत्य है।",
       "latexFormula": "",
@@ -258,7 +258,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_8",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 8,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Dr. Bhimrao Ambedkar Wildlife Sanctuary is located in which state?",
       "questionHi": "डॉ. भीमराव अंबेडकर वन्यजीव अभयारण्य किस राज्य में स्थित है?",
       "latexFormula": "",
@@ -285,13 +285,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Wildlife Sanctuaries",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_9",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 9,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which Indian freedom fighter unfurled the flag known as Saptarishi at Stuttgart in Germany in 1907?",
       "questionHi": "1907 में जर्मनी के स्टटगार्ट में 'सप्तऋषि' के नाम से जाना जाने वाला ध्वज किस भारतीय स्वतंत्रता सेनानी ने फहराया था?",
       "latexFormula": "",
@@ -318,13 +318,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Modern Indian History",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_10",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 10,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following type of mountain is Himalaya?",
       "questionHi": "हिमालय निम्नलिखित में से किस प्रकार का पर्वत है?",
       "latexFormula": "",
@@ -357,7 +357,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_11",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 11,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Birth place of Gautam Buddha is _____.",
       "questionHi": "गौतम बुद्ध का जन्मस्थान _____ है।",
       "latexFormula": "",
@@ -390,7 +390,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_12",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 12,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following Article of Indian constitution explains the office of the comptroller and Auditor General of India?",
       "questionHi": "भारतीय संविधान का कौन सा अनुच्छेद भारत के नियंत्रक एवं महालेखा परीक्षक के कार्यालय की व्याख्या करता है?",
       "latexFormula": "",
@@ -423,7 +423,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_13",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 13,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Under which article can the Supreme Court issue a writ?",
       "questionHi": "सर्वोच्च न्यायालय किस अनुच्छेद के तहत रिट जारी कर सकता है?",
       "latexFormula": "",
@@ -456,7 +456,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_14",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 14,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The Nobel Prize was first awarded in year",
       "questionHi": "नोबेल पुरस्कार पहली बार किस वर्ष दिया गया था?",
       "latexFormula": "",
@@ -489,7 +489,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_15",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 15,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "As of April 2025, who is the Chief Minister of Assam?",
       "questionHi": "अप्रैल 2025 तक, असम के मुख्यमंत्री कौन हैं?",
       "latexFormula": "",
@@ -522,7 +522,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_16",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 16,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "When blue litmus paper is kept in acetic acid, the blue litmus paper turns to which colour?",
       "questionHi": "जब नीले लिटमस पत्र को एसिटिक अम्ल में रखा जाता है, तो नीला लिटमस पत्र किस रंग में बदल जाता है?",
       "latexFormula": "",
@@ -540,7 +540,7 @@
         "हल्का हरा"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Blue litmus paper turns RED in acidic solutions like acetic acid.\n\nKey Points:\n- Acid: Turns Blue Litmus Red.\n- Base: Turns Red Litmus Blue.\n- Neutral solutions do not change litmus color.\n\nShortcut: Acid = Red (Danger/Red color).\nNote: Acetic acid is the active component of vinegar (CH3COOH).",
+      "explanationEn": "Blue litmus paper turns RED in acidic solutions like acetic acid.\n\nKey Points:\n- Acid: Turns Blue Litmus Red.\n- Base: Turns Red Litmus Blue.\n- Neutral solutions do not change litmus color.\n\nShortcut: Acid = Red (Danger\/Red color).\nNote: Acetic acid is the active component of vinegar (CH3COOH).",
       "explanationHi": "एसिटिक अम्ल जैसे अम्लीय विलयन में नीला लिटमस पत्र लाल रंग में बदल जाता है।\n\nमुख्य बिंदु:\n- अम्ल: नीले लिटमस को लाल कर देता है।\n- क्षार: लाल लिटमस को नीला कर देता है।\n- उदासीन विलयन लिटमस का रंग नहीं बदलते।\n\nShortcut: एसिड (अम्ल) = लाल (Red)।\nNote: एसिटिक अम्ल सिरके का मुख्य घटक है (CH3COOH)।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -555,7 +555,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_17",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 17,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is not a kingdom of living organisms?",
       "questionHi": "निम्नलिखित में से कौन सा सजीव जीवों का जगत (किंगडम) नहीं है?",
       "latexFormula": "",
@@ -588,7 +588,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_18",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 18,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The seven coloured rays in sunlight are known by the acronym of __________",
       "questionHi": "सूर्य के प्रकाश में सात रंगों की किरणों को __________ के संक्षिप्त नाम से जाना जाता है।",
       "latexFormula": "",
@@ -621,7 +621,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_19",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 19,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Deforestation does not result in:",
       "questionHi": "वनोन्मूलन (वनों की कटाई) का परिणाम निम्नलिखित में से क्या नहीं है?",
       "latexFormula": "",
@@ -654,7 +654,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_20",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 20,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The green pigment present in leaves is called ________.",
       "questionHi": "पत्तियों में मौजूद हरे वर्णक को ________ कहा जाता है।",
       "latexFormula": "",
@@ -687,7 +687,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_21",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 21,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "_______ includes inhalation, exhalation, and breath.",
       "questionHi": "_______ में अंतःश्वसन, उच्छ्वसन और सांस शामिल हैं।",
       "latexFormula": "",
@@ -705,7 +705,7 @@
         "श्वसन चक्र"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "The Respiratory Cycle consists of inhalation (taking in oxygen), exhalation (expelling carbon dioxide), and the pause/breath sequence.\n\nKey Components:\n- Inhalation: Active process involving diaphragm contraction.\n- Exhalation: Passive process involving muscle relaxation.\n\nShortcut: Inhalation + Exhalation = Respiratory Cycle.\nNote: Normal adult respiratory rate is 12-20 breaths per minute.",
+      "explanationEn": "The Respiratory Cycle consists of inhalation (taking in oxygen), exhalation (expelling carbon dioxide), and the pause\/breath sequence.\n\nKey Components:\n- Inhalation: Active process involving diaphragm contraction.\n- Exhalation: Passive process involving muscle relaxation.\n\nShortcut: Inhalation + Exhalation = Respiratory Cycle.\nNote: Normal adult respiratory rate is 12-20 breaths per minute.",
       "explanationHi": "श्वसन चक्र (रेस्पिरेटरी साइकिल) में अंतःश्वसन (ऑक्सीजन लेना), उच्छ्वसन (कार्बन डाइऑक्साइड छोड़ना) और सांस का चरण शामिल होता है।\n\nमुख्य घटक:\n- अंतःश्वसन: सक्रिय प्रक्रिया जिसमें डायफ्राम सिकुड़ता है।\n- उच्छ्वसन: निष्क्रिय प्रक्रिया जिसमें मांसपेशियां शिथिल होती हैं।\n\nShortcut: सांस लेना + सांस छोड़ना = श्वसन चक्र।\nNote: सामान्य वयस्क की श्वसन दर 12-20 सांस प्रति मिनट होती है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -714,13 +714,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Human Respiratory System",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_22",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 22,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of these natural resources is considered as non-renewable resource?",
       "questionHi": "इनमें से किस प्राकृतिक संसाधन को गैर-नवीकरणीय (अनवीकरणीय) संसाधन माना जाता है?",
       "latexFormula": "",
@@ -753,7 +753,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_23",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 23,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The important property of magnet which was exploited by navigators and travelers from the ancient times is:",
       "questionHi": "चुंबक का वह महत्वपूर्ण गुण जिसका उपयोग प्राचीन काल से नाविकों और यात्रियों द्वारा किया जाता था, वह है:",
       "latexFormula": "",
@@ -772,7 +772,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "The directional property of magnets causes a freely suspended magnet to always align along the North-South direction, aiding navigation.\n\nKey Properties:\n- Directional Property: Points North-South.\n- Attractive Property: Attracts magnetic substances (Iron, Nickel, Cobalt).\n- Poles exist in pairs (N and S).\n\nShortcut: Compass navigation = Directional property.\nNote: Magnetic compasses were invented in ancient China.",
-      "explanationHi": "चुंबक का दिशिक (दिशामक) गुण स्वतंत्र रूप से लटके चुंबक को हमेशा उत्तर-दक्षिण दिशा में संरेखित करता है, जिससे नाविकों को दिशा ज्ञान में मदद मिलती है।\n\nमुख्य गुण:\n- दिशिक गुण: उत्तर-दक्षिण दिशा दर्शाना।\n- आकर्षण गुण: चुंबकीय पदार्थों (लोहा, निकल, कोबाल्ट) को आकर्षित करना।\n- ध्रुव हमेशा युग्म में (N और S) होते हैं।\n\nShortcut: कंपास / दिशा सूचक = दिशिक गुण।\nNote: चुंबकीय कंपास का आविष्कार प्राचीन चीन में हुआ था।",
+      "explanationHi": "चुंबक का दिशिक (दिशामक) गुण स्वतंत्र रूप से लटके चुंबक को हमेशा उत्तर-दक्षिण दिशा में संरेखित करता है, जिससे नाविकों को दिशा ज्ञान में मदद मिलती है।\n\nमुख्य गुण:\n- दिशिक गुण: उत्तर-दक्षिण दिशा दर्शाना।\n- आकर्षण गुण: चुंबकीय पदार्थों (लोहा, निकल, कोबाल्ट) को आकर्षित करना।\n- ध्रुव हमेशा युग्म में (N और S) होते हैं।\n\nShortcut: कंपास \/ दिशा सूचक = दिशिक गुण।\nNote: चुंबकीय कंपास का आविष्कार प्राचीन चीन में हुआ था।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -786,7 +786,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_24",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 24,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "What is the full form of an LED?",
       "questionHi": "LED का पूर्ण रूप क्या है?",
       "latexFormula": "",
@@ -819,7 +819,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_25",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 25,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The smallest known prokaryotic organism is:",
       "questionHi": "सबसे छोटा ज्ञात प्रोकैरियोटिक जीव है:",
       "latexFormula": "",
@@ -837,8 +837,8 @@
         "मायकोप्लाज्मा"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Mycoplasma is the smallest known free-living prokaryotic organism.\n\nKey Points:\n- Lacks a cell wall around their cell membrane.\n- Can survive without oxygen (anaerobic).\n- Also known as PPLO (Pleuropneumonia-Like Organisms).\n\nShortcut: Smallest cell/prokaryote = Mycoplasma.\nNote: Penicillin antibiotics are ineffective against Mycoplasma due to lack of cell wall.",
-      "explanationHi": "मायकोप्लाज्मा ज्ञात सबसे छोटा स्वतंत्र-जीवी प्रोकैरियोटिक जीव है।\n\nमुख्य बिंदु:\n- इनकी कोशिका झिल्ली के चारों ओर कोशिका भित्ति (Cell Wall) नहीं होती।\n- ये बिना ऑक्सीजन के भी जीवित रह सकते हैं।\n- इन्हें PPLO (प्ल्यूरोन्यूमोनिया-लाइक ऑर्गनिज्म) भी कहा जाता है।\n\nShortcut: सबसे छोटी कोशिका / प्रोकैरियोट = मायकोप्लाज्मा।\nNote: कोशिका भित्ति न होने के कारण पेनिसिलिन एंटीबायोटिक मायकोप्लाज्मा पर अप्रभावी होती हैं।",
+      "explanationEn": "Mycoplasma is the smallest known free-living prokaryotic organism.\n\nKey Points:\n- Lacks a cell wall around their cell membrane.\n- Can survive without oxygen (anaerobic).\n- Also known as PPLO (Pleuropneumonia-Like Organisms).\n\nShortcut: Smallest cell\/prokaryote = Mycoplasma.\nNote: Penicillin antibiotics are ineffective against Mycoplasma due to lack of cell wall.",
+      "explanationHi": "मायकोप्लाज्मा ज्ञात सबसे छोटा स्वतंत्र-जीवी प्रोकैरियोटिक जीव है।\n\nमुख्य बिंदु:\n- इनकी कोशिका झिल्ली के चारों ओर कोशिका भित्ति (Cell Wall) नहीं होती।\n- ये बिना ऑक्सीजन के भी जीवित रह सकते हैं।\n- इन्हें PPLO (प्ल्यूरोन्यूमोनिया-लाइक ऑर्गनिज्म) भी कहा जाता है।\n\nShortcut: सबसे छोटी कोशिका \/ प्रोकैरियोट = मायकोप्लाज्मा।\nNote: कोशिका भित्ति न होने के कारण पेनिसिलिन एंटीबायोटिक मायकोप्लाज्मा पर अप्रभावी होती हैं।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -846,13 +846,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Microbiology",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_26",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 26,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The main constituent of natural gas is",
       "questionHi": "प्राकृतिक गैस का मुख्य घटक है",
       "latexFormula": "",
@@ -885,7 +885,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_27",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 27,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "The spinal cord is protected by",
       "questionHi": "रीढ़ की हड्डी (स्पाइनल कॉर्ड) किसके द्वारा सुरक्षित होती है?",
       "latexFormula": "",
@@ -912,13 +912,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Human Nervous System",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_28",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 28,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is NOT a homologous series?",
       "questionHi": "निम्नलिखित में से कौन-सी समजातीय श्रेणी नहीं है?",
       "latexFormula": "",
@@ -936,7 +936,7 @@
         "C2H4 , C2H6 , C3H6 , C4H8"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step-by-step solution: A homologous series is a group of organic compounds having the same functional group and similar chemical properties, where each successive member differs by a CH2 unit. Option 4 contains C2H4 (an alkene), C2H6 (an alkane), C3H6 (an alkene), etc., which do not follow a uniform formula pattern and contain different functional groups/families.\n\nShortcut: Check general formulas: Alkanes (CnH2n+2), Alkenes (CnH2n), Alkynes (CnH2n-2), Alcohols (CnH2n+1OH). Mixing alkanes and alkenes breaks the homologous series.\n\nNote: All members in a valid series must belong to the same family of organic compounds.",
+      "explanationEn": "Step-by-step solution: A homologous series is a group of organic compounds having the same functional group and similar chemical properties, where each successive member differs by a CH2 unit. Option 4 contains C2H4 (an alkene), C2H6 (an alkane), C3H6 (an alkene), etc., which do not follow a uniform formula pattern and contain different functional groups\/families.\n\nShortcut: Check general formulas: Alkanes (CnH2n+2), Alkenes (CnH2n), Alkynes (CnH2n-2), Alcohols (CnH2n+1OH). Mixing alkanes and alkenes breaks the homologous series.\n\nNote: All members in a valid series must belong to the same family of organic compounds.",
       "explanationHi": "चरण-दर-चरण हल: सजातीय श्रेणी (होमोलॉजी सीरीज) कार्बनिक यौगिकों का एक ऐसा समूह है जिसमें समान क्रियात्मक समूह और समान रासायनिक गुण होते हैं, जहाँ प्रत्येक क्रमिक सदस्य एक CH2 इकाई से भिन्न होता है। विकल्प 4 में C2H4 (एक एल्कीन), C2H6 (एक एल्केन), C3H6 (एक एल्कीन) आदि शामिल हैं, जो एक समान सूत्र पैटर्न का पालन नहीं करते हैं।\n\nShortcut: सामान्य सूत्रों की जाँच करें: एल्केन (CnH2n+2), एल्कीन (CnH2n)। एल्केन और एल्कीन को मिलाना सजातीय श्रेणी को तोड़ता है।\n\nNote: एक वैध श्रेणी के सभी सदस्यों को कार्बनिक यौगिकों के एक ही परिवार से संबंधित होना चाहिए।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -951,7 +951,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_29",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 29,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following plants can be made to climb walls using special support?",
       "questionHi": "निम्नलिखित में से किस पौधे को विशेष सहारे का उपयोग करके दीवारों पर चढ़ाया जा सकता है?",
       "latexFormula": "",
@@ -984,7 +984,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_30",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 30,
-      "section": "General_Awareness",
+      "section": "GK",
       "questionEn": "Which of the following is NOT a method of pollination?",
       "questionHi": "निम्नलिखित में से कौन सा परागण की एक विधि नहीं है?",
       "latexFormula": "",
@@ -1017,7 +1017,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_31",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 31,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What will be the Least Common Multiple of 12, 27, and 40?",
       "questionHi": "12, 27 और 40 का लघुत्तम समापवर्त्य (LCM) क्या होगा?",
       "latexFormula": "",
@@ -1050,26 +1050,26 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_32",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 32,
-      "section": "Quantitative_Aptitude",
-      "questionEn": "Select the option that can replace the question mark (?) in the following equation.\n\n2 + 5 ÷ [5 + 8 ÷ (1 + 1/3) – 1] = ?",
-      "questionHi": "उस विकल्प का चयन करें जो निम्नलिखित समीकरण में प्रश्न चिन्ह (?) को प्रतिस्थापित कर सकता है।\n\n2 + 5 ÷ [5 + 8 ÷ (1 + 1/3) – 1] = ?",
+      "section": "Maths",
+      "questionEn": "Select the option that can replace the question mark (?) in the following equation.\n\n2 + 5 ÷ [5 + 8 ÷ (1 + 1\/3) – 1] = ?",
+      "questionHi": "उस विकल्प का चयन करें जो निम्नलिखित समीकरण में प्रश्न चिन्ह (?) को प्रतिस्थापित कर सकता है।\n\n2 + 5 ÷ [5 + 8 ÷ (1 + 1\/3) – 1] = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "5/2",
+        "5\/2",
         "2",
-        "1/2",
-        "3/2"
+        "1\/2",
+        "3\/2"
       ],
       "optionsHi": [
-        "5/2",
+        "5\/2",
         "2",
-        "1/2",
-        "3/2"
+        "1\/2",
+        "3\/2"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step-by-step solution:\nGiven expression: 2 + 5 ÷ [5 + 8 ÷ (1 + 1/3) - 1]\n1) Solve inside parenthesis: (1 + 1/3) = 4/3\n2) Division inside bracket: 8 ÷ (4/3) = 8 × (3/4) = 6\n3) Evaluate bracket: [5 + 6 - 1] = 10\n4) Perform division: 5 ÷ 10 = 1/2\n5) Final addition: 2 + 1/2 = 5/2.\n\nShortcut: Follow BODMAS strictly: Parentheses -> Division -> Addition/Subtraction.\n\nNote: Always solve innermost brackets first.",
-      "explanationHi": "चरण-दर-चरण हल:\nदी गई अभिव्यक्ति: 2 + 5 ÷ [5 + 8 ÷ (1 + 1/3) - 1]\n1) कोष्ठक को हल करें: (1 + 1/3) = 4/3\n2) भाग दें: 8 ÷ (4/3) = 8 × (3/4) = 6\n3) कोष्ठक का मान निकालें: [5 + 6 - 1] = 10\n4) भाग दें: 5 ÷ 10 = 1/2\n5) जोड़ें: 2 + 1/2 = 5/2.\n\nShortcut: BODMAS नियम का सख्ती से पालन करें।\n\nNote: हमेशा सबसे अंदर के कोष्ठक को पहले हल करें।",
+      "explanationEn": "Step-by-step solution:\nGiven expression: 2 + 5 ÷ [5 + 8 ÷ (1 + 1\/3) - 1]\n1) Solve inside parenthesis: (1 + 1\/3) = 4\/3\n2) Division inside bracket: 8 ÷ (4\/3) = 8 × (3\/4) = 6\n3) Evaluate bracket: [5 + 6 - 1] = 10\n4) Perform division: 5 ÷ 10 = 1\/2\n5) Final addition: 2 + 1\/2 = 5\/2.\n\nShortcut: Follow BODMAS strictly: Parentheses -> Division -> Addition\/Subtraction.\n\nNote: Always solve innermost brackets first.",
+      "explanationHi": "चरण-दर-चरण हल:\nदी गई अभिव्यक्ति: 2 + 5 ÷ [5 + 8 ÷ (1 + 1\/3) - 1]\n1) कोष्ठक को हल करें: (1 + 1\/3) = 4\/3\n2) भाग दें: 8 ÷ (4\/3) = 8 × (3\/4) = 6\n3) कोष्ठक का मान निकालें: [5 + 6 - 1] = 10\n4) भाग दें: 5 ÷ 10 = 1\/2\n5) जोड़ें: 2 + 1\/2 = 5\/2.\n\nShortcut: BODMAS नियम का सख्ती से पालन करें।\n\nNote: हमेशा सबसे अंदर के कोष्ठक को पहले हल करें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1077,13 +1077,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Simplification",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_33",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 33,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Find P, if the average of 15, 26, 32, 41, P, 72 is 40 ?",
       "questionHi": "यदि 15, 26, 32, 41, P, 72 का औसत 40 है, तो P का मान ज्ञात कीजिए?",
       "latexFormula": "",
@@ -1110,13 +1110,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Averages",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_34",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 34,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What is the Ratio of 2km and 600m ?",
       "questionHi": "2km और 600m का अनुपात क्या है?",
       "latexFormula": "",
@@ -1134,7 +1134,7 @@
         "2:5"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-step solution:\n1) Convert both quantities into the same unit.\n2) 1 km = 1000 meters, so 2 km = 2000 meters.\n3) Ratio = 2000 m : 600 m\n4) Simplify by dividing by 200: 2000/200 : 600/200 = 10 : 3.\n\nShortcut: 2000 : 600 simplifies to 20 : 6 = 10 : 3.\n\nNote: Always convert to the smaller unit before finding the ratio.",
+      "explanationEn": "Step-by-step solution:\n1) Convert both quantities into the same unit.\n2) 1 km = 1000 meters, so 2 km = 2000 meters.\n3) Ratio = 2000 m : 600 m\n4) Simplify by dividing by 200: 2000\/200 : 600\/200 = 10 : 3.\n\nShortcut: 2000 : 600 simplifies to 20 : 6 = 10 : 3.\n\nNote: Always convert to the smaller unit before finding the ratio.",
       "explanationHi": "चरण-दर-चरण हल:\n1) दोनों मात्राओं को एक ही इकाई में बदलें।\n2) 1 किमी = 1000 मीटर, इसलिए 2 किमी = 2000 मीटर।\n3) अनुपात = 2000 मी : 600 मी\n4) 200 से भाग देकर सरल करें: 20 : 6 = 10 : 3.\n\nShortcut: 2000 : 600 को सरल करने पर 10 : 3 प्राप्त होता है।\n\nNote: अनुपात निकालने से पहले हमेशा छोटी इकाई में बदलें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -1149,7 +1149,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_35",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 35,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A train 270 metres long is running with a speed of 54 km per hour. The time taken by it to cross a tunnel 270 metres long is :",
       "questionHi": "270 metres लंबी एक ट्रेन 54 km per hour की गति से चल रही है। 270 metres लंबी सुरंग को पार करने में इसके द्वारा लिया गया समय कितना है:",
       "latexFormula": "",
@@ -1161,14 +1161,14 @@
         "24 seconds"
       ],
       "optionsHi": [
-        "36 seconds",
-        "10 seconds",
-        "18 seconds",
-        "24 seconds"
+        "36 सेकंड",
+        "10 सेकंड",
+        "18 सेकंड",
+        "24 सेकंड"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step-by-step solution:\n1) Speed of train = 54 km/hr = 54 × (5/18) = 15 m/sec\n2) Total distance = Length of train + Length of tunnel = 270 + 270 = 540 meters\n3) Time = Total Distance / Speed = 540 / 15 = 36 seconds.\n\nShortcut: Convert km/h to m/s by multiplying by 5/18. Time = (270 + 270) / (54 × 5/18) = 36s.\n\nNote: When crossing a tunnel or bridge, add its length to the train's length.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) ट्रेन की गति = 54 किमी/घंटा = 54 × (5/18) = 15 मीटर/सेकंड\n2) कुल दूरी = ट्रेन की लंबाई + सुरंग की लंबाई = 270 + 270 = 540 मीटर\n3) समय = कुल दूरी / गति = 540 / 15 = 36 सेकंड।\n\nShortcut: 5/18 से गुणा करके किमी/घंटा को मीटर/सेकंड में बदलें।\n\nNote: सुरंग या पुल को पार करते समय उसकी लंबाई को ट्रेन की लंबाई में जोड़ा जाता है।",
+      "explanationEn": "Step-by-step solution:\n1) Speed of train = 54 km\/hr = 54 × (5\/18) = 15 m\/sec\n2) Total distance = Length of train + Length of tunnel = 270 + 270 = 540 meters\n3) Time = Total Distance \/ Speed = 540 \/ 15 = 36 seconds.\n\nShortcut: Convert km\/h to m\/s by multiplying by 5\/18. Time = (270 + 270) \/ (54 × 5\/18) = 36s.\n\nNote: When crossing a tunnel or bridge, add its length to the train's length.",
+      "explanationHi": "चरण-दर-चरण समाधान:\n1) ट्रेन की गति = 54 किमी\/घंटा = 54 × (5\/18) = 15 मीटर\/सेकंड\n2) कुल दूरी = ट्रेन की लंबाई + सुरंग की लंबाई = 270 + 270 = 540 मीटर\n3) समय = कुल दूरी\/गति = 540\/15 = 36 सेकंड।\n\nशॉर्टकट: 5\/18 से गुणा करके किमी\/घंटा को मी\/सेकेंड में बदलें। समय = (270 + 270) \/ (54 × 5\/18) = 36 सेकंड।\n\nनोट: किसी सुरंग या पुल को पार करते समय उसकी लंबाई को ट्रेन की लंबाई में जोड़ें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1176,13 +1176,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Time, Speed and Distance",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_36",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 36,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Find the value of x.\n\n30% of x = 12.6",
       "questionHi": "x का मान ज्ञात कीजिए।\n\nx का 30% = 12.6",
       "latexFormula": "",
@@ -1200,8 +1200,8 @@
         "42"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step-by-step solution:\n1) (30/100) × x = 12.6\n2) 0.3x = 12.6\n3) x = 12.6 / 0.3 = 126 / 3 = 42.\n\nShortcut: x = (12.6 × 100) / 30 = 1260 / 30 = 42.\n\nNote: Percentage means per hundred.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) (30/100) × x = 12.6\n2) 0.3x = 12.6\n3) x = 12.6 / 0.3 = 126 / 3 = 42.\n\nShortcut: x = (12.6 × 100) / 30 = 42.\n\nNote: प्रतिशत का अर्थ प्रति सौ होता है।",
+      "explanationEn": "Step-by-step solution:\n1) (30\/100) × x = 12.6\n2) 0.3x = 12.6\n3) x = 12.6 \/ 0.3 = 126 \/ 3 = 42.\n\nShortcut: x = (12.6 × 100) \/ 30 = 1260 \/ 30 = 42.\n\nNote: Percentage means per hundred.",
+      "explanationHi": "चरण-दर-चरण हल:\n1) (30\/100) × x = 12.6\n2) 0.3x = 12.6\n3) x = 12.6 \/ 0.3 = 126 \/ 3 = 42.\n\nShortcut: x = (12.6 × 100) \/ 30 = 42.\n\nNote: प्रतिशत का अर्थ प्रति सौ होता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1215,7 +1215,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_37",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 37,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "The ratio between the perimeter and the breadth of a rectangle is 5 : 1. If the area of the rectangle is 216 sq. cm, what is the length of the rectangle?",
       "questionHi": "एक आयत के परिमाप और चौड़ाई के बीच का अनुपात 5 : 1 है। यदि आयत का क्षेत्रफल 216 sq. cm है, तो आयत की लंबाई क्या है?",
       "latexFormula": "",
@@ -1227,14 +1227,14 @@
         "26 cm"
       ],
       "optionsHi": [
-        "10 cm",
-        "18 cm",
-        "17 cm",
-        "26 cm"
+        "10 सेमी",
+        "18 सेमी",
+        "17 सेमी",
+        "26 सेमी"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step-by-step solution:\n1) Let breadth be b. Perimeter = 5b.\n2) Perimeter = 2(length + breadth) ⇒ 5b = 2(length + b) ⇒ 3b = 2(length) ⇒ length = 1.5b.\n3) Area = length × breadth = 216 ⇒ 1.5b × b = 216 ⇒ b^2 = 144 ⇒ b = 12 cm.\n4) length = 1.5 × 12 = 18 cm.\n\nShortcut: Use 3b = 2l to express l in terms of b, substitute in area = 216.\n\nNote: Perimeter of rectangle = 2(l + b).",
-      "explanationHi": "चरण-दर-चरण हल:\n1) चौड़ाई b है। परिमाप 5b है।\n2) परिमाप = 2(लंबाई + चौड़ाई) ⇒ 3b = 2(लंबाई) ⇒ लंबाई = 1.5b\n3) क्षेत्रफल = लंबाई × चौड़ाई = 216 ⇒ 1.5b^2 = 216 ⇒ b^2 = 144 ⇒ b = 12 सेमी\n4) लंबाई = 1.5 × 12 = 18 सेमी।\n\nShortcut: क्षेत्रफल के सूत्र का उपयोग करके सीधे हल करें।\n\nNote: आयत का परिमाप = 2(l + b) होता है।",
+      "explanationHi": "चरण-दर-चरण समाधान:\n1) माना चौड़ाई b है। परिमाप = 5बी।\n2) परिमाप = 2(लंबाई + चौड़ाई) ⇒ 5बी ​​= 2(लंबाई + बी) ⇒ 3बी = 2(लंबाई) ⇒ लंबाई = 1.5बी।\n3) क्षेत्रफल = लंबाई × चौड़ाई = 216 ⇒ 1.5बी × बी = 216 ⇒ बी^2 = 144 ⇒ बी = 12 सेमी।\n4) लंबाई = 1.5 × 12 = 18 सेमी।\n\nशॉर्टकट: l को b के रूप में व्यक्त करने के लिए 3b = 2l का उपयोग करें, क्षेत्रफल = 216 में प्रतिस्थापित करें।\n\nनोट: आयत का परिमाप = 2(l + b)।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1242,13 +1242,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Mensuration",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_38",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 38,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A man spends 10% of his salary on food. He spends 20% of the remaining part on fuel. If he is left with Rs. 4680, then what is his salary?",
       "questionHi": "एक व्यक्ति अपने वेतन का 10% भोजन पर खर्च करता है। वह शेष भाग का 20% ईंधन पर खर्च करता है। यदि उसके पास Rs. 4680 बचते हैं, तो उसका वेतन कितना है?",
       "latexFormula": "",
@@ -1260,14 +1260,14 @@
         "Rs. 6000"
       ],
       "optionsHi": [
-        "Rs. 5000",
-        "Rs. 5500",
-        "Rs. 6500",
-        "Rs. 6000"
+        "रु. 5000",
+        "रु. 5500",
+        "रु. 6500",
+        "रु. 6000"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-step solution:\n1) Let total salary be S.\n2) Remaining after food = S × (1 - 0.10) = 0.90S\n3) Remaining after fuel = 0.90S × (1 - 0.20) = 0.90S × 0.80 = 0.72S\n4) 0.72S = 4680 ⇒ S = 4680 / 0.72 = 6500.\n\nShortcut: Salary = 4680 ÷ (0.9 × 0.8) = 4680 ÷ 0.72 = 6500.\n\nNote: Successive percentage decreases are multiplied as fractions.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) कुल वेतन S मान लीजिए।\n2) भोजन के बाद शेष = 0.90S\n3) ईंधन के बाद शेष = 0.90S × 0.80 = 0.72S\n4) 0.72S = 4680 ⇒ S = 4680 / 0.72 = 6500 रुपये।\n\nShortcut: वेतन = 4680 ÷ (0.9 × 0.8) = 6500 रुपये।\n\nNote: क्रमिक प्रतिशत कमी को भिन्नों के रूप में गुणा किया जाता है।",
+      "explanationEn": "Step-by-step solution:\n1) Let total salary be S.\n2) Remaining after food = S × (1 - 0.10) = 0.90S\n3) Remaining after fuel = 0.90S × (1 - 0.20) = 0.90S × 0.80 = 0.72S\n4) 0.72S = 4680 ⇒ S = 4680 \/ 0.72 = 6500.\n\nShortcut: Salary = 4680 ÷ (0.9 × 0.8) = 4680 ÷ 0.72 = 6500.\n\nNote: Successive percentage decreases are multiplied as fractions.",
+      "explanationHi": "चरण-दर-चरण समाधान:\n1) माना कुल वेतन S है।\n2) भोजन के बाद शेष = S × (1 - 0.10) = 0.90 S 3) ईंधन के बाद शेष = 0.90 S × (1 - 0.20) = 0.90 S × 0.80 = 0.72 S 4) 0.72 S = 4680 ⇒ S = 4680 \/ 0.72 = 6500.\n\nशॉर्टकट: वेतन = 4680 ÷ (0.9 × 0.8) = 4680 ÷ 0.72 = 6500.\n\nध्यान दें: क्रमिक प्रतिशत घटने को भिन्न के रूप में गुणा किया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1281,7 +1281,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_39",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 39,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Three bags contain 28, 37 and 58 marbles. What is the average number of marbles in a bags?",
       "questionHi": "तीन बैगों में 28, 37 और 58 कंचे हैं। एक बैग में कंचों की औसत संख्या क्या है?",
       "latexFormula": "",
@@ -1299,8 +1299,8 @@
         "47"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step-by-step solution:\n1) Total marbles = 28 + 37 + 58 = 123\n2) Number of bags = 3\n3) Average = Total marbles / Number of bags = 123 / 3 = 41.\n\nShortcut: Average = (28 + 37 + 58) / 3 = 123 / 3 = 41.\n\nNote: Average is calculated as Sum of observations divided by Count of observations.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) कुल कंचे = 28 + 37 + 58 = 123\n2) थैलों की संख्या = 3\n3) औसत = कुल कंचे / थैलों की संख्या = 123 / 3 = 41.\n\nShortcut: औसत = (28 + 37 + 58) / 3 = 41.\n\nNote: औसत प्रेक्षणों के योग को उनकी संख्या से भाग देकर निकाला जाता है।",
+      "explanationEn": "Step-by-step solution:\n1) Total marbles = 28 + 37 + 58 = 123\n2) Number of bags = 3\n3) Average = Total marbles \/ Number of bags = 123 \/ 3 = 41.\n\nShortcut: Average = (28 + 37 + 58) \/ 3 = 123 \/ 3 = 41.\n\nNote: Average is calculated as Sum of observations divided by Count of observations.",
+      "explanationHi": "चरण-दर-चरण हल:\n1) कुल कंचे = 28 + 37 + 58 = 123\n2) थैलों की संख्या = 3\n3) औसत = कुल कंचे \/ थैलों की संख्या = 123 \/ 3 = 41.\n\nShortcut: औसत = (28 + 37 + 58) \/ 3 = 41.\n\nNote: औसत प्रेक्षणों के योग को उनकी संख्या से भाग देकर निकाला जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1314,7 +1314,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_40",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 40,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Evaluate (3 × 25 ) ÷ 5 - 20 × 4 + 75",
       "questionHi": "(3 × 25 ) ÷ 5 - 20 × 4 + 75 का मान ज्ञात कीजिए",
       "latexFormula": "",
@@ -1347,7 +1347,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_41",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 41,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "Which of the following is not a perfect square?",
       "questionHi": "निम्नलिखित में से कौन-सा एक पूर्ण वर्ग नहीं है?",
       "latexFormula": "",
@@ -1380,7 +1380,7 @@
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_42",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 42,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What principal will yield Rs. 120 as simple interest at 6% p.a. in 10 years?",
       "questionHi": "10 years में 6% p.a. की दर से साधारण ब्याज के रूप में Rs. 120 देने वाला मूलधन क्या होगा?",
       "latexFormula": "",
@@ -1392,14 +1392,14 @@
         "Rs. 210"
       ],
       "optionsHi": [
-        "Rs. 120",
-        "Rs. 180",
-        "Rs. 200",
-        "Rs. 210"
+        "रु. 120",
+        "रु. 180",
+        "रु. 200",
+        "रु. 210"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-step solution:\n1) SI = (P × R × T) / 100\n2) 120 = (P × 6 × 10) / 100\n3) 120 = 60P / 100\n4) 60P = 12000 ⇒ P = 200.\n\nShortcut: Effective interest = 6% × 10 = 60%. 60% of P = 120 ⇒ P = (120 / 60) × 100 = 200.\n\nNote: Simple interest formula is SI = PRT/100.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) SI = (P × R × T) / 100\n2) 120 = (P × 6 × 10) / 100\n3) 120 = 60P / 100\n4) P = 12000 / 60 = 200.\n\nShortcut: प्रभावी ब्याज = 6% × 10 = 60%. 60% of P = 120 ⇒ P = 200 रुपये।\n\nNote: साधारण ब्याज का सूत्र SI = PRT/100 है।",
+      "explanationEn": "Step-by-step solution:\n1) SI = (P × R × T) \/ 100\n2) 120 = (P × 6 × 10) \/ 100\n3) 120 = 60P \/ 100\n4) 60P = 12000 ⇒ P = 200.\n\nShortcut: Effective interest = 6% × 10 = 60%. 60% of P = 120 ⇒ P = (120 \/ 60) × 100 = 200.\n\nNote: Simple interest formula is SI = PRT\/100.",
+      "explanationHi": "चरण-दर-चरण समाधान:\n1) SI = ( P × R × T ) \/ 100\n2) 120 = ( P × 6 × 10) \/ 100\n3) 120 = 60 P \/ 100\n4) 60 P = 12000 ⇒ P = 200.\n\nशॉर्टकट: प्रभावी ब्याज = 6% × 10 = 60%। P का 60% = 120 ⇒ P = (120\/60) × 100 = 200।\n\nनोट: साधारण ब्याज फॉर्मूला SI = PRT \/100 है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1407,13 +1407,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Simple Interest",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_43",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 43,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "10 men can finish painting a wall in 8 days. How many more men will be needed of the painting work is to be finished in 4 days?",
       "questionHi": "10 पुरुष एक दीवार की पेंटिंग 8 days में पूरी कर सकते हैं। यदि पेंटिंग का काम 4 days में पूरा करना हो, तो कितने और पुरुषों की आवश्यकता होगी?",
       "latexFormula": "",
@@ -1431,8 +1431,8 @@
         "20"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-step solution:\n1) Total work = Men × Days = 10 × 8 = 80 units\n2) Required men for 4 days = Total Work / Days = 80 / 4 = 20 men\n3) Additional men needed = 20 - 10 = 10 men.\n\nShortcut: M1D1 = M2D2 ⇒ 10 × 8 = M2 × 4 ⇒ M2 = 20. Extra men = 20 - 10 = 10.\n\nNote: Men and days are inversely proportional for a fixed amount of work.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) कुल काम = पुरुष × दिन = 10 × 8 = 80 इकाई\n2) 4 दिनों के लिए आवश्यक पुरुष = 80 / 4 = 20 पुरुष\n3) अतिरिक्त पुरुषों की आवश्यकता = 20 - 10 = 10 पुरुष।\n\nShortcut: M1D1 = M2D2 ⇒ 10 × 8 = M2 × 4 ⇒ M2 = 20. अतिरिक्त = 20 - 10 = 10.\n\nNote: एक निश्चित कार्य के लिए पुरुष और दिन व्युत्क्रमानुपाती होते हैं।",
+      "explanationEn": "Step-by-step solution:\n1) Total work = Men × Days = 10 × 8 = 80 units\n2) Required men for 4 days = Total Work \/ Days = 80 \/ 4 = 20 men\n3) Additional men needed = 20 - 10 = 10 men.\n\nShortcut: M1D1 = M2D2 ⇒ 10 × 8 = M2 × 4 ⇒ M2 = 20. Extra men = 20 - 10 = 10.\n\nNote: Men and days are inversely proportional for a fixed amount of work.",
+      "explanationHi": "चरण-दर-चरण समाधान:\n1) कुल कार्य = पुरुष × दिन = 10 × 8 = 80 इकाइयाँ\n2) 4 दिनों के लिए आवश्यक पुरुष = कुल कार्य\/दिन = 80\/4 = 20 पुरुष\n3) अतिरिक्त पुरुषों की आवश्यकता = 20 - 10 = 10 पुरुष।\n\nशॉर्टकट: M 1 D 1 = M 2 D 2 ⇒ 10 × 8 = M 2 × 4 ⇒ M 2 = 20. अतिरिक्त पुरुष = 20 - 10 = 10.\n\nनोट: काम की एक निश्चित मात्रा के लिए पुरुष और दिन व्युत्क्रमानुपाती होते हैं।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1440,13 +1440,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Time and Work",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_44",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 44,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "A gardener plants 17956 trees in such a way that there are as many rows as there are trees in a row. The number of trees in a row are:",
       "questionHi": "एक माली 17956 पेड़ इस प्रकार लगाता है कि उतनी ही पंक्तियाँ हैं जितने कि एक पंक्ति में पेड़ हैं। एक पंक्ति में पेड़ों की संख्या है:",
       "latexFormula": "",
@@ -1473,13 +1473,13 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Square Roots",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_45",
       "testId": "army_agniveer_2025_20250630_gd_shift_2",
       "questionOrder": 45,
-      "section": "Quantitative_Aptitude",
+      "section": "Maths",
       "questionEn": "What will be 80% of a number whose 200% is 90?",
       "questionHi": "उस संख्या का 80% क्या होगा जिसका 200% 90 है?",
       "latexFormula": "",
@@ -1497,8 +1497,8 @@
         "28"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-step solution:\n1) Let the number be x. 200% of x = 90\n2) 2x = 90 ⇒ x = 45\n3) Find 80% of 45 = (80 / 100) × 45 = 0.8 × 45 = 36.\n\nShortcut: 80% of number = 90 × (80 / 200) = 90 × 0.4 = 36.\n\nNote: Use direct proportion between percentages.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) संख्या x मान लीजिए। x का 200% = 90\n2) 2x = 90 ⇒ x = 45\n3) 45 का 80% निकालें = (80 / 100) × 45 = 36.\n\nShortcut: संख्या का 80% = 90 × (80 / 200) = 36.\n\nNote: प्रतिशत के बीच सीधे अनुपात का उपयोग करें।",
+      "explanationEn": "Step-by-step solution:\n1) Let the number be x. 200% of x = 90\n2) 2x = 90 ⇒ x = 45\n3) Find 80% of 45 = (80 \/ 100) × 45 = 0.8 × 45 = 36.\n\nShortcut: 80% of number = 90 × (80 \/ 200) = 90 × 0.4 = 36.\n\nNote: Use direct proportion between percentages.",
+      "explanationHi": "चरण-दर-चरण हल:\n1) संख्या x मान लीजिए। x का 200% = 90\n2) 2x = 90 ⇒ x = 45\n3) 45 का 80% निकालें = (80 \/ 100) × 45 = 36.\n\nShortcut: संख्या का 80% = 90 × (80 \/ 200) = 36.\n\nNote: प्रतिशत के बीच सीधे अनुपात का उपयोग करें।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1525,13 +1525,13 @@
       ],
       "optionsHi": [
         "ससुर",
-        "भतीजा/भांजा",
+        "भतीजा\/भांजा",
         "पुत्र",
         "चाचा"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step-by-step solution:\n1) \"My mother's husband\" = Mohan's father.\n2) \"Brother of my mother's husband\" = Brother of Mohan's father = Mohan's uncle (Paternal uncle).\n\nShortcut: Mother's husband is father. Father's brother is uncle.\n\nNote: Uncle refers to paternal uncle (chacha/tau) in such contexts.",
-      "explanationHi": "चरण-दर-चरण हल:\n1) \"मेरी माँ का पति\" = मोहन के पिता।\n2) \"मेरी माँ के पति का भाई\" = मोहन के पिता का भाई = मोहन के चाचा।\n\nShortcut: माँ का पति पिता होता है। पिता का भाई चाचा होता है।\n\nNote: ऐसे संदर्भों में चाचा/ताऊ को अंकल कहा जाता है।",
+      "explanationEn": "Step-by-step solution:\n1) \"My mother's husband\" = Mohan's father.\n2) \"Brother of my mother's husband\" = Brother of Mohan's father = Mohan's uncle (Paternal uncle).\n\nShortcut: Mother's husband is father. Father's brother is uncle.\n\nNote: Uncle refers to paternal uncle (chacha\/tau) in such contexts.",
+      "explanationHi": "चरण-दर-चरण हल:\n1) \"मेरी माँ का पति\" = मोहन के पिता।\n2) \"मेरी माँ के पति का भाई\" = मोहन के पिता का भाई = मोहन के चाचा।\n\nShortcut: माँ का पति पिता होता है। पिता का भाई चाचा होता है।\n\nNote: ऐसे संदर्भों में चाचा\/ताऊ को अंकल कहा जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
@@ -1572,7 +1572,7 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Ranking Test",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_48",
@@ -1605,7 +1605,7 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Alphabet Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_49",
@@ -1638,7 +1638,7 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Syllogism",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     },
     {
       "id": "army_agniveer_2025_20250630_gd_shift_2_q_50",
@@ -1671,7 +1671,7 @@
       "tier": "GD",
       "examDate": "2025-06-30",
       "topic": "Letter Series",
-      "difficulty": "Medium"
+      "difficulty": "Moderate"
     }
   ]
 }
