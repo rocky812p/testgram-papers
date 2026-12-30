@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798627183284,
+  "version": 4,
+  "versionTimestamp": 1798637590747,
   "test": {
     "testId": "ssc_gd_2025_20250207_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (07 Feb, Shift 3)",
@@ -359,7 +359,7 @@
       "questionOrder": 11,
       "section": "Reasoning",
       "questionEn": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nAll inks are pens.\nAll pens are rubbers.\nNo rubber is a sharpener.\n\nConclusions:\n(I) No ink is a sharpener.\n(II) Some rubbers are inks.",
-      "questionHi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़ें। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्य रूप से ज्ञात तथ्यों से भिन्न प्रतीत होती हो, यह निर्णय लें कि दिए गए निष्कर्षों में से कौन सा\/से निष्कर्ष कथनों का तार्किक रूप से अनुसरण करता है\/करते हैं।\n\nकथन:\nसभी स्याही (inks), पेन (pens) हैं।\nसभी पेन (pens), रबर (rubbers) हैं।\nकोई रबर (rubber), शार्पनर (sharpener) नहीं है।\n\nनिष्कर्ष:\n(I) कोई स्याही (ink), शार्पनर (sharpener) नहीं है।\n(II) कुछ रबर (rubbers), स्याही (inks) हैं।",
+      "questionHi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़ें। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्य रूप से ज्ञात तथ्यों से भिन्न प्रतीत होती हो, यह निर्णय लें कि दिए गए निष्कर्षों में से कौन सा\/से निष्कर्ष कथनों का तार्किक रूप से अनुसरण करता है\/करते हैं।\n\nकथन:\nसभी inks, pens हैं।\nसभी pens, rubbers हैं।\nकोई rubber, sharpener नहीं है।\n\nनिष्कर्ष:\n(I) कोई ink, sharpener नहीं है।\n(II) कुछ rubbers, inks हैं।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -491,7 +491,7 @@
       "questionOrder": 15,
       "section": "Reasoning",
       "questionEn": "In a certain code language, ‘cup of coffee’ is coded as ‘lh em ro’ and ‘he loves coffee’ is coded as ‘em tf za’. How is ‘coffee’ coded in the given language?",
-      "questionHi": "एक निश्चित कूट भाषा में, ‘cup of coffee’ को ‘lh em ro’ के रूप में कूटबद्ध किया जाता है और ‘he loves coffee’ को ‘em tf za’ के रूप में कूटबद्ध किया जाता है। उसी भाषा में ‘coffee’ को किस प्रकार कूटबद्ध किया जाएगा?",
+      "questionHi": "एक निश्चित कूट भाषा में, 'cup of coffee' को 'lh em ro' के रूप में कूटबद्ध किया जाता है और 'he loves coffee' को 'em tf za' के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'coffee' को किस प्रकार कूटबद्ध किया जाएगा?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1036,7 +1036,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Taranjit Singh Sandhu served as India's Ambassador to the US from 2020 until his retirement in January 2024. Shortcut: US Ambassador retired Jan 2024 = Taranjit Singh Sandhu. Note: He was succeeded by Vinay Mohan Kwatra.",
-      "explanationHi": "चरण 1: तरणजीत सिंह संधू ने 2020 से जनवरी 2024 में अपनी सेवानिवृत्ति तक अमेरिका में भारत के राजदूत के रूप में कार्य किया। Shortcut: जनवरी 2024 में सेवानिवृत्त राजदूत = तरणजीत सिंह संधू। Note: उनके बाद विनय मोहन क्वात्रा ने यह पद संभाला।",
+      "explanationHi": "चरण 1: तरणजीत सिंह संधू ने 2020 से जनवरी 2024 में अपनी सेवानिवृत्ति तक अमेरिका में भारत के राजदूत के रूप में कार्य किया। शॉर्टकट: US Ambassador retired Jan 2024 = Taranjit Singh Sandhu। नोट: उनके स्थान पर विनय मोहन क्वात्रा ने पद संभाला।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1151,7 +1151,7 @@
       "questionOrder": 35,
       "section": "GK",
       "questionEn": "There are primarily three pieces of equipment, a bowl, a jack and a mat, which are needed to play _____.",
-      "questionHi": "_____ खेलने के लिए मुख्य रूप से तीन उपकरणों: एक बाउल (bowl), एक जैक (jack) और एक मैट (mat) की आवश्यकता होती है।",
+      "questionHi": "_____ खेलने के लिए मुख्य रूप से तीन उपकरणों: एक bowl, एक jack और एक mat की आवश्यकता होती है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
