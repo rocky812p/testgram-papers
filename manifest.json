@@ -1,36 +1,13 @@
 {
   "schema": 2,
-  "repoSlug": "rocky812p/testgram-papers",
-  "manifestVersion": 735,
-  "updatedAtMillis": 1798605081340,
+  "repoSlug": "rocky812p\/testgram-papers",
+  "manifestVersion": 734,
+  "updatedAtMillis": 1798605191481,
   "connectedRepos": [
-    "https://github.com/rocky812p/testgram-papers#main",
-    "https://github.com/rocky812p/testgram-papers2#main"
+    "https:\/\/github.com\/rocky812p\/testgram-papers#main",
+    "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
   ],
   "papers": [
-    {
-      "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
-      "version": 2,
-      "versionTimestamp": 1798605076664,
-      "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
-      "titleHi": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
-      "exam": "SSC CHSL",
-      "year": 2023,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2023-08-08",
-      "formatMode": "PYQ",
-      "statusBadge": "LIVE",
-      "examTargetDate": "",
-      "durationMinutes": 60,
-      "totalMarks": 200,
-      "positiveMarks": 2,
-      "negativeMarks": 0.5,
-      "negativeMarkingRatio": 0.25,
-      "questionCount": 100,
-      "isActive": true,
-      "packPath": "papers/ssc_chsl_2023_20230808_tier_1_shift_1.json"
-    },
     {
       "testId": "v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1",
       "version": 21,
@@ -52,12 +29,12 @@
       "negativeMarkingRatio": 0.25,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_cgl_2026_20261001_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3",
-      "version": 34,
-      "versionTimestamp": 1798344495562,
+      "version": 35,
+      "versionTimestamp": 1798605191434,
       "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 3)",
       "titleHi": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 3)",
       "exam": "SSC CGL",
@@ -75,7 +52,7 @@
       "negativeMarkingRatio": 0.25,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
@@ -98,7 +75,7 @@
       "negativeMarkingRatio": 0.25,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260604_tier_1_shift_1",
@@ -121,7 +98,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2026_20260604_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260604_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260603_tier_1_shift_1",
@@ -144,7 +121,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2026_20260603_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260603_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260603_tier_1_shift_2",
@@ -167,7 +144,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2026_20260603_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260603_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260602_tier_1_shift_2",
@@ -190,7 +167,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2026_20260602_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260602_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260602_tier_1_shift_1",
@@ -213,7 +190,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2026_20260602_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260602_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260601_tier_1_shift_1",
@@ -236,7 +213,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2026_20260601_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260601_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2026_20260601_tier_1_shift_2",
@@ -259,7 +236,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 35,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2026_20260601_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2026_20260601_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_mts_2026_20260204_tier_1_shift_3",
@@ -282,7 +259,7 @@
       "negativeMarkingRatio": 0.33,
       "questionCount": 90,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_mts_2026_20260204_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_mts_2026_20260204_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_mp_police_2025_20251030_tier_1_shift_1",
@@ -305,7 +282,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_mp_police_2025_20251030_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_mp_police_2025_20251030_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_cgl_2025_20250917_tier_1_shift_2",
@@ -328,7 +305,7 @@
       "negativeMarkingRatio": 0.25,
       "questionCount": 14,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_cgl_2025_20250917_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_cgl_2025_20250917_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_3",
@@ -351,7 +328,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250225_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_2",
@@ -374,7 +351,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250225_tier_1_shift_1",
@@ -397,7 +374,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250225_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_2",
@@ -420,7 +397,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_1",
@@ -443,7 +420,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250221_tier_1_shift_3",
@@ -466,7 +443,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250221_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_2",
@@ -489,7 +466,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_1",
@@ -512,7 +489,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250220_tier_1_shift_3",
@@ -535,7 +512,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250220_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_1",
@@ -558,7 +535,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_2",
@@ -581,7 +558,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_3",
@@ -604,7 +581,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250219_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_2",
@@ -627,7 +604,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_2.json"
     },
     {
       "testId": "ssc_gd_2025_20250218_constable_shift_1",
@@ -650,7 +627,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 80,
       "isActive": true,
-      "packPath": "papers/ssc_gd_2025_20250218_constable_shift_1.json"
+      "packPath": "papers\/ssc_gd_2025_20250218_constable_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250218_tier_1_shift_3",
@@ -673,7 +650,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250218_tier_1_shift_3.json"
     },
     {
       "testId": "ssc_gd_2025_20250217_constable_shift_1",
@@ -696,7 +673,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 80,
       "isActive": true,
-      "packPath": "papers/ssc_gd_2025_20250217_constable_shift_1.json"
+      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_1.json"
     },
     {
       "testId": "ssc_gd_2025_20250217_constable_shift_3",
@@ -719,7 +696,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 80,
       "isActive": true,
-      "packPath": "papers/ssc_gd_2025_20250217_constable_shift_3.json"
+      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_3.json"
     },
     {
       "testId": "ssc_gd_2025_20250217_constable_shift_2",
@@ -742,7 +719,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 80,
       "isActive": true,
-      "packPath": "papers/ssc_gd_2025_20250217_constable_shift_2.json"
+      "packPath": "papers\/ssc_gd_2025_20250217_constable_shift_2.json"
     },
     {
       "testId": "ssc_gd_2025_20250213_constable_shift_1",
@@ -765,7 +742,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/ssc_gd_2025_20250213_constable_shift_1.json"
+      "packPath": "papers\/ssc_gd_2025_20250213_constable_shift_1.json"
     },
     {
       "testId": "ssc_gd_2025_20250212_constable_shift_3",
@@ -788,7 +765,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/ssc_gd_2025_20250212_constable_shift_3.json"
+      "packPath": "papers\/ssc_gd_2025_20250212_constable_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_3",
@@ -811,7 +788,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_1",
@@ -834,7 +811,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250212_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250212_tier_1_shift_2",
@@ -857,7 +834,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250212_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250211_tier_1_shift_2",
@@ -880,7 +857,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250211_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250211_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250211_tier_1_shift_1",
@@ -903,7 +880,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250211_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250211_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_2",
@@ -926,7 +903,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250210_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250210_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_1",
@@ -949,7 +926,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250210_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250210_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250210_tier_1_shift_3",
@@ -972,7 +949,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250210_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250210_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250207_tier_1_shift_1",
@@ -995,7 +972,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250207_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250207_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250206_tier_1_shift_3",
@@ -1018,7 +995,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250206_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250206_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250206_tier_1_shift_2",
@@ -1041,7 +1018,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250206_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250206_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250205_tier_1_shift_3",
@@ -1064,7 +1041,7 @@
       "negativeMarkingRatio": 0.125,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250205_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250205_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250205_tier_1_shift_2",
@@ -1087,7 +1064,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250205_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250205_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250205_tier_1_shift_1",
@@ -1110,7 +1087,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250205_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250205_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_2",
@@ -1133,7 +1110,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 99,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250204_tier_1_shift_2.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_2.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2025_20250204_tier_1_shift_3",
@@ -1156,7 +1133,7 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 100,
       "isActive": true,
-      "packPath": "papers/v9_paper_ssc_gd_2025_20250204_tier_1_shift_3.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2025_20250204_tier_1_shift_3.json"
     },
     {
       "testId": "v9_paper_ssc_gd_2024_20240220_tier_1_shift_4",
@@ -1179,7 +1156,30 @@
       "negativeMarkingRatio": 0.13,
       "questionCount": 80,
       "isActive": false,
-      "packPath": "papers/v9_paper_ssc_gd_2024_20240220_tier_1_shift_4.json"
+      "packPath": "papers\/v9_paper_ssc_gd_2024_20240220_tier_1_shift_4.json"
+    },
+    {
+      "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
+      "version": 2,
+      "versionTimestamp": 1798605076664,
+      "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
+      "titleHi": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
+      "exam": "SSC CHSL",
+      "year": 2023,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2023-08-08",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/ssc_chsl_2023_20230808_tier_1_shift_1.json"
     },
     {
       "testId": "v9_paper_army_agniveer_2023_20230218_tier_1_shift_1",
@@ -1202,7 +1202,7 @@
       "negativeMarkingRatio": 0,
       "questionCount": 50,
       "isActive": true,
-      "packPath": "papers/v9_paper_army_agniveer_2023_20230218_tier_1_shift_1.json"
+      "packPath": "papers\/v9_paper_army_agniveer_2023_20230218_tier_1_shift_1.json"
     }
   ]
 }
