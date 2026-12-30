@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 14,
-  "versionTimestamp": 1798653348715,
+  "version": 15,
+  "versionTimestamp": 1798653438988,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 3)",
@@ -798,14 +798,14 @@
         "abcd"
       ],
       "optionsHi": [
-        "adbc",
-        "cbad",
-        "abdc",
-        "abcd"
+        "अडबक",
+        "कबाड",
+        "अबडक",
+        "एबीसीडी"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Total letters in pattern = 16. Divide into 4 repeating groups of 4 letters: c a b d | c a b d | c a b d | c a b d. Step 2: Filling letters at blank positions gives: 'a', 'b', 'd', 'c'. Shortcut: Repeating motif is 'c a b d'. Fill missing positions systematically. Note: Test block repeating pattern first.",
-      "explanationHi": "चरण 1: कुल 16 अक्षरों की श्रृंखला को 4-4 अक्षरों के समूहों में बाँटें: c a b d | c a b d | c a b d | c a b d। चरण 2: रिक्त स्थानों में आने वाले अक्षर हैं: 'a', 'b', 'd', 'c'। Shortcut: पुनरावृत्त पैटर्न 'c a b d' है। Note: अक्षरों के ब्लॉक बनाकर तुरंत पैटर्न पहचानें।",
+      "explanationHi": "चरण 1: पैटर्न में कुल पत्र = 16. 4 अक्षरों के 4 दोहराने वाले समूहों में विभाजित करें: सी ए बी डी | सी ए बी डी | सी ए बी डी | सी ए बी डी। चरण 2: रिक्त पदों पर अक्षरों को भरना देता है: 'ए', 'बी', 'डी', 'सी '। शोरटकुट: रेपेाटिनग मोटिफ है ' c a b d d'। अनुपस्थित पदों को व्यवस्थित रूप से भरें। नोट: पहले ब्लॉक दोहराव पैटर्न का परीक्षण करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -919,7 +919,7 @@
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 28,
       "section": "GK",
-      "questionEn": "How much time difference exists between the westernmost village of Gujarat and Walong in Arunachal Pradesh?",
+      "questionEn": "How much difference between the time between Wallong of Gujarat and Valong of Arunachal Pradesh?",
       "questionHi": "गुजरात के सबसे पश्चिमी गांव और अरुणाचल प्रदेश के वालोंग के बीच समय में कितना अंतर है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -936,7 +936,7 @@
         "1\/2 घंटा"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: India spans approximately 30° of longitude from west (Ghuar Mota, Gujarat ~68°7'E) to east (Walong\/Kibithu, Arunachal Pradesh ~97°25'E). Step 2: 1° longitude = 4 minutes, so 30° × 4 min = 120 minutes = 2 hours. Shortcut: 30° extent = 2 hours time difference. Note: Indian Standard Time (IST) is based on 82.5°E longitude.",
+      "explanationEn": "Step 1: India's longest extension (Arunachal Pradesh) is approximately 30 ° before the West (Gujarat). Step 2: 1 ° Longitude = 4 minutes, so 30 ° × 4 min = 120 minutes = 2 hours. Shortcut: 30 ° Longitude = 2 hours time difference. NOTE: India's certified time is taken from 82.5 ° East.",
       "explanationHi": "चरण 1: भारत का देशांतरीय विस्तार पश्चिम (गुजरात) से पूर्व (अरुणाचल प्रदेश) तक लगभग 30° है। चरण 2: 1° देशांतर = 4 मिनट, इसलिए 30° × 4 मिनट = 120 मिनट = 2 घंटे। Shortcut: 30° देशांतर = 2 घंटे का समय अंतर। Note: भारत का प्रमाणिक समय 82.5° पूर्व से लिया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1036,7 +1036,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Candela (cd) is one of the 7 base SI units representing Luminous intensity. Shortcut: Candela = Light\/Luminous intensity. Note: Impulse is N s, Velocity is m\/s, Magnetic permeability is H\/m.",
-      "explanationHi": "चरण 1: कैंडिला (cd) ज्योति तीव्रता (Luminous intensity) की SI मूल इकाई है। Shortcut: कैंडेला = ज्योति तीव्रता। Note: आवेग की इकाई N s और वेग की m\/s है।",
+      "explanationHi": "चरण 1: कैंडेला (सीडी) चमकदार तीव्रता का प्रतिनिधित्व करने वाले 7 बेस SI इकाइयों में से एक है। शॉर्टकट: कैंडेला = प्रकाश \/ चमकदार तीव्रता। नोट: आवेग N एस है, वेग एम \/ एस है, चुंबकीय पारगम्यता H \/ m है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1069,7 +1069,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: The focus (hypocentre) is the point inside the Earth where earthquake originates. Step 2: The point directly above the focus on the Earth's surface is the Epicenter. Shortcut: Hypocentre = Underground origin, Epicenter = Surface point directly above. Note: Seismic waves reach the epicenter first.",
-      "explanationHi": "चरण 1: भूगर्भ में जहाँ भूकंप उत्पन्न होता है उसे अवकेंद्र (Hypocentre) कहते हैं। चरण 2: अवकेंद्र के ठीक ऊपर पृथ्वी की सतह पर स्थित बिंदु को अधिकेंद्र (Epicenter) कहते हैं। Shortcut: हाइपोसेंटर = ज़मीन के अंदर, एपीसेंटर = सतह पर ऊपर। Note: भूकंपीय तरंगें सबसे पहले अधिकेंद्र पर पहुँचती हैं।",
+      "explanationHi": "चरण 1: फोकस (हाइपोसेन्ट्रे) पृथ्वी के अंदर बिंदु है जहां भूकंप उत्पन्न होता है। चरण 2: पृथ्वी की सतह पर ध्यान केंद्रित करने वाला बिंदु महाकाव्य है। शॉर्टकट: हयपोकेनटरे = भूमिगत मूल, एपिकेनटेर = सतह बिंदु सीधे ऊपर। नोट: भूकंपीय तरंगें पहले महाकाव्य तक पहुंचती हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1420,9 +1420,9 @@
       "imageUrl": "",
       "optionsEn": [
         "Hindustan Aeronautics Limited",
-        "Mahanagar Telephone Nigam Limited",
+        "Metropolitan telephone corporation limited",
         "Indian Oil Corporation Limited",
-        "Bharat Sanchar Nigam Limited"
+        "India Snchar Nigam Limited"
       ],
       "optionsHi": [
         "हिंदुस्तान एयरोनॉटिक्स लिमिटेड",
@@ -2250,14 +2250,14 @@
         "130-150 to 150-170"
       ],
       "optionsHi": [
-        "70-90 to 90-110",
-        "110-130 to 130-150",
-        "90-110 to 110-130",
-        "130-150 to 150-170"
+        "70-90 से 90-110",
+        "110-130 से 130-150",
+        "90-110 से 110-130",
+        "130-150 से 150-170"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Inspect the frequency polygon graph. Step 2: The largest drop in value occurs moving from 70-90 to 90-110. Shortcut: Look for the steepest downward slope on the chart. Note: Sharpest decline = maximum negative difference.",
-      "explanationHi": "चरण 1: बारंबारता बहुभुज ग्राफ का निरीक्षण करें। चरण 2: मान में सबसे बड़ी गिरावट 70-90 से 90-110 तक जाने पर होती है। Shortcut: चार्ट पर सबसे तीव्र नीचे की ओर ढलान देखें। Note: सबसे तेज गिरावट = अधिकतम ऋणात्मक अंतर।",
+      "explanationHi": "चरण 1: आवृत्ति बहुभुज ग्राफ का निरीक्षण करें। चरण 2: मूल्य में सबसे बड़ी गिरावट 70-90 से 90-110 तक चलती है। शॉर्टकट: चार्ट पर सबसे नीचे की ओर ढलान की तलाश करें। नोट: सबसे तेज गिरावट = अधिकतम नकारात्मक अंतर।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
