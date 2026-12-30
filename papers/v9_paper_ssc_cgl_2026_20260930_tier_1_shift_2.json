@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1796903258719,
+  "version": 13,
+  "versionTimestamp": 1798637767877,
   "test": {
     "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (30 Sep, Shift 2)",
@@ -1975,8 +1975,8 @@
       "testId": "v9_paper_ssc_cgl_2026_20260930_tier_1_shift_2",
       "questionOrder": 60,
       "section": "Maths",
-      "questionEn": "If x = 1.5 and y = 0.5, find the value of (x³ - y³)\/(x² + xy + y²) + (x³ + y³)\/(x² - xy + y²)",
-      "questionHi": "यदि x = 1.5 और y = 0.5 है, तो (x³ - y³)\/(x² + क्सय + y²) + (x³ + y³)\/(x² - क्सय + y²) का मान ज्ञात कीजिए।",
+      "questionEn": "If x = 1.5 and y = 0.5, find the value of (x³ - y³)\/(x² + {{xy}} + y²) + (x³ + y³)\/(x² - {{xy}} + y²)",
+      "questionHi": "यदि x = 1.5 और y = 0.5 है, तो (x³ - y³)\/(x² + xy + y²) + (x³ + y³)\/(x² - xy + y²) का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
