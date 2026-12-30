@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 2,
-  "versionTimestamp": 1798604594066,
+  "versionTimestamp": 1798604596035,
   "test": {
     "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
     "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
@@ -1811,20 +1811,20 @@
       "questionOrder": 55,
       "section": "Maths",
       "questionEn": "The following table gives the marks obtained by six students in five different subjects in an examination. The numbers in the bracket give the maximum marks in each subject.\nWhat are the average marks obtained by all six students in chemistry?",
-      "questionHi": "निम्नलिखित तालिका एक परीक्षा में छह छात्रों द्वारा पांच अलग-अलग विषयों में प्राप्त अंकों को दर्शाती है। कोष्ठक में दी गई संख्याएँ प्रत्येक विषय के अधिकतम अंक हैं। रसायन विज्ञान (Chemistry) में सभी छह छात्रों द्वारा प्राप्त औसत अंक कितने हैं?",
+      "questionHi": "निम्नलिखित तालिका एक परीक्षा में छह छात्रों द्वारा पांच अलग-अलग विषयों में प्राप्त अंकों को दर्शाती है। कोष्ठक में दी गई संख्याएँ प्रत्येक विषय के अधिकतम अंक हैं।\nरसायन विज्ञान (Chemistry) में सभी छह छात्रों द्वारा प्राप्त औसत अंक कितने हैं?",
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_chsl_2023_20230808_tier_1_shift_1\/cloud_ssc_chsl_2023_20230808_tier_1_shift_1_q55_qEn_814396937.webp?t=v1_1798604532628",
       "optionsEn": [
-        "38",
         "40",
-        "42",
-        "45"
+        "35",
+        "45",
+        "50"
       ],
       "optionsHi": [
-        "38",
         "40",
-        "42",
-        "45"
+        "35",
+        "45",
+        "50"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Marks in Chemistry for students A, B, C, D, E, F are:\nA = 43, B = 35, C = 22, D = 40, E = 52, F = 48.\nStep 2: Total marks in Chemistry = 43 + 35 + 22 + 40 + 52 + 48 = 240.\nStep 3: Average marks = Total marks \/ Number of students = 240 \/ 6 = 40.\nShortcut: Sum = 240, Average = 240\/6 = 40. Note: Read values carefully from Chemistry column.",
@@ -2910,14 +2910,14 @@
         "Lien"
       ],
       "optionsHi": [
-        "एसचेाट",
-        "मूट",
-        "फेलोनय",
-        "लिेन"
+        "राजसात\/राजगामी (Escheat)",
+        "मूट (Moot)",
+        "घोर अपराध (Felony)",
+        "पूर्वाधिकार (Lien)"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Escheat refers to the government's right to claim ownerless property or assets when a person dies without a valid legal heir or will.\n\nShortcut: Property without legal heir = Escheat.\nNote: Revenue generated from Escheat is categorized under non-tax revenue.",
-      "explanationHi": "राजगामी (Escheat) सरकार के उस अधिकार को संदर्भित करता है जिसके तहत यदि कोई व्यक्ति बिना किसी कानूनी वारिस या वसीयत के मर जाता है, तो उसकी लावारिस संपत्ति सरकार के खाते में चली जाती है।\n\nShortcut: वारिस के बिना संपत्ति = Escheat।\nNote: Escheat से प्राप्त राजस्व गैर-कर राजस्व के अंतर्गत आता है।",
+      "explanationHi": "जब किसी व्यक्ति की वैध कानूनी उत्तराधिकारी या वसीयत के बिना मृत्यु हो जाती है, तो एस्चीट सरकार के स्वामित्व रहित संपत्ति या संपत्तियों पर दावा करने के अधिकार को संदर्भित करता है।\n\nशॉर्टकट: कानूनी उत्तराधिकारी के बिना संपत्ति = राजद्रोह।\nनोट: एसचेाट से उत्पन्न राजस्व को गैर-कर राजस्व के अंतर्गत वर्गीकृत किया गया है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -2983,7 +2983,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Stanford ecologist Paul Ehrlich proposed the 'Rivet popper hypothesis', comparing an ecosystem to an airplane where species are rivets holding it together. Removing rivets (extinction of species) affects the flight safety (ecosystem functioning).\n\nShortcut: Paul Ehrlich = Rivet Popper Hypothesis.\nNote: Key species removal represents removing rivets from critical structural parts like wings.",
-      "explanationHi": "स्टैनफोर्ड के पारिस्थितिकी विज्ञानी पॉल एर्लिच ने 'Rivet popper hypothesis' प्रस्तुत की, जिसमें पारिस्थितिकी तंत्र की तुलना एक हवाई जहाज से की गई है।",
+      "explanationHi": "स्टैनफोर्ड के पारिस्थितिकी विज्ञानी पॉल एर्लिच ने 'Rivet popper hypothesis' दी, जिसमें उन्होंने पारिस्थितिकी तंत्र की तुलना एक हवाई जहाज से की जहां प्रजातियां इसे एक साथ बांधने वाले रिवेट्स (कीलों) की तरह हैं। प्रजातियों के विलुप्त होने से पारिस्थितिकी तंत्र के कामकाज पर असर पड़ता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -3280,7 +3280,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Manisha Kalyan made history in August 2022 by becoming the first Indian footballer to play in the UEFA Women's Champions League, representing Cypriot club Apollon Ladies.\n\nShortcut: First Indian in UEFA Champions League = Manisha Kalyan.\nNote: She won the AIFF Women's Footballer of the Year award twice.",
-      "explanationHi": "मनीषा कल्याण ने अगस्त 2022 में यूईएफए महिला चैंपियंस लीग में खेलने वाली पहली भारतीय फुटबॉलर बनकर इतिहास रचा।",
+      "explanationHi": "मनीषा कल्याण ने अगस्त 2022 में साइप्रस क्लब अपोलोन लेडीज़ का प्रतिनिधित्व करते हुए UEFA महिला चैंपियंस लीग में खेलने वाली पहली भारतीय फुटबॉलर बनकर इतिहास रच दिया।\n\nशॉर्टकट: UEFA चैंपियंस लीग में पहली भारतीय = मनीषा कल्याण।\nनोट: उन्होंने दो बार AIFF वर्ष की सर्वश्रेष्ठ महिला फुटबॉलर का पुरस्कार जीता।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
@@ -3313,7 +3313,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "The Radhakrishna Committee (2007) on Agricultural Indebtedness recommended establishing a comprehensive credit-cum-skills program, which led to the creation\/initiation of the National Rural Livelihood Mission (NRLM) \/ Aajeevika.\n\nShortcut: Radhakrishna Committee = NRLM initiation.\nNote: NRLM was launched by the Ministry of Rural Development in 2011.",
-      "explanationHi": "कृषि ऋणग्रस्तता पर राधाकृष्णन समिति ने राष्ट्रीय ग्रामीण आजीविका मिशन की शुरुआत की सिफारिश की थी।",
+      "explanationHi": "कृषि ऋणग्रस्तता पर गठित राधाकृष्णन समिति (2007) ने एक व्यापक ऋण-सह-कौशल कार्यक्रम स्थापित करने की सिफारिश की थी, जिसके परिणामस्वरूप राष्ट्रीय ग्रामीण आजीविका मिशन (NRLM) की शुरुआत हुई।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CHSL",
       "year": 2023,
