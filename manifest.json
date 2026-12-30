@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 748,
-  "updatedAtMillis": 1798611828677,
+  "manifestVersion": 749,
+  "updatedAtMillis": 1798611866705,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -1183,8 +1183,8 @@
     },
     {
       "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
-      "version": 6,
-      "versionTimestamp": 1798611757198,
+      "version": 7,
+      "versionTimestamp": 1798611866657,
       "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
       "titleHi": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
       "exam": "SSC CHSL",
