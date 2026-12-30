@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798647219760,
+  "version": 8,
+  "versionTimestamp": 1798650868606,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -1790,8 +1790,8 @@
       "optionsHi": [
         "3 \/ (2ab)",
         "9 \/ (4ab)",
-        "3 \/ (2\\sqrt{ab})",
-        "9 \/ (4\\sqrt{ab})"
+        "3 \/ (2 \\सकरट{अब} )",
+        "9 \/ (4 \\सकरट{अब} )"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step-by-Step Detailed Solution:\n1. The mean proportion of two numbers x and y is given by \\( \\sqrt{x \\cdot y} \\).\n2. Let x = \\( \\frac{a^2}{b^3} \\) and y = \\( \\frac{9b^2}{4a^3} \\).\n3. Multiply x and y: \\( \\frac{a^2}{b^3} \\times \\frac{9b^2}{4a^3} = \\frac{9a^2 b^2}{4a^3 b^3} = \\frac{9}{4ab} \\).\n4. Take the square root: \\( \\sqrt{\\frac{9}{4ab}} = \\frac{3}{2\\sqrt{ab}} \\).\nShortcut: Mean proportion = \\( \\sqrt{x \\cdot y} \\). Directly multiply the fractions and simplify variables before taking the square root.\nNote: Be careful with exponent simplification (\\( a^2 \/ a^3 = 1\/a \\) and \\( b^2 \/ b^3 = 1\/b \\)).",
