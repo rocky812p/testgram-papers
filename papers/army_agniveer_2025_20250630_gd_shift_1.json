@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798617768913,
+  "version": 8,
+  "versionTimestamp": 1798639599221,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
@@ -1085,7 +1085,7 @@
       "questionOrder": 33,
       "section": "Maths",
       "questionEn": "7982 + 93 = ?",
-      "questionHi": "7982 + 93 =?",
+      "questionHi": "7982 + 93 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1316,7 +1316,7 @@
       "questionOrder": 40,
       "section": "Maths",
       "questionEn": "12 × 18 - 12 = ?",
-      "questionHi": "12 × 18 - 12 =?",
+      "questionHi": "12 × 18 - 12 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1448,7 +1448,7 @@
       "questionOrder": 44,
       "section": "Maths",
       "questionEn": "(81 \/ 3) × (27 \/ 3) = ?",
-      "questionHi": "(81\/3) × (27\/3) =?",
+      "questionHi": "(81\/3) × (27\/3) = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
