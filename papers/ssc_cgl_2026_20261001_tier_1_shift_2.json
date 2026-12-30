@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798639711105,
+  "version": 3,
+  "versionTimestamp": 1798647180926,
   "test": {
     "testId": "ssc_cgl_2026_20261001_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (01 Oct, Shift 2)",
@@ -2481,7 +2481,7 @@
         "4+2√2"
       ],
       "optionsHi": [
-        "3−2√2",
+        "3-2√2",
         "1+2√2",
         "3+2√2",
         "4+2√2"
