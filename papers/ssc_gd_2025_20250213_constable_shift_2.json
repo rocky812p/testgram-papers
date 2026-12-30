@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798623249424,
+  "version": 3,
+  "versionTimestamp": 1798623389778,
   "test": {
     "testId": "ssc_gd_2025_20250213_constable_shift_2",
     "titleEn": "SSC GD 2025 - Constable (13 Feb, Shift 2)",
@@ -552,7 +552,7 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "ssc_gd_2025_20250213_constable_shift_2_q_17",
+      "id": "ssc_gd_2025_20250213_constable_shift_2_q17",
       "testId": "ssc_gd_2025_20250213_constable_shift_2",
       "questionOrder": 17,
       "section": "Reasoning",
@@ -561,16 +561,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250213_constable_shift_2\/cloud_ssc_gd_2025_20250213_constable_shift_2_q17_qEn_667387409.webp?t=v1_1798620437732",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "S",
+        "O",
+        "C",
+        "E"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "S",
+        "O",
+        "C",
+        "E"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Look at the two positions of the dice: Position 1 shows (O, C, S), Position 2 shows (C, L, E).\nStep 2: C is the common face in both positions.\nStep 3: The adjacent faces to C are O, S, L, E. The only remaining face that is not adjacent to C is V.\nTherefore, V must be opposite to C.\nShortcut: The face missing in both adjacent views around the common letter C is V, so C is opposite V.\nNote: Adjacent faces can never be opposite.",
