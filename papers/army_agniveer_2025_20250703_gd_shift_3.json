@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798628846412,
+  "version": 5,
+  "versionTimestamp": 1798628894128,
   "test": {
     "testId": "army_agniveer_2025_20250703_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (03 Jul, Shift 3)",
@@ -62,7 +62,7 @@
       "questionOrder": 2,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q2] Who founded the 'Brahmo Samaj' in 1828 in Calcutta?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.2] 1828 में कलकत्ता में 'Brahmo Samaj' की स्थापना किसने की थी?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.2] 1828 में कलकत्ता में Brahmo Samaj की स्थापना किसने की थी?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -95,7 +95,7 @@
       "questionOrder": 3,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q3] Which river is also known as 'Dakshin Ganga' in Peninsular India?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.3] प्रायद्वीपीय भारत में किस नदी को 'Dakshin Ganga' के नाम से जाना जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.3] प्रायद्वीपीय भारत में किस नदी को Dakshin Ganga के नाम से जाना जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -161,7 +161,7 @@
       "questionOrder": 5,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q5] Which constitutional amendment is known as the 'Mini Constitution' of India?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.5] किस संविधान संशोधन को भारत का 'Mini Constitution' कहा जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.5] किस संविधान संशोधन को भारत का Mini Constitution कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -293,7 +293,7 @@
       "questionOrder": 9,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q9] Which planet in our Solar System is known as the 'Morning Star' and 'Evening Star'?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.9] हमारे सौर मंडल के किस ग्रह को 'Morning Star' और 'Evening Star' कहा जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.9] हमारे सौर मंडल के किस ग्रह को Morning Star और Evening Star कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -326,7 +326,7 @@
       "questionOrder": 10,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q10] Which organelle is known as the 'Powerhouse of the Cell'?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.10] कोशिका के किस अंगक को 'Powerhouse of the Cell' कहा जाता है?",
+      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.10] कोशिका के किस अंगक को Powerhouse of the Cell कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -821,7 +821,7 @@
       "questionOrder": 25,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q25] What is the minimum age required to be eligible for election as President of India?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.25] भारत के राष्ट्रपति पद के चुनाव के लिए न्यूनतम आयु सीमा क्या निर्धारित है?",
+      "questionHi": "भारत के राष्ट्रपति पद के चुनाव के लिए न्यूनतम आयु सीमा क्या निर्धारित है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -854,7 +854,7 @@
       "questionOrder": 26,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q26] Which Article of the Indian Constitution deals with the Right to Constitutional Remedies?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.26] भारतीय संविधान का कौन सा अनुच्छेद 'संवैधानिक उपचारों के अधिकार' से संबंधित है?",
+      "questionHi": "भारतीय संविधान का कौन सा अनुच्छेद 'संवैधानिक उपचारों के अधिकार' से संबंधित है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -887,7 +887,7 @@
       "questionOrder": 27,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q27] Who founded the 'Brahmo Samaj' in 1828 in Calcutta?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.27] 1828 में कलकत्ता में 'Brahmo Samaj' की स्थापना किसने की थी?",
+      "questionHi": "1828 में कलकत्ता में 'Brahmo Samaj' की स्थापना किसने की थी?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -920,7 +920,7 @@
       "questionOrder": 28,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q28] Which river is also known as 'Dakshin Ganga' in Peninsular India?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.28] प्रायद्वीपीय भारत में किस नदी को 'Dakshin Ganga' के नाम से जाना जाता है?",
+      "questionHi": "प्रायद्वीपीय भारत में किस नदी को 'Dakshin Ganga' के नाम से जाना जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -953,7 +953,7 @@
       "questionOrder": 29,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q29] What is the SI unit of Electric Power in Physics?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.29] भौतिकी में विद्युत शक्ति का SI मात्रक क्या है?",
+      "questionHi": "भौतिकी में विद्युत शक्ति का SI मात्रक क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -986,7 +986,7 @@
       "questionOrder": 30,
       "section": "GK",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q30] Which constitutional amendment is known as the 'Mini Constitution' of India?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.30] किस संविधान संशोधन को भारत का 'Mini Constitution' कहा जाता है?",
+      "questionHi": "किस संविधान संशोधन को भारत का 'Mini Constitution' कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1019,7 +1019,7 @@
       "questionOrder": 31,
       "section": "Maths",
       "questionEn": "[Army Agniveer 2025 • Shift 3 Q1] Evaluate the value of 25% of 500 plus 29:",
-      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.1] 500 का 25% + 29 का मान ज्ञात कीजिए:",
+      "questionHi": "500 का 25% + 29 का मान ज्ञात कीजिए:",
       "latexFormula": "\\frac{25}{100} \\times 500 + 29 = ?",
       "imageUrl": "",
       "optionsEn": [
@@ -1052,7 +1052,7 @@
       "questionOrder": 32,
       "section": "Maths",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q2] A right circular cone has base radius r = 7 cm and vertical height h = 24 cm. Find its slant height (l).",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.2] एक लम्ब वृत्तीय शंकु की आधार त्रिज्या r = 7 सेमी और ऊँचाई h = 24 सेमी है। इसकी तिर्यक ऊँचाई (l) ज्ञात कीजिए।",
+      "questionHi": "एक लम्ब वृत्तीय शंकु की आधार त्रिज्या r = 7 सेमी और ऊँचाई h = 24 सेमी है। इसकी तिर्यक ऊँचाई (l) ज्ञात कीजिए।",
       "latexFormula": "r = 7\\text{ cm},\\; h",
       "imageUrl": "diagram:\/\/cone_geometry",
       "optionsEn": [
@@ -1085,7 +1085,7 @@
       "questionOrder": 33,
       "section": "Maths",
       "questionEn": "[Army Agniveer 2025 • Shift 3 Q3] From an external point P, a tangent PT of length 13 cm is drawn to a circle. If secant PAB has external segment PA = 7 cm, find the value of PA × PB.",
-      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.3] बाह्य बिंदु P से वृत्त पर 13 सेमी लंबाई की स्पर्श रेखा PT खींची गई है। यदि छेदक रेखा PAB में PA = 7 सेमी है, तो PA × PB का मान क्या होगा?",
+      "questionHi": "बाह्य बिंदु P से वृत्त पर 13 सेमी लंबाई की स्पर्श रेखा PT खींची गई है। यदि छेदक रेखा PAB में PA = 7 सेमी है, तो PA × PB का मान क्या होगा?",
       "latexFormula": "PT = 13\\text{ cm},\\; PA",
       "imageUrl": "diagram:\/\/circle_secant",
       "optionsEn": [
@@ -1118,7 +1118,7 @@
       "questionOrder": 34,
       "section": "Maths",
       "questionEn": "[Army Agniveer 2025 • Shift 3 Q4] An article bought for ₹600 is sold at a profit of 20%. Find its selling price (SP).",
-      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.4] ₹600 में खरीदी गई एक वस्तु को 20% लाभ पर बेचा जाता है। उसका विक्रय मूल्य (SP) ज्ञात कीजिए।",
+      "questionHi": "₹600 में खरीदी गई एक वस्तु को 20% लाभ पर बेचा जाता है। उसका विक्रय मूल्य (SP) ज्ञात कीजिए।",
       "latexFormula": "\\text{CP} = ₹600,\\; \\text{Profit}",
       "imageUrl": "",
       "optionsEn": [
@@ -1151,7 +1151,7 @@
       "questionOrder": 35,
       "section": "Maths",
       "questionEn": "[Army Agniveer 2025 • GD (Shift 3) Q5] A can complete a project in 6 days and B in 12 days. Working together, in how many days will they finish the project?",
-      "questionHi": "[Army Agniveer 2025 • GD (Shift 3) प्र.5] A किसी कार्य को 6 दिनों में और B 12 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "questionHi": "A किसी कार्य को 6 दिनों में और B 12 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
       "latexFormula": "\\frac{1}{T} = \\frac{1}{6} + \\frac{1}{12},\\; T",
       "imageUrl": "",
       "optionsEn": [
@@ -1184,7 +1184,7 @@
       "questionOrder": 36,
       "section": "Maths",
       "questionEn": "[Army Agniveer 2025 • Shift 3 Q6] Evaluate the value of 25% of 700 plus 34:",
-      "questionHi": "[Army Agniveer 2025 • Shift 3 प्र.6] 700 का 25% + 34 का मान ज्ञात कीजिए:",
+      "questionHi": "700 का 25% + 34 का मान ज्ञात कीजिए:",
       "latexFormula": "\\frac{25}{100} \\times 700 + 34 = ?",
       "imageUrl": "",
       "optionsEn": [
