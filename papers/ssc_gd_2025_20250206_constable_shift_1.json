@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798612915746,
+  "version": 3,
+  "versionTimestamp": 1798612929972,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -19,7 +19,7 @@
     "positiveMarks": 2,
     "negativeMarks": 0.25,
     "negativeMarkingRatio": 0.12,
-    "questionCount": 100,
+    "questionCount": 120,
     "isActive": true
   },
   "questions": [
@@ -738,8 +738,8 @@
         "अरुणाचल प्रदेश"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: 'Roppi is a traditional folk dance done by Arunachal Pradesh's Audi (ADI) tribe. Step 2: It is presented in the joy of festivals and good crop. Shortcut: Roppi, Buya and Wancho are related to Public Dance Arunachal Pradesh. Note: Folk dance of north-eastern states are often asked in SSC exams.",
-      "explanationHi": "चरण 1: 'Roppi is a traditional folk dance done by Arunachal Pradesh' एस ऑडी ( ADI ) जनजाति। चरण 2: यह त्यौहारों और अच्छी फसल की खुशी में प्रस्तुत किया जाता है। शॉर्टकट: रोपी, बाय और वंचो सार्वजनिक नृत्य अरुणाचल प्रदेश से संबंधित हैं। नोट: उत्तर-पूर्वी राज्यों के लोक नृत्य अक्सर SSC परीक्षा में पूछा जाता है।",
+      "explanationEn": "Step 1: 'Roppi' is a traditional folk dance done by the Audi (ADI) tribe of Arunachal Pradesh. Step 2: It is presented in the joy of festivals and good crop. Shortcut: Roppi, Buya and Wancho are related to Public Dance Arunachal Pradesh. Note: Folk dance of north-eastern states are often asked in SSC exams.",
+      "explanationHi": "चरण 1: 'Roppi' अरुणाचल प्रदेश के ऑडी ( ADI ) जनजाति द्वारा किया गया एक पारंपरिक लोक नृत्य है। चरण 2: यह त्यौहारों और अच्छी फसल की खुशी में प्रस्तुत किया जाता है। शॉर्टकट: रोपी, बाय और वंचो सार्वजनिक नृत्य अरुणाचल प्रदेश से संबंधित हैं। नोट: उत्तर-पूर्वी राज्यों के लोक नृत्य अक्सर SSC परीक्षा में पूछा जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -870,8 +870,8 @@
         "मौलाना আবুল कलाम आजाद"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Khan Abdul Gaffar Khan, who are also known as Bacha Khan, was a Pashtoon Freedom Fighter who worked for the end of British rule in India. Step 2: In 1929, he established the movement of Khudmatpur ('God's servant') and due to his non-violent protest against the British, he was given the title of 'marginal Gandhi'. Shortcut: marginal Gandhi = Khan Abdul Gaffar Khan. Note: They were the first non-Indian citizens to be honored with Bharat Ratna in 1987.",
-      "explanationHi": "चरण 1: खान अब्दुल गफ्फर खान, जिन्हें बचाना खान के नाम से भी जाना जाता है, एक पश्तून स्वतंत्रता सेनानी थी जो भारत में ब्रिटिश शासन के अंत में काम करती थी। चरण 2: 1 9 2 9 में, उन्होंने खुदमतपुर ( 'God' एस दास ') के आंदोलन की स्थापना की और अंग्रेजों के खिलाफ अपने अहिंसक विरोध के कारण, उन्हें 'marginal Gandhi' का खिताब दिया गया। शॉर्टकट: सीमांत गांधी = खान अब्दुल गफ्फर खान। नोट: वे 1 9 87 में भारत रत्न के साथ सम्मानित होने वाले पहले गैर-भारतीय नागरिक थे।",
+      "explanationEn": "Step 1: Khan Abdul Gaffar Khan, who are also known as Bacha Khan, was a Pashtoon Freedom Fighter who worked for the end of British rule in India. Step 2: In 1929, he established the Ki Khidmatgar ( 'Servants of God' ) movement and was given the title of 'Frontier Gandhi' due to his non-violent protest against the British. Shortcut: marginal Gandhi = Khan Abdul Gaffar Khan. Note: They were the first non-Indian citizens to be honored with Bharat Ratna in 1987.",
+      "explanationHi": "चरण 1: खान अब्दुल गफ्फर खान, जिन्हें बचाना खान के नाम से भी जाना जाता है, एक पश्तून स्वतंत्रता सेनानी थी जो भारत में ब्रिटिश शासन के अंत में काम करती थी। चरण 2: 1 9 2 9 में, उन्होंने की खिडमतगर ( 'Servants of God' ) आंदोलन की स्थापना की और उन्हें अंग्रेजों के खिलाफ अपने अहिंसक विरोध के कारण 'Frontier Gandhi' का खिताब दिया गया। शॉर्टकट: सीमांत गांधी = खान अब्दुल गफ्फर खान। नोट: वे 1 9 87 में भारत रत्न के साथ सम्मानित होने वाले पहले गैर-भारतीय नागरिक थे।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1597,7 +1597,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step-by-step Detailed Solution: 1. Suppose Amit's purchasing value is P . 2. Sales value for Gopal = P (105\/100) = 1.05 P . 3. Gopal sold Akshay on 25% loss: Akshay's purchasing value = 1.05 P × (75\/100). 4. It has been given that Akshay paid ₹ 1890: P (105\/100) × (75\/11) = 1890. 5. P × (21\/20) × (3\/4) = 1890 => P × (63\/80) = 1890. 6. P = (1890 × 80) \/ 63 = 2400. Shortcut: P = 1890 × (100\/75) × (100\/105) = 2400. Note: In the queries of such gradual profit, it is the fastest way to calculate in response to the final value.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल:\n1. मान लीजिए अमित का क्रय मूल्य P है।\n2. गोपाल के लिए विक्रय मूल्य = P × (105 \/ 100) = 1.05P।\n3. गोपाल ने अक्षय को 25% हानि पर बेचा: अक्षय का क्रय मूल्य = 1.05P × (75 \/ 100)।\n4. दिया गया है कि अक्षय ने ₹1890 भुगतान किया: P × (105 \/ 100) × (75 \/ 100) = 1890।\n5. P × (21 \/ 20) × (3 \/ 4) = 1890 => P × (63 \/ 80) = 1890।\n6. P = (1890 × 80) \/ 63 = 2400।\nShortcut: P = 1890 × (100 \/ 75) × (100 \/ 105) = 2400।\nNote: ऐसे क्रमिक लाभ-हानि के प्रश्नों में अंतिम मूल्य से उलटे क्रम में गणना करना सबसे तेज तरीका है।",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल: 1. मान लीजिए अमित का क्रय मूल्य P है। 2. गोपाल के लिए विक्रय मूल्य = P × (105 \/ 100) = 1.05P। 3. गोपाल ने अक्षय को 25% हानि पर बेचा: अक्षय का क्रय मूल्य = 1.05P × (75 \/ 100)। 4. दिया गया है कि अक्षय ने ₹1890 भुगतान किया: P × (105 \/ 100) × (75 \/ 100) = 1890। 5. P × (21 \/ 20) × (3 \/ 4) = 1890 => P × (63 \/ 80) = 1890। 6. P = (1890 × 80) \/ 63 = 2400। Shortcut: P = 1890 × (100 \/ 75) × (100 \/ 105) = 2400। Note: ऐसे क्रमिक लाभ-हानि के प्रश्नों में अंतिम मूल्य से उलटे क्रम में गणना करना सबसे तेज तरीका है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1663,7 +1663,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step-by-Step Detailed Solution:\n1. When two items are sold at the same selling price, one at a profit of x% and the other at a loss of x%, there is always an overall loss.\n2. The formula for overall loss percentage is always (x \/ 10)^2%.\n3. Here x = 22.\n4. Loss percentage = (22 \/ 10)^2 = (2.2)^2 = 4.84% loss.\nShortcut: For equal percentage profit and loss on the same selling price, loss % = x^2 \/ 100 = 22^2 \/ 100 = 484 \/ 100 = 4.84% loss.\nNote: Remember that this rule applies strictly when the **selling prices** of both items are equal, not when the cost prices are equal.",
-      "explanationHi": "चरण-दर-चरण विस्तृत समाधान: 1. जब दो आइटम एक ही बिक्री मूल्य पर बेचे जाते हैं, तो x% के लाभ पर और दूसरा x% के नुकसान पर, हमेशा एक समग्र नुकसान होता है। 2. समग्र हानि प्रतिशत के लिए सूत्र हमेशा (x \/ 10) ^ 2% है। 3. यहां एक्स = 22. 4. हानि प्रतिशत = (22\/10) ^ 2 = (2.2) ^ 2 = 4.84% हानि। शॉर्टकट: समान बिक्री मूल्य पर समान प्रतिशत लाभ और हानि के लिए, हानि% = x ^ 2\/100 = 22 ^ 2\/100 = 484\/100 = 4.84% हानि। नोट: याद रखें कि यह नियम सख्ती से लागू होता है जब ** दोनों वस्तुओं की बिक्री की कीमतें ** बराबर होती हैं, न कि जब लागत की कीमतें बराबर होती हैं।",
+      "explanationHi": "चरण-दर-चरण विस्तृत हल: 1. जब दो वस्तुओं को समान विक्रय मूल्य पर बेचा जाता है, एक पर x% का लाभ और दूसरी पर x% की हानि होती है, तो हमेशा कुल मिलाकर हानि होती है। 2. कुल हानि प्रतिशत का सीधा सूत्र (x \/ 10)^2% होता है। 3. यहाँ x = 22 है। 4. हानि प्रतिशत = (22 \/ 10)^2 = (2.2)^2 = 4.84% की हानि। Shortcut: जब विक्रय मूल्य समान हो और लाभ-हानि प्रतिशत बराबर हो, तो हमेशा हानि होती है जिसका प्रतिशत = x^2 \/ 100 = 22^2 \/ 100 = 4.84%। Note: यह नियम केवल तभी लागू होता है जब दोनों वस्तुओं के **विक्रय मूल्य** समान हों, क्रय मूल्य नहीं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -1790,8 +1790,8 @@
       "optionsHi": [
         "3 \/ (2ab)",
         "9 \/ (4ab)",
-        "3 \/ (2 \\सकरट{अब} )",
-        "9 \/ (4 \\सकरट{अब} )"
+        "3 \/ (2\\सकरट{अब})",
+        "9 \/ (4\\सकरट{अब})"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step-by-Step Detailed Solution:\n1. The mean proportion of two numbers x and y is given by \\( \\sqrt{x \\cdot y} \\).\n2. Let x = \\( \\frac{a^2}{b^3} \\) and y = \\( \\frac{9b^2}{4a^3} \\).\n3. Multiply x and y: \\( \\frac{a^2}{b^3} \\times \\frac{9b^2}{4a^3} = \\frac{9a^2 b^2}{4a^3 b^3} = \\frac{9}{4ab} \\).\n4. Take the square root: \\( \\sqrt{\\frac{9}{4ab}} = \\frac{3}{2\\sqrt{ab}} \\).\nShortcut: Mean proportion = \\( \\sqrt{x \\cdot y} \\). Directly multiply the fractions and simplify variables before taking the square root.\nNote: Be careful with exponent simplification (\\( a^2 \/ a^3 = 1\/a \\) and \\( b^2 \/ b^3 = 1\/b \\)).",
@@ -2037,6 +2037,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_81",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 61,
+      "section": "Hindi",
+      "questionEn": "Select the most appropriate option to substitute the underlined segment in the following sentence: 'सिंटू बड़ों की सेवा के तत्पर लिए है।'",
+      "questionHi": "निम्नलिखित वाक्य में रेखांकित खंड के स्थान पर प्रयुक्त होने वाले सबसे उपयुक्त विकल्प का चयन कीजिए-\nसिंटू बड़ों की सेवा के तत्पर लिए है।",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "का तत्पर है",
+        "है के लिए तत्पर",
+        "तत्पर है",
+        "के लिए तत्पर है"
+      ],
+      "optionsHi": [
+        "का तत्पर है",
+        "है के लिए तत्पर",
+        "तत्पर है",
+        "के लिए तत्पर है"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step-by-Step Detailed Solution: वाक्य का शुद्ध रूप 'सिंटू बड़ों की सेवा के लिए तत्पर है।' होना चाहिए। रेखांकित खंड 'के तत्पर लिए है' व्याकरण की दृष्टि से अशुद्ध है। इसके स्थान पर 'के लिए तत्पर है' का प्रयोग होगा।\nShortcut: वाक्य में 'के लिए' और 'तत्पर' का सही क्रम देखना चाहिए।\nNote: कारक चिह्नों का उचित प्रयोग वाक्य शुद्धि के लिए आवश्यक है।",
+      "explanationHi": "Step-by-Step Detailed Solution: वाक्य का शुद्ध रूप 'सिंटू बड़ों की सेवा के लिए तत्पर है।' होना चाहिए। रेखांकित खंड 'के तत्पर लिए है' व्याकरण की दृष्टि से अशुद्ध है। इसके स्थान पर 'के लिए तत्पर है' का प्रयोग होगा।\nShortcut: वाक्य में 'के लिए' और 'तत्पर' का सही क्रम देखना चाहिए।\nNote: कारक चिह्नों का उचित प्रयोग वाक्य शुद्धि के लिए आवश्यक है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Sentence Improvement",
+      "difficulty": "Moderate"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_62",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 62,
@@ -2060,6 +2093,39 @@
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Analyze the context of the sentence. It refers to a deadline ('the end of the week').\nStep 2: Preposition 'by' is used to indicate a deadline or not later than a certain time.\nShortcut: For deadlines indicating 'not later than', always use 'by'.\nNote: 'on' is used for days\/dates, 'at' for precise time, and 'in' for months\/years\/periods.",
       "explanationHi": "Step 1: Analyze the context of the sentence. It refers to a deadline ('the end of the week').\nStep 2: Preposition 'by' is used to indicate a deadline or not later than a certain time.\nShortcut: For deadlines indicating 'not later than', always use 'by'.\nNote: 'on' is used for days\/dates, 'at' for precise time, and 'in' for months\/years\/periods.",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Fill in the Blanks",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_82",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 62,
+      "section": "Hindi",
+      "questionEn": "Select the appropriate meaningful word to fill in the blank: 'मेरी माँ अत्यन्त _____ व्यंजन बनाती है'",
+      "questionHi": "मेरी माँ अत्यन्त _____ व्यंजन बनाती है'\nरिक्त स्थान की पूर्ति के लिए उचित सार्थक शब्द है -",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "भोजन",
+        "पकवान",
+        "हिमी",
+        "स्वादिष्ट"
+      ],
+      "optionsHi": [
+        "भोजन",
+        "पकवान",
+        "हिमी",
+        "स्वादिष्ट"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step-by-Step Detailed Solution: व्यंजनों की विशेषता बताने के लिए 'स्वादिष्ट' सबसे उपयुक्त विशेषण है। माँ स्वादिष्ट व्यंजन बनाती है।\nShortcut: व्यंजन की विशेषता बताने वाला विशेषण शब्द चुनें।\nNote: विशेषण और विशेष्य का सही तालमेल होना चाहिए।",
+      "explanationHi": "Step-by-Step Detailed Solution: व्यंजनों की विशेषता बताने के लिए 'स्वादिष्ट' सबसे उपयुक्त विशेषण है। माँ स्वादिष्ट व्यंजन बनाती है।\nShortcut: व्यंजन की विशेषता बताने वाला विशेषण शब्द चुनें।\nNote: विशेषण और विशेष्य का सही तालमेल होना चाहिए।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
@@ -2103,6 +2169,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_83",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 63,
+      "section": "Hindi",
+      "questionEn": "Find the antonym of the word 'कृतज्ञ'.",
+      "questionHi": "‘कृतज्ञ’ का विलोम शब्द है-",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "कृपण",
+        "कपटी",
+        "कुटिल",
+        "कृतघ्न"
+      ],
+      "optionsHi": [
+        "कृपण",
+        "कपटी",
+        "कुटिल",
+        "कृतघ्न"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step-by-Step Detailed Solution: 'कृतज्ञ' का अर्थ उपकार मानने वाला होता है, और इसका विलोम शब्द 'कृतघ्न' होता है जिसका अर्थ उपकार न मानने वाला होता है।\nShortcut: कृतज्ञ का विलोम सीधे तौर पर कृतघ्न याद रखा जाता है।\nNote: वर्तनी संबंधी अशुद्धियों से बचें (कृतघ्न)।",
+      "explanationHi": "Step-by-Step Detailed Solution: 'कृतज्ञ' का अर्थ उपकार मानने वाला होता है, और इसका विलोम शब्द 'कृतघ्न' होता है जिसका अर्थ उपकार न मानने वाला होता है।\nShortcut: कृतज्ञ का विलोम सीधे तौर पर कृतघ्न याद रखा जाता है।\nNote: वर्तनी संबंधी अशुद्धियों से बचें (कृतघ्न)।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Antonyms",
+      "difficulty": "Easy"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_64",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 64,
@@ -2133,6 +2232,39 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Sentence Improvement \/ Antonyms",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_84",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 64,
+      "section": "Hindi",
+      "questionEn": "Complete the sentence using the Tatsam form of the word 'कौआ': 'कौआ डाली से उड़ गया।'",
+      "questionHi": "कौआ डाली से उड़ गया। इस वाक्य में कौआ शब्द का तत्सम रूप प्रयुक्त कर वाक्य पूर्ण कीजिए।",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "पिक डाली से उड़ गया।",
+        "कलघोष डाली से उड़ गया।",
+        "कोकिल डाली से उड़ गई।",
+        "काग डाली से उड़ गया।"
+      ],
+      "optionsHi": [
+        "पिक डाली से उड़ गया।",
+        "कलघोष डाली से उड़ गया।",
+        "कोकिल डाली से उड़ गई।",
+        "काग डाली से उड़ गया।"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step-by-Step Detailed Solution: 'कौआ' शब्द का तत्सम रूप 'काक' (या 'काग') होता है। अतः वाक्य में 'काग डाली से उड़ गया' सही रूप होगा।\nShortcut: 'कौआ' का तत्सम 'काक' \/ 'काग' होता है।\nNote: तत्सम शब्द वे शब्द होते हैं जो संस्कृत से बिना किसी परिवर्तन के हिंदी में प्रयुक्त होते हैं।",
+      "explanationHi": "Step-by-Step Detailed Solution: 'कौआ' शब्द का तत्सम रूप 'काक' (या 'काग') होता है। अतः वाक्य में 'काग डाली से उड़ गया' सही रूप होगा।\nShortcut: 'कौआ' का तत्सम 'काक' \/ 'काग' होता है।\nNote: तत्सम शब्द वे शब्द होते हैं जो संस्कृत से बिना किसी परिवर्तन के हिंदी में प्रयुक्त होते हैं।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Vocabulary \/ Tatsam-Tadbhav",
       "difficulty": "Moderate"
     },
     {
@@ -2169,6 +2301,39 @@
       "difficulty": "Moderate"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_85",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 65,
+      "section": "Hindi",
+      "questionEn": "‘जिसे मारना उचित न हो’ उपरोक्त वाक्यांश के लिए एक शब्द होगा-",
+      "questionHi": "‘जिसे मारना उचित न हो’ उपरोक्त वाक्यांश के लिए एक शब्द होगा-",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "अवक्र",
+        "अवंश",
+        "अवज्ञेय",
+        "अवध्य"
+      ],
+      "optionsHi": [
+        "अवक्र",
+        "अवंश",
+        "अवज्ञेय",
+        "अवध्य"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step 1: 'जिसे मारना उचित न हो' वाक्यांश के लिए एक शब्द 'अवध्य' होता है। Shortcut: 'वध्य' का अर्थ मारने योग्य होता है, और 'अ' उपसर्ग लगने से इसका विपरीत अर्थ 'जिसे मारना उचित न हो' हो जाता है। Note: ऐसे प्रश्नों में उपसर्ग और मूल शब्द का अर्थ समझकर सही उत्तर चुनें।",
+      "explanationHi": "चरण 1: 'जिसे मारना उचित न हो' वाक्यांश के लिए एक शब्द 'अवध्य' होता है। Shortcut: 'वध्य' का अर्थ मारने योग्य होता है, और 'अ' उपसर्ग लगने से इसका विपरीत अर्थ 'जिसे मारना उचित न हो' हो जाता है। Note: ऐसे प्रश्नों में उपसर्ग और मूल शब्द का अर्थ समझकर सही उत्तर चुनें।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "अनेक शब्दों के लिए एक शब्द",
+      "difficulty": "Easy"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_66",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 66,
@@ -2199,6 +2364,39 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Spelling Correction",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_86",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 66,
+      "section": "Hindi",
+      "questionEn": "शब्द या वाक्यखण्ड बदलें और उत्तर के रूप में सही विकल्प चुनें। मैंने एक वर्ष तक उनकी प्रतीक्षा देखी।",
+      "questionHi": "शब्द या वाक्यखण्ड बदलें और उत्तर के रूप में सही विकल्प चुनें।\nमैंने एक वर्ष तक उनकी प्रतीक्षा देखी।",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "मैंने एक वर्ष तक उनकी प्रतीक्षा की।",
+        "मैं एक वर्ष उसकी प्रतीक्षा किया।",
+        "मैंने सिर्फ वर्ष उनकी प्रतीक्षा देखी।",
+        "मैंने एक वर्ष उनकी प्रतीक्षा की।"
+      ],
+      "optionsHi": [
+        "मैंने एक वर्ष तक उनकी प्रतीक्षा की।",
+        "मैं एक वर्ष उसकी प्रतीक्षा किया।",
+        "मैंने सिर्फ वर्ष उनकी प्रतीक्षा देखी।",
+        "मैंने एक वर्ष उनकी प्रतीक्षा की।"
+      ],
+      "correctOptionIndex": 0,
+      "explanationEn": "Step 1: 'प्रतीक्षा देखना' अशुद्ध प्रयोग है, इसके स्थान पर 'प्रतीक्षा की' का प्रयोग किया जाता है। अतः शुद्ध वाक्य 'मैंने एक वर्ष तक उनकी प्रतीक्षा की।' होगा। Shortcut: प्रतीक्षा के साथ 'देखना' क्रिया नहीं बल्कि 'करना' या 'की' का प्रयोग होता है। Note: व्याकरणिक शुद्धता के लिए सही क्रियापद का चयन आवश्यक है।",
+      "explanationHi": "चरण 1: 'प्रतीक्षा देखना' अशुद्ध प्रयोग है, इसके स्थान पर 'प्रतीक्षा की' का प्रयोग किया जाता है। अतः शुद्ध वाक्य 'मैंने एक वर्ष तक उनकी प्रतीक्षा की।' होगा। Shortcut: प्रतीक्षा के साथ 'देखना' क्रिया नहीं बल्कि 'करना' या 'की' का प्रयोग होता है। Note: व्याकरणिक शुद्धता के लिए सही क्रियापद का चयन आवश्यक है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "वाक्य सुधार",
       "difficulty": "Easy"
     },
     {
@@ -2235,6 +2433,39 @@
       "difficulty": "Moderate"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_87",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 67,
+      "section": "Hindi",
+      "questionEn": "वर्तनी की दृष्टि से अशुद्ध वाक्य की पहचान कीजिए।",
+      "questionHi": "वर्तनी की दृष्टि से अशुद्ध वाक्य की पहचान कीजिए।",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "उसे क्षमा कर दो।",
+        "अगामी दिनों में हम घुमने चलेंगे।",
+        "कार्यक्रम शुरू किया जाए।",
+        "गणित पढ़ना अच्छा होता है।"
+      ],
+      "optionsHi": [
+        "उसे क्षमा कर दो।",
+        "अगामी दिनों में हम घुमने चलेंगे।",
+        "कार्यक्रम शुरू किया जाए।",
+        "गणित पढ़ना अच्छा होता है।"
+      ],
+      "correctOptionIndex": 1,
+      "explanationEn": "Step 1: विकल्प 2 में 'अगामी' और 'घुमने' शब्दों में वर्तनी की त्रुटि है। इसका शुद्ध रूप 'आगामी' और 'घूमने' होता है। अतः 'अगामी दिनों में हम घुमने चलेंगे।' अशुद्ध वाक्य है। Shortcut: सामान्य वर्तनी अशुद्धियों (जैसे आगामी, घूमने) पर विशेष ध्यान दें। Note: परीक्षा में वर्तनी से संबंधित अशुद्धियाँ अक्सर मात्राओं की होती हैं।",
+      "explanationHi": "चरण 1: विकल्प 2 में 'अगामी' और 'घुमने' शब्दों में वर्तनी की त्रुटि है। इसका शुद्ध रूप 'आगामी' और 'घूमने' होता है। अतः 'अगामी दिनों में हम घुमने चलेंगे।' अशुद्ध वाक्य है। Shortcut: सामान्य वर्तनी अशुद्धियों (जैसे आगामी, घूमने) पर विशेष ध्यान दें। Note: परीक्षा में वर्तनी से संबंधित अशुद्धियाँ अक्सर मात्राओं की होती हैं।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "वर्तनी एवं वाक्य शुद्धि",
+      "difficulty": "Easy"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_68",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 68,
@@ -2268,6 +2499,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_88",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 68,
+      "section": "Hindi",
+      "questionEn": "निम्न में से किस वाक्य में कारक चिह्न का अशुद्ध प्रयोग हुआ है--",
+      "questionHi": "निम्न में से किस वाक्य में कारक चिह्न का अशुद्ध प्रयोग हुआ है--",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "उसे पत्र द्वारा सूचित कर दिया गया है।",
+        "हे भगवान! मुझे दुखों से बचाइए।",
+        "यमुना यमुनोत्री द्वारा निकलती है।",
+        "पेट के वास्ते मनुष्य क्या नहीं करता।"
+      ],
+      "optionsHi": [
+        "उसे पत्र द्वारा सूचित कर दिया गया है।",
+        "हे भगवान! मुझे दुखों से बचाइए।",
+        "यमुना यमुनोत्री द्वारा निकलती है।",
+        "पेट के वास्ते मनुष्य क्या नहीं करता।"
+      ],
+      "correctOptionIndex": 2,
+      "explanationEn": "Step 1: 'यमुना यमुनोत्री द्वारा निकलती है' में 'द्वारा' कारक चिह्न का प्रयोग अशुद्ध है क्योंकि यहाँ अपादान कारक (अलग होने के अर्थ में) होना चाहिए। शुद्ध वाक्य होगा 'यमुना यमुनोत्री से निकलती है।' Shortcut: उद्गम स्थल से अलग होने के लिए 'से' (अपादान कारक) का प्रयोग होता है, न कि 'द्वारा'। Note: कारक चिन्हों के सही प्रयोग को व्याकरण के नियमों के अनुसार समझें।",
+      "explanationHi": "चरण 1: 'यमुना यमुनोत्री द्वारा निकलती है' में 'द्वारा' कारक चिह्न का प्रयोग अशुद्ध है क्योंकि यहाँ अपादान कारक (अलग होने के अर्थ में) होना चाहिए। शुद्ध वाक्य होगा 'यमुना यमुनोत्री से निकलती है।' Shortcut: उद्गम स्थल से अलग होने के लिए 'से' (अपादान कारक) का प्रयोग होता है, न कि 'द्वारा'। Note: कारक चिन्हों के सही प्रयोग को व्याकरण के नियमों के अनुसार समझें।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "कारक चिह्न",
+      "difficulty": "Moderate"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_69",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 69,
@@ -2298,6 +2562,39 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Fill in the Blanks",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_89",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 69,
+      "section": "Hindi",
+      "questionEn": "निम्नलिखित वाक्य में वर्तनी संबंधी त्रुटि की पहचान करें। रेलगाड़ी अपनी रफ्तार में जंगलों और नदीयों को पार करते हुए दौड़े जा रही थी।",
+      "questionHi": "निम्नलिखित वाक्य में वर्तनी संबंधी त्रुटि की पहचान करें।\nरेलगाड़ी अपनी रफ्तार में जंगलों और नदीयों को पार करते हुए दौड़े जा रही थी।",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "जंगलों",
+        "नदीयों",
+        "रफ्तार",
+        "रेलगाड़ी"
+      ],
+      "optionsHi": [
+        "जंगलों",
+        "नदीयों",
+        "रफ्तार",
+        "रेलगाड़ी"
+      ],
+      "correctOptionIndex": 1,
+      "explanationEn": "Step 1: दिए गए वाक्य में 'नदीयों' शब्द की वर्तनी अशुद्ध है। इसका शुद्ध रूप 'नदियों' होता है (बहुवचन बनाते समय ई की मात्रा छोटी इ हो जाती है)। Shortcut: दीर्घ 'ई' अंत वाले शब्दों का बहुवचन बनाते समय 'इयाँ' या छोटी 'ि' का प्रयोग होता है। Note: इकारांत शब्दों की वर्तनी त्रुटियों को विशेष रूप से अभ्यास करें।",
+      "explanationHi": "चरण 1: दिए गए वाक्य में 'नदीयों' शब्द की वर्तनी अशुद्ध है। इसका शुद्ध रूप 'नदियों' होता है (बहुवचन बनाते समय ई की मात्रा छोटी इ हो जाती है)। Shortcut: दीर्घ 'ई' अंत वाले शब्दों का बहुवचन बनाते समय 'इयाँ' या छोटी 'ि' का प्रयोग होता है। Note: इकारांत शब्दों की वर्तनी त्रुटियों को विशेष रूप से अभ्यास करें।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "वर्तनी शुद्धि",
       "difficulty": "Easy"
     },
     {
@@ -2334,6 +2631,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_90",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 70,
+      "section": "Hindi",
+      "questionEn": "‘गृहस्थ’ का विलोम शब्द नीचे दिए विकल्पों में से चुनिए-",
+      "questionHi": "‘गृहस्थ’ का विलोम शब्द नीचे दिए विकल्पों में से चुनिए-",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "ग्रामवासी",
+        "ब्रह्मचर्य",
+        "वानप्रस्थ",
+        "संन्यासी"
+      ],
+      "optionsHi": [
+        "ग्रामवासी",
+        "ब्रह्मचर्य",
+        "वानप्रस्थ",
+        "संन्यासी"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step 1: 'गृहस्थ' शब्द का सटीक विलोम शब्द 'संन्यासी' होता है। Shortcut: गृहस्थ आश्रम और संन्यास आश्रम जीवन के दो प्रमुख चरण हैं, अतः ये परस्पर विलोम हैं। Note: कई बार गृहस्थ का विलोम 'ब्रह्मचारी' भी होता है, लेकिन विकल्पों के आधार पर 'संन्यासी' सर्वाधिक उपयुक्त है।",
+      "explanationHi": "चरण 1: 'गृहस्थ' शब्द का सटीक विलोम शब्द 'संन्यासी' होता है। Shortcut: गृहस्थ आश्रम और संन्यास आश्रम जीवन के दो प्रमुख चरण हैं, अतः ये परस्पर विलोम हैं। Note: कई बार गृहस्थ का विलोम 'ब्रह्मचारी' भी होता है, लेकिन विकल्पों के आधार पर 'संन्यासी' सर्वाधिक उपयुक्त है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "विलोम शब्द",
+      "difficulty": "Easy"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_71",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 71,
@@ -2364,6 +2694,39 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Sentence Improvement",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_91",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 71,
+      "section": "Hindi",
+      "questionEn": "‘गार्ड ने सीटी बजायी और ट्रेन चल दी|’ निम्नलिखित विकल्पों में से इस वाक्य के लिए कौन सा एक उचित सरल वाक्य होगा?",
+      "questionHi": "‘गार्ड ने सीटी बजायी और ट्रेन चल दी|’ निम्नलिखित विकल्पों में से इस वाक्य के लिए कौन सा एक उचित सरल वाक्य होगा?",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "सीटी बजाते ही ट्रेन चल दी गार्ड के |",
+        "गार्ड की सीटी से ट्रेन चल दी|",
+        "ज्यों ही गार्ड ने सीटी दी ट्रेन चल दी|",
+        "गार्ड के सीटी बजाते ही ट्रेन चल दी|"
+      ],
+      "optionsHi": [
+        "सीटी बजाते ही ट्रेन चल दी गार्ड के |",
+        "गार्ड की सीटी से ट्रेन चल दी|",
+        "ज्यों ही गार्ड ने सीटी दी ट्रेन चल दी|",
+        "गार्ड के सीटी बजाते ही ट्रेन चल दी|"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step 1: संयुक्त वाक्य 'गार्ड ने सीटी बजायी और ट्रेन चल दी' को सरल वाक्य में बदलने पर 'गार्ड के सीटी बजाते ही ट्रेन चल दी।' बनेगा, क्योंकि इसमें एक ही मुख्य क्रिया है। Shortcut: सरल वाक्य में एक ही समापिका क्रिया होती है। Note: संयुक्त या मिश्र वाक्य को सरल वाक्य बनाते समय योजक शब्दों (और, ज्यों ही) को हटा दिया जाता है।",
+      "explanationHi": "चरण 1: संयुक्त वाक्य 'गार्ड ने सीटी बजायी और ट्रेन चल दी' को सरल वाक्य में बदलने पर 'गार्ड के सीटी बजाते ही ट्रेन चल दी।' बनेगा, क्योंकि इसमें एक ही मुख्य क्रिया है। Shortcut: सरल वाक्य में एक ही समापिका क्रिया होती है। Note: संयुक्त या मिश्र वाक्य को सरल वाक्य बनाते समय योजक शब्दों (और, ज्यों ही) को हटा दिया जाता है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "वाक्य रूपांतरण (सरल वाक्य)",
       "difficulty": "Moderate"
     },
     {
@@ -2400,6 +2763,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_92",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 72,
+      "section": "Hindi",
+      "questionEn": "दिए गए वाक्य के रेखांकित शब्द के आधार पर संज्ञा की दृष्टि से अशुद्ध वाक्य की पहचान करें--",
+      "questionHi": "दिए गए वाक्य के रेखांकित शब्द के आधार पर संज्ञा की दृष्टि से अशुद्ध वाक्य की पहचान करें--",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "यह पानी तो बहुत गर्म है इससे नहाना मुश्किल है।",
+        "जिसके व्यवहार में नम्रता नहीं वह मनुष्य सफल नहीं हो सकता।",
+        "आजकल बहुत सर्दी पड़ रही है।",
+        "लड़कपन में कई बार बड़ी ग़लतियाँ हो जाती हैं।"
+      ],
+      "optionsHi": [
+        "यह पानी तो बहुत गर्म है इससे नहाना मुश्किल है।",
+        "जिसके व्यवहार में नम्रता नहीं वह मनुष्य सफल नहीं हो सकता।",
+        "आजकल बहुत सर्दी पड़ रही है।",
+        "लड़कपन में कई बार बड़ी ग़लतियाँ हो जाती हैं।"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step 1: भाववाचक संज्ञा 'लड़कपन' का प्रयोग यहाँ अशुद्ध रूप में माना गया है क्योंकि मूल शब्द 'लड़का' से 'लड़कापन' या 'बालपन' अधिक उपयुक्त होता है, अथवा विकल्प 4 में संज्ञा की दृष्टि से अन्य वाक्यों की तुलना में त्रुटिपूर्ण प्रयोग देखा जाता है। Shortcut: संज्ञा के विकारों और भाववाचक रूपों को ध्यान से परखें। Note: आयोग की उत्तर कुंजी के अनुसार विकल्प 4 सही है।",
+      "explanationHi": "चरण 1: भाववाचक संज्ञा 'लड़कपन' का प्रयोग यहाँ अशुद्ध रूप में माना गया है क्योंकि मूल शब्द 'लड़का' से 'लड़कापन' या 'बालपन' अधिक उपयुक्त होता है, अथवा विकल्प 4 में संज्ञा की दृष्टि से अन्य वाक्यों की तुलना में त्रुटिपूर्ण प्रयोग देखा जाता है। Shortcut: संज्ञा के विकारों और भाववाचक रूपों को ध्यान से परखें। Note: आयोग की उत्तर कुंजी के अनुसार विकल्प 4 सही है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "संज्ञा एवं वाक्य शुद्धि",
+      "difficulty": "Moderate"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_73",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 73,
@@ -2431,6 +2827,39 @@
       "examDate": "2025-02-06",
       "topic": "Idioms and Phrases",
       "difficulty": "Moderate"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_93",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 73,
+      "section": "Hindi",
+      "questionEn": "‘निहत्था’ का विलोम है-",
+      "questionHi": "‘निहत्था’ का विलोम है-",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "हथियारविहीन",
+        "हथियारहीन",
+        "हत्यारा",
+        "हथियारबंद"
+      ],
+      "optionsHi": [
+        "हथियारविहीन",
+        "हथियारहीन",
+        "हत्यारा",
+        "हथियारबंद"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step 1: 'निहत्था' का अर्थ जिसके पास हथियार न हो होता है, अतः इसका विपरीतार्थक (विलोम) शब्द 'हथियारबंद' (हथियार से लैस) होगा। Shortcut: निहत्था (बिना हथियार) का विलोम हथियारवाला यानी हथियारबंद होता है। Note: पर्यायवाची शब्दों में उलझें नहीं, विलोम शब्द का सटीक अर्थ समझें।",
+      "explanationHi": "चरण 1: 'निहत्था' का अर्थ जिसके पास हथियार न हो होता है, अतः इसका विपरीतार्थक (विलोम) शब्द 'हथियारबंद' (हथियार से लैस) होगा। Shortcut: निहत्था (बिना हथियार) का विलोम हथियारवाला यानी हथियारबंद होता है। Note: पर्यायवाची शब्दों में उलझें नहीं, विलोम शब्द का सटीक अर्थ समझें।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "विलोम शब्द",
+      "difficulty": "Easy"
     },
     {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_74",
@@ -2466,6 +2895,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_94",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 74,
+      "section": "Hindi",
+      "questionEn": "महाभारत के युद्ध में कौरवों के _____ का नाश हो गया |' 'तुम्हारे पास ______ कितने रुपये हैं ? ' उपर्युक्त वाक्यों में रिक्त स्थान की पूर्ति के लिए उपयुक्त अनेकार्थी शब्द है -",
+      "questionHi": "महाभारत के युद्ध में कौरवों के _____ का नाश हो गया |'\n'तुम्हारे पास ______ कितने रुपये हैं ? '\nउपर्युक्त वाक्यों में रिक्त स्थान की पूर्ति के लिए उपयुक्त अनेकार्थी शब्द है -",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "कुल",
+        "वंश",
+        "दस",
+        "परिवार"
+      ],
+      "optionsHi": [
+        "कुल",
+        "वंश",
+        "दस",
+        "परिवार"
+      ],
+      "correctOptionIndex": 0,
+      "explanationEn": "Step 1: 'कुल' शब्द का अर्थ वंश या खानदान भी होता है और 'कुल' का अर्थ 'सब या कुल योग (कितने रुपये हैं)' भी होता है। अतः दोनों वाक्यों में 'कुल' शब्द बिल्कुल फिट बैठता है। Shortcut: अनेकार्थी शब्दों में ऐसा शब्द चुना जाता है जो दोनों अलग-अलग संदर्भों में सटीक अर्थ दे। Note: 'कुल' का प्रयोग सम्पूर्णता और वंश दोनों के लिए होता है।",
+      "explanationHi": "चरण 1: 'कुल' शब्द का अर्थ वंश या खानदान भी होता है और 'कुल' का अर्थ 'सब या कुल योग (कितने रुपये हैं)' भी होता है। अतः दोनों वाक्यों में 'कुल' शब्द बिल्कुल फिट बैठता है। Shortcut: अनेकार्थी शब्दों में ऐसा शब्द चुना जाता है जो दोनों अलग-अलग संदर्भों में सटीक अर्थ दे। Note: 'कुल' का प्रयोग सम्पूर्णता और वंश दोनों के लिए होता है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "अनेकार्थी शब्द",
+      "difficulty": "Moderate"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_75",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 75,
@@ -2499,6 +2961,39 @@
       "difficulty": "Moderate"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_95",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 75,
+      "section": "Hindi",
+      "questionEn": "निम्नलिखित मुहावरे के रेखांकित अशुद्ध भाग को उचित विकल्प से बदलें- ‘छाती पर चना दलना’",
+      "questionHi": "निम्नलिखित मुहावरे के रेखांकित अशुद्ध भाग को उचित विकल्प से बदलें-\n‘छाती पर चना दलना’",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "चावल",
+        "जौ",
+        "उड़द",
+        "मूँग"
+      ],
+      "optionsHi": [
+        "चावल",
+        "जौ",
+        "उड़द",
+        "मूँग"
+      ],
+      "correctOptionIndex": 3,
+      "explanationEn": "Step 1: सही मुहावरा 'छाती पर मूँग दलना' होता है, जिसका अर्थ पास रहकर कष्ट पहुँचाना है। अतः 'चना' के स्थान पर 'मूँग' आएगा। Shortcut: प्रसिद्ध लोकोक्तियों और मुहावरों के पारंपरिक शब्दों को याद रखें। Note: मुहावरों में शब्दों को अपनी ओर से बदला नहीं जा सकता।",
+      "explanationHi": "चरण 1: सही मुहावरा 'छाती पर मूँग दलना' होता है, जिसका अर्थ पास रहकर कष्ट पहुँचाना है। अतः 'चना' के स्थान पर 'मूँग' आएगा। Shortcut: प्रसिद्ध लोकोक्तियों और मुहावरों के पारंपरिक शब्दों को याद रखें। Note: मुहावरों में शब्दों को अपनी ओर से बदला नहीं जा सकता।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "मुहावरे",
+      "difficulty": "Easy"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_76",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 76,
@@ -2529,6 +3024,39 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Cloze Test",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_96",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 76,
+      "section": "Hindi",
+      "questionEn": "विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान की पूर्ति करें।(21)",
+      "questionHi": "विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान की पूर्ति करें।(21)",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "ऐतिहासिक",
+        "सामाजिक",
+        "औद्योगिक",
+        "काल्पनिक"
+      ],
+      "optionsHi": [
+        "ऐतिहासिक",
+        "सामाजिक",
+        "औद्योगिक",
+        "काल्पनिक"
+      ],
+      "correctOptionIndex": 2,
+      "explanationEn": "Step 1: गद्यांश के संदर्भ के अनुसार 'देश वैज्ञानिक और औद्योगिक क्षेत्र में आशातीत प्रगति कर रहा है' वाक्य सबसे सटीक बैठता है। Shortcut: वाक्य में 'वैज्ञानिक' शब्द के साथ 'औद्योगिक' शब्द का युग्म सबसे स्वाभाविक रूप से जुड़ता है। Note: गद्यांश रिक्त स्थान भरते समय वाक्य के पूर्व और पश्चात के संदर्भ को पढ़ें।",
+      "explanationHi": "चरण 1: गद्यांश के संदर्भ के अनुसार 'देश वैज्ञानिक और औद्योगिक क्षेत्र में आशातीत प्रगति कर रहा है' वाक्य सबसे सटीक बैठता है। Shortcut: वाक्य में 'वैज्ञानिक' शब्द के साथ 'औद्योगिक' शब्द का युग्म सबसे स्वाभाविक रूप से जुड़ता है। Note: गद्यांश रिक्त स्थान भरते समय वाक्य के पूर्व और पश्चात के संदर्भ को पढ़ें।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "गद्यांश आधारित रिक्त स्थान",
       "difficulty": "Easy"
     },
     {
@@ -2565,6 +3093,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_97",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 77,
+      "section": "Hindi",
+      "questionEn": "विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान रिक्त स्थान की पूर्ति करें।(22)",
+      "questionHi": "विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान रिक्त स्थान की पूर्ति करें।(22)",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "पलायन",
+        "छुटकारा",
+        "रक्षा",
+        "स्वाधीनता"
+      ],
+      "optionsHi": [
+        "पलायन",
+        "छुटकारा",
+        "रक्षा",
+        "स्वाधीनता"
+      ],
+      "correctOptionIndex": 1,
+      "explanationEn": "Step 1: गद्यांश की पंक्ति है- 'किंतु इस प्रगति के उजले पहलू के साथ एक धुँधला पहलू भी है जिससे हम छुटकारा चाहते हैं।' अतः 'छुटकारा' शब्द उपयुक्त है। Shortcut: 'चाहते हैं' से पहले 'छुटकारा पाना' या 'छुटकारा' शब्द व्याकरण और अर्थ दोनों दृष्टियों से सही है। Note: गद्यांश के रिक्त स्थान में मुहावरेदार और प्रचलित शब्दों का प्रयोग होता है।",
+      "explanationHi": "चरण 1: गद्यांश की पंक्ति है- 'किंतु इस प्रगति के उजले पहलू के साथ एक धुँधला पहलू भी है जिससे हम छुटकारा चाहते हैं।' अतः 'छुटकारा' शब्द उपयुक्त है। Shortcut: 'चाहते हैं' से पहले 'छुटकारा पाना' या 'छुटकारा' शब्द व्याकरण और अर्थ दोनों दृष्टियों से सही है। Note: गद्यांश के रिक्त स्थान में मुहावरेदार और प्रचलित शब्दों का प्रयोग होता है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "गद्यांश आधारित रिक्त स्थान",
+      "difficulty": "Easy"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_78",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 78,
@@ -2595,6 +3156,39 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Cloze Test",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_98",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 78,
+      "section": "Hindi",
+      "questionEn": "निम्नलिखित गद्यांश को पढ़कर प्रश्नों के उत्तर दीजिए। निम्न विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान रिक्त स्थान की पूर्ति करें।(23)",
+      "questionHi": "निम्नलिखित गद्यांश को पढ़कर प्रश्नों के उत्तर दीजिए। निम्न विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान रिक्त स्थान की पूर्ति करें।(23)",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "होड़",
+        "पट्टी",
+        "शर्त",
+        "बाजी"
+      ],
+      "optionsHi": [
+        "होड़",
+        "पट्टी",
+        "शर्त",
+        "बाजी"
+      ],
+      "correctOptionIndex": 0,
+      "explanationEn": "Step 1: Read the context of the sentence: 'भ्रष्ट अधिकारियों और भ्रष्ट जनसेवकों में अपना घर भरने की... लगी है।' यहाँ 'होड़' शब्द सबसे उपयुक्त है जिसका अर्थ प्रतिस्पर्धा या दौड़ होता है। Shortcut: वाक्य में उपयुक्त बैठने वाले सटीक मुहावरे और शब्दों के मेल को पहचानें। Note: गद्यांश आधारित रिक्त स्थानों में संदर्भ के अनुसार उचित शब्द का चयन करना आवश्यक होता है।",
+      "explanationHi": "Step 1: Read the context of the sentence: 'भ्रष्ट अधिकारियों और भ्रष्ट जनसेवकों में अपना घर भरने की... लगी है।' यहाँ 'होड़' शब्द सबसे उपयुक्त है जिसका अर्थ प्रतिस्पर्धा या दौड़ होता है। Shortcut: वाक्य में उपयुक्त बैठने वाले सटीक मुहावरे और शब्दों के मेल को पहचानें। Note: गद्यांश आधारित रिक्त स्थानों में संदर्भ के अनुसार उचित शब्द का चयन करना आवश्यक होता है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Reading Comprehension \/ Cloze Test",
       "difficulty": "Easy"
     },
     {
@@ -2631,6 +3225,39 @@
       "difficulty": "Easy"
     },
     {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_99",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 79,
+      "section": "Hindi",
+      "questionEn": "निम्नलिखित गद्यांश को पढ़कर प्रश्नों के उत्तर दीजिए। निम्न विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान रिक्त स्थान की पूर्ति करें।(24)",
+      "questionHi": "निम्नलिखित गद्यांश को पढ़कर प्रश्नों के उत्तर दीजिए। निम्न विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान रिक्त स्थान की पूर्ति करें।(24)",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "मानविकता",
+        "अराजकता",
+        "नैतिकता",
+        "अलौकिकता"
+      ],
+      "optionsHi": [
+        "मानविकता",
+        "अराजकता",
+        "नैतिकता",
+        "अलौकिकता"
+      ],
+      "correctOptionIndex": 2,
+      "explanationEn": "Step 1: Read the sentence: '...(24)_________ मरी नहीं है, पर प्रचार अनैतिकता का हो रहा है।' यहाँ अनैतिकता के विपरीत 'नैतिकता' शब्द सबसे उपयुक्त है। Shortcut: गद्यांश के केंद्रीय विषय (नैतिकता और अनैतिकता) पर ध्यान दें। Note: रिक्त स्थान के ठीक बाद के वाक्य से संकेत मिल जाता है।",
+      "explanationHi": "Step 1: Read the sentence: '...(24)_________ मरी नहीं है, पर प्रचार अनैतिकता का हो रहा है।' यहाँ अनैतिकता के विपरीत 'नैतिकता' शब्द सबसे उपयुक्त है। Shortcut: गद्यांश के केंद्रीय विषय (नैतिकता और अनैतिकता) पर ध्यान दें। Note: रिक्त स्थान के ठीक बाद के वाक्य से संकेत मिल जाता है।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Reading Comprehension \/ Cloze Test",
+      "difficulty": "Easy"
+    },
+    {
       "id": "ssc_gd_2025_20250206_constable_shift_1_q_80",
       "testId": "ssc_gd_2025_20250206_constable_shift_1",
       "questionOrder": 80,
@@ -2661,6 +3288,39 @@
       "tier": "Constable",
       "examDate": "2025-02-06",
       "topic": "Cloze Test",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ssc_gd_2025_20250206_constable_shift_1_q_100",
+      "testId": "ssc_gd_2025_20250206_constable_shift_1",
+      "questionOrder": 80,
+      "section": "Hindi",
+      "questionEn": "निम्नलिखित गद्यांश को पढ़कर प्रश्नों के उत्तर दीजिए। निम्न विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान की पूर्ति करें।(25)",
+      "questionHi": "निम्नलिखित गद्यांश को पढ़कर प्रश्नों के उत्तर दीजिए। निम्न विकल्पों में से उचित शब्द चयन कर अनुच्छेद में रिक्त स्थान की पूर्ति करें।(25)",
+      "latexFormula": "",
+      "imageUrl": "",
+      "optionsEn": [
+        "बेअदब",
+        "बेनकाब",
+        "बेकसूर",
+        "बेकदर"
+      ],
+      "optionsHi": [
+        "बेअदब",
+        "बेनकाब",
+        "बेकसूर",
+        "बेकदर"
+      ],
+      "correctOptionIndex": 1,
+      "explanationEn": "Step 1: Read the sentence: 'उन्हें (25) __________ करेंगे जो देश के नैतिक चरित्र को बिगाड़ रहे हैं।' भ्रष्टाचारियों और देश के चरित्र को बिगाड़ने वालों को 'बेनकाब' किया जाता है। Shortcut: संदर्भ के अनुसार नकारात्मक तत्वों को उजागर करने के लिए 'बेनकाब' उपयुक्त है। Note: शब्दों के उचित अर्थ और उनके वाक्य प्रयोग का अभ्यास करें।",
+      "explanationHi": "Step 1: Read the sentence: 'उन्हें (25) __________ करेंगे जो देश के नैतिक चरित्र को बिगाड़ रहे हैं।' भ्रष्टाचारियों और देश के चरित्र को बिगाड़ने वालों को 'बेनकाब' किया जाता है। Shortcut: संदर्भ के अनुसार नकारात्मक तत्वों को उजागर करने के लिए 'बेनकाब' उपयुक्त है। Note: शब्दों के उचित अर्थ और उनके वाक्य प्रयोग का अभ्यास करें।",
+      "topperAvgTimeSec": 25,
+      "exam": "SSC GD",
+      "year": 2025,
+      "shift": "Shift 1",
+      "tier": "Constable",
+      "examDate": "2025-02-06",
+      "topic": "Reading Comprehension \/ Cloze Test",
       "difficulty": "Easy"
     },
     {
