@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798646925086,
+  "version": 5,
+  "versionTimestamp": 1798647019919,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
@@ -750,7 +750,7 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_cgl_2026_20261006_tier_1_shift_1_q_23",
+      "id": "ssc_cgl_2026_20261006_tier_1_shift_1_q23",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
       "questionOrder": 23,
       "section": "Reasoning",
@@ -765,13 +765,13 @@
         "SeptembeR"
       ],
       "optionsHi": [
-        "सितंबर",
-        "सितंबर",
-        "सितंबर",
-        "सितंबर"
+        "[[EN_OPT]] SeptEMbEr",
+        "[[EN_OPT]] SeptemBer",
+        "[[EN_OPT]] SEptEMbEr",
+        "[[EN_OPT]] SeptembeR"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Detailed Solution: Rule: Odd-positioned letters in the alphabet are uppercase (A=1, C=3, E=5, G=7, I=9, K=11, M=13, O=15, Q=17, S=19, U=21, W=23, Y=25). Even-positioned letters are lowercase (b=2, d=4, f=6, h=8, j=10, l=12, n=14, p=16, r=18, t=20, v=22, x=24, z=26).\nNow check each letter of 'SEPTEMBER':\n- S (19) -> Odd -> S\n- E (5) -> Odd -> E\n- P (16) -> Even -> p\n- T (20) -> Even -> t\n- E (5) -> Odd -> E\n- M (13) -> Odd -> M\n- B (2) -> Even -> b\n- E (5) -> Odd -> E\n- R (18) -> Even -> r\nPutting it all together: SEptEMbEr.\nThis matches option (C). Shortcut: First two letters are S (19) and E (5), both are odd numbers, so both MUST be uppercase: 'SE...'. Only option (C) starts with 'SE'! Solved in 3 seconds. Note: Eliminate options using the first two characters.",
+      "explanationEn": "Detailed Solution: Rule: Odd-positioned letters in the alphabet are uppercase (A=1, C=3, E=5, G=7, I=9, K=11, M=13, O=15, Q=17, S=19, U=21, W=23, Y=25). Even-positioned letters are lowercase (b=2, d=4, f=6, h=8, j=10, l=12, n=14, p=16, r=18, t=20, v=22, x=24, z=26).\nNow check each letter of 'SEPTEMBER':\n- S (19) -> Odd -> S\n- E (5) -> Odd -> E\n- P (16) -> Even -> p\n- T (20) -> Even -> t\n- E (5) -> Odd -> E\n- M (13) -> Odd -> M\n- B (2) -> Even -> b\n- E (5) -> Odd -> E\n- R (18) -> Even -> r Putting it all together: SEptEMbEr.\nThis matches option (C). Shortcut: First two letters are S (19) and E (5), both are odd numbers, so both MUST be uppercase: 'SE...'. Only option (C) starts with 'SE'! Solved in 3 seconds. Note: Eliminate options using the first two characters.",
       "explanationHi": "विस्तृत समाधान: नियम: वर्णमाला में अजीब-स्थित अक्षरों अपरकेस हैं ( A = 1, C = 3, E = 5, G = 7, I = 9, K = 11, M = 13, O = 15, Q = 17, S = 19, U = 21, W = 23, Y = 25)। यहां तक कि संचालित पत्र लोअरकेस होते हैं (बी = 2, डी = 4, एफ = 6, एच = 8, जे = 10, एल = 12, एन = 14, पी = 16, आर = 18, टी = 20, वी = 22, एक्स = 24, जेड = 26)। अब 'SEPTEMBER' के प्रत्येक अक्षर की जांच करें: - S (19) -> विषम -> S - E (5) -> विषम -> E - P (16) -> यहां तक कि -> पी - T (20) -> यहां तक कि -> टी - E (5) -> विषम -> E - M (13) -> विषम -> M - B (2) -> यहां तक कि -> बी - E (5) -> विषम -> E - R (18) -> यहां तक कि -> भी इसे सब एक साथ रखकर: सितंबर। यह मैच विकल्प ( C )। शॉर्टकट: पहले दो अक्षर S (19) और E (5) हैं, दोनों विषम संख्या हैं, इसलिए MUST दोनों अपरकेस: 'SE...' । केवल विकल्प ( C ) 'SE' के साथ शुरू होता है! 3 सेकंड में हल किया गया। नोट: पहले दो वर्णों का उपयोग करके विकल्पों को हटा दें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
