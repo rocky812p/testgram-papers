@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798639692945,
+  "version": 6,
+  "versionTimestamp": 1798647168167,
   "test": {
     "testId": "ssc_gd_2025_20250213_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (13 Feb, Shift 3)",
@@ -1057,7 +1057,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Henry Moseley",
-        "Lothar meyer",
+        "Lothar Meyer",
         "Dmitri Mendeleev",
         "Johann Wolfgang Dobereiner"
       ],
