@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798618645832,
+  "version": 4,
+  "versionTimestamp": 1798618808358,
   "test": {
     "testId": "ssc_gd_2025_20250211_constable_shift_3",
     "titleEn": "SSC GD 2025 - Constable (11 Feb, Shift 3)",
@@ -15,7 +15,7 @@
     "statusBadge": "LIVE",
     "examTargetDate": "",
     "durationMinutes": 60,
-    "totalMarks": 200,
+    "totalMarks": 240,
     "positiveMarks": 2,
     "negativeMarks": 0.25,
     "negativeMarkingRatio": 0.12,
@@ -123,7 +123,7 @@
       "difficulty": "Easy"
     },
     {
-      "id": "ssc_gd_2025_20250211_constable_shift_3_q_4",
+      "id": "ssc_gd_2025_20250211_constable_shift_3_q4",
       "testId": "ssc_gd_2025_20250211_constable_shift_3",
       "questionOrder": 4,
       "section": "Reasoning",
@@ -132,16 +132,16 @@
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_gd_2025_20250211_constable_shift_3\/cloud_ssc_gd_2025_20250211_constable_shift_3_q4_qEn_671934699.webp?t=v1_1798617941644",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "D",
+        "G",
+        "A",
+        "N"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "D",
+        "G",
+        "A",
+        "N"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Identify the common face in both given positions of the dice. Here, face 'A' is common.\nStep 2: Note the adjacent faces of 'A' in both figures:\n- In figure 1, faces adjacent to 'A' are N and R.\n- In figure 2, faces adjacent to 'A' are D and G.\nStep 3: Since 'A' is adjacent to N, R, D, and G, the only remaining face that must be directly opposite to 'A' is E.\nConversely, the face opposite to E is A.\n\nShortcut: The common face ('A') is adjacent to 4 other faces (N, R, D, G). Thus, the missing face 'E' must be opposite to 'A'.\nNote: The face adjacent to 4 faces is always opposite to the remaining 6th face.",
