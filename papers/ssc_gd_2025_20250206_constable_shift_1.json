@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798612929972,
+  "version": 4,
+  "versionTimestamp": 1798613060434,
   "test": {
     "testId": "ssc_gd_2025_20250206_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (06 Feb, Shift 1)",
@@ -722,7 +722,7 @@
       "questionOrder": 22,
       "section": "GK",
       "questionEn": "'Roppi’ is a popular folk dance from the state of _______________________.",
-      "questionHi": "'रोप्पी' (Roppi) _______________________ राज्य का एक लोकप्रिय लोक नृत्य है।",
+      "questionHi": "'Roppi' _______________________ राज्य का एक लोकप्रिय लोक नृत्य है।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -821,7 +821,7 @@
       "questionOrder": 25,
       "section": "GK",
       "questionEn": "Lanthanides along with which two elements are sometimes called 'rare earth elements'?",
-      "questionHi": "लैंथेनाइड्स के साथ किन दो तत्वों को कभी-कभी 'दुर्लभ मृदा तत्व' (rare earth elements) कहा जाता है?",
+      "questionHi": "लैंथेनाइड्स के साथ किन दो तत्वों को कभी-कभी 'rare earth elements' कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -854,7 +854,7 @@
       "questionOrder": 26,
       "section": "GK",
       "questionEn": "Which Indian leader known as the 'Frontier Gandhi'?",
-      "questionHi": "किस भारतीय नेता को 'Frontier Gandhi' (Frontier Gandhi) के रूप में जाना जाता है?",
+      "questionHi": "किस भारतीय नेता को 'Frontier Gandhi' के रूप में जाना जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1019,7 +1019,7 @@
       "questionOrder": 31,
       "section": "GK",
       "questionEn": "What was the central objective of planning in India?",
-      "questionHi": "भारत में नियोजन (Planning) का केंद्रीय उद्देश्य क्या था?",
+      "questionHi": "भारत में योजना (planning) का केंद्रीय उद्देश्य क्या था?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1596,8 +1596,8 @@
         "2150"
       ],
       "correctOptionIndex": 2,
-      "explanationEn": "Step-by-step Detailed Solution: 1. Suppose Amit's purchasing value is P . 2. Sales value for Gopal = P (105\/100) = 1.05 P . 3. Gopal sold Akshay on 25% loss: Akshay's purchasing value = 1.05 P × (75\/100). 4. It has been given that Akshay paid ₹ 1890: P (105\/100) × (75\/11) = 1890. 5. P × (21\/20) × (3\/4) = 1890 => P × (63\/80) = 1890. 6. P = (1890 × 80) \/ 63 = 2400. Shortcut: P = 1890 × (100\/75) × (100\/105) = 2400. Note: In the queries of such gradual profit, it is the fastest way to calculate in response to the final value.",
-      "explanationHi": "चरण-दर-चरण विस्तृत हल: 1. मान लीजिए अमित का क्रय मूल्य P है। 2. गोपाल के लिए विक्रय मूल्य = P × (105 \/ 100) = 1.05P। 3. गोपाल ने अक्षय को 25% हानि पर बेचा: अक्षय का क्रय मूल्य = 1.05P × (75 \/ 100)। 4. दिया गया है कि अक्षय ने ₹1890 भुगतान किया: P × (105 \/ 100) × (75 \/ 100) = 1890। 5. P × (21 \/ 20) × (3 \/ 4) = 1890 => P × (63 \/ 80) = 1890। 6. P = (1890 × 80) \/ 63 = 2400। Shortcut: P = 1890 × (100 \/ 75) × (100 \/ 105) = 2400। Note: ऐसे क्रमिक लाभ-हानि के प्रश्नों में अंतिम मूल्य से उलटे क्रम में गणना करना सबसे तेज तरीका है।",
+      "explanationEn": "Step 1: Suppose Amit's purchasing value is P . Step 2: Sales Price for Gopal = P (105\/100) = 1.05 P . Step 3: Gopal sold Akshay on 25% loss: Purchasing Price of Akshay = 1.05 P × (75\/100). Step 4: Akshay has paid ₹ 1890: P × (105\/100) × (75\/100) = 1890. Step 5: P × (21\/20) × (3\/4) = 1890 => P × (63\/80) = 1890. Step 6: P = (1890 × 80) \/ 63 = 2400. Shortcut: P = 1890 × (100\/75) × (100\/105) = 2400. Note: In such a gradual profit-loss queries, calculating the final value is the fastest way.",
+      "explanationHi": "चरण 1: मान लीजिए अमित का क्रय मूल्य P है। चरण 2: गोपाल के लिए विक्रय मूल्य = P × (105\/100) = 1.05P। चरण 3: गोपाल ने अक्षय को 25% हानि पर बेचा: अक्षय का क्रय मूल्य = 1.05P × (75\/100)। चरण 4: दिया गया है कि अक्षय ने ₹1890 का भुगतान किया: P × (105\/100) × (75\/100) = 1890। चरण 5: P × (21\/20) × (3\/4) = 1890 => P × (63\/80) = 1890। चरण 6: P = (1890 × 80) \/ 63 = 2400। शॉर्टकट: P = 1890 × (100\/75) × (100\/105) = 2400। नोट: इस तरह के क्रमिक लाभ-हानि के प्रश्नों में अंतिम मूल्य से उल्टे क्रम में गणना करना सबसे तेज़ तरीका है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
       "year": 2025,
