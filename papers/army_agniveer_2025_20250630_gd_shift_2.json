@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798628483512,
+  "version": 3,
+  "versionTimestamp": 1798633447355,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_2",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 2)",
@@ -145,7 +145,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Shah Rukh Khan attended the Met Gala 2025, representing Bollywood on the prestigious international fashion stage.\n\nKey Points:\n- The event took place on May 5, 2025.\n- The theme for 2025 was 'Superfine: Tailoring Black Style'.\n\nShortcut: SRK represents Indian cinema globally at Met Gala 2025.\nNote: The Met Gala is held annually at the Metropolitan Museum of Art in New York.",
-      "explanationHi": "शाहरुख खान ने मेट गाला 2025 में भाग लिया और अंतरराष्ट्रीय फैशन मंच पर बॉलीवुड का प्रतिनिधित्व किया।\n\nमुख्य बिंदु:\n- यह आयोजन 5 मई 2025 को हुआ था।\n- 2025 की थीम 'Superfine: Tailoring Black Style' थी।\n\nShortcut: एसआरके (SRK) ने मेट गाला 2025 में भाग लिया।\nNote: मेट गाला का आयोजन न्यूयॉर्क के मेट्रोपॉलिटन म्यूजियम ऑफ आर्ट में प्रतिवर्ष किया जाता है।",
+      "explanationHi": "शाहरुख खान ने मेट गाला 2025 में भाग लिया और अंतरराष्ट्रीय फैशन मंच पर बॉलीवुड का प्रतिनिधित्व किया।\n\nमुख्य बिंदु:\n- यह आयोजन 5 मई 2025 को हुआ था।\n- 2025 की थीम 'Superfine: Tailoring Black Style' थी।\n\nShortcut: SRK ने मेट गाला 2025 में भाग लिया।\nNote: मेट गाला का आयोजन न्यूयॉर्क के मेट्रोपॉलिटन म्यूजियम ऑफ आर्ट में प्रतिवर्ष किया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2025,
