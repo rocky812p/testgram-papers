@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798611853270,
+  "version": 8,
+  "versionTimestamp": 1798612026555,
   "test": {
     "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
     "titleEn": "SSC CHSL 2023 - Tier 1 (08 Aug, Shift 1)",
@@ -1905,25 +1905,25 @@
       "difficulty": "Moderate"
     },
     {
-      "id": "ssc_chsl_2023_20230808_tier_1_shift_1_q_58",
+      "id": "ssc_chsl_2023_20230808_tier_1_shift_1_q58",
       "testId": "ssc_chsl_2023_20230808_tier_1_shift_1",
       "questionOrder": 58,
       "section": "Maths",
-      "questionEn": "The Pie chart shows the percentage distributions of total number of laptops (both Dell and HP) sold by six stores in March. Refer to the pie chart and table carefully and answer the given question. Total number = 11200\n\nRatio of the numbers of Dell and HP sold:\nStores | Ratio (Dell : HP)\nA | 5 : 4\nB | 7 : 6\nC | 1 : 4\nD | 11 : 10\nE | 4 : 3\nF | 3 : 1\n\nWhat is the ratio of the number of Dell laptops sold by A to that of the HP laptops sold by stores C and D together?",
-      "questionHi": "पाई चार्ट मार्च में छह स्टोर द्वारा बेचे गए लैपटॉप (डेल और एचपी दोनों) की कुल संख्या का प्रतिशत वितरण दर्शाता है। पाई चार्ट और तालिका का ध्यानपूर्वक अध्ययन करें और दिए गए प्रश्न का उत्तर दें। कुल संख्या = 11200\n\nबेचे गए डेल और एचपी की संख्या का अनुपात:\nस्टोर | अनुपात (डेल : एचपी)\nA | 5 : 4\nB | 7 : 6\nC | 1 : 4\nD | 11 : 10\nE | 4 : 3\nF | 3 : 1\n\nस्टोर A द्वारा बेचे गए डेल लैपटॉप की संख्या का, स्टोर C और D द्वारा मिलकर बेचे गए एचपी लैपटॉप की संख्या से अनुपात क्या है?",
+      "questionEn": "The Pie chart shows the percentage distributions of total number of laptops (both Dell and HP) sold by six stores in March. Refer to the pie chart and table carefully and answer the given question. Total number = 11200\n\nRatio of the numbers of Dell and HP sold:\nStores | Ratio (Dell : HP) A | 5 : 4 B | 7 : 6 C | 1 : 4 D | 11 : 10 E | 4 : 3 F | 3 : 1\n\nWhat is the ratio of the number of Dell laptops sold by A to that of the HP laptops sold by stores C and D together?",
+      "questionHi": "पाई चार्ट मार्च में छह स्टोर द्वारा बेचे गए लैपटॉप (डेल और एचपी दोनों) की कुल संख्या का प्रतिशत वितरण दर्शाता है। पाई चार्ट और तालिका का ध्यानपूर्वक अध्ययन करें और दिए गए प्रश्न का उत्तर दें। कुल संख्या = 11200\n\nबेचे गए डेल और एचपी की संख्या का अनुपात:\nस्टोर | अनुपात (डेल : एचपी) A | 5 : 4 B | 7 : 6 C | 1 : 4 D | 11 : 10 E | 4 : 3 F | 3 : 1\n\nस्टोर A द्वारा बेचे गए डेल लैपटॉप की संख्या का, स्टोर C और D द्वारा मिलकर बेचे गए एचपी लैपटॉप की संख्या से अनुपात क्या है?",
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_chsl_2023_20230808_tier_1_shift_1\/cloud_ssc_chsl_2023_20230808_tier_1_shift_1_q58_qEn_350986089.webp?t=v1_1798605674347",
       "optionsEn": [
-        "",
-        "",
-        "",
-        ""
+        "49:72",
+        "35:76",
+        "49:76",
+        "43:76"
       ],
       "optionsHi": [
-        "",
-        "",
-        "",
-        ""
+        "49:72",
+        "35:76",
+        "49:76",
+        "43:76"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Dell laptops by A = (15% of 11200) × (5\/9).\nHP laptops by C = (20% of 11200) × (4\/5).\nHP laptops by D = (13% of 11200) × (10\/21).\nCalculating the ratio of Dell A to HP (C + D) gives 35 : 76.\n\nShortcut: Express percentages directly without multiplying by 11200 to simplify calculation.\nNote: Be careful to select HP for C and D and Dell for A.",
