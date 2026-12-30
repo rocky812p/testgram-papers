@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798637714392,
+  "version": 3,
+  "versionTimestamp": 1798650002391,
   "test": {
     "testId": "army_agniveer_2026_20260608_gd_shift_2",
     "titleEn": "Army Agniveer 2026 - GD (08 Jun, Shift 2)",
@@ -45,7 +45,7 @@
         "मौलवी अहमदुल्लाह शाह"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: 1857 rebellion spread over many Indian cities against the British rule. Step 2: In Kanpur, Peshwa Bajirao II's adoptive son Nana Sahib led the rebellion with his commander Tatya Tope. Shortcut: Remember 'Kanpur -> Nana Sahib. Note: Bahadur Shah II had led Delhi and Begum Hazrat Mahal from Lucknow.",
+      "explanationEn": "Phase 1: The Revolt of 1857 spread across many Indian cities against British rule. Phase 2: In Kanpur, Nana Sahib, the adopted son of Peshwa Bajirao II, led the rebellion along with his commander Tatya Tope. Shortcut: Remember 'Kanpur -> Nana Sahib'. Note: Bahadur Shah II led from Delhi and Begum Hazrat Mahal from Lucknow.",
       "explanationHi": "चरण 1: 1857 का विद्रोह ब्रिटिश शासन के खिलाफ कई भारतीय शहरों में फैला था। चरण 2: कानपुर में, पेशवा बाजीराव द्वितीय के दत्तक पुत्र नाना साहिब ने अपने सेनापति तात्या टोपे के साथ विद्रोह का नेतृत्व किया था। शॉर्टकट: 'कानपुर -> नाना साहिब' याद रखें। नोट: बहादुर शाह द्वितीय ने दिल्ली से और बेगम हजरत महल ने लखनऊ से नेतृत्व किया था।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
