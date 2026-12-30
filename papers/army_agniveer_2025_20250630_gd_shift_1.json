@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798610918636,
+  "version": 5,
+  "versionTimestamp": 1798610945827,
   "test": {
     "testId": "army_agniveer_2025_20250630_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (30 Jun, Shift 1)",
@@ -293,7 +293,7 @@
       "questionOrder": 9,
       "section": "GK",
       "questionEn": "Downs are temperate grassland in:",
-      "questionHi": "'डाउंस' (Downs) शीतोष्ण घास के मैदान कहाँ स्थित हैं?",
+      "questionHi": "डाउंस (Downs) शीतोष्ण घास के मैदान कहाँ स्थित हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
