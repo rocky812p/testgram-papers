@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 952,
-  "updatedAtMillis": 1798650540332,
+  "manifestVersion": 953,
+  "updatedAtMillis": 1798650551571,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -78,6 +78,29 @@
       "packPath": "papers\/ssc_cgl_2026_20261006_tier_1_shift_3.json"
     },
     {
+      "testId": "ssc_cgl_2026_20261005_tier_1_shift_2",
+      "version": 3,
+      "versionTimestamp": 1798650551509,
+      "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 2)",
+      "titleHi": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 2)",
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 2",
+      "tier": "Tier 1",
+      "examDate": "2026-10-05",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/ssc_cgl_2026_20261005_tier_1_shift_2.json"
+    },
+    {
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "version": 4,
       "versionTimestamp": 1798650540261,
@@ -99,29 +122,6 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/ssc_cgl_2026_20261005_tier_1_shift_3.json"
-    },
-    {
-      "testId": "ssc_cgl_2026_20261005_tier_1_shift_2",
-      "version": 2,
-      "versionTimestamp": 1798649934173,
-      "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 2)",
-      "titleHi": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 2)",
-      "exam": "SSC CGL",
-      "year": 2026,
-      "shift": "Shift 2",
-      "tier": "Tier 1",
-      "examDate": "2026-10-05",
-      "formatMode": "PYQ",
-      "statusBadge": "LIVE",
-      "examTargetDate": "",
-      "durationMinutes": 60,
-      "totalMarks": 200,
-      "positiveMarks": 2,
-      "negativeMarks": 0.5,
-      "negativeMarkingRatio": 0.25,
-      "questionCount": 100,
-      "isActive": true,
-      "packPath": "papers\/ssc_cgl_2026_20261005_tier_1_shift_2.json"
     },
     {
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_1",
