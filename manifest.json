@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 1018,
-  "updatedAtMillis": 1798689749975,
+  "manifestVersion": 1019,
+  "updatedAtMillis": 1798689761491,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
@@ -286,8 +286,8 @@
     },
     {
       "testId": "army_agniveer_2026_20260609_gd_shift_1",
-      "version": 5,
-      "versionTimestamp": 1798686343315,
+      "version": 6,
+      "versionTimestamp": 1798689761411,
       "titleEn": "Army Agniveer 2026 - GD (09 Jun, Shift 1)",
       "titleHi": "Army Agniveer 2026 - GD (09 Jun, Shift 1)",
       "exam": "Army Agniveer",
