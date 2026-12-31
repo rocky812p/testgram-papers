@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 23,
-  "versionTimestamp": 1798690153598,
+  "version": 25,
+  "versionTimestamp": 1798690231044,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 3)",
@@ -783,7 +783,7 @@
       "difficulty": "Hard"
     },
     {
-      "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q_24",
+      "id": "ssc_cgl_2026_20261006_tier_1_shift_3_q24",
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 24,
       "section": "Reasoning",
@@ -798,10 +798,10 @@
         "abcd"
       ],
       "optionsHi": [
-        "अडबक",
-        "कबाड",
-        "अबडक",
-        "एबीसीडी"
+        "[[EN_OPT]] adbc",
+        "[[EN_OPT]] cbad",
+        "[[EN_OPT]] abdc",
+        "[[EN_OPT]] abcd"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Total letters in pattern = 16. Divide into 4 repeating groups of 4 letters: c a b d | c a b d | c a b d | c a b d. Step 2: Filling letters at blank positions gives: 'a', 'b', 'd', 'c'. Shortcut: Repeating motif is 'c a b d'. Fill missing positions systematically. Note: Test block repeating pattern first.",
