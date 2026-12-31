@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 7,
-  "versionTimestamp": 1798697380496,
+  "version": 8,
+  "versionTimestamp": 1798728342383,
   "test": {
     "testId": "ssc_cgl_2026_20261007_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (07 Oct, Shift 3)",
@@ -1943,7 +1943,7 @@
       "questionOrder": 59,
       "section": "Maths",
       "questionEn": "Carefully study the pie chart showing the distribution of favorite colors. Based on the pie chart showing the favorite colors of a group of people, which of the following two colors together account for the same percentage as Blue?",
-      "questionHi": "पसंदीदा रंगों के वितरण को दर्शाने वाले पाई चार्ट का ध्यानपूर्वक अध्ययन करें। पाई चार्ट के आधार पर, निम्नलिखित में से कौन से दो रंग मिलकर ब्लू (Blue) के समान प्रतिशत के बराबर हैं?",
+      "questionHi": "पसंदीदा रंगों के वितरण को दर्शाने वाले पाई चार्ट का ध्यानपूर्वक अध्ययन करें। पाई चार्ट के आधार पर, निम्नलिखित में से कौन से दो रंग मिलकर Blue के समान प्रतिशत के बराबर हैं?",
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261007_tier_1_shift_3\/ssc_cgl_2026_20261007_tier_1_shift_3_q59_qEn.webp?t=v6",
       "optionsEn": [
@@ -2075,7 +2075,7 @@
       "questionOrder": 63,
       "section": "Maths",
       "questionEn": "A triangle has an incenter with coordinates (2,3). If the side opposite to vertex A is 'a', which of the following statements about the incenter is correct?",
-      "questionHi": "एक त्रिभुज के अंतःकेंद्र (incenter) के निर्देशांक (2,3) हैं। यदि शीर्ष A के सम्मुख भुजा 'a' है, तो अंतःकेंद्र के बारे में निम्नलिखित में से कौन सा कथन सही है?",
+      "questionHi": "एक त्रिभुज के incenter के निर्देशांक (2, 3) हैं। यदि शीर्ष A के सम्मुख भुजा 'a' है, तो incenter के बारे में निम्नलिखित में से कौन सा कथन सही है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2092,7 +2092,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "By definition, the incenter of a triangle is the point of intersection of angle bisectors and is equidistant from all three sides of the triangle (the distance equals the inradius 'r').\n\nShortcut: Incenter = Equidistant from all SIDES. Circumcenter = Equidistant from all VERTICES.\n\nNote: Do not confuse incenter properties with circumcenter properties.",
-      "explanationHi": "परिभाषा के अनुसार, त्रिभुज का अंतःकेंद्र कोण समद्विभाजकों का प्रतिच्छेदन बिंदु होता है और त्रिभुज की तीनों भुजाओं से समान दूरी पर होता है (दूरी अंतःत्रिज्या 'r' के बराबर होती है)।\n\nShortcut: अंतःकेंद्र = तीनों भुजाओं से समान दूरी पर। परिकेंद्र = तीनों शीर्षों से समान दूरी पर।\n\nNote: अंतःकेंद्र के गुणों को परिकेंद्र के गुणों के साथ भ्रमित न करें।",
+      "explanationHi": "परिभाषा के अनुसार, किसी त्रिभुज का incenter कोण समद्विभाजकों का प्रतिच्छेदन बिंदु होता है और त्रिभुज की तीनों भुजाओं से समान दूरी पर होता है (दूरी अंतःत्रिज्या 'r' के बराबर होती है)। शॉर्टकट: incenter = सभी भुजाओं से समान दूरी पर। circumcenter = सभी शीर्षों से समान दूरी पर। नोट: incenter के गुणों को circumcenter के गुणों के साथ भ्रमित न करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
