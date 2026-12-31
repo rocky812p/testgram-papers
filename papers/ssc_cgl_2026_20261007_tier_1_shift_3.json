@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 8,
-  "versionTimestamp": 1798728342383,
+  "versionTimestamp": 1798728347715,
   "test": {
     "testId": "ssc_cgl_2026_20261007_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (07 Oct, Shift 3)",
@@ -491,7 +491,7 @@
       "questionOrder": 15,
       "section": "Reasoning",
       "questionEn": "Which of the following options matches the given address exactly?\nMr S. Kumar 123 Green Valley, 3rd Floor\nRanchi, Jharkhand - 834001",
-      "questionHi": "निम्नलिखित में से कौन सा विकल्प दिए गए पते से सटीक रूप से मेल खाता है?\nMr S. Kumar 123 Green Valley, 3rd Floor\nRanchi, Jharkhand - 834001",
+      "questionHi": "निम्नलिखित में से कौन सा विकल्प दिए गए पते से सटीक रूप से मेल खाता है? Mr S. Kumar 123 Green Valley, 3rd Floor Ranchi, Jharkhand - 834001\nMr S. Kumar 123 Green Valley, 3rd Floor\nRanchi, Jharkhand - 834001",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -508,7 +508,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Check PIN code 834001 (eliminates A and D). Step 2: Check floor '3rd Floor' (eliminates B). Step 3: Option C matches all details character by character. Shortcut: Check the pin code and floor number directly. Note: Pay extra attention to numbers in address matching.",
-      "explanationHi": "चरण 1: पिन कोड 834001 की जाँच करें (विकल्प A और D बाहर)। चरण 2: फ़्लोर '3rd Floor' की जाँच करें (विकल्प B बाहर)। चरण 3: विकल्प C में सभी विवरण मूल पते से बिल्कुल मेल खाते हैं। Shortcut: पिन कोड और फ़्लोर नंबर से तुरंत उत्तर खोजें। Note: पते के मिलान में अंकों पर विशेष ध्यान दें।",
+      "explanationHi": "चरण 1: पिन कोड 834001 की जाँच करें (विकल्प A और D बाहर हो जाते हैं)। चरण 2: फ़्लोर '3rd Floor' की जाँच करें (विकल्प B बाहर हो जाता है)। चरण 3: विकल्प C सभी विवरणों से अक्षर-दर-अक्षर मेल खाता है। शॉर्टकट: पिन कोड और फ़्लोर नंबर की सीधे जाँच करें। नोट: पते के मिलान में अंकों पर विशेष ध्यान दें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -623,7 +623,7 @@
       "questionOrder": 19,
       "section": "Reasoning",
       "questionEn": "Read the eligibility criteria given for the post carefully and answer the question that follows.\nEligibility Criteria for the post of Data Entry Operator (as on 01-03-2025):\n1. Must have passed Class 12th with 60% marks or above.\n2. Must have typing speed of at least 30 wpm.\n3. Age must not exceed 28 years.\nCase: Ramesh passed Class 12th with 62% marks, has typing speed of 35 wpm, and is 27 years old. What should be done in Ramesh’s case?",
-      "questionHi": "पद के लिए दिए गए पात्रता मानदंडों को ध्यान से पढ़ें और प्रश्न का उत्तर दें।\nडाटा एंट्री ऑपरेटर पद के लिए पात्रता मानदंड (01-03-2025 तक):\n1. 60% या उससे अधिक अंकों के साथ 12वीं कक्षा उत्तीर्ण होना चाहिए।\n2. टाइपिंग गति कम से कम 30 wpm होनी चाहिए।\n3. आयु 28 वर्ष से अधिक नहीं होनी चाहिए।\nमामला: रमेश ने 62% अंकों के साथ 12वीं कक्षा उत्तीर्ण की, उसकी टाइपिंग गति 35 wpm है, और उसकी आयु 27 वर्ष है। रमेश के मामले में क्या किया जाना चाहिए?",
+      "questionHi": "पद के लिए दिए गए पात्रता मानदंडों को ध्यान से पढ़ें और इसके बाद आने वाले प्रश्न का उत्तर दें। डाटा एंट्री ऑपरेटर पद के लिए पात्रता मानदंड (01-03-2025 तक): 1. 60% या उससे अधिक अंकों के साथ 12वीं कक्षा उत्तीर्ण होना चाहिए। 2. टाइपिंग गति कम से कम 30 wpm होनी चाहिए। 3. आयु 28 वर्ष से अधिक नहीं होनी चाहिए। मामला: रमेश ने 62% अंकों के साथ 12वीं कक्षा उत्तीर्ण की, उसकी टाइपिंग गति 35 wpm है, और उसकी आयु 27 वर्ष है। रमेश के मामले में क्या किया जाना चाहिए?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1063,7 +1063,7 @@
       ],
       "optionsHi": [
         "संविधान का उल्लंघन या आपराधिक अपराध के लिए सजा",
-        "सिद्ध कदाचार या असमर्थता (Proved misbehaviour or permanent incapacity)",
+        "सिद्ध कदाचार या स्थायी अक्षमता (Proved misbehaviour or permanent incapacity)",
         "न्यायिक रिकॉर्ड बनाए रखने में विफलता",
         "लाभ का पद स्वीकार करना"
       ],
@@ -1195,9 +1195,9 @@
       ],
       "optionsHi": [
         "क्लीन कैच",
-        "गेंद पहले शरीर से टकराती है (Leg Before Wicket\/Hits body first)",
+        "गेंद पहले शरीर से टकराती है (Leg Before Wicket",
         "दो बार मारना (Hit twice)",
-        "बाधा पहुंचाना (Obstruction)"
+        "बाधा डालना (Obstruction)"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Leg Before Wicket (LBW) occurs when the ball hits the batter's body (usually pads\/legs) without touching the bat first, provided it satisfies LBW conditions. Step 2: Official answer key marks option B (Ball hits body first). Shortcut: LBW requires ball touching body without touching bat. Note: 'Obstructing the field' or 'LBW' both do not require bat contact.",
@@ -1326,7 +1326,7 @@
         "Pritpal Singh Betab – Dogri"
       ],
       "optionsHi": [
-        "प्रसून बनर्जी - बंगाली (Prasun Bandyopadhyay - Bengali)",
+        "Prasun Bandyopadhyay - Bengali (प्रसून बनर्जी - बंगाली)",
         "खजूर सिंह ठाकुर - उड़िया",
         "गिरिजाकुमार बलियार सिंह - गुजराती",
         "प्रितपाल सिंह बेताब - डोगरी"
@@ -1394,7 +1394,7 @@
       "optionsHi": [
         "A दोषी है क्योंकि उसने जानकर मृत्यु कारित की।",
         "A दोषी है क्योंकि बच्चे ने सहमति नहीं दी थी।",
-        "A संरक्षित है क्योंकि यह कार्य बच्चे के लाभ के लिए सद्भावपूर्वक (good faith) किया गया था।",
+        "A सुरक्षित है क्योंकि यह कार्य बच्चे के लाभ के लिए सद्भावनापूर्वक (good faith) किया गया था।",
         "A केवल तभी संरक्षित है जब बच्चा जीवित बचता है।"
       ],
       "correctOptionIndex": 2,
@@ -1415,7 +1415,7 @@
       "questionOrder": 43,
       "section": "GK",
       "questionEn": "Which ISRO (Indian Space Research Organisation) scientist served as the Project Director of India's first solar observation mission, Aditya-L1?",
-      "questionHi": "किस इसरो (ISRO) वैज्ञानिक ने भारत के पहले सूर्य अध्ययन मिशन, आदित्य-L1 (Aditya-L1) के प्रोजेक्ट डायरेक्टर के रूप में कार्य किया?",
+      "questionHi": "किस इसरो (ISRO) वैज्ञानिक ने भारत के पहले सौर अध्ययन मिशन, आदित्य-L1 (Aditya-L1) के प्रोजेक्ट डायरेक्टर के रूप में कार्य किया?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1778,7 +1778,7 @@
       "questionOrder": 54,
       "section": "Maths",
       "questionEn": "Examine the frequency polygon on Monthly Electricity Consumption (in kWh), Groups: Residential Households vs Small Businesses. What is the total electricity consumption group (kWh) where residential usage dominates the most compared to businesses?",
-      "questionHi": "मासिक बिजली खपत (kWh में) पर बारंबारता बहुभुज की जांच करें। बिजली खपत समूह (kWh में) कौन सा है जहां व्यवसायों की तुलना में आवासीय उपयोग सबसे अधिक हावी है?",
+      "questionHi": "मासिक बिजली की खपत (kWh में) पर बारंबारता बहुभुज का अध्ययन करें, जिसमें आवासीय परिवार बनाम छोटे व्यवसाय शामिल हैं। बिजली की खपत का वह समूह (kWh में) कौन सा है जहाँ व्यवसायों की तुलना में आवासीय उपयोग सबसे अधिक हावी है?",
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261007_tier_1_shift_3\/ssc_cgl_2026_20261007_tier_1_shift_3_q54_qEn.webp?t=v6",
       "optionsEn": [
@@ -1943,7 +1943,7 @@
       "questionOrder": 59,
       "section": "Maths",
       "questionEn": "Carefully study the pie chart showing the distribution of favorite colors. Based on the pie chart showing the favorite colors of a group of people, which of the following two colors together account for the same percentage as Blue?",
-      "questionHi": "पसंदीदा रंगों के वितरण को दर्शाने वाले पाई चार्ट का ध्यानपूर्वक अध्ययन करें। पाई चार्ट के आधार पर, निम्नलिखित में से कौन से दो रंग मिलकर Blue के समान प्रतिशत के बराबर हैं?",
+      "questionHi": "पसंदीदा रंगों के वितरण को दर्शाने वाले पाई चार्ट का ध्यानपूर्वक अध्ययन करें। लोगों के एक समूह के पसंदीदा रंगों को दर्शाने वाले पाई चार्ट के आधार पर, निम्नलिखित में से कौन से दो रंग मिलकर Blue के समान प्रतिशत के बराबर हैं?",
       "latexFormula": "",
       "imageUrl": "https:\/\/raw.githubusercontent.com\/rocky812p\/testgram-papers\/main\/diagrams\/ssc_cgl_2026_20261007_tier_1_shift_3\/ssc_cgl_2026_20261007_tier_1_shift_3_q59_qEn.webp?t=v6",
       "optionsEn": [
@@ -2075,7 +2075,7 @@
       "questionOrder": 63,
       "section": "Maths",
       "questionEn": "A triangle has an incenter with coordinates (2,3). If the side opposite to vertex A is 'a', which of the following statements about the incenter is correct?",
-      "questionHi": "एक त्रिभुज के incenter के निर्देशांक (2, 3) हैं। यदि शीर्ष A के सम्मुख भुजा 'a' है, तो incenter के बारे में निम्नलिखित में से कौन सा कथन सही है?",
+      "questionHi": "एक त्रिभुज के अंतःकेंद्र (incenter) के निर्देशांक (2,3) हैं। यदि शीर्ष A के सम्मुख भुजा 'a' है, तो अंतःकेंद्र के बारे में निम्नलिखित में से कौन सा कथन सही है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2092,7 +2092,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "By definition, the incenter of a triangle is the point of intersection of angle bisectors and is equidistant from all three sides of the triangle (the distance equals the inradius 'r').\n\nShortcut: Incenter = Equidistant from all SIDES. Circumcenter = Equidistant from all VERTICES.\n\nNote: Do not confuse incenter properties with circumcenter properties.",
-      "explanationHi": "परिभाषा के अनुसार, किसी त्रिभुज का incenter कोण समद्विभाजकों का प्रतिच्छेदन बिंदु होता है और त्रिभुज की तीनों भुजाओं से समान दूरी पर होता है (दूरी अंतःत्रिज्या 'r' के बराबर होती है)। शॉर्टकट: incenter = सभी भुजाओं से समान दूरी पर। circumcenter = सभी शीर्षों से समान दूरी पर। नोट: incenter के गुणों को circumcenter के गुणों के साथ भ्रमित न करें।",
+      "explanationHi": "परिभाषा के अनुसार, त्रिभुज का अंतःकेंद्र कोण समद्विभाजकों का प्रतिच्छेदन बिंदु होता है और त्रिभुज की तीनों भुजाओं से समान दूरी पर स्थित होता है (यह दूरी अंतःत्रिज्या 'r' के बराबर होती है)।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
