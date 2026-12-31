@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 9,
-  "versionTimestamp": 1798686403538,
+  "version": 10,
+  "versionTimestamp": 1798689835420,
   "test": {
     "testId": "v9_paper_ssc_cgl_2025_20250917_tier_1_shift_2",
     "titleEn": "SSC CGL 2025 - Tier 1 (17 Sep, Shift 2)",
@@ -270,9 +270,9 @@
         "9 # 1 = 15"
       ],
       "optionsHi": [
-        "8#2=16",
-        "7#3=21",
-        "6 #4 = 24",
+        "8 # 2 = 16",
+        "7 # 3 = 21",
+        "6 # 4 = 24",
         "9 # 1 = 15"
       ],
       "correctOptionIndex": 3,
