@@ -1,13 +1,36 @@
 {
   "schema": 2,
   "repoSlug": "rocky812p\/testgram-papers",
-  "manifestVersion": 976,
-  "updatedAtMillis": 1798686148988,
+  "manifestVersion": 977,
+  "updatedAtMillis": 1798686158108,
   "connectedRepos": [
     "https:\/\/github.com\/rocky812p\/testgram-papers#main",
     "https:\/\/github.com\/rocky812p\/testgram-papers2#main"
   ],
   "papers": [
+    {
+      "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
+      "version": 9,
+      "versionTimestamp": 1798686158029,
+      "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
+      "titleHi": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
+      "exam": "SSC CGL",
+      "year": 2026,
+      "shift": "Shift 1",
+      "tier": "Tier 1",
+      "examDate": "2026-10-06",
+      "formatMode": "PYQ",
+      "statusBadge": "LIVE",
+      "examTargetDate": "",
+      "durationMinutes": 60,
+      "totalMarks": 200,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "negativeMarkingRatio": 0.25,
+      "questionCount": 100,
+      "isActive": true,
+      "packPath": "papers\/ssc_cgl_2026_20261006_tier_1_shift_1.json"
+    },
     {
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "version": 16,
@@ -30,29 +53,6 @@
       "questionCount": 100,
       "isActive": true,
       "packPath": "papers\/ssc_cgl_2026_20261006_tier_1_shift_3.json"
-    },
-    {
-      "testId": "ssc_cgl_2026_20261006_tier_1_shift_1",
-      "version": 8,
-      "versionTimestamp": 1798650529324,
-      "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
-      "titleHi": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 1)",
-      "exam": "SSC CGL",
-      "year": 2026,
-      "shift": "Shift 1",
-      "tier": "Tier 1",
-      "examDate": "2026-10-06",
-      "formatMode": "PYQ",
-      "statusBadge": "LIVE",
-      "examTargetDate": "",
-      "durationMinutes": 60,
-      "totalMarks": 200,
-      "positiveMarks": 2,
-      "negativeMarks": 0.5,
-      "negativeMarkingRatio": 0.25,
-      "questionCount": 100,
-      "isActive": true,
-      "packPath": "papers\/ssc_cgl_2026_20261006_tier_1_shift_1.json"
     },
     {
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
