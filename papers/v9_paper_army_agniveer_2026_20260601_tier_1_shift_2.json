@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 12,
-  "versionTimestamp": 1798637686924,
+  "version": 13,
+  "versionTimestamp": 1798686384610,
   "test": {
     "testId": "v9_paper_army_agniveer_2026_20260601_tier_1_shift_2",
     "titleEn": "Army Agniveer GD 2026 (01 Jun, Shift 2)",
@@ -1656,10 +1656,10 @@
         "__PRESERVED_IMG₀__"
       ],
       "optionsHi": [
-        "__Preserved_img₀__",
-        "__Preserved_img₀ ____ preserved_img₁ ____ preserved_img₂ ____ preserved_img₃ ____ preserved_img₄ ____ preserved_img₅ ____ preserved_img₆ ____ preserved_img₇__",
-        "__Preserved_img₀ ____ preserved_img₁ ____ preserved_img₂ ____ preserved_img₃ ____ preserved_img₄ ____ preserved_img₅ ____ preserved_img₆ ____ preserved_img₇__",
-        "__Preserved_img₀__"
+        "__संरक्षित_आईएमजी₀__",
+        "__संरक्षित_आईएमजी₀____संरक्षित_आईएमजी₁____संरक्षित_आईएमजी₂____संरक्षित_आईएमजी₃____संरक्षित_आईएमजी₄____संरक्षित_आईएमजी₅____संरक्षित_आईएमजी₆____संरक्षित_आईएमजी₇__",
+        "__संरक्षित_आईएमजी₀____संरक्षित_आईएमजी₁____संरक्षित_आईएमजी₂____संरक्षित_आईएमजी₃____संरक्षित_आईएमजी₄____संरक्षित_आईएमजी₅____संरक्षित_आईएमजी₆____संरक्षित_आईएमजी₇__",
+        "__संरक्षित_आईएमजी₀__"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "[✓ 3x AI Verified] Step 1: In a vertical Mirror Image on the right, Lateral Inversion occurs (Left ⇄ Right) while Top and Bottom stay unchanged. Step 2: The sequence reverses from 'REASON26' to '62NOSAER', so it starts with __PRESERVED_IMG₀__ and ends with __PRESERVED_IMG₁__. Shortcut: Check only the first character __PRESERVED_IMG₂__ and last character __PRESERVED_IMG₃__ to eliminate 3 wrong options in 3 seconds! Note: Vertically symmetrical characters (A, H, I, M, O, T, U, V, W, X, Y, 0, 8) look identical in a vertical mirror.",
