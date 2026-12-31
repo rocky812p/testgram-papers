@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798686324061,
+  "version": 6,
+  "versionTimestamp": 1798689746803,
   "test": {
     "testId": "army_agniveer_2026_20260610_gd_shift_2",
     "titleEn": "Army Agniveer 2026 - GD (10 Jun, Shift 2)",
@@ -309,7 +309,7 @@
         "जैसलमेर फ्लोटिंग सोलर प्लांट"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Phase: Omkareshwar Floating Solar Plant in Madhya Pradesh is planned as a massive 600 MW floating solar project. Shortcut: Omkareshwar = Largest floating solar project. Note: Located on the reservoir of Narmada River.",
+      "explanationEn": "Step: The Omkareshwar floating solar plant in Madhya Pradesh has been planned as a huge floating solar project of 600 MW. Shortcut: Omkareshwar = The Largest Floating Solar Project Note: Narmada is located on the reservoir of the river.",
       "explanationHi": "चरण: मध्य प्रदेश में ओंकारेश्वर फ्लोटिंग सोलर प्लांट को 600 मेगावाट की विशाल तैरती सौर परियोजना के रूप में योजनाबद्ध किया गया है। शॉर्टकट: ओंकारेश्वर = सबसे बड़ी तैरती सौर परियोजना। नोट: नर्मदा नदी के जलाशय पर स्थित है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -495,10 +495,10 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Guru tegh bahadur",
+        "Guru Teg Bahadur",
         "Guru Gobind Singh",
         "Guru Arjun Dev",
-        "Guru Nanak"
+        "Guru nanak"
       ],
       "optionsHi": [
         "गुरु तेग बहादुर",
