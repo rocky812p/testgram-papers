@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798686455858,
+  "version": 7,
+  "versionTimestamp": 1798689910724,
   "test": {
     "testId": "army_agniveer_2025_20250701_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (01 Jul, Shift 3)",
@@ -78,7 +78,7 @@
         "लाला लाजपत राय, बाल गंगाधर तिलक, बिपिन चंद्र पाल"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Lala Lajpat Rai, Bal Gangadhar Tilak and Bipin Chandra Pal are popularly known as 'Lal-Bal-Pal'. He represented the extremist faction of the Indian National Congress and played a major role in the Swadeshi movement. Shortcut: Lal = Lala Lajpat Rai, Bal = Bal Gangadhar Tilak, Pal = Bipin Chandra Pal. Note: Lala Lajpat Rai was known as 'Punjab Kesari', Tilak as 'Lokmanya' and Pal as 'Father of revolutionary ideas'.",
+      "explanationEn": "Lala Lajpat Rai, Bal Gangadhar Tilak and Bipin Chandra Pal are popularly known as 'Lal-Bal-Pal' . He used to represent the hot group of Indian National Congress (militant taws) and he played a major role in the indigenous movement. Shortcut: Lal = Lala Lajpat Rai, Hair = Bal Gangadhar Tilak, Pal = Bipin Chandra Pal. Note: Lala Lajpat Rai was known as 'Punjab Kesari' , Tilak 'Lokmanya' and PAL was known as 'Father of revolutionary ideas' .",
       "explanationHi": "लाला लाजपत राय, बाल गंगाधर तिलक और बिपिन चंद्र पाल को लोकप्रिय रूप से 'Lal-Bal-Pal' के रूप में जाना जाता है। वे भारतीय राष्ट्रीय कांग्रेस के गरम दल (उग्रवादी धड़े) का प्रतिनिधित्व करते थे और उन्होंने स्वदेशी आंदोलन में प्रमुख भूमिका निभाई थी। शॉर्टकट: लाल = लाला लाजपत राय, बाल = बाल गंगाधर तिलक, पाल = बिपिन चंद्र पाल। नोट: लाला लाजपत राय को 'Punjab Kesari', तिलक को 'Lokmanya' और पाल को 'Father of revolutionary ideas' के रूप में जाना जाता था।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -568,9 +568,9 @@
       ],
       "optionsHi": [
         "Ca(OH)2",
-        "CaCO3",
+        "Caco3",
         "Ca(SO4)2",
-        "CaHCO3"
+        "Cahco3"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Chalk is composed primarily of calcium carbonate, which has the chemical formula CaCO3.\n\nShortcut: Chalk \/ Limestone \/ Marble = CaCO3 (Calcium Carbonate).\n\nNote: Ca(OH)2 is slaked lime and CaSO4 (or its hydrates) forms gypsum\/Plaster of Paris.",
@@ -1052,7 +1052,7 @@
       "questionOrder": 32,
       "section": "Maths",
       "questionEn": "∛729 × √16 + √676 + √169 = ?",
-      "questionHi": "∛729 × √16 + √676 + √169 = ?",
+      "questionHi": "∛729 × √16 + √676 + √169 =?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
