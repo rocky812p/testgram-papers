@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798637619294,
+  "version": 4,
+  "versionTimestamp": 1798686463571,
   "test": {
     "testId": "army_agniveer_2025_20250701_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (01 Jul, Shift 1)",
@@ -132,7 +132,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Dr. Raghuram ji Rajan",
+        "Dr. Raghuram ji. Rajan",
         "Dr. Ujjit R. Patel",
         "Sanjay Malhotra",
         "Shaktikanta Das"
@@ -342,7 +342,7 @@
         "बहादुर शाह जफर"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Patwa Bajirao II 's adoptive son Nana Saheb led 1857 rebellion in Kanpur and declared himself as Peshwa under Emperor Bahadur Shah Zafar.",
+      "explanationEn": "Nana Saheb, the adopted son of Peshwa Bajirao II, led the rebellion of 1857 in Kanpur and declared himself Peshwa under Emperor Bahadur Shah Zafar.",
       "explanationHi": "पेशवा बाजीराव II के दत्तक पुत्र नाना साहेब ने कानपुर में 1857 के विद्रोह का नेतृत्व किया और स्वयं को सम्राट बहादुर शाह जफर के तहत पेशवा घोषित किया।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -1382,7 +1382,7 @@
       "questionOrder": 42,
       "section": "Maths",
       "questionEn": "√625 + √4 − √400 = ?",
-      "questionHi": "√625 + √4 - √400 =?",
+      "questionHi": "√625 + √4 − √400 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1415,7 +1415,7 @@
       "questionOrder": 43,
       "section": "Maths",
       "questionEn": "160 × 8 ÷ √100 = ?",
-      "questionHi": "160 × 8 ÷ √100 =?",
+      "questionHi": "160 × 8 ÷ √100 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1448,7 +1448,7 @@
       "questionOrder": 44,
       "section": "Maths",
       "questionEn": "60 + 51 + 90 + 21 = ?",
-      "questionHi": "60 + 51 + 90 + 21 =?",
+      "questionHi": "60 + 51 + 90 + 21 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
