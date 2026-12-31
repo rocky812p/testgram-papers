@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798694261211,
+  "version": 3,
+  "versionTimestamp": 1798728337012,
   "test": {
     "testId": "ssc_cgl_2026_20261007_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (07 Oct, Shift 2)",
@@ -178,7 +178,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Check original address: Mr. R. Patel 7652 Silver Oak, 7th Floor, Ambli Road Ahmedabad, Gujarat - 380058.\nStep 2: Alternative A matches completely.\nStep 3: Alternative B has '6th Floor' instead of '7th Floor' (Incorrect).\nStep 4: Alternative C matches completely.\nStep 5: Alternative D has pin code '380059' instead of '380058' (Incorrect).\nConclusion: Alternatives A and C match the given address.\nShortcut: Compare numbers first (7th floor, 380058) to eliminate B and D instantly.",
-      "explanationHi": "चरण 1: मूल पता देखें: Mr. R. Patel 7652 Silver Oak, 7th Floor, Ambli Road Ahmedabad, Gujarat - 380058।\nचरण 2: विकल्प A पूरी तरह मेल खाता है।\nचरण 3: विकल्प B में '7th Floor' की जगह '6th Floor' है (गलत)।\nचरण 4: विकल्प C पूरी तरह मेल खाता है।\nचरण 5: विकल्प D में पिन कोड '380058' की जगह '380059' है (गलत)।\nनिष्कर्ष: विकल्प A और C दिए गए पते से मेल खाते हैं।\nShortcut: B और D को जल्दी हटाने के लिए सबसे पहले अंकों (7th floor, 380058) की तुलना करें।",
+      "explanationHi": "चरण 1: मूल पता देखें: Mr. R. Patel 7652 Silver Oak, 7th Floor, Ambli Road Ahmedabad, Gujarat - 380058।\nचरण 2: विकल्प A पूरी तरह मेल खाता है।\nचरण 3: विकल्प B में '7th Floor' के स्थान पर '6th Floor' है (गलत)।\nचरण 4: विकल्प C पूरी तरह मेल खाता है।\nचरण 5: विकल्प D में पिन कोड '380058' के स्थान पर '380059' है (गलत)।\nनिष्कर्ष: विकल्प A और C दिए गए पते से मेल खाते हैं।\nशॉर्टकट: B और D को शीघ्र हटाने के लिए सबसे पहले अंकों (7th Floor, 380058) की तुलना करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -409,7 +409,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Check original string: 'Secretary, Lions Club International, Sector 29, Gurgaon-122002'.\nOption (A) misses the hyphen before 122002.\nOption (B) matches character for character.\nOption (C) has 'Sector 28' instead of 'Sector 29'.\nOption (D) has PIN '122003' instead of '122002'.\nShortcut: Compare numbers and punctuation carefully.",
-      "explanationHi": "चरण 1: मूल स्ट्रिंग की जाँच करें: 'Secretary, Lions Club International, Sector 29, Gurgaon-122002'।\nविकल्प (A) में 122002 से पहले हाइफ़न (-) नहीं है।\nविकल्प (B) अक्षर दर अक्षर बिल्कुल समान है।\nविकल्प (C) में 'Sector 29' की जगह 'Sector 28' है।\nविकल्प (D) में PIN '122002' की जगह '122003' है।\nShortcut: संख्याओं और विराम चिन्हों की सावधानीपूर्वक तुलना करें।",
+      "explanationHi": "चरण 1: मूल स्ट्रिंग की जाँच करें: 'Secretary, Lions Club International, Sector 29, Gurgaon-122002'।\nविकल्प (A) में 122002 से पहले हाइफ़न नहीं है।\nविकल्प (B) अक्षर दर अक्षर बिल्कुल समान है।\nविकल्प (C) में 'Sector 29' के स्थान पर 'Sector 28' है।\nविकल्प (D) में PIN '122002' के स्थान पर '122003' है।\nशॉर्टकट: संख्याओं और विराम चिह्नों की सावधानीपूर्वक तुलना करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -475,7 +475,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Conclusion I: \"Some satellites may be sustainable\" is a possibility statement. Since there is no negative restriction between satellites and sustainable objects, this possibility is TRUE.\nStep 2: Conclusion II: Since some engineered objects are sustainable, the remaining engineered objects could be unsustainable, which do not receive certification. Thus, some engineered objects do not receive certification (TRUE).\nStep 3: Conclusion III: \"All satellites receive certification\" is not supported by definite premise.\nStep 4: Conclusion IV: \"Some sustainable objects receive certification\" is a possibility, not a definite conclusion.\nTherefore, Only I and II follow.\nShortcut: Possibility between non-disjoint sets is always valid (I is true). Unsustainable engineered objects can't get certification (II is true).",
-      "explanationHi": "चरण 1: निष्कर्ष I: \"कुछ उपग्रह टिकाऊ हो सकते हैं\" एक संभावना का कथन है। उपग्रहों और टिकाऊ वस्तुओं के बीच कोई नकारात्मक संबंध नहीं है, अतः यह सम्भावना सत्य है।\nचरण 2: निष्कर्ष II: चूँकि कुछ इंजीनियर्ड वस्तुएँ टिकाऊ हैं, तो कुछ इंजीनियर्ड वस्तुएँ गैर-टिकाऊ भी हो सकती हैं, जिन्हें प्रमाणन नहीं मिलता। अतः निष्कर्ष II सत्य है।\nचरण 3: केवल I और II अनुसरण करते हैं।\nShortcut: संभावना कथन (I) सही है। गैर-टिकाऊ इंजीनियर्ड वस्तुओं को प्रमाणन नहीं मिलता (II सही है)।",
+      "explanationHi": "चरण 1: निष्कर्ष I: \"Some satellites may be sustainable\" एक संभावना का कथन है। उपग्रहों और टिकाऊ वस्तुओं के बीच कोई नकारात्मक प्रतिबंध नहीं है, अतः यह संभावना सत्य है।\nचरण 2: निष्कर्ष II: चूँकि कुछ इंजीनियर्ड वस्तुएँ टिकाऊ हैं, इसलिए शेष इंजीनियर्ड वस्तुएँ गैर-टिकाऊ हो सकती हैं जिन्हें प्रमाणन प्राप्त नहीं होता। अतः कुछ इंजीनियर्ड वस्तुओं को प्रमाणन प्राप्त नहीं होता है (सत्य)।\nचरण 3: निष्कर्ष III निश्चित आधार वाक्य द्वारा समर्थित नहीं है।\nचरण 4: निष्कर्ष IV एक संभावना है, निश्चित निष्कर्ष नहीं।\nअतः, केवल I और II अनुसरण करते हैं।\nशॉर्टकट: गैर-असंयुक्त समुच्चय के बीच संभावना हमेशा मान्य होती है (I सत्य है)। गैर-टिकाऊ इंजीनियर्ड वस्तुओं को प्रमाणन नहीं मिल सकता (II सत्य है)।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -541,7 +541,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Compare entry 1 and entry 3 character by character. Both have 'Block-DA', 'Flat No. 1202', 'Riversidefront Residency'. They are identical.\nStep 2: Entry 2 has 'Block D' instead of 'Block-DA'.\nStep 3: Entry 4 has 'Riverside Front Residency' (with space) instead of 'Riversidefront Residency'.\nConclusion: Pair 1 & 3 is identical.\nShortcut: Check differences in 'Block D' vs 'Block-DA' and spacing.",
-      "explanationHi": "चरण 1: प्रविष्टि 1 और 3 की अक्षर-दर-अक्षर तुलना करें। दोनों में 'Block-DA', 'Flat No. 1202', 'Riversidefront Residency' समान हैं।\nचरण 2: प्रविष्टि 2 में 'Block-DA' के स्थान पर 'Block D' है।\nचरण 3: प्रविष्टि 4 में 'Riversidefront' के स्थान पर 'Riverside Front' (स्पेस के साथ) है।\nनिष्कर्ष: जोड़ी 1 और 3 बिल्कुल समान है।\nShortcut: हाइफ़न और स्पेस के अंतर को ध्यान से देखें।",
+      "explanationHi": "चरण 1: प्रविष्टि 1 और प्रविष्टि 3 की अक्षर-दर-अक्षर तुलना करें। दोनों में 'Block-DA', 'Flat No. 1202', 'Riversidefront Residency' हैं। वे समान हैं।\nचरण 2: प्रविष्टि 2 में 'Block-DA' के स्थान पर 'Block D' है।\nचरण 3: प्रविष्टि 4 में 'Riversidefront Residency' के स्थान पर 'Riverside Front Residency' (स्पेस के साथ) है।\nनिष्कर्ष: जोड़ी 1 और 3 समान है।\nशॉर्टकट: 'Block D' बनाम 'Block-DA' और रिक्त स्थान के अंतर की जाँच करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -831,10 +831,10 @@
         "Letter"
       ],
       "optionsHi": [
-        "Play (नाटक)",
-        "Poem (कविता)",
-        "Dictionary (शब्दकोश)",
-        "Letter (पत्र)"
+        "पलाय",
+        "पोेम",
+        "डिकशनारय",
+        "लेटटेर"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: A Book is composed of Chapters.\nStep 2: Similarly, a Play (drama) is composed of Scenes.\nShortcut: Part-to-whole relationship: Chapter is part of Book, Scene is part of Play.",
@@ -930,10 +930,10 @@
         "Sri Lanka"
       ],
       "optionsHi": [
-        "बांग्लादेश (Bangladesh)",
-        "पाकिस्तान (Pakistan)",
-        "नेपाल (Nepal)",
-        "श्रीलंका (Sri Lanka)"
+        "बानगलाडेश",
+        "पाकिसटान",
+        "नेपाल",
+        "सरि लानका"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Bangladesh is one of the world's largest producers and exporters of raw jute and jute products, as well as ready-made garments.\nShortcut: World leader in Jute & RMG textiles = Bangladesh.",
@@ -953,7 +953,7 @@
       "questionOrder": 29,
       "section": "GK",
       "questionEn": "How many innings are there in a standard baseball game?",
-      "questionHi": "एक मानक बेसबॉल गेम में कितनी पारियां (innings) होती हैं?",
+      "questionHi": "एक मानक बेसबॉल गेम में कितनी पारियाँ (innings) होती हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -996,10 +996,10 @@
         "Guwahati"
       ],
       "optionsHi": [
-        "चेन्नई (Chennai)",
-        "भुवनेश्वर (Bhubaneswar)",
-        "पुणे (Pune)",
-        "गुवाहाटी (Guwahati)"
+        "चेन्नई",
+        "भुबानेसवार",
+        "पुने",
+        "गुवाहाटि"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: The 22nd Asian Athletics Championships were held from 6 to 9 July 2017 at Kalinga Stadium in Bhubaneswar, Odisha.\nShortcut: 2017 Asian Athletics = Kalinga Stadium, Bhubaneswar.",
@@ -1059,7 +1059,7 @@
         "Najeeb Jung",
         "Manoj Sinha",
         "Vinai Kumar Saxena",
-        "Anil Baijal (Anil Baijal)"
+        "Anil Baijal"
       ],
       "optionsHi": [
         "नजीब जंग (Najeeb Jung)",
@@ -1196,8 +1196,8 @@
       "optionsHi": [
         "देशभक्ति (patriotism)",
         "औपनिवेशिक प्रतिरोध (colonial resistance)",
-        "विवाह की रस्मों\/रीति-रिवाजों (wedding customs)",
-        "पौराणिक कथाओं (mythology)"
+        "विवाह की रस्में (wedding customs)",
+        "पौराणिक कथाएं (mythology)"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Mando is a musical form that developed among the Goan Catholics. It typically deals with themes of love, tragedy, social issues, and wedding customs.\nShortcut: Goan Mando songs = Love, tragedy, wedding customs.",
@@ -1689,10 +1689,10 @@
         "1150 cm³"
       ],
       "optionsHi": [
-        "1000 cm³",
-        "1080 cm³",
-        "1100 cm³",
-        "1150 cm³"
+        "1000 सेमी³",
+        "1080 सेमी³",
+        "1100 सेमी³",
+        "1150 सेमी³"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Volume of a prism = Base Area × Height = 72 × 15 = 1080 cm³. Shortcut: 72 × 15 = 72 × 10 + 72 × 5 = 720 + 360 = 1080 cm³. Note: Units must be consistent (cm² × cm = cm³).",
@@ -1722,10 +1722,10 @@
         "26√3 cm²"
       ],
       "optionsHi": [
-        "46√3 cm²",
-        "37√3 cm²",
-        "36√3 cm²",
-        "26√3 cm²"
+        "46√3 सेमी²",
+        "37√3 सेमी²",
+        "36√3 सेमी²",
+        "26√3 सेमी²"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Side of equilateral triangle, a = Perimeter \/ 3 = 36 \/ 3 = 12 cm. Area = (√3 \/ 4) × a² = (√3 \/ 4) × 12² = (√3 \/ 4) × 144 = 36√3 cm². Shortcut: Area = (√3\/4) × 12² = 36√3 directly. Note: Formula for equilateral triangle area is (√3\/4)a².",
