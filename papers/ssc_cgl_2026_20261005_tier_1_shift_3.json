@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798650535327,
+  "version": 5,
+  "versionTimestamp": 1798686182175,
   "test": {
     "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 3)",
@@ -1117,7 +1117,7 @@
       "testId": "ssc_cgl_2026_20261005_tier_1_shift_3",
       "questionOrder": 34,
       "section": "GK",
-      "questionEn": "Which of the following is correct in relation to musical instruments and its origins? 1. Ravanharma - Rajasthan 2. Pung - Manipur 3. Taunt - Punjab 4. Chainda - Assam?",
+      "questionEn": "Which of the following pairs is correctly matched with respect to the musical instrument and its region of origin?\n1. Ravanahatha - Rajasthan\n2. Pung – Manipur\n3. Taus - Punjab\n4.Chenda – Assam",
       "questionHi": "वाद्ययंत्र और उसके उत्पत्ति क्षेत्र के संबंध में निम्नलिखित में से कौन सा जोड़ा सही सुमेलित है?\n1. रावणहत्था - राजस्थान\n2. पुंग - मणिपुर\n3. ताउस - पंजाब\n4. चेन्डा - असम",
       "latexFormula": "",
       "imageUrl": "",
@@ -1530,7 +1530,7 @@
         "बे ऑफ़ बंगाल इंटरनेशनल मैरीटाइम सिक्योरिटी एंड ट्रेड काउंसिल"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: The full form of BIMSTEC is 'Bay of Bengal Initiative For Multi-Sectoral Technical and Economic Cooperation'. Shortcut: Note on 'BIMST' for the 'Bay of Bengal Initiative' part. NOTE: Its member countries include Bangladesh, India, Myanmar, Sri Lanka, Thailand, Bhutan and Nepal.",
+      "explanationEn": "Step 1: Full form of BIMSTEC is 'Bay of Bengal Initiative For Multi-Sectoral Technical and Economic Cooperation'. Shortcut: 'Bay of Bengal Initiative' Note 'BIMST' for part. Note: Its member countries include Bangladesh, India, Myanmar, Sri Lanka, Thailand, Bhutan and Nepal.",
       "explanationHi": "चरण 1: BIMSTEC का पूर्ण रूप 'Bay of Bengal Initiative For Multi-Sectoral Technical and Economic Cooperation' है। Shortcut: 'Bay of Bengal Initiative' भाग के लिए 'BIMST' पर ध्यान दें। Note: इसके सदस्य देशों में बांग्लादेश, भारत, म्यांमार, श्रीलंका, थाईलैंड, भूटान और नेपाल शामिल हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1563,7 +1563,7 @@
         "हुमा का मकबरा"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Taj Mahal, Red Fort and Jama Masjid were made by Shah Jahan. During the reign of Humayun's Tomb Akbar, his chief Begum (Bega Begum \/ Haji Begum) was built. Shortcut: Humayun's Tomb is a Mughal monument of the initial round of the dynasty (Akbar's period). Note: Match the Mughal emperors with their major architectural contribution.",
+      "explanationEn": "Phase 1: Taj Mahal, Red Fort and Jama Masjid were built by Shah Jahan. Humayun's Tomb was built during the reign of Akbar under the patronage of his Chief Begum (Bega Begum\/Haji Begum). Shortcut: Humayun's Tomb is a Mughal monument from the early period of the dynasty (Akbar's era). Note: Match the Mughal emperors with their major architectural contributions.",
       "explanationHi": "चरण 1: ताजमहल, लाल किला और जामा मस्जिद शाहजहाँ द्वारा बनवाए गए थे। हुमायूँ का मकबरा अकबर के शासनकाल के दौरान उनकी मुख्य बेगम (बेगा बेगम \/ हाजी बेगम) के संरक्षण में बनवाया गया था। Shortcut: हुमायूँ का मकबरा राजवंश के शुरुआती दौर (अकबर के काल) का एक मुगल स्मारक है। Note: मुगल सम्राटों को उनके प्रमुख वास्तुशिल्प योगदान के साथ मिलान करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
