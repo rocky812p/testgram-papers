@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798639941132,
+  "version": 5,
+  "versionTimestamp": 1798686445447,
   "test": {
     "testId": "army_agniveer_2025_20250702_gd_shift_3",
     "titleEn": "Army Agniveer 2025 - GD (02 Jul, Shift 3)",
@@ -177,7 +177,7 @@
         "आदिल शाह"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Chhatrapati Shivaji Maharaj had established a strong navy fleet to protect the Konkan coast of Maharashtra. Step 2: He created water fortifications like Sindhudurg and Vijaydurg. Step 3: Due to naval strategy and vision, he is called Indian Navy's father. Shortcut: Shivaji Maharaj = Indian Navy's Parent Note: Naval Day is celebrated every year in India.",
+      "explanationEn": "Phase 1: Chhatrapati Shivaji Maharaj established a strong naval fleet to protect the Konkan coast of Maharashtra. Phase 2: He built water forts like Sindhudurg and Vijaydurg. Step 3: He is called the father of Indian Navy because of his naval strategy and vision. Shortcut: Shivaji Maharaj = Father of Indian Navy. Note: Navy Day is celebrated every year in India.",
       "explanationHi": "चरण 1: छत्रपति शिवाजी महाराज ने महाराष्ट्र के कोंकण तट की सुरक्षा के लिए एक मजबूत नौसेना बेड़े की स्थापना की थी। चरण 2: उन्होंने सिंधुदुर्ग और विजयदुर्ग जैसे जल दुर्गों का निर्माण करवाया। चरण 3: नौसैनिक रणनीति और दृष्टि के कारण उन्हें Indian Navy का जनक कहा जाता है। शॉर्टकट: शिवाजी महाराज = भारतीय नौसेना के जनक। नोट: भारत में हर साल नौसेना दिवस मनाया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -1349,7 +1349,7 @@
       "questionOrder": 41,
       "section": "Maths",
       "questionEn": "2 × 6 × 10 = ?",
-      "questionHi": "2 × 6 × 10 =?",
+      "questionHi": "2 × 6 × 10 = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1382,7 +1382,7 @@
       "questionOrder": 42,
       "section": "Maths",
       "questionEn": "(57 + 46 − 13) \/ (4 × 5 + 10) = ?",
-      "questionHi": "(57 + 46 - 13) \/ (4 × 5 + 10) =?",
+      "questionHi": "(57 + 46 − 13) \/ (4 × 5 + 10) = ?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
