@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798686418554,
+  "version": 4,
+  "versionTimestamp": 1798689843832,
   "test": {
     "testId": "army_agniveer_2025_20250703_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (03 Jul, Shift 1)",
@@ -1085,7 +1085,7 @@
       "questionOrder": 33,
       "section": "Maths",
       "questionEn": "21 × 3 ÷ 9 = ?",
-      "questionHi": "21 × 3 ÷ 9 = ?",
+      "questionHi": "21 × 3 ÷ 9 =?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
