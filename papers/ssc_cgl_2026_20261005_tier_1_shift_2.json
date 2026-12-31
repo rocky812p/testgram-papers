@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798686172761,
+  "version": 5,
+  "versionTimestamp": 1798689264046,
   "test": {
     "testId": "ssc_cgl_2026_20261005_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 2)",
@@ -1090,7 +1090,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Rashtrapati Bhavan, New Delhi",
-        "Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus), Mumbai",
+        "Chhatrapati Shivaji Maharaj Terminus (East Victoria Terminus), Mumbai",
         "Gateway of India, Mumbai",
         "Victoria Memorial, Kolkata"
       ],
@@ -1101,7 +1101,7 @@
         "विक्टोरिया मेमोरियल, कोलकाता"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Phase 1: Chhatrapati Shivaji Maharaj Terminus ( CSMT ) in Mumbai, formerly known as Victoria Terminus, is a historic railway station and an excellent example of Victorian Gothic Revival architecture in India, inscribed as a UNESCO World Heritage Site. Shortcut: CSMT Mumbai = Victorian Gothic Revival Masterpiece. Note: The Gateway of India is Indo-Saracenic, the Rashtrapati Bhavan combines classical and Indian motifs.",
+      "explanationEn": "Step 1: Chhatrapati Shivaji Maharaj Terminus ( CSMT ), which was first called Victoria Terminus, is a historic railway station and an excellent example of Victorian Gothic Revival Architecture in India That is, which has been marked as the World Heritage site of UNESCO. Shortcut: CSMT Mumbai = Victorian Gothic Revival Masterpiece. Note: Gateway of India is Indo-Sarasanic, Rashtrapati Bhavan connects classical and Indian motifs.",
       "explanationHi": "चरण 1: मुंबई में छत्रपति शिवाजी महाराज टर्मिनस (CSMT), जिसे पहले विक्टोरिया टर्मिनस कहा जाता था, एक ऐतिहासिक रेलवे स्टेशन है और भारत में विक्टोरियन गॉथिक पुनरुद्धार वास्तुकला का एक उत्कृष्ट उदाहरण है, जिसे यूनेस्को की विश्व धरोहर स्थल के रूप में अंकित किया गया है। Shortcut: CSMT मुंबई = विक्टोरियन गॉथिक रिवाइवल मास्टरपीस। Note: गेटवे ऑफ इंडिया इंडो-सारसेनिक है, राष्ट्रपति भवन शास्त्रीय और भारतीय रूपांकनों को जोड़ता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
