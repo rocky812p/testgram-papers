@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 25,
-  "versionTimestamp": 1798690231044,
+  "version": 26,
+  "versionTimestamp": 1798728326561,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 3)",
@@ -919,7 +919,7 @@
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
       "questionOrder": 28,
       "section": "GK",
-      "questionEn": "How much difference between the time between Wallong of Gujarat and Valong of Arunachal Pradesh?",
+      "questionEn": "What is the time difference between the westernmost village of Gujarat and Walong of Arunachal Pradesh?",
       "questionHi": "गुजरात के सबसे पश्चिमी गांव और अरुणाचल प्रदेश के वालोंग के बीच समय में कितना अंतर है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -936,7 +936,7 @@
         "1\/2 घंटा"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: India's longest extension (Arunachal Pradesh) is approximately 30 ° before the West (Gujarat). Step 2: 1 ° Longitude = 4 minutes, so 30 ° × 4 min = 120 minutes = 2 hours. Shortcut: 30 ° Longitude = 2 hours time difference. NOTE: India's certified time is taken from 82.5 ° East.",
+      "explanationEn": "Step 1: The longitudinal extension of India is about 30° from west (Gujarat) to east (Arunachal Pradesh). Step 2: 1° longitude = 4 minutes, so 30° × 4 minutes = 120 minutes = 2 hours. Shortcut: 30° longitude = 2 hours time difference. Note: The standard time of India is taken from 82.5° East.",
       "explanationHi": "चरण 1: भारत का देशांतरीय विस्तार पश्चिम (गुजरात) से पूर्व (अरुणाचल प्रदेश) तक लगभग 30° है। चरण 2: 1° देशांतर = 4 मिनट, इसलिए 30° × 4 मिनट = 120 मिनट = 2 घंटे। Shortcut: 30° देशांतर = 2 घंटे का समय अंतर। Note: भारत का प्रमाणिक समय 82.5° पूर्व से लिया जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
@@ -1422,7 +1422,7 @@
         "Hindustan Aeronautics Limited",
         "Metropolitan telephone corporation limited",
         "Indian Oil Corporation Limited",
-        "India Snchar Nigam Limited"
+        "Bharat Sanchar Nigam Limited"
       ],
       "optionsHi": [
         "हिंदुस्तान एयरोनॉटिक्स लिमिटेड",
