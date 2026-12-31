@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798686428428,
+  "version": 7,
+  "versionTimestamp": 1798689888789,
   "test": {
     "testId": "army_agniveer_2025_20250702_gd_shift_1",
     "titleEn": "Army Agniveer 2025 - GD (02 Jul, Shift 1)",
@@ -474,7 +474,7 @@
         "न्यायमूर्ति वी. रामसुब्रमण्यन"
       ],
       "correctOptionIndex": 3,
-      "explanationEn": "Step 1: Former Supreme Court judge Justice V. Ramasubramanian was appointed Chairman of NHRC in December 2024.\nShortcut: December 2024 NHRC Chairman = Justice V. Ramasubramanian.\nNote: He replaced Justice Arun Kumar Mishra.",
+      "explanationEn": "Step 1: Former Judge of the Supreme Court Justice V. Ramasubramanyan was appointed the president of NHRC in December 2024. Shortcut: December 2024 NHRC President = Justice V. Ram Subramanyan. Note: He took place in Justice Arun Kumar Mishra.",
       "explanationHi": "चरण 1: उच्चतम न्यायालय के पूर्व न्यायाधीश न्यायमूर्ति वी. रामसुब्रमण्यन को दिसंबर 2024 में NHRC का अध्यक्ष नियुक्त किया गया।\nशॉर्टकट: दिसंबर 2024 NHRC अध्यक्ष = जस्टिस वी. रामसुब्रमण्यन।\nनोट: उन्होंने न्यायमूर्ति अरुण कुमार मिश्रा का स्थान लिया।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -1250,7 +1250,7 @@
       "questionOrder": 38,
       "section": "Maths",
       "questionEn": "7 × 22 + 11 = ?",
-      "questionHi": "7 × 22 + 11 = ?",
+      "questionHi": "7 × 22 + 11 =?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
