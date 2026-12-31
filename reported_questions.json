@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "reportId": "rep_ssc_cgl_2026_20261006_tier_1_shift_3_q_24_b3ec4dda3218",
+      "questionId": "ssc_cgl_2026_20261006_tier_1_shift_3_q_24",
+      "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
+      "questionOrder": 24,
+      "exam": "SSC CGL",
+      "subject": "Reasoning",
+      "userId": "k4bY9hb9tbUVmLSpR4QYrxZpHJp2",
+      "reporterName": "Shiv Kumar",
+      "issueType": "Typo",
+      "comment": "प्रश्न #24 में Typo की समस्या",
+      "questionSnippet": "Fill in the blanks (_) using one of the following four options such that the series follows a specific order.\nc _ b d c a _ d c a b _ _ a b d",
+      "status": "OPEN",
+      "createdAtMillis": 1798690218007
+    },
+    {
       "reportId": "rep_v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q8_cc2ab3a48236",
       "questionId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_3_q8",
       "testId": "v9_paper_ssc_gd_2025_20250219_tier_1_shift_3",
