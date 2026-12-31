@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798686162327,
+  "version": 5,
+  "versionTimestamp": 1798689253047,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 2)",
@@ -1216,7 +1216,7 @@
       "testId": "ssc_cgl_2026_20261006_tier_1_shift_2",
       "questionOrder": 37,
       "section": "GK",
-      "questionEn": "The states of Jammu and Kashmir, Himachal Pradesh and Uttaranchal are highly vulnerable to earthquakes because:\n1. The Indian Plate is gradually moving towards the north and north-eastern direction, which is interrupted by the Eurasian Plate.\n2. Most of the active volcanoes in India are located in the northern region of the country, which are frequently affected by magma and seismic movements.\nWhich of the above statements is\/are correct?",
+      "questionEn": "Jammu and Kashmir, Himachal Pradesh and Uttaranchal State are highly sensitive to earthquakes because: 1. The Indian plate is gradually moving towards the north and north-eastern direction, which is interrupted by the Eurasian Plate. 2. Most active volcanoes in India are located in the northern region of the country, which are often affected by the magma and seismic slims. Which of the above statements \/ is right?",
       "questionHi": "जम्मू और कश्मीर, हिमाचल प्रदेश और उत्तरांचल राज्य भूकंप के प्रति अत्यधिक संवेदनशील हैं क्योंकि:\n1. भारतीय प्लेट धीरे-धीरे उत्तर और उत्तर-पूर्वी दिशा की ओर बढ़ रही है, जिसे यूरेशियन प्लेट द्वारा बाधित किया जाता है।\n2. भारत में अधिकांश सक्रिय ज्वालामुखी देश के उत्तरी क्षेत्र में स्थित हैं, जो मैग्मा और भूकंपीय हलचलों से अक्सर प्रभावित होते हैं।\nउपरोक्त कथनों में से कौन-सा\/से सही है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
