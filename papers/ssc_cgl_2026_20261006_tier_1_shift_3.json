@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
   "version": 26,
-  "versionTimestamp": 1798728326561,
+  "versionTimestamp": 1798728328164,
   "test": {
     "testId": "ssc_cgl_2026_20261006_tier_1_shift_3",
     "titleEn": "SSC CGL 2026 - Tier 1 (06 Oct, Shift 3)",
@@ -112,7 +112,7 @@
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Check pattern for COMMUNICATION: C+1=D, O-1=N, M+1=N, M-1=L (or variations per alternating +1\/-1 pattern). For EDUCATIONALLY: E+1=F, D-1=C, U+1=V (or alternative shifted arrangement leading to FDCBVTJOOAMLZ). Shortcut: Check the first 4 letters (FDCB) to eliminate options. Note: Carefully verify letter count and alternating offset signs.",
-      "explanationHi": "चरण 1: COMMUNICATION के लिए कूट पैटर्न की जाँच करें जिसमें एकांतर अक्षरों में परिवर्तन है। EDUCATIONALLY पर वही कूट नियम लगाने पर FDCBVTJOOAMLZ प्राप्त होता है। Shortcut: शुरुआती अक्षरों (FDCB) की जाँच करके गलत विकल्पों को हटाएँ। Note: लंबे शब्दों में प्रत्येक अक्षर के परिवर्तन की सावधानीपूर्वक पुष्टि करें।",
+      "explanationHi": "चरण 1: COMMUNICATION के लिए कूट पैटर्न की जाँच करें जिसमें एकांतर अक्षरों में परिवर्तन है। EDUCATIONALLY पर वही कूट नियम लगाने पर FDCBVTJOOAMLZ प्राप्त होता है। Shortcut: शुरुआती अक्षरों (FDCB) की जाँच करके गलत विकल्पों को हटाएँ।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -772,7 +772,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Check difference between corresponding elements: Col II - Col I = 3 for all rows (7-4=3, 11-8=3, 9-6=3, 15-12=3, 13-10=3). Step 2: Col IV - Col II = 2 for all rows (9-7=2, 13-11=2, 11-9=2, 17-15=2, 15-13=2). Step 3: Hence Columns I, II, and IV follow a consistent arithmetic relation. Shortcut: Calculate difference between adjacent column elements. Note: Constant difference relation defines connection.",
-      "explanationHi": "चरण 1: स्तंभों के तत्वों का अंतर जाँचें: Col II - Col I = 3 (7-4=3, 11-8=3, 9-6=3, 15-12=3, 13-10=3)। चरण 2: Col IV - Col II = 2 (9-7=2, 13-11=2, 11-9=2, 17-15=2, 15-13=2)। चरण 3: इस प्रकार Columns I, II और IV आपस में समान गणितीय नियम से जुड़े हैं। Shortcut: स्तंभों के बीच का अंतर समान है या नहीं यह जाँचें। Note: निश्चित अंतर से संबंध स्थापित होता है।",
+      "explanationHi": "चरण 1: स्तंभों के तत्वों का अंतर जाँचें: Col II - Col I = 3 सभी पंक्तियों के लिए। चरण 2: Col IV - Col II = 2 सभी पंक्तियों के लिए। चरण 3: इस प्रकार Columns I, II और IV आपस में समान गणितीय नियम से जुड़े हैं। Shortcut: स्तंभों के बीच का अंतर समान है या नहीं यह जाँचें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -936,8 +936,8 @@
         "1\/2 घंटा"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: The longitudinal extension of India is about 30° from west (Gujarat) to east (Arunachal Pradesh). Step 2: 1° longitude = 4 minutes, so 30° × 4 minutes = 120 minutes = 2 hours. Shortcut: 30° longitude = 2 hours time difference. Note: The standard time of India is taken from 82.5° East.",
-      "explanationHi": "चरण 1: भारत का देशांतरीय विस्तार पश्चिम (गुजरात) से पूर्व (अरुणाचल प्रदेश) तक लगभग 30° है। चरण 2: 1° देशांतर = 4 मिनट, इसलिए 30° × 4 मिनट = 120 मिनट = 2 घंटे। Shortcut: 30° देशांतर = 2 घंटे का समय अंतर। Note: भारत का प्रमाणिक समय 82.5° पूर्व से लिया जाता है।",
+      "explanationEn": "Step 1: The longitudinal extension of India is about 30° from west (Gujarat) to east (Arunachal Pradesh). Step 2: 1° longitude = 4 minutes, so 30° × 4 minutes = 120 minutes = 2 hours. Shortcut: 30° longitude = 2 hours time difference.",
+      "explanationHi": "चरण 1: भारत का देशांतरीय विस्तार पश्चिम (गुजरात) से पूर्व (अरुणाचल प्रदेश) तक लगभग 30° है। चरण 2: 1° देशांतर = 4 मिनट, इसलिए 30° × 4 मिनट = 120 मिनट = 2 घंटे। Shortcut: 30° देशांतर = 2 घंटे का समय अंतर।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1019,7 +1019,7 @@
       "questionOrder": 31,
       "section": "GK",
       "questionEn": "For which of the following physical quantities is the SI unit the candela?",
-      "questionHi": "निम्नलिखित में से किस भौतिक राशि की SI इकाई कैंडिला (candela) है?",
+      "questionHi": "निम्नलिखित में से किस भौतिक राशि की SI इकाई candela है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1063,7 +1063,7 @@
       ],
       "optionsHi": [
         "आइसोसेंटर",
-        "अधिकेंद्र (Epicenter)",
+        "एपिकेनटेर",
         "सीस्मिक कोर",
         "फॉल्ट प्लेन"
       ],
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Aman Sehrawat won the Bronze medal in men's 57kg freestyle wrestling at Paris 2024 Olympics at age 21. Step 2: This made him India's youngest individual Olympic medallist, breaking PV Sindhu's record. Shortcut: Paris 2024 57kg Wrestling Bronze = Aman Sehrawat. Note: Aged 21 years 24 days at victory.",
-      "explanationHi": "चरण 1: अमन सहरावत ने पेरिस 2024 ओलंपिक में पुरुषों की 57 किग्रा फ्रीस्टाइल कुश्ती में कांस्य पदक जीता। चरण 2: 21 वर्ष की आयु में वह भारत के सबसे युवा व्यक्तिगत ओलंपिक पदक विजेता बने। Shortcut: पेरिस 2024 कुश्ती कांस्य = अमन सहरावत। Note: उन्होंने पीवी सिंधु का रिकॉर्ड तोड़ा।",
+      "explanationHi": "चरण 1: अमन सहरावत ने पेरिस 2024 ओलंपिक में पुरुषों की 57kg फ्रीस्टाइल कुश्ती में कांस्य पदक जीता। चरण 2: इस प्रकार वह भारत के सबसे युवा व्यक्तिगत ओलंपिक पदक विजेता बने। Shortcut: पेरिस 2024 57kg कुश्ती कांस्य = अमन सहरावत।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1432,7 +1432,7 @@
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step 1: Indian Oil Corporation Limited (IOCL) is designated as a Maharatna CPSE. Shortcut: Major oil PSUs like IOCL, ONGC, HPCL are Maharatnas. Note: HAL and MTNL hold Navratna\/Miniratna status.",
-      "explanationHi": "चरण 1: इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) को महारत्न CPSE के रूप में नामित किया गया है। Shortcut: IOCL, ONGC जैसी प्रमुख तेल पीएसयू महारत्न हैं। Note: HAL और MTNL नवरत्न\/मिनीरत्न दर्जा रखते हैं।",
+      "explanationHi": "चरण 1: Indian Oil Corporation Limited (IOCL) को महारत्न CPSE के रूप में नामित किया गया है। Shortcut: IOCL जैसी प्रमुख तेल कंपनियाँ महारत्न हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
