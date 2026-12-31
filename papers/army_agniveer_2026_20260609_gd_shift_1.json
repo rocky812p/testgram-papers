@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 4,
-  "versionTimestamp": 1798650671563,
+  "version": 5,
+  "versionTimestamp": 1798686339923,
   "test": {
     "testId": "army_agniveer_2026_20260609_gd_shift_1",
     "titleEn": "Army Agniveer 2026 - GD (09 Jun, Shift 1)",
@@ -309,7 +309,7 @@
         "सिक्किम"
       ],
       "correctOptionIndex": 0,
-      "explanationEn": "Step 1: Analyze the international boundaries of Indian states. Step 2: West Bengal shares international boundary with 3 countries: Nepal (North-West), Bhutan (Answer), and Bangladesh (East). Shortcut: Nepal + Bhutan + state of Bangladesh state = West Bengal. Note: Sikkim's border seems to Nepal, Bhutan and China.",
+      "explanationEn": "Step 1: Analyze the international boundaries of Indian states.\nStep 2: West Bengal shares international borders with 3 countries: Nepal (north-west), Bhutan (north), and Bangladesh (east).\nShortcut: State bordering Nepal + Bhutan + Bangladesh = West Bengal.\nNote: Sikkim shares borders with Nepal, Bhutan and China.",
       "explanationHi": "Step 1: भारतीय राज्यों की अंतर्राष्ट्रीय सीमाओं का विश्लेषण करें।\nStep 2: पश्चिम बंगाल 3 देशों के साथ अंतर्राष्ट्रीय सीमा साझा करता है: नेपाल (उत्तर-पश्चिम), भूटान (उत्तर), और बांग्लादेश (पूर्व)।\nShortcut: नेपाल + भूटान + बांग्लादेश की सीमा वाला राज्य = पश्चिम बंगाल।\nNote: सिक्किम की सीमा नेपाल, भूटान और चीन से लगती है।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
@@ -568,9 +568,9 @@
       ],
       "optionsHi": [
         "काको(g)",
-        "Caco3 (s)",
-        "Caco2 (s)",
-        "Caco4 (s)"
+        "CaCO3(s)",
+        "CaCO2(s)",
+        "CaCO4(s)"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step 1: Limewater is a aqueous solution of calcium hydroxide, Ca(OH)2.\nStep 2: Reaction with carbon dioxide yields insoluble calcium carbonate (CaCO3) as a white precipitate and water.\nFormula: Ca(OH)2 + CO2 → CaCO3(s) + H2O(l).\nNote: This reaction causes limewater to turn milky.",
@@ -996,10 +996,10 @@
         "NaHCO3"
       ],
       "optionsHi": [
-        "Na2Co3.10 H 2 O",
-        "Na2so4",
+        "Na2CO3.10 H 2 O",
+        "Na2SO4",
         "नाोह",
-        "Nahco3"
+        "NaHCO3"
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step: Washing soda is chemically sodium carbonate decahydrate with the chemical formula Na₂CO₃·10H₂O.\n\nShortcut: Washing soda has 10 water molecules attached (decahydrate) = Na₂CO₃·10H₂O.\n\nNote: NaHCO₃ is baking soda (sodium hydrogen carbonate), NaOH is caustic soda, and anhydrous Na₂CO₃ is soda ash.",
