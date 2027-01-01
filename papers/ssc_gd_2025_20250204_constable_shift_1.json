@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798650432683,
+  "version": 4,
+  "versionTimestamp": 1798782716334,
   "test": {
     "testId": "ssc_gd_2025_20250204_constable_shift_1",
     "titleEn": "SSC GD 2025 - Constable (04 Feb, Shift 1)",
@@ -1447,7 +1447,7 @@
       "testId": "ssc_gd_2025_20250204_constable_shift_1",
       "questionOrder": 44,
       "section": "Maths",
-      "questionEn": "Gopal, Akshay and Atul's average weight is 46 kg. If the average weight of Gopal and Akshay is 40kg and the average weight of Akshay and Atul is 45 kg, then how much is the weight of renewable?",
+      "questionEn": "The average weight of Gopal, Akshay and Atul is 46 kg. If the average weight of Gopal and Akshay is 40 kg and the average weight of Akshay and Atul is 45 kg, then what is the weight (in kg) of Akshay?",
       "questionHi": "गोपाल, अक्षय और अतुल का औसत वजन 46 किग्रा है। यदि गोपाल और अक्षय का औसत वजन 40 किग्रा तथा अक्षय और अतुल का औसत वजन 45 किग्रा है, तो अक्षय का वजन (किग्रा में) कितना है?",
       "latexFormula": "",
       "imageUrl": "",
@@ -1464,7 +1464,7 @@
         "42"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "(Gopal + Akshay + Atul) total weight = 3 × 46 = 138 kg. (Gopal + Akshay) total weight = 2 × 40 = 80 kg. (Akshay + Atul) total weight = 2 × 45 = 90 kg. Weight of renewable = (80 + 90) - 138 = 170 - 138 = 32 kg. Shortcut: Weight of renewable = 80 + 90 - 138 = 32 kg. Note: The middle person (Akshay) is counted twice as the sum of both sub-groups.",
+      "explanationEn": "Total weight of (Gopal + Akshay + Atul) = 3 × 46 = 138 kg.\nTotal weight of (Gopal + Akshay) = 2 × 40 = 80 kg.\nTotal weight of (Akshay + Atul) = 2 × 45 = 90 kg.\nAkshay's weight = (80 + 90) - 138 = 170 - 138 = 32 kg.\n\nShortcut: Akshay's weight = 80 + 90 - 138 = 32 kg.\nNote: When both sub-groups are summed, the middle person (Akshay) is counted twice.",
       "explanationHi": "(गोपाल + अक्षय + अतुल) का कुल वजन = 3 × 46 = 138 किग्रा।\n(गोपाल + अक्षय) का कुल वजन = 2 × 40 = 80 किग्रा।\n(अक्षय + अतुल) का कुल वजन = 2 × 45 = 90 किग्रा।\nअक्षय का वजन = (80 + 90) - 138 = 170 - 138 = 32 किग्रा।\n\nShortcut: अक्षय का वजन = 80 + 90 - 138 = 32 किग्रा।\nNote: दोनों उप-समूहों का योग करने पर मध्य व्यक्ति (अक्षय) दो बार गिना जाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC GD",
@@ -1778,7 +1778,7 @@
       "questionOrder": 54,
       "section": "Maths",
       "questionEn": "Find the value of \\left[(48 \\div 8) \\times \\left\\{\\frac{49}{7} + \\frac{40}{4} \\times (7 - 3)\\right\\}\\right]",
-      "questionHi": "\\left[(48 \\div 8) \\times \\left\\{\\frac{49}{7} + \\frac{40}{4} \\times (7 - 3)\\right\\}\\right] का मान ज्ञात कीजिए।",
+      "questionHi": "नግलिखित व्यंजक \\left[(48 \\div 8) \\times \\left\\{\\frac{49}{7} + \\frac{40}{4} \\times (7 - 3)\\right\\}\\right] का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
