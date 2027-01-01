@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798647180926,
+  "version": 4,
+  "versionTimestamp": 1798784130899,
   "test": {
     "testId": "ssc_cgl_2026_20261001_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (01 Oct, Shift 2)",
@@ -931,7 +931,7 @@
       ],
       "optionsHi": [
         "ऑनलाइन प्लेटफॉर्म के माध्यम से सभी नागरिकों को मुफ्त जेनेरिक दवाएं प्रदान करना।",
-        "स्वास्थ्य रिकॉर्ड को डिजिटल रूप से बनाए रखने के लिए प्रत्येक नागरिक के लिए एक विशिष्ट स्वास्थ्य आईडी (Health ID) बनाना।",
+        "स्वास्थ्य रिकॉर्ड को डिजिटल रूप से बनाए रखने के लिए प्रत्येक नागरिक के लिए एक विशिष्ट Health ID बनाना।",
         "सभी गांवों में टेलीमेडिसिन केंद्रों का एक नेटवर्क स्थापित करना।",
         "सभी निजी अस्पतालों द्वारा इलेक्ट्रॉनिक स्वास्थ्य रिकॉर्ड का उपयोग अनिवार्य करना।"
       ],
@@ -986,7 +986,7 @@
       "questionOrder": 30,
       "section": "GK",
       "questionEn": "Which Indian athlete is known for her achievements in sprint running and is often referred to as \"Dhing Express\"?",
-      "questionHi": "किस भारतीय एथलीट को स्प्रिंट दौड़ में उनकी उपलब्धियों के लिए जाना जाता है और उन्हें अक्सर \"Dhing Express\" (Dhing Express) कहा जाता है?",
+      "questionHi": "किस भारतीय एथलीट को स्प्रिंट दौड़ में उनकी उपलब्धियों के लिए जाना जाता है और उन्हें अक्सर \"Dhing Express\" कहा जाता है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1085,7 +1085,7 @@
       "questionOrder": 33,
       "section": "GK",
       "questionEn": "According to the Bharatiya Sakshya Adhiniyam (BSA), which of the following principles regarding conclusive proof is TRUE?",
-      "questionHi": "भारतीय साक्ष्य अधिनियम (BSA) के अनुसार, निश्चायक सबूत (Conclusive Proof) के संबंध में निम्नलिखित में से कौन-सा सिद्धांत सही है?",
+      "questionHi": "भारतीय साक्ष्य अधिनियम (BSA) के अनुसार, conclusive proof के संबंध में निम्नलिखित में से कौन-सा सिद्धांत सही है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1382,7 +1382,7 @@
       "questionOrder": 42,
       "section": "GK",
       "questionEn": "Which of the following is the SI unit of resistivity?",
-      "questionHi": "निम्नलिखित में से कौन सी प्रतिरोधकता (resistivity) की SI इकाई है?",
+      "questionHi": "निम्नलिखित में से कौन-सी resistivity की SI unit है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
