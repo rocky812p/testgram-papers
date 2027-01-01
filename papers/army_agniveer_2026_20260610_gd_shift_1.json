@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 6,
-  "versionTimestamp": 1798689734511,
+  "version": 7,
+  "versionTimestamp": 1798785272121,
   "test": {
     "testId": "army_agniveer_2026_20260610_gd_shift_1",
     "titleEn": "Army Agniveer 2026 - GD (10 Jun, Shift 1)",
@@ -463,7 +463,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Govindballabh Pant",
-        "Schedule Prasad Bahuguna",
+        "Anusuya Prasad Bahuguna",
         "Mukundilal",
         "Badri Dutt Pandey"
       ],
@@ -475,7 +475,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Badri Dutt Pandey Kumaun, a leading freedom fighter, journalist and historians of Uttarakhand. Step 2: He led the movement against the suppressive 'Kali-Birber' practice imposed by the British, for which he got the title of 'Karmanchal Kesari' (Kausari). Shortcut: Karmanchal Kesari = Badri Dutt Pandey. Note: He wrote a famous historical book \"History of Kumaon\".",
-      "explanationHi": "Step 1: बद्री दत्त पांडे कुमाऊं, उत्तराखंड के एक प्रमुख स्वतंत्रता सेनानी, पत्रकार और इतिहासकार थे।\nStep 2: उन्होंने अंग्रेजों द्वारा थोपी गई दमनकारी 'Kali-Birber' प्रथा के खिलाफ आंदोलन का नेतृत्व किया, जिसके लिए उन्हें 'Karmanchal Kesari' (कुमाऊं का केसरी) की उपाधि मिली।\nShortcut: कुर्मांचल केसरी = बद्री दत्त पांडे।\nNote: उन्होंने प्रसिद्ध ऐतिहासिक पुस्तक \"History of Kumaon\" लिखी।",
+      "explanationHi": "चरण 1: बद्री दत्त पांडे कुमाऊं, उत्तराखंड के एक प्रमुख स्वतंत्रता सेनानी, पत्रकार और इतिहासकार थे।\nचरण 2: उन्होंने अंग्रेजों द्वारा थोपी गई दमनकारी 'Kali-Birber' प्रथा के खिलाफ आंदोलन का नेतृत्व किया, जिसके लिए उन्हें 'Karmanchal Kesari' की उपाधि मिली।\nशॉर्टकट: Kurmanchal Kesari = बद्री दत्त पांडे।\nनोट: उन्होंने \"History of Kumaon\" नामक प्रसिद्ध ऐतिहासिक पुस्तक लिखी।",
       "topperAvgTimeSec": 25,
       "exam": "Army Agniveer",
       "year": 2026,
@@ -964,9 +964,9 @@
       ],
       "optionsHi": [
         "विभवांतर",
-        "कोणीय वेग (Angular Velocity)",
+        "कोणीय वेग (Angular velocity)",
         "चाल (Speed)",
-        "कोणीय आवृत्ति (Angular Frequency)"
+        "कोणीय आवृत्ति (Angular frequency)"
       ],
       "correctOptionIndex": 1,
       "explanationEn": "Step: Angular Velocity is a vector quantity because it has both magnitude and a specific direction (along the axis of rotation).\nShortcut: Angular Velocity = Vector; Potential difference, Speed, and Angular Frequency = Scalar.\nNote: Angular frequency is the magnitude of angular velocity, making it a scalar quantity.",
@@ -996,10 +996,10 @@
         "ampere"
       ],
       "optionsHi": [
-        "कैंडेला (candela)",
-        "केल्विन (kelvin)",
-        "टेसला (tesla)",
-        "एम्पीयर (ampere)"
+        "कैंडेला (Candela)",
+        "केल्विन (Kelvin)",
+        "टेसला (Tesla)",
+        "एम्पीयर (Ampere)"
       ],
       "correctOptionIndex": 2,
       "explanationEn": "Step: Tesla is a derived SI unit used to measure magnetic flux density (or magnetic field).\nShortcut: Fundamental SI units (7): meter, kilogram, second, ampere, kelvin, mole, candela.\nNote: 1 Tesla = 1 Weber per meter square (Wb\/m²).",
