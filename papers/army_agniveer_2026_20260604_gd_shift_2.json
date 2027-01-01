@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 2,
-  "versionTimestamp": 1798637744935,
+  "version": 3,
+  "versionTimestamp": 1798787897207,
   "test": {
     "testId": "army_agniveer_2026_20260604_gd_shift_2",
     "titleEn": "Army Agniveer 2026 - GD (04 Jun, Shift 2)",
@@ -436,7 +436,7 @@
       ],
       "optionsHi": [
         "आरएफआईडी-आधारित मैनुअल टोलिंग और जीपीएस ट्रैकिंग",
-        "स्वचालित नंबर प्लेट पहचान (ANPR) और फास्टैग (FASTag)",
+        "ौटोमाटिक संख्या पलाटे रेकोगनिशन (ANPR) और फासटाग",
         "ब्लूटूथ-सक्षम मोबाइल वॉलेट और नकद भुगतान",
         "उपग्रह आधारित भौगोलिक स्थिति प्रणाली"
       ],
@@ -1085,7 +1085,7 @@
       "questionOrder": 33,
       "section": "Maths",
       "questionEn": "If a−b=5 and ab=6, then (a3−b3) is equal to:",
-      "questionHi": "यदि a - b = 5 और ab = 6 है, तो (a³ - b³) किसके बराबर होगा?",
+      "questionHi": "यदि a - b = 5 और ab = 6 है, तो (a³ - b³) किसके बराबर है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
