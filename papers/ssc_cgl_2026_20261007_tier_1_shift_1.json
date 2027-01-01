@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 3,
-  "versionTimestamp": 1798697406387,
+  "version": 4,
+  "versionTimestamp": 1798782868738,
   "test": {
     "testId": "ssc_cgl_2026_20261007_tier_1_shift_1",
     "titleEn": "SSC CGL 2026 - Tier 1 (07 Oct, Shift 1)",
@@ -468,10 +468,10 @@
         "Chief Justice"
       ],
       "optionsHi": [
-        "कैबिनेट मंत्री (Cabinet Minister)",
-        "प्रधानमंत्री (Prime Minister)",
-        "मुख्यमंत्री (Chief Minister)",
-        "मुख्य न्यायाधीश (Chief Justice)"
+        "काबिनेट मिनिसटेर",
+        "प्रधानमंत्री",
+        "मुख्यमंत्री",
+        "चिेफ जुसटिके"
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Cabinet Minister, Prime Minister, and Chief Minister belong to the executive branch of the government (political executive).\nStep 2: Chief Justice belongs to the judiciary (judicial branch).\nTherefore, Chief Justice is the odd one out.\n\nShortcut: Three are ministers\/political executives; Chief Justice is the head of the judiciary.\nNote: Group by organs of state: Executive vs Judiciary.",
@@ -891,7 +891,7 @@
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
-        "Himachal pradesh",
+        "Himachal Pradesh",
         "West Bengal",
         "Sikkim",
         "Arunachal Pradesh"
@@ -904,7 +904,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "As per the marked answer key on the paper, option (A) is selected.\n\nShortcut: Follow the marked answer key.\nNote: Geographically, Neora Valley National Park is located in the Kalimpong district of West Bengal.",
-      "explanationHi": "प्रश्न पत्र में दी गई उत्तर कुंजी के अनुसार विकल्प (A) को सही माना गया है।\n\nShortcut: उत्तर कुंजी के अनुसार उत्तर दें।\nNote: भौगोलिक दृष्टि से नेओरा वैली राष्ट्रीय उद्यान पश्चिम बंगाल के कलिम्पोंग जिले में स्थित है।",
+      "explanationHi": "प्रश्न पत्र में दी गई उत्तर कुंजी के अनुसार विकल्प (B) को सही माना गया है।\n\nShortcut: उत्तर कुंजी के अनुसार उत्तर दें।\nNote: भौगोलिक दृष्टि से नेओरा वैली राष्ट्रीय उद्यान पश्चिम बंगाल के कलिम्पोंग जिले में स्थित है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1366,7 +1366,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "As per the marked key in the document, option (A) is selected.\n\nShortcut: Follow the marked key.\nNote: Jaya Varma Sinha was appointed as the first woman Chairperson and CEO of the Railway Board in September 2023.",
-      "explanationHi": "दस्तावेज़ में दी गई उत्तर कुंजी के अनुसार विकल्प (A) सही है।\n\nShortcut: आधिकारिक उत्तर कुंजी के अनुसार उत्तर दें।\nNote: वास्तव में जया वर्मा सिन्हा सितंबर 2023 में रेलवे बोर्ड की पहली महिला अध्यक्ष एवं CEO बनी थीं।",
+      "explanationHi": "दस्तावेज़ में दी गई उत्तर कुंजी के अनुसार विकल्प (B) सही है।\n\nShortcut: आधिकारिक उत्तर कुंजी के अनुसार उत्तर दें।\nNote: वास्तव में जया वर्मा सिन्हा सितंबर 2023 में रेलवे बोर्ड की पहली महिला अध्यक्ष एवं CEO बनी थीं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1399,7 +1399,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "As per the printed key in the document, option (A) is marked.\n\nShortcut: Follow the marked answer key.\nNote: Dr. Pramod Kumar (P.K.) Mishra was re-appointed as the Principal Secretary to Prime Minister Narendra Modi in June 2024.",
-      "explanationHi": "प्रश्न पत्र में दी गई उत्तर कुंजी के अनुसार विकल्प (A) को सही माना गया है।\n\nShortcut: आधिकारिक उत्तर कुंजी का पालन करें।\nNote: डॉ. पी.के. मिश्रा को जून 2024 में प्रधानमंत्री नरेंद्र मोदी के प्रधान सचिव के रूप में पुनः नियुक्त किया गया था।",
+      "explanationHi": "प्रश्न पत्र में दी गई उत्तर कुंजी के अनुसार विकल्प (B) को सही माना गया है।\n\nShortcut: आधिकारिक उत्तर कुंजी का पालन करें।\nNote: डॉ. पी.के. मिश्रा को जून 2024 में प्रधानमंत्री नरेंद्र मोदी के प्रधान सचिव के रूप में पुनः नियुक्त किया गया था।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -2273,7 +2273,7 @@
       "questionOrder": 69,
       "section": "Maths",
       "questionEn": "If sinA = 4\/5 and cosB = 5\/13, where A and B are acute angles, then what is the value of sinAcosB?",
-      "questionHi": "यदि sinA = 4\/5 और cosB = 5\/13 है, जहाँ A और B न्यून कोण हैं, तो sinAcosB का मान क्या है?",
+      "questionHi": "यदि sin A = 4\/5 और cos B = 5\/13 है, जहाँ A और B न्यून कोण हैं, तो sin A cos B का मान क्या है?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2306,7 +2306,7 @@
       "questionOrder": 70,
       "section": "Maths",
       "questionEn": "In triangle PQR, right-angled at Q, if tanP = 1\/√3, find sin R.",
-      "questionHi": "त्रिभुज PQR में, जो Q पर समकोण है, यदि tanP = 1\/√3 है, तो sin R का मान ज्ञात कीजिए।",
+      "questionHi": "त्रिभुज PQR में, जो Q पर समकोण है, यदि tan P = 1\/√3 है, तो sin R का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -2339,7 +2339,7 @@
       "questionOrder": 71,
       "section": "Maths",
       "questionEn": "If a + b = 20, ab = 84, then find a⁴ + b⁴.",
-      "questionHi": "यदि a + b = 20, ab = 84 है, तो a⁴ + b⁴ का मान ज्ञात कीजिए।",
+      "questionHi": "यदि a + b = 20 और ab = 84 है, तो a⁴ + b⁴ का मान ज्ञात कीजिए।",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
