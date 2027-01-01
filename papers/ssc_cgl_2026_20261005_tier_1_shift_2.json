@@ -1,7 +1,7 @@
 {
   "format": "TGPACK1",
-  "version": 5,
-  "versionTimestamp": 1798689264046,
+  "version": 6,
+  "versionTimestamp": 1798783424355,
   "test": {
     "testId": "ssc_cgl_2026_20261005_tier_1_shift_2",
     "titleEn": "SSC CGL 2026 - Tier 1 (05 Oct, Shift 2)",
@@ -491,7 +491,7 @@
       "questionOrder": 15,
       "section": "Reasoning",
       "questionEn": "In a certain code language,\n\"INTERNATIONAL\" is written as\n\"IOTFROAUIPNBL\". How will\n\"COMMUNICATION\" be written?",
-      "questionHi": "उस विकल्प का चयन करें जो दिए गए पते से पूरी तरह मेल खाता है:\n\"INTERNATIONAL\" is written as\n\"IOTFROAUIPNBL\". How will\n\"COMMUNICATION\" be written?",
+      "questionHi": "एक निश्चित कूट भाषा में,\n\"INTERNATIONAL\" is written as\n\"IOTFROAUIPNBL\". How will\n\"COMMUNICATION\" be written?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -508,7 +508,7 @@
       ],
       "correctOptionIndex": 0,
       "explanationEn": "Step 1: Analyze letter rearrangement \/ positional coding in INTERNATIONAL -> IOTFROAUIPNBL. The word is split into halves or rearranged based on a specific positional permutation. Step 2: Applying the exact same positional transformation pattern to COMMUNICATION yields CPMNUOIDAUIPN. Shortcut: Match starting and ending letters first to eliminate options quickly. Note: Check for block reversals or vowel\/consonant sorting.",
-      "explanationHi": "चरण 1: INTERNATIONAL -> IOTFROAUIPNBL में अक्षर पुनर्व्यवस्था \/ स्थितिजन्य कोडिंग का विश्लेषण करें। शब्द को आधे हिस्सों में विभाजित किया गया है या एक विशिष्ट स्थितिगत क्रमचय के आधार पर पुनर्व्यवस्थित किया गया है। चरण 2: COMMUNICATION पर ठीक वही स्थितिगत परिवर्तन पैटर्न लागू करने पर CPMNUOIDAUIPN प्राप्त होता है। Shortcut: विकल्पों को जल्दी से हटाने के लिए पहले शुरुआती और अंतिम अक्षरों का मिलान करें। Note: ब्लॉक रिवर्सल या स्वर\/व्यंजन छंटनी की जाँच करें।",
+      "explanationHi": "चरण 1: INTERNATIONAL -> IOTFROAUIPNBL में अक्षर पुनर्व्यवस्था \/ स्थितिजन्य कोडिंग का विश्लेषण करें। शब्द को आधे हिस्सों में विभाजित किया गया है या एक विशिष्ट स्थितिगत क्रमचय के आधार पर पुनर्व्यवस्थित किया गया है। चरण 2: COMMUNICATION पर ठीक वही स्थितिगत परिवर्तन पैटर्न लागू करने पर CPMNUOIDAUIPN प्राप्त होता है। शॉर्टकट: विकल्पों को जल्दी से हटाने के लिए पहले शुरुआती और अंतिम अक्षरों का मिलान करें। नोट: ब्लॉक रिवर्सल या स्वर\/व्यंजन छंटनी की जाँच करें।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1090,7 +1090,7 @@
       "imageUrl": "",
       "optionsEn": [
         "Rashtrapati Bhavan, New Delhi",
-        "Chhatrapati Shivaji Maharaj Terminus (East Victoria Terminus), Mumbai",
+        "Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus), Mumbai",
         "Gateway of India, Mumbai",
         "Victoria Memorial, Kolkata"
       ],
@@ -1101,8 +1101,8 @@
         "विक्टोरिया मेमोरियल, कोलकाता"
       ],
       "correctOptionIndex": 1,
-      "explanationEn": "Step 1: Chhatrapati Shivaji Maharaj Terminus ( CSMT ), which was first called Victoria Terminus, is a historic railway station and an excellent example of Victorian Gothic Revival Architecture in India That is, which has been marked as the World Heritage site of UNESCO. Shortcut: CSMT Mumbai = Victorian Gothic Revival Masterpiece. Note: Gateway of India is Indo-Sarasanic, Rashtrapati Bhavan connects classical and Indian motifs.",
-      "explanationHi": "चरण 1: मुंबई में छत्रपति शिवाजी महाराज टर्मिनस (CSMT), जिसे पहले विक्टोरिया टर्मिनस कहा जाता था, एक ऐतिहासिक रेलवे स्टेशन है और भारत में विक्टोरियन गॉथिक पुनरुद्धार वास्तुकला का एक उत्कृष्ट उदाहरण है, जिसे यूनेस्को की विश्व धरोहर स्थल के रूप में अंकित किया गया है। Shortcut: CSMT मुंबई = विक्टोरियन गॉथिक रिवाइवल मास्टरपीस। Note: गेटवे ऑफ इंडिया इंडो-सारसेनिक है, राष्ट्रपति भवन शास्त्रीय और भारतीय रूपांकनों को जोड़ता है।",
+      "explanationEn": "Phase 1: Chhatrapati Shivaji Maharaj Terminus ( CSMT ), formerly known as Victoria Terminus, is a historic railway station and an excellent example of Victorian Gothic Revival architecture in India, inscribed as a UNESCO World Heritage Site. Shortcut: CSMT Mumbai = Victorian Gothic Revival Masterpiece. Note: The Gateway of India is Indo-Saracenic, and the Rashtrapati Bhavan blends classical and Indian motifs.",
+      "explanationHi": "चरण 1: छत्रपति शिवाजी महाराज टर्मिनस (CSMT), जिसे पहले Victoria Terminus कहा जाता था, एक ऐतिहासिक रेलवे स्टेशन है और भारत में विक्टोरियन गॉथिक पुनरुद्धार वास्तुकला का एक उत्कृष्ट उदाहरण है, जिसे यूनेस्को की विश्व धरोहर स्थल के रूप में अंकित किया गया है। शॉर्टकट: CSMT Mumbai = Victorian Gothic Revival Masterpiece. नोट: Gateway of India इंडो-सारसेनिक है, और Rashtrapati Bhavan शास्त्रीय तथा भारतीय रूपांकनों को मिलाता है।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1333,7 +1333,7 @@
       ],
       "correctOptionIndex": 3,
       "explanationEn": "Step 1: Leander Paes has won 18 Grand Slam titles (8 in men's doubles and 10 in mixed doubles), making him India's most successful tennis player. Shortcut: Leander Paes = 18 Grand Slams. Note: Mahesh Bhupathi has 12 Grand Slam titles, and Sania Mirza has 6.",
-      "explanationHi": "चरण 1: लिएंडर पेस ने 18 ग्रैंड स्लैम खिताब (पुरुष युगल में 8 और मिश्रित युगल में 10) जीते हैं, जिससे वह भारत के सबसे सफल टेनिस खिलाड़ी बन गए हैं। Shortcut: लिएंडर पेस = 18 ग्रैंड स्लैम। Note: महेश भूपति के पास 12 ग्रैंड स्लैम खिताब हैं, और सानिया मिर्जा के पास 6 हैं।",
+      "explanationHi": "चरण 1: Leander Paes ने 18 ग्रैंड स्लैम खिताब (पुरुष युगल में 8 और मिश्रित युगल में 10) जीते हैं, जिससे वह भारत के सबसे सफल टेनिस खिलाड़ी बने हैं। शॉर्टकट: Leander Paes = 18 Grand Slams. नोट: Mahesh Bhupathi के पास 12 ग्रैंड स्लैम खिताब हैं, और Sania Mirza के पास 6 हैं।",
       "topperAvgTimeSec": 25,
       "exam": "SSC CGL",
       "year": 2026,
@@ -1547,7 +1547,7 @@
       "questionOrder": 47,
       "section": "GK",
       "questionEn": "Consider the following statements regarding exosphere:\n1. There are such a small number of gas particles in this layer that collisions between them are extremely rare.\n2. This layer has high air density and significant seasonal activities.\nWhich of the given statements is\/are correct?",
-      "questionHi": "बहिर्मंडल (exosphere) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इस परत में गैस के कण इतनी कम संख्या में होते हैं कि उनके बीच संघट्ट (टकराव) अत्यंत दुर्लभ होते हैं।\n2. इस परत में उच्च वायु घनत्व और महत्वपूर्ण मौसमी गतिविधियाँ होती हैं।\nदिए गए कथनों में से कौन-सा\/से सही है\/हैं?",
+      "questionHi": "बहिर्मंडल (exosphere) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इस परत में गैस के कण इतनी कम संख्या में होते हैं कि उनके बीच संघट्ट (टकराव) अत्यंत दुर्लभ होते हैं।\n2. इस परत में उच्च वायु घनत्व और महत्वपूर्ण मौसमी गतिविधियाँ होती हैं।\nदिए गए कथनों में से कौन-सा\/से सही है\/हैं?",
       "latexFormula": "",
       "imageUrl": "",
       "optionsEn": [
@@ -1656,8 +1656,8 @@
         "Paneth cells dividing to generate all lineages"
       ],
       "optionsHi": [
-        "रसांकुरों (villi) और प्रगुहाओं (crypts) में एकसमान विभाजन",
-        "प्रगुहाओं (crypts) में स्टेम सेल का प्रसार जो प्रवासन करने वाली कोशिकाओं का निर्माण करता है",
+        "उनिफोरम डिविजन अकरोसस विललि और करयपटस",
+        "सटेम कोशिका परोलिफेराशन में करयपटस परोडुकिनग मिगराटिनग कोशिका",
         "रसांकुर शीर्ष कोशिकाओं का कोशिका चक्र में पुन: प्रवेश",
         "सभी वंशों को उत्पन्न करने के लिए पैनेथ कोशिकाओं का विभाजन"
       ],
